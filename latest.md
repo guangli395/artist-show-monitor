@@ -1,252 +1,412 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-11-28 09:41**
-- 本轮扫到 16589 条, 新增 **36** 条
+- 最近更新: **2026-11-28 17:54**
+- 本轮扫到 16642 条, 新增 **53** 条
 
 ---
 
-## 本轮新发现 (36 条)
+## 本轮新发现 (53 条)
 
-### 王一博时隔两年再次发歌：新歌《LET GO》即将上线
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2011075080_m77de920803301qpnb.html>
-
-### 王一博新歌海报与肖战物料风格相似，笼子元素引CPF联想
+### 王一博新歌《LET GO》海报曝光，空鸟笼设计暗藏什么寓意？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5255814135_139455bf704001fvpn.html>
+- 链接: <https://k.sina.com.cn/article_7879849291_1d5acf54b06801lcxi.html>
 
-### 王一博上次发新歌是两年前：新歌《LET GO》即将上线
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5876448064_m15e437b4003301wl9i.html>
-
-### 期待王一博的新歌，一看歌名就很带劲，活力满满的感觉
+### 王一博新歌《LET GO》12月2日几点上线汽水音乐？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033022dof.html>
+- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801azsh.html>
 
-### 王一博新歌海报被指与肖战风格相似，笼子元素引联想
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5601456932_14ddf732404002lt1k.html>
-
-### 如何预约收听王一博的新歌《LET GO》？
+### 王一博新歌预约通道在哪里进入？预约后有什么奖品？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801as5w.html>
+- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801azsg.html>
 
-### 王一博新歌《LET GO》海报藏深意？破碎鸟笼引热议
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801as5h.html>
-
-### 如何在汽水音乐预约王一博新歌并参与限定礼盒活动？
+### 王一博这次新歌《LET GO》是什么风格？会有舞台首秀吗？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw6e.html>
+- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801azse.html>
 
-### 王一博新歌《LET GO》的歌词和曲风是怎样的？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw6c.html>
-
-### 王一博新歌海报发布，新歌都来了舞台还会远吗
+### 王一博新歌《LET GO》12月2日上线汽水音乐，具体什么时间可以听？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5522810625_1492f670104001jjvc.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwtl.html>
 
-### 王一博时隔两年发新歌，联手汽水音乐搞大事
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw65.html>
-
-### 王一博新歌LETGO海报官宣 12月2日上线
+### 王一博时隔两年发新歌，后续会出专辑或开演唱会吗？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6891885433_m19ac9d37903302d8rp.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwtc.html>
 
-### 王一博新歌上线，舞台王者回归
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2342610415_m8ba165ef03301wn5f.html>
-
-### 王一博新歌《LET GO》海报释出 静待歌声如约而至
+### 王一博时隔2年携新歌回归，独家上线汽水音乐还有新身份
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1280846847_m4c582bff03302lt0c.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwt9.html>
 
-### 王一博新歌《LETGO》海报为什么没有人物出镜？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw3g.html>
-
-### 王一博新歌《LETGO》的文案“当你看见，当你消散”想表达什么？
+### 王一博新歌《LET GO》是什么风格？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw3f.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwnt.html>
 
-### 王一博新歌海报零人物出镜，文案暗藏深意引猜测
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw3e.html>
-
-### 王一博新歌《LETGO》的文案“当你看见，当你消散”是什么意思？
+### 王一博时隔2年新歌《LET GO》定档，独家上线汽水音乐
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw3d.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwns.html>
 
-### 王一博新歌《LETGO》为什么海报上不出现人物？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw3c.html>
-
-### 王一博新歌《LETGO》从海报发布到上线只有四天，这种宣传节奏常见吗？
+### 王一博新歌LETGO官宣 12月2日准时上线
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw3b.html>
+- 链接: <https://k.sina.com.cn/article_6891885433_m19ac9d37905302d90l.html>
 
-### 王一博历年新歌海报有哪些不同的创意风格？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw3a.html>
-
-### 王一博新歌海报不露脸只留一句词，歌名《LETGO》暗藏玄机
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qw39.html>
-
-### 王一博新歌LET GO 12月2日中午12:00上线
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6144301079_m16e3a981703301k0a5.html>
-
-### 王一博预告新歌即将回归爱豆形态
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5951219126_m162b865b603302k4aj.html>
-
-### 要还是不要！蔡徐坤香港演唱会
+### 蔡徐坤《Afterglow》Live（香港演唱会）
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vl66.html>
+- 链接: <https://k.sina.com.cn/article_7879924009_m1d5ae192903301igip.html>
 
-### 杭州大莲花入镜周杰伦湘女多情MV
+### 王子异香港看蔡徐坤演唱会，蔡徐坤称其最好的兄弟子异
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6499730015_m1836a025f033019sln.html>
+
+### 蔡徐坤香港演唱会李晨信杜海涛沈梦辰等齐聚
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6581023006_m18842711e03302ggbv.html>
+
+### 蔡徐坤香港演唱会 李晨信杜海涛等好友现身支持
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6499730015_m1836a025f033019slm.html>
+
+### 蔡徐坤为什么选择在演唱会上翻唱张国荣的《我》？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7880068588_1d5b04dec06801v9zf.html>
+
+### 蔡徐坤覆面造型空降演唱会，神秘感拉满声线依旧稳
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923101_1d5ae159d06801rxiz.html>
+
+### 蔡徐坤香港演唱会限定致敬演绎张国荣《我》
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2793921830_ma687dd2603301rj63.html>
+
+### 异坤2026年复活！ 王子异去了蔡徐坤演唱会 蔡徐坤介绍说：我最好的兄弟王子异
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6871390978_m199911b0203301d2x5.html>
+
+### 蔡徐坤thedeadman巡演还有哪些舞台亮点？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwv2.html>
+
+### 蔡徐坤覆面造型空降演唱会，神秘氛围感拉满
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwux.html>
+
+### 蔡徐坤香港演唱会李晨信杜海涛沈梦辰等现身
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1980430637_m760af92d03301v72b.html>
+
+### 蔡徐坤香港演唱会准备粤语Talk
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1876131803_m6fd37fdb03301gfym.html>
+
+### 王子异现身蔡徐坤香港演唱会，发文我在香港没空想你
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5601456932_m14ddf732403302lt9n.html>
+
+### 蔡徐坤香港演唱会分享新作品 舞台状态拉满
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6563826743_m1873c0c37033025sp7.html>
+
+### 蔡徐坤香港演唱会分享新作品舞台状态拉满
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6563826743_m1873c0c37053025srg.html>
+
+### 蔡徐坤演唱会现场说王子异是最好的兄弟，大厂旧友的情谊，瞬间梦回偶练！
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5245981751_m138af543703301xvim.html>
+
+### 蔡徐坤香港演唱会分享新作品
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5727695436_m15565b24c03301z768.html>
+
+### 蔡徐坤《Deadman》Live（香港演唱会）
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1876131803_m6fd37fdb03301gfxe.html>
+
+### 2026.11.28蔡徐坤香港演唱会用粤语和粉丝互动
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7383423021_m1b816182d03301iqii.html>
+
+### 信杜海涛沈梦辰王子异现身蔡徐坤演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2818172345_a7f9e5b904001m31h.html>
+
+### 蔡徐坤演唱会众星云集，信杜海涛沈梦辰王子异尤长靖到场
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2352174263_8c3354b70400188f0.html>
+
+### omg王子异去蔡徐坤演唱会了，今夕是何年啊
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_3725773862_mde12cc26033025so7.html>
+
+### 网友拍到阿信现身蔡徐坤香港演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5351798445_13efdf6ad04001nw02.html>
+
+### 蔡徐坤演唱会空降覆面系舞台 面罩造型神秘感拉满
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1502793162_m5992cdca05301a3w5.html>
+
+### 蔡徐坤演唱会空降覆面系舞台，面罩造型神秘感拉满
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1502793162_m5992cdca03301a3qb.html>
+
+### 蔡徐坤香港演唱会花篮获多品牌支持
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811154182_m1d194c1060330238qb.html>
+
+### 周杰伦《西西里》MV里手持的手机是什么型号？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5594216204_m14d70f70c03301tom3.html>
+- 链接: <https://k.sina.com.cn/article_7879776724_1d5abd9d406801oyh5.html>
 
-### 泰总理：我给特朗普递了张手写便条，为泰国香米和玉米争取关税豁免
+### 周杰伦以往MV中还有哪些经典隐藏彩蛋？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776724_1d5abd9d406801oyh4.html>
+
+### 周杰伦新MV细节拉满！网友逐帧扒出隐藏彩蛋
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776724_1d5abd9d406801oyh0.html>
+
+### 周杰伦新MV中还有哪些未被发现的隐藏细节？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwn3.html>
+
+### 周杰伦新MV彩蛋藏不住了！vivo手机出镜，片尾还有惊喜
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwms.html>
+
+### 白卓璇周杰伦温州演唱会同台挥拍打网球
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_9133356143_m22063f46f03301nu5d.html>
+
+### 特朗普签署灾难声明也不忘夸耀自己的签名，称“他们说我很有艺术天赋”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-11-28 07:49
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TNmZaOGl6blp6VE1YN1dMWFBQUTQ4MmZGcmwyVHpjQUlDSHdLU0RncnJSU0tzTHdIdDJ6LU9uVEtGOThSZXpYR1BSUjg?oc=5>
+- 时间: 2026-11-28 16:51
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uZFliMWhJSkRpU2pFZzBUWEZObWRpRDh3em05b29zMWFNRXdDQ2JQU1BfY2x6SlRoSTFRQjZvbE82ZnAxTjhEUVZKOXk?oc=5>
 
-### 不满特朗普称普京“朋友” 泽连斯基敦促美对俄施压
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新华网
-- 时间: 2026-11-28 04:39
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE1kcHluVnVvNjIwVUtIVzBZaWwtSlhmMVZBLUdnblp1dl9LWURlVmdxYldyNWk4VHJJcERha1U3VDZ5TUZuTFdjLV9HNmdacDhUUkNWVDZlY2hvLWRZSDl4eVJ6bjVFS21fcTJFRmJwRXl2VS1UemdfZjRGUE82WGM?oc=5>
-
-### 不满特朗普称普京“朋友”泽连斯基敦促美对俄施压
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-11-28 04:31
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE96bzB3VHdNc0o0dTJ4WnozSWd6OGhzWDVCVmd3V0ZvaUVMSklaWFFCaU96aEZEWE80dWgyQnFzajEyZ1Y1eDFJN1pDOW0?oc=5>
-
-### 普京与特朗普都爱中国菜：美食，是亚太相知最好的语言
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-11-28 08:26
-- 链接: <https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRkU4TENkYzZ2X1ZsSE1ZSkVLOWRPdDI1aHUwZ1hsSjE3dFZkQmJERWJ0SWFEUmQxa2lKTVB3NUFucXFaemlzZFpkLWhVMU0zSndsZFZaQnZKZktlM2pwYVUyNGtwVXZ0UmE3NVlOMUI5OGE0eWlZcE1fWGQ1dTJLdFUySGJ1ekxMdmZxLS1QYnRuZWR5ekZCdksyRjBwMUFHcF9iTW12M3JVUGRLeFo4aTBBRWVyaWdUaHdUVzh6dkxEalNHOG9ERVNKT0NIU3hTMWNWRkxmZw?oc=5>
-
-### 特朗普拯救黄仁勋，也救了美股！高盛交易员感叹“全市场命运系于一人，这是好事还是坏事，管他呢！”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 华尔街见闻
-- 时间: 2026-11-28 02:03
-- 链接: <https://news.google.com/rss/articles/CBMiU0FVX3lxTE91Umt2REY1aDlxSmx1aVQ1WFlMa3FOcHVjblV2Y1o1WnVGdm8wd3lhLXNBcWZSWTl3TkNNRURKb3QzV25SRGRYRW5uVmZ1YUs3QWJn?oc=5>
-
-### 特朗普官员计划在新一届国会就职前召开特别会议 加快推进总统项目
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-11-28 02:42
-- 链接: <https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3hzcEtxaVJQMTNUdnlPZnRPVjFYRndYOEl4WW1DVnhseWd3ZnB3TUc2UFdnbXpyLWozYXp4N2Q1Q3NZbkYxMGpMUTVNZmh2N2hDVU9BdEhmX0pfQVJsdkh1ellUblRFTXVQN1ctcS1yQUh5NThWYlFhVG1nSXN3WV9NWUZ1dWpkamg4OW1ZMA?oc=5>
-
-### 中国学者：中美俄“三国协调”可替代特朗普G2构想
+### 特朗普淡化中俄与伊朗共享情报打击美军严重性
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 联合早报
-- 时间: 2026-11-27 16:24
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE05ejRuRTNYWng2eURjTFFQenBfTURoeEN0M0RJRjVzV256X3VVc1oteG8zV0laalNPOUhmVTQ5RlNXQkRMY19vbDFUNXpkbTB1aTBXdDgyTG5ZdW9uZ2Zza095aC03WU5uMlF3NGpaR0U?oc=5>
+- 时间: 2026-11-27 03:56
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTFBCc09LM3ptcGxuaGJwZjBaVTA2NlMxalJVREYzYUtJZWk1cFYzZnRaSGNYeUVPc1hKM0xMc3R4RngwV2ZhcGNJU2pzamJOcm1HVDFhT1g4cHhUZ21mTlJaMkZydENBeHZ6QmFn?oc=5>
 
-### 特朗普承认：美国刺探中国情报
+### 特朗普政府被曝再次讨论“暗杀伊朗领导层”，反对者警告：可能激化伊朗报复行动
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: Sohu
-- 时间: 2026-11-28 04:56
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVBYVTA1OEtiUkN5UVgwS2hwRFEwdmxfVWt4aVBLM3E2QnZsV1lmOElEU3pJQ3ZxdEllWXFQdjJNVG1FZzR3cklFU1d4ZThZVnVrT19GYi1lOG1GUG5iMzllaWRya2tMLVR4UDFvMmVFdmhZYktVem80SmppQnJZUGYzV2FtbjMtNHFFaQ?oc=5>
+- 场馆: 新浪财经
+- 时间: 2026-11-26 23:48
+- 链接: <https://news.google.com/rss/articles/CBMidkFVX3lxTE5NSVl4Vi1qNnhLRVVieUE1dVVudlFXbkhkWnNXXzhULWh3Y0pxTVlqQkJUVVF5eEdDeTBydGk4SmlWNHVJRkdPVnJPUG1pSG5WbVRFVlRkUnRuQW9nczdsWDV3dlJOSkdqWEhNZE40LW03NU9BREE?oc=5>
 
-### 为什么 Official Trump 今日下跌 10.8%？
+### 特朗普：有些人可能不想在12月14日至15日举行的G20峰会上看到普京，如果由我决定，我希望他来
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: ThePaper.cn
+- 时间: 2026-11-28 01:27
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE40dHBNdnhXcjgxaDE1eHphVk44d2JoUnMwOFFJaS1LNmdlWXlSZ3JkdERRc0Q0OFJuelgxbmNyOXlsb0R1RkhHSThabHNwZENBOXpXRTE2RHprdGZ4TXd4Ng?oc=5>
+
+### 一周过去了，特朗普还沉浸其中
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-11-28 05:19
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBCcHhQakhYSU93WVA5Snp0STRvN3B5emdfMXhtWld5d3FrUlJsMTBqbGo2WU5fYzdKVHcxUGlTa2NSSUJFZE5FTkczNGFtQkVJX0xQTXZRb0QzVnJjUUhaVDlrUUVtaXhaaExqM1gzS29ES1U?oc=5>
+
+### 特朗普边打高尔夫边斥责GDP数据造假，称此举是为了干扰中期选举
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 华尔街见闻
+- 时间: 2026-11-26 15:44
+- 链接: <https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NTVlkVTUwc2J0aEtZcy0xdjZUbHJKQ2I3NnlwY2ZHVmMxOVM2TUlydDVGTFNwQ3o5aW9EY0NoVFVXTGZ6a19GQ1hGWGlSdTRQdDhr?oc=5>
+
+### 美国三季度GDP增速上修至4.3%，特朗普要求调查商务部
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-11-27 01:18
+- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxNVWxhaDdHcVVVNDVyenk4T2NCSjM4R0JCcnlEUUU0eV9Mak9PQy1SMDlqdG1TVkZ3eW42YndaNTJ5ZnRXenR4WDlXREp1VU03QkRscXZyXzdoV2pjWmxSaEh6dl9fS3dzcm9fVk5wcFJWMG1oU0ViQTVFelB2aWpueHh2bw?oc=5>
+
+### GDP上修，特朗普“上火”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 手机新浪网
+- 时间: 2026-11-27 13:59
+- 链接: <https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVlMNTh0aHZJdlFNNXRSV084b2t2SGlNTlFIRFRMX05aakVtUEhld041aEh1UFAtaTA2aUJOZDJERm9BWDFlVmhzOWItN0pCVnRfMkZmZ3huaElIbzdQZk15dlN6TC1oZXV2Z2FNUzU5NGkteFpfbEFJWnJrY2FuWmE2UDlKcWtDNlVhOGxn?oc=5>
+
+### 特朗普：老有人说中国刺探美国情报，说不定美国刺探得更狠
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: ThePaper.cn
+- 时间: 2026-11-28 01:50
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYelU1alBuS0tnMnN3N3hmYmh0NjRCWmd1bjJuVmhTcjBYS1MxV1Nta1JvQk9leHFtNGxPM0lwVG0wbXB0WUtpQ3NNaUhTYmpjRVVSd2ZEQ2JicndtS1lUeQ?oc=5>
+
+### 其实，特朗普是有菩萨心肠的 ——从儒家的仁者爱人到《圣经》的使人和睦
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Traders Union
-- 时间: 2026-11-28 08:03
-- 链接: <https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMGdBTzNQdmtrLTZia1lyQUxqZ3F3X0NaTC13Q1RkWjJJLWFqZVBJUjhUMEtpRS14b1FSeTdVb1ozR2VKR2s5RDFsVmtDeGhwQUlYME1RemJEZHFIeGU5MzFtZGJGZUZBTmVyLVlJaDlsZ3ZDTHBqWkZuWFF2NzRUVlJZTkNXRDhDcHFjbGNtUHBqLUx2VTVqTzhGSG1HbHFYRFhLbjZBUEtWSEU?oc=5>
+- 场馆: 北欧时报
+- 时间: 2026-11-28 15:18
+- 链接: <https://news.google.com/rss/articles/CBMihgFBVV95cUxPam5rUTBuX05wdDFMMHlGOUtkVHp4V01za2lmMXVUZUxSRUNuZ2ZXV3pHZ2V1MnFlZkxDMndtUkF2Y3J6VVZZdm45eVBrZFdiekRHS0NYcWhlVjJKVkhmWEpHRTlteVpZNjVsSy1xcXI2TzZhQTJoa2puM2pmTUlUZVg5UEN4Zw?oc=5>
 
-### TRUMP下跌，价格走弱且动能疲软
+### Trump Media下周面临最高8.835亿美元可转债偿还压力
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Traders Union
-- 时间: 2026-11-28 06:02
-- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmRrMXZXcWc0ZTRPYTk0b0RmS00wcU9wZVd3TGRKMDlMU0F5UVZ0ZkdlUFZlY1VKWDFncDA5OFRZSGVMaUkxREFwXy1NZzdlVGlnV0YwUk5GSjk1Nk9LM0VhRHVPdFZadXg1M0hZM3c5UVlZa3hmejMyRE44WDNNRmV5V0txRUNSSFZhUEQ5OVVQbDBEX0pDbl9CZEJESUFwaXE4?oc=5>
+- 场馆: 富途牛牛
+- 时间: 2026-11-28 13:37
+- 链接: <https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlcwSzhCamJHREhrT0FIckF3dTE5T1JXNmV4a3NqOVBwczI2ZjBRbzlZeHc3TzBJb1lJeFo3YWF1dXBQUHVMd1dlQUd6MEhDLWk0VzZtbTFDYWdubzVLZ1gwNkllYWVrckRjSzl3TGkyWUVDUEQ4d3gwZlNZTV9CaUctMk1nMEZBNVZodkYzc01xUEo0b0xKWg?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-11-28 17:54  (53 条)
+
+- **王一博** | 王一博新歌《LET GO》海报曝光，空鸟笼设计暗藏什么寓意？ <https://k.sina.com.cn/article_7879849291_1d5acf54b06801lcxi.html>
+- **王一博** | 王一博新歌《LET GO》12月2日几点上线汽水音乐？ <https://k.sina.com.cn/article_7879849298_1d5acf55206801azsh.html>
+- **王一博** | 王一博新歌预约通道在哪里进入？预约后有什么奖品？ <https://k.sina.com.cn/article_7879849298_1d5acf55206801azsg.html>
+- **王一博** | 王一博这次新歌《LET GO》是什么风格？会有舞台首秀吗？ <https://k.sina.com.cn/article_7879849298_1d5acf55206801azse.html>
+- **王一博** | 王一博新歌《LET GO》12月2日上线汽水音乐，具体什么时间可以听？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwtl.html>
+- **王一博** | 王一博时隔两年发新歌，后续会出专辑或开演唱会吗？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwtc.html>
+- **王一博** | 王一博时隔2年携新歌回归，独家上线汽水音乐还有新身份 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwt9.html>
+- **王一博** | 王一博新歌《LET GO》是什么风格？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwnt.html>
+- **王一博** | 王一博时隔2年新歌《LET GO》定档，独家上线汽水音乐 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwns.html>
+- **王一博** | 王一博新歌LETGO官宣 12月2日准时上线 <https://k.sina.com.cn/article_6891885433_m19ac9d37905302d90l.html>
+- **蔡徐坤** | 蔡徐坤《Afterglow》Live（香港演唱会） <https://k.sina.com.cn/article_7879924009_m1d5ae192903301igip.html>
+- **蔡徐坤** | 王子异香港看蔡徐坤演唱会，蔡徐坤称其最好的兄弟子异 <https://k.sina.com.cn/article_6499730015_m1836a025f033019sln.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会李晨信杜海涛沈梦辰等齐聚 <https://k.sina.com.cn/article_6581023006_m18842711e03302ggbv.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会 李晨信杜海涛等好友现身支持 <https://k.sina.com.cn/article_6499730015_m1836a025f033019slm.html>
+- **蔡徐坤** | 蔡徐坤为什么选择在演唱会上翻唱张国荣的《我》？ <https://k.sina.com.cn/article_7880068588_1d5b04dec06801v9zf.html>
+- **蔡徐坤** | 蔡徐坤覆面造型空降演唱会，神秘感拉满声线依旧稳 <https://k.sina.com.cn/article_7879923101_1d5ae159d06801rxiz.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会限定致敬演绎张国荣《我》 <https://k.sina.com.cn/article_2793921830_ma687dd2603301rj63.html>
+- **蔡徐坤** | 异坤2026年复活！ 王子异去了蔡徐坤演唱会 蔡徐坤介绍说：我最好的兄弟王子异 <https://k.sina.com.cn/article_6871390978_m199911b0203301d2x5.html>
+- **蔡徐坤** | 蔡徐坤thedeadman巡演还有哪些舞台亮点？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwv2.html>
+- **蔡徐坤** | 蔡徐坤覆面造型空降演唱会，神秘氛围感拉满 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwux.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会李晨信杜海涛沈梦辰等现身 <https://k.sina.com.cn/article_1980430637_m760af92d03301v72b.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会准备粤语Talk <https://k.sina.com.cn/article_1876131803_m6fd37fdb03301gfym.html>
+- **蔡徐坤** | 王子异现身蔡徐坤香港演唱会，发文我在香港没空想你 <https://k.sina.com.cn/article_5601456932_m14ddf732403302lt9n.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会分享新作品 舞台状态拉满 <https://k.sina.com.cn/article_6563826743_m1873c0c37033025sp7.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会分享新作品舞台状态拉满 <https://k.sina.com.cn/article_6563826743_m1873c0c37053025srg.html>
+- **蔡徐坤** | 蔡徐坤演唱会现场说王子异是最好的兄弟，大厂旧友的情谊，瞬间梦回偶练！ <https://k.sina.com.cn/article_5245981751_m138af543703301xvim.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会分享新作品 <https://k.sina.com.cn/article_5727695436_m15565b24c03301z768.html>
+- **蔡徐坤** | 蔡徐坤《Deadman》Live（香港演唱会） <https://k.sina.com.cn/article_1876131803_m6fd37fdb03301gfxe.html>
+- **蔡徐坤** | 2026.11.28蔡徐坤香港演唱会用粤语和粉丝互动 <https://k.sina.com.cn/article_7383423021_m1b816182d03301iqii.html>
+- **蔡徐坤** | 信杜海涛沈梦辰王子异现身蔡徐坤演唱会 <https://k.sina.com.cn/article_2818172345_a7f9e5b904001m31h.html>
+- **蔡徐坤** | 蔡徐坤演唱会众星云集，信杜海涛沈梦辰王子异尤长靖到场 <https://k.sina.com.cn/article_2352174263_8c3354b70400188f0.html>
+- **蔡徐坤** | omg王子异去蔡徐坤演唱会了，今夕是何年啊 <https://k.sina.com.cn/article_3725773862_mde12cc26033025so7.html>
+- **蔡徐坤** | 网友拍到阿信现身蔡徐坤香港演唱会 <https://k.sina.com.cn/article_5351798445_13efdf6ad04001nw02.html>
+- **蔡徐坤** | 蔡徐坤演唱会空降覆面系舞台 面罩造型神秘感拉满 <https://k.sina.com.cn/article_1502793162_m5992cdca05301a3w5.html>
+- **蔡徐坤** | 蔡徐坤演唱会空降覆面系舞台，面罩造型神秘感拉满 <https://k.sina.com.cn/article_1502793162_m5992cdca03301a3qb.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会花篮获多品牌支持 <https://k.sina.com.cn/article_7811154182_m1d194c1060330238qb.html>
+- **周杰伦** | 周杰伦《西西里》MV里手持的手机是什么型号？ <https://k.sina.com.cn/article_7879776724_1d5abd9d406801oyh5.html>
+- **周杰伦** | 周杰伦以往MV中还有哪些经典隐藏彩蛋？ <https://k.sina.com.cn/article_7879776724_1d5abd9d406801oyh4.html>
+- **周杰伦** | 周杰伦新MV细节拉满！网友逐帧扒出隐藏彩蛋 <https://k.sina.com.cn/article_7879776724_1d5abd9d406801oyh0.html>
+- **周杰伦** | 周杰伦新MV中还有哪些未被发现的隐藏细节？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwn3.html>
+- **周杰伦** | 周杰伦新MV彩蛋藏不住了！vivo手机出镜，片尾还有惊喜 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qwms.html>
+- **周杰伦** | 白卓璇周杰伦温州演唱会同台挥拍打网球 <https://k.sina.com.cn/article_9133356143_m22063f46f03301nu5d.html>
+- **特朗普** | 特朗普签署灾难声明也不忘夸耀自己的签名，称“他们说我很有艺术天赋” <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uZFliMWhJSkRpU2pFZzBUWEZObWRpRDh3em05b29zMWFNRXdDQ2JQU1BfY2x6SlRoSTFRQjZvbE82ZnAxTjhEUVZKOXk?oc=5>
+- **特朗普** | 特朗普淡化中俄与伊朗共享情报打击美军严重性 <https://news.google.com/rss/articles/CBMia0FVX3lxTFBCc09LM3ptcGxuaGJwZjBaVTA2NlMxalJVREYzYUtJZWk1cFYzZnRaSGNYeUVPc1hKM0xMc3R4RngwV2ZhcGNJU2pzamJOcm1HVDFhT1g4cHhUZ21mTlJaMkZydENBeHZ6QmFn?oc=5>
+- **特朗普** | 特朗普政府被曝再次讨论“暗杀伊朗领导层”，反对者警告：可能激化伊朗报复行动 <https://news.google.com/rss/articles/CBMidkFVX3lxTE5NSVl4Vi1qNnhLRVVieUE1dVVudlFXbkhkWnNXXzhULWh3Y0pxTVlqQkJUVVF5eEdDeTBydGk4SmlWNHVJRkdPVnJPUG1pSG5WbVRFVlRkUnRuQW9nczdsWDV3dlJOSkdqWEhNZE40LW03NU9BREE?oc=5>
+- **特朗普** | 特朗普：有些人可能不想在12月14日至15日举行的G20峰会上看到普京，如果由我决定，我希望他来 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE40dHBNdnhXcjgxaDE1eHphVk44d2JoUnMwOFFJaS1LNmdlWXlSZ3JkdERRc0Q0OFJuelgxbmNyOXlsb0R1RkhHSThabHNwZENBOXpXRTE2RHprdGZ4TXd4Ng?oc=5>
+- **特朗普** | 一周过去了，特朗普还沉浸其中 <https://news.google.com/rss/articles/CBMic0FVX3lxTFBCcHhQakhYSU93WVA5Snp0STRvN3B5emdfMXhtWld5d3FrUlJsMTBqbGo2WU5fYzdKVHcxUGlTa2NSSUJFZE5FTkczNGFtQkVJX0xQTXZRb0QzVnJjUUhaVDlrUUVtaXhaaExqM1gzS29ES1U?oc=5>
+- **特朗普** | 特朗普边打高尔夫边斥责GDP数据造假，称此举是为了干扰中期选举 <https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NTVlkVTUwc2J0aEtZcy0xdjZUbHJKQ2I3NnlwY2ZHVmMxOVM2TUlydDVGTFNwQ3o5aW9EY0NoVFVXTGZ6a19GQ1hGWGlSdTRQdDhr?oc=5>
+- **特朗普** | 美国三季度GDP增速上修至4.3%，特朗普要求调查商务部 <https://news.google.com/rss/articles/CBMigwFBVV95cUxNVWxhaDdHcVVVNDVyenk4T2NCSjM4R0JCcnlEUUU0eV9Mak9PQy1SMDlqdG1TVkZ3eW42YndaNTJ5ZnRXenR4WDlXREp1VU03QkRscXZyXzdoV2pjWmxSaEh6dl9fS3dzcm9fVk5wcFJWMG1oU0ViQTVFelB2aWpueHh2bw?oc=5>
+- **特朗普** | GDP上修，特朗普“上火” <https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVlMNTh0aHZJdlFNNXRSV084b2t2SGlNTlFIRFRMX05aakVtUEhld041aEh1UFAtaTA2aUJOZDJERm9BWDFlVmhzOWItN0pCVnRfMkZmZ3huaElIbzdQZk15dlN6TC1oZXV2Z2FNUzU5NGkteFpfbEFJWnJrY2FuWmE2UDlKcWtDNlVhOGxn?oc=5>
+- **特朗普** | 特朗普：老有人说中国刺探美国情报，说不定美国刺探得更狠 <https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYelU1alBuS0tnMnN3N3hmYmh0NjRCWmd1bjJuVmhTcjBYS1MxV1Nta1JvQk9leHFtNGxPM0lwVG0wbXB0WUtpQ3NNaUhTYmpjRVVSd2ZEQ2JicndtS1lUeQ?oc=5>
+- **Trump** | 其实，特朗普是有菩萨心肠的 ——从儒家的仁者爱人到《圣经》的使人和睦 <https://news.google.com/rss/articles/CBMihgFBVV95cUxPam5rUTBuX05wdDFMMHlGOUtkVHp4V01za2lmMXVUZUxSRUNuZ2ZXV3pHZ2V1MnFlZkxDMndtUkF2Y3J6VVZZdm45eVBrZFdiekRHS0NYcWhlVjJKVkhmWEpHRTlteVpZNjVsSy1xcXI2TzZhQTJoa2puM2pmTUlUZVg5UEN4Zw?oc=5>
+- **Trump** | Trump Media下周面临最高8.835亿美元可转债偿还压力 <https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlcwSzhCamJHREhrT0FIckF3dTE5T1JXNmV4a3NqOVBwczI2ZjBRbzlZeHc3TzBJb1lJeFo3YWF1dXBQUHVMd1dlQUd6MEhDLWk0VzZtbTFDYWdubzVLZ1gwNkllYWVrckRjSzl3TGkyWUVDUEQ4d3gwZlNZTV9CaUctMk1nMEZBNVZodkYzc01xUEo0b0xKWg?oc=5>
 
 ### 2026-11-28 09:41  (36 条)
 
