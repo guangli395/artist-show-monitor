@@ -1,102 +1,74 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-11-28 23:13**
-- 本轮扫到 16655 条, 新增 **13** 条
+- 最近更新: **2026-11-29 03:52**
+- 本轮扫到 16662 条, 新增 **7** 条
 
 ---
 
-## 本轮新发现 (13 条)
+## 本轮新发现 (7 条)
 
-### 王一博新歌海报是否关联赵丽颖？关键信息解读
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801azuc.html>
-
-### 王一博新歌预约入口在哪里？如何参与？
+### 王一博第一首电影主题曲MV完整版
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776731_1d5abd9db06801fvtl.html>
+- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033022e05.html>
 
-### 王一博新歌《LET GO》是什么风格？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776731_1d5abd9db06801fvtj.html>
-
-### 王一博新歌《LET GO》12月2日几点上线？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776731_1d5abd9db06801fvth.html>
-
-### 蔡徐坤香港演唱会粤语表白粉丝
+### 蔡徐坤香港演唱会称王子异是我最好的兄弟
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1502793162_m5992cdca05301a3y2.html>
+- 链接: <https://k.sina.com.cn/article_5892806894_15f3d18ee04001f5be.html>
 
-### 蔡徐坤演唱会喊话王子异：我最好的兄弟还是那么帅
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qx5p.html>
-
-### 王子异现身蔡徐坤演唱会观众席，两人是如何互动的？
+### 蔡徐坤香港演唱会舞台封神，chill感内娱无代餐
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801at37.html>
+- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301fuag.html>
 
-### 蔡徐坤演唱会喊话王子异：我最好的兄弟
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801at35.html>
-
-### 蔡徐坤香港演唱会安可再唱hug me 梦回三年前香港演唱会（安可曲也是唱了hug me），手太短，没握到手系列@蔡徐坤
+### omg王子异竟然去了蔡徐坤的香港演唱会
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vlmr.html>
+- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301ftuy.html>
 
-### 特朗普称美国证交会很快将强制用SI指代人工智能_7x24快讯_新浪财经
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-11-28 19:16
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCUmliVjJQTnh5RDgyRVlrX29iX2YtT3d3QjBHTkJjQ1NVV2JNUFJLSktpbHUzRzBqeFhnMXl2TW9rdU81WDVOSFlCQQ?oc=5>
-
-### 回味无穷！特朗普又连发深圳APEC照片
+### 趁民主党还没上台，特朗普政府抓紧给总统批工程
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-11-28 02:18
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yQ3lTTnppLV9YWk5XdXotWXhuaXQzdTVYeW82LXUwZ1Z5SkNXZFJ2VHNZODBjbnhhamw0S2hnNEpoVm0tN25XY1puMUc?oc=5>
+- 时间: 2026-11-29 00:38
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE04bml1Sks5WWstWEZVcWs0T1RnZEdaTTJmM0xfZmVJM2w3cFkwTDVZOVdBNzlpRHY4LTd5bFJ0a0h0ZWpERmdfNE94WVo?oc=5>
 
-### 特朗普儿子站台，这家机器人公司发不出工资了
+### 特朗普再次连发深圳APEC照片 ，此前发布30多张照片，还打印出来展示
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 创业邦
-- 时间: 2026-11-27 10:34
-- 链接: <https://news.google.com/rss/articles/CBMiUEFVX3lxTE54RjhYNjJwdUthSkdERXB2aXJoOVVxTHh0enJVYV9wWHNlY1BUQVBfYnN5OTJlbWF0MGhvaDZOTHQ4RFFZNlNPdHZ2d2dvWjhL?oc=5>
+- 场馆: Sohu
+- 时间: 2026-11-28 06:52
+- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxPalBRam5OQU1zRFNzUHBYX0RYVlc1MmhoY0pKQ2dZOFd5QW9PTHJsdXE4SUlMeFVrWlRWWElrVG1Kdnl5NENOeDhsREQxM3RhZjMyaUlpbm5BbDQ2TU12XzRWLWtYYXBGTUJxM2dVajdJbWFybFFsQ0hRU0kyTTY4OVZSMDVwdm5aUUw1MDVOM2tDZnM5ZlFnWkxqVXZwU2d0WTRj?oc=5>
 
-### 特朗普感恩节致电美军：中东石油不用愁，以色列没军队了|特朗普|以色列|美国|中东_新浪新闻
+### 特朗普签署灾难声明也不忘夸耀自己的签名；笔迹鉴定专家称其签名如此有棱有角，表明其个性是热衷主动寻找冲突
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-11-28 22:05
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FUmlVTlFPNmlWUWJ2WnpHRnVmV0lYQWhCVjlPZUtvWWhBVi1FYi1kdGhSUmpRRVdpVWw1cmFWcWl1LXlfTXA3dFBMQ0JId1F4WGNTZl9UU0VDaGItSkdjUGIzYw?oc=5>
+- 场馆: Sohu
+- 时间: 2026-11-29 01:44
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXQxMFo2MHkwUHZULWoyakxSVURPV3NzXzl6Z2tHbUdnaUNXc2RzVlJQU0REQzVOSUwyZTVhbUJFMGZ4dmZPWG1vTXBqd3FlNjY4SzNQNUZLZ1hvMUhUOG9lSmY5dG5ZaW85c2tYNzdUa0o3YURSY1RNZlZkZHhCWjJxUGFkSnpoVU9CRg?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-11-29 03:52  (7 条)
+
+- **王一博** | 王一博第一首电影主题曲MV完整版 <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033022e05.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会称王子异是我最好的兄弟 <https://k.sina.com.cn/article_5892806894_15f3d18ee04001f5be.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会舞台封神，chill感内娱无代餐 <https://k.sina.com.cn/article_7811142420_m1d194931403301fuag.html>
+- **蔡徐坤** | omg王子异竟然去了蔡徐坤的香港演唱会 <https://k.sina.com.cn/article_7811142420_m1d194931403301ftuy.html>
+- **特朗普** | 趁民主党还没上台，特朗普政府抓紧给总统批工程 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE04bml1Sks5WWstWEZVcWs0T1RnZEdaTTJmM0xfZmVJM2w3cFkwTDVZOVdBNzlpRHY4LTd5bFJ0a0h0ZWpERmdfNE94WVo?oc=5>
+- **特朗普** | 特朗普再次连发深圳APEC照片 ，此前发布30多张照片，还打印出来展示 <https://news.google.com/rss/articles/CBMiowFBVV95cUxPalBRam5OQU1zRFNzUHBYX0RYVlc1MmhoY0pKQ2dZOFd5QW9PTHJsdXE4SUlMeFVrWlRWWElrVG1Kdnl5NENOeDhsREQxM3RhZjMyaUlpbm5BbDQ2TU12XzRWLWtYYXBGTUJxM2dVajdJbWFybFFsQ0hRU0kyTTY4OVZSMDVwdm5aUUw1MDVOM2tDZnM5ZlFnWkxqVXZwU2d0WTRj?oc=5>
+- **特朗普** | 特朗普签署灾难声明也不忘夸耀自己的签名；笔迹鉴定专家称其签名如此有棱有角，表明其个性是热衷主动寻找冲突 <https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXQxMFo2MHkwUHZULWoyakxSVURPV3NzXzl6Z2tHbUdnaUNXc2RzVlJQU0REQzVOSUwyZTVhbUJFMGZ4dmZPWG1vTXBqd3FlNjY4SzNQNUZLZ1hvMUhUOG9lSmY5dG5ZaW85c2tYNzdUa0o3YURSY1RNZlZkZHhCWjJxUGFkSnpoVU9CRg?oc=5>
 
 ### 2026-11-28 23:13  (13 条)
 
