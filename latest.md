@@ -1,417 +1,585 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-11-29 12:51**
-- 本轮扫到 16734 条, 新增 **72** 条
+- 最近更新: **2026-11-29 21:04**
+- 本轮扫到 16836 条, 新增 **102** 条
 
 ---
 
-## 本轮新发现 (72 条)
+## 本轮新发现 (102 条)
 
-### 王一博新歌《LET GO》的限定礼盒和亲签怎么获取？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy42.html>
-
-### 王一博新歌《LET GO》的歌词和曲风是什么样的？
+### 王一博新歌LET GO完整版什么时候上线，在哪个平台可以听？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy40.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aura.html>
 
-### 王一博新歌《LET GO》几点在哪个平台上线？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy3x.html>
-
-### 王一博新歌《LET GO》定档！从狂野到抒情反差拉满
+### 王一博上一首个人单曲是什么时候发布的，和LET GO相隔多久？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy3u.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aur9.html>
 
-### 如何参与王一博新歌相关的集碎片抽亲签活动？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy01.html>
-
-### 王一博新歌《LET GO》的歌词和曲风有哪些亮点？
+### 王一博LET GO新歌片段释出，歌词一句道尽释怀
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801au8o.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aur5.html>
 
-### 王一博新歌《LET GO》的预约人数目前有多少了？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801au8n.html>
-
-### 王一博新歌《LET GO》在汽水音乐上线的具体时间是什么？
+### 王一博新歌《LET GO》完整版在哪里可以收听？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801au8m.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aupo.html>
 
-### 如何参与王一博新歌《LET GO》的限定礼盒抽亲签活动？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801au8l.html>
-
-### 王一博新歌《LET GO》定档！联手汽水音乐解锁新身份
+### 王一博LET GO新歌片段释出，歌词“来则应去难留”引热议
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801au8j.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aupn.html>
 
-### 王一博新歌《LET GO》定档12月2日，歌词海报暗藏释然密码
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxzy.html>
-
-### 王一博时隔两年发新歌LETGO
+### 王一博新歌《LET GO》的歌词传达了怎样的情感主题？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1718259005_m666a8d3d03301f7qg.html>
-
-### 王一博新歌《LET GO》在哪个音乐平台上线？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxxn.html>
-
-### 王一博新歌《LET GO》的主题&quot;放手&quot;与以往年度单曲有何不同？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxxm.html>
-
-### 王一博新歌《LET GO》与此前年度单曲在主题上有什么不同？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxxi.html>
+- 链接: <https://k.sina.com.cn/article_7879923119_1d5ae15af068020dq3.html>
 
 ### 王一博新歌《LET GO》为什么选择在汽水音乐独家上线？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxxd.html>
+- 链接: <https://k.sina.com.cn/article_7879923119_1d5ae15af068020dq2.html>
 
-### 王一博在新歌《LET GO》中是否参与了作词创作？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxxc.html>
-
-### 王一博新歌《LET GO》定档12月2日，首度唱响&quot;放手&quot;
+### 王一博时隔两年回归！新歌《LET GO》定档12月2日
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxx8.html>
+- 链接: <https://k.sina.com.cn/article_7879923119_1d5ae15af068020dq1.html>
 
-### 王一博新歌《LET GO》定档12月2日，年末发歌传统再延续
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxx7.html>
-
-### 王一博新歌《LET GO》的海报文案和主题想表达什么？
+### 王一博新歌《LET GO》什么时候上线？概念风格与联动信息解析
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801au37.html>
+- 链接: <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f5fw.html>
 
-### 王一博新歌《LET GO》什么时候在哪个平台上线？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801au36.html>
-
-### 王一博新歌《LET GO》定档，年末单曲从《无感》走到放手
+### 王一博新歌《LET GO》何时上线完整版？最新进展解读
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801au33.html>
+- 链接: <https://k.sina.com.cn/article_7879923377_1d5ae16b106801d39f.html>
 
-### 王一博新歌《LET GO》的创作背景和制作阵容是什么？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxsu.html>
-
-### 王一博新歌《LET GO》完整版什么时候上线？
+### 王一博近期有哪些新动态？新歌与赛车进展解析
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxss.html>
+- 链接: <https://k.sina.com.cn/article_7879923375_1d5ae16af0680222fc.html>
 
-### 王一博《LET GO》新歌片段释出！中英文歌词引猜想
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxsq.html>
-
-### 王一博LETGO新歌片段释出，冬日氛围有声海报搭配歌声
+### 王一博这次新歌的曲风和以往有什么不同？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2043745865_m79d1164903301ibh9.html>
+- 链接: <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f5ew.html>
 
-### 王一博新歌片段释出，倒计时三天
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5794125187_1595b558304001q4gl.html>
-
-### 王一博LETGO新歌片段释出，倒计时三天
+### 王一博新歌《LET GO》完整版在哪里可以听？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6042880421_m1682f09a503302qtv1.html>
+- 链接: <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f5ev.html>
 
-### 王一博新歌《LET GO》上线汽水音乐后粉丝如何预约收听？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxp9.html>
-
-### 王一博新歌《LET GO》后续还会有哪些宣传物料或活动？
+### 王一博新歌《LET GO》走心转型？歌词唱尽聚散引热议
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxp8.html>
+- 链接: <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f5et.html>
 
-### 王一博新歌《LET GO》释出的雪人海报和鸟笼海报有什么寓意？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxp7.html>
-
-### 王一博新歌《LET GO》的歌词表达了怎样的情感主题？
+### 王一博新歌LET GO的完整歌词什么时候能听到？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxp6.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qycb.html>
 
-### 王一博新歌《LET GO》完整音源什么时候在哪个平台上线？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxp5.html>
-
-### 王一博新歌《LET GO》片段释出，歌词藏着不舍与放手的拉扯
+### 王一博新歌LET GO为什么选择在汽水音乐独家上线？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxp4.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qyc9.html>
 
-### 王一博LET GO新歌片段释出，有声歌词版海报氛围感拉满
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_3238939811_mc10e4ca303301hb09.html>
-
-### 王一博LET GO新歌片段释出，有声歌词版海报同步上线
+### 王一博新歌LET GO的创作背景和灵感来源是什么？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6128493915_m16d49655b03302qtuj.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qycp.html>
 
-### 王一博LET GO新歌片段释出 三天倒计时
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2751249860_ma3fcbdc403301o80n.html>
-
-### 王一博LET GO新歌片段释出，歌词海报曝光
+### 王一博新歌LET GO海报暗藏深意！破损鸟笼配文引猜测
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5538664098_m14a214ea203301k0fp.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qyc3.html>
 
-### 王一博新歌《LET GO》的雪人海报和鸟笼海报有什么寓意？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801atqd.html>
-
-### 王一博新歌《LET GO》的歌词想表达什么主题？
+### 王一博新歌LETGO为什么选择在汽水音乐独家上线？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801atqc.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukv.html>
 
-### 王一博新歌《LET GO》目前释出了哪些预告物料？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801atqb.html>
-
-### 王一博新歌《LET GO》上线前还会有其他预热内容吗？
+### 王一博这次以汽水音乐超级会员合伙人身份参与宣发，如何预约新歌？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801atql.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qyby.html>
 
-### 王一博新歌《LET GO》雪人海报和鸟笼海报有什么寓意？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxmw.html>
-
-### 王一博新歌《LET GO》完整版什么时候上线，在哪个平台可以听？
+### 王一博新歌LETGO海报中的破损鸟笼有什么特殊含义？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801atq9.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801auku.html>
 
-### 王一博新歌《LET GO》片段释出：来则应去难留
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801atq6.html>
-
-### 王一博新歌《LET GO》片段释出，上线平台和具体时间已定
+### 王一博新歌LETGO的曲风和之前作品相比有什么变化？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxms.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukr.html>
 
-### 王一博新歌预热开始
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2858270197_aa5dbdf504001s4ik.html>
-
-### 王一博LETGO有声歌词海报发布，试听上线
+### 王一博新歌《LET GO》的歌词片段表达了怎样的情感？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5888328091_15ef8c19b04003lhea.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qybx.html>
 
-### 张碧晨现身蔡徐坤演唱会 分享最爱Deadman
+### 王一博新歌《LET GO》的有声歌词海报透露了哪些歌词信息？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukp.html>
+
+### 王一博新歌《LET GO》为什么选择用破损鸟笼作为海报主体？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801auko.html>
+
+### 王一博新歌LET GO海报暗藏玄机：破损鸟笼与消散碎屑寓意何为？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukn.html>
+
+### 王一博新歌《LET GO》海报暗藏深意：破损鸟笼与放手释然
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qybv.html>
+
+### 王一博新歌LET GO海报藏玄机：破损鸟笼暗喻什么？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qybw.html>
+
+### 王一博新歌LETGO海报暗藏玄机？破损鸟笼配文引猜测
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801auki.html>
+
+### 王一博新歌LET GO海报暗藏深意？破损鸟笼配文“当你消散”引猜想
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukh.html>
+
+### 王一博新歌LetGo周末亮相皇城恒隆
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301fxqm.html>
+
+### 王一博LET GO新歌片段释出，有声歌词版海报发布
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301fxmy.html>
+
+### 王家卫现身蔡徐坤演唱会，半个娱乐圈都来了
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5717515328_m154ca5c400330222d8.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qykg.html>
 
-### 王子异现身蔡徐坤香港演唱会
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5450389695_m144de58bf03301y4f1.html>
-
-### 蔡徐坤香港演唱会开唱，发文称想把最好的给你们
+### 破次元同框！王家卫现身蔡徐坤演唱会台下举手机拍摄
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6363486338_m17b4b188205301yti4.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qyiq.html>
 
-### 蔡徐坤香港演唱会后台应援花篮太夯
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5450389695_m144de58bf03301y4eq.html>
-
-### 蔡徐坤演唱会点名王子异：我最好的兄弟
+### 蔡徐坤的演唱会在哪些城市举办？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qxl1.html>
+- 链接: <https://k.sina.com.cn/article_7879776724_1d5abd9d406801ozv9.html>
 
-### 蔡徐坤香港演唱会王子异现身，坤坤称我最好的兄弟子异
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vm17.html>
-
-### 蔡徐坤翻唱张国荣《我》好牛逼的唱功 唱成这样才允许开演唱会好吗
+### 蔡徐坤和青你2学员在演唱会上还聊了什么？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vm78.html>
+- 链接: <https://k.sina.com.cn/article_7879776730_1d5abd9da0680427xm.html>
 
-### 蔡徐坤香港演唱会舞台照封神，松弛从容掌控力独一份
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa03301zzwa.html>
-
-### HK版DEADMAN！ 蔡徐坤香港演唱会kun蔡徐坤
+### 蔡徐坤演唱会上安崎许佳琪戴萌跳了什么舞？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vm1b.html>
+- 链接: <https://k.sina.com.cn/article_7879923375_1d5ae16af0680222ge.html>
 
-### 蔡徐坤香港演唱会
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vmla.html>
-
-### 我也好挂住你 蔡徐坤蔡徐坤香港演唱会
+### 蔡徐坤在演唱会上是怎么认出安崎许佳琪戴萌的？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vm1g.html>
+- 链接: <https://k.sina.com.cn/article_7879776730_1d5abd9da0680427xi.html>
 
-### 网友偶遇王子异现身蔡徐坤演唱会
+### 青你2学员现身蔡徐坤演唱会 即兴重跳六年前舞台
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2334112451_8b1fbac304001dcr7.html>
+- 链接: <https://k.sina.com.cn/article_7879923375_1d5ae16af0680222gd.html>
 
-### 29岁娜然出演封神苏妲己，还是周杰伦告白气球MV女主
+### 青你2学员现身蔡徐坤演唱会，即兴重跳《情人》梦回2020
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776730_1d5abd9da0680427xh.html>
+
+### 苏见信和蔡徐坤在演唱会上的换外套约定是怎么回事？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923379_1d5ae16b306801nagk.html>
+
+### 张碧晨在蔡徐坤演唱会上被点名互动发生了什么？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923379_1d5ae16b306801nagj.html>
+
+### 半个娱乐圈齐聚蔡徐坤演唱会，王家卫张碧晨都来了
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923379_1d5ae16b306801nagi.html>
+
+### 蔡徐坤在演唱会上如何向王家卫致谢的？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801azyh.html>
+
+### 王家卫现身蔡徐坤演唱会，台下举手机拍摄画面曝光
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801azyg.html>
+
+### 窝趣蔡徐坤王子异演唱会结束一起吃饭了，都是团队的人只有他们两个明星
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_3956055188_mebcc9c9403301fty0.html>
+
+### 王家卫现身蔡徐坤演唱会：二人有何交集与渊源？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i19o.html>
+
+### 婧妹许佳琪安崎戴萌吴艳现身蔡徐坤演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879924004_m1d5ae192403302etl9.html>
+
+### 蔡徐坤香港演唱会Deadman高音又炸又有情绪
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879924004_m1d5ae192403302etkr.html>
+
+### 昨天杜海涛、沈梦辰、李晨、阿信、王子异都去看了蔡徐坤的演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879924009_m1d5ae192903301igt5.html>
+
+### 蔡徐坤TheDeadman演唱会现场Live魅力爆发
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330216fn.html>
+
+### 网友怎么评价蔡徐坤和阿云嘎这段演唱会互动？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i19c.html>
+
+### 阿云嘎为什么在蔡徐坤演唱会上选《情人》这首歌？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i198.html>
+
+### 蔡徐坤香港演唱会清唱情人，许佳琪安崎戴萌跟跳原版舞
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2868370350_aaf7dbae04001y4oj.html>
+
+### 半个娱乐圈歌手齐聚蔡徐坤香港巡演现场
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2868370350_aaf7dbae04001y4oe.html>
+
+### 安崎许佳琪戴萌和蔡徐坤在演唱会还有哪些互动细节？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879849295_1d5acf54f06801kyza.html>
+
+### 蔡徐坤演唱会这次合体是否意味着节目会有后续？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i18q.html>
+
+### 蔡徐坤演唱会上安崎许佳琪戴萌跳《情人》是提前安排的吗？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879849295_1d5acf54f06801kyz9.html>
+
+### 蔡徐坤演唱会上安崎许佳琪戴萌是怎么被cue上台的？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i18o.html>
+
+### 梦回青你2！蔡徐坤演唱会领舞安崎许佳琪即兴合体
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i18m.html>
+
+### 蔡徐坤演唱会抽查张碧晨青你团
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6581023006_m18842711e03302ghix.html>
+
+### 张碧晨去了蔡徐坤演唱会 姐姐突然被cue唱歌有点懵懵的哈哈
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2147113173_m7ffa58d5033037mii.html>
+
+### 蔡徐坤在演唱会上点名致谢王家卫时说了什么？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7880068588_1d5b04dec06801vasc.html>
+
+### 王家卫现身蔡徐坤演唱会台下举手机拍摄，台上点名致谢
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7880068588_1d5b04dec06801vas8.html>
+
+### 蔡徐坤演唱会唱响我 半个娱乐圈歌手在看
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785372469_m1d00b5b3503302ncob.html>
+
+### 安崎、许佳琪和戴萌在蔡徐坤演唱会上跳了什么舞？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qye2.html>
+
+### 青你2学员现身蔡徐坤演唱会，即兴重跳六年前舞台引回忆杀
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qye0.html>
+
+### 蔡徐坤香港演唱会翻唱张国荣我并演唱Remedy
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330216ek.html>
+
+### 蔡徐坤TheDeadman演唱会舞台Jasmine引全场沸腾
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330216ei.html>
+
+### 蔡徐坤Hong Kong演唱会Jasmine引爆全场
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330216eh.html>
+
+### 网友如何评价蔡徐坤和阿云嘎在演唱会上的互动？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801auly.html>
+
+### 蔡徐坤在演唱会上cue王子异吃醋是怎么回事？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aulx.html>
+
+### 王家卫现身蔡徐坤演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5538407782_m14a1d656603301qb69.html>
+
+### 蔡徐坤香港演唱会唱了张国荣的《我》 KUN好浑厚的嗓音
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1846916142_m6e15b42e05301cp5x.html>
+
+### 蔡徐坤在演唱会上翻唱张国荣的《我》的视频
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801auji.html>
+
+### 许佳琪和安崎为什么会作为嘉宾出现在蔡徐坤的演唱会？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy8w.html>
+
+### 下次见咯 蔡徐坤演唱会 蔡徐坤
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vmxt.html>
+
+### 蔡徐坤演唱会无人送花篮？主动远离圈子还是人缘不佳
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy82.html>
+
+### 蔡徐坤香港演唱会首次献唱他人歌曲致敬张国荣
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1793049857_m6adfc50103301mat5.html>
+
+### 蔡徐坤香港演唱会 王家卫姜涛到场
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5617768139_m14ed856cb03301vsiy.html>
+
+### 蔡徐坤香港演唱会王家卫携爱人到场
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2027480085_m78d8e415033057uc2.html>
+
+### 蔡徐坤演唱会上没有明星送花篮是怎么回事？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy6k.html>
+
+### 好吓人王子异连续看了两天蔡徐坤演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6121864111_m16ce43baf03302m5bm.html>
+
+### 张碧晨现身蔡徐坤演唱会 被cue唱歌记不住词随口哼唱
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1645770900_m6218789403301yjgd.html>
+
+### 网友如何评价张碧晨在蔡徐坤演唱会上的哼唱表现？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aueq.html>
+
+### 张碧晨在蔡徐坤演唱会上被点名后唱了什么歌？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801auep.html>
+
+### 张碧晨现身蔡徐坤演唱会，被点名后哼唱引全场惊呼
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801auem.html>
+
+### 沈梦辰杜海涛王子异张碧晨等现身蔡徐坤演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2332566353_8b08235104001lnvz.html>
+
+### 黄龄阿云嘎同场，张碧晨现身蔡徐坤演唱会，热闹的音乐聚会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2092947541_m7cbfd85503302lts5.html>
+
+### 蔡徐坤香港演唱会粉丝这波明显是拿到大结果了
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vmmx.html>
+
+### 李晨没有缺席任何一场跑男成员的演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vms8.html>
+
+### 周杰伦2023演唱会门票怎么买？上海站9月12日18点开抢，3个维度说清+FAQ
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301tpkv.html>
+- 链接: <https://k.sina.com.cn/article_7879923685_1d5ae17e506801fnwx.html>
 
-### “特朗普是该和平奖首位得主，或也是最后一位”
+### 介绍一下2023年周杰伦演唱会的门票购买渠道和时间
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-11-29 01:26
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFAwdHlZbFhadnMySy0tdkppOG5sRFByUGtWNjBWRWs5cmZFcUxLQmFGa2dBdTJ5SGVLM2p6ZEhWdTJpbG1VbjlGbGNBUm1xVVk0WGFvaW56RVplSmdNOURnX0s1ZkxORWxJTUdYejg3SDdZWXM?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7880068378_1d5b04d1a06801azpy.html>
 
-### 特朗普又“被美国GDP数据坑了”？
+### 民主党刚赢下两院，就盯上特朗普金主，白宫警告别用传票搞骚扰
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪新闻
-- 时间: 2026-11-29 04:52
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE11aC1hQ05sdzR2blM2bXNUYjNQei1KRmpJVmpKNXRBeTFmY2RRZ2hRWW1DSGVSX3V0RVhCdmNYX3E5TUdJb0VZMDlzSEdaSGpfNVRFbTZCR2t4alJCSnh1VWFyOE5rN1cyQVFWb3IzLW44d2x4bHM4R3JVM0RnNlU?oc=5>
+- 场馆: 手机新浪网
+- 时间: 2026-11-29 18:28
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTFBDNXI4UDZFbGM0LWJSRm1aYlBOeHZha3FvQWU4ajVGMFdMOUlkc242aTc5YlZLSjVvV1NOVzZyRFFoTzZkMFZvUV9zQkxPV0lVblR2TDhPWFB1d1M4dDVtc094Ymh2LUctWWFQQk9VZVlIdw?oc=5>
 
-### 特朗普被美国GDP数据坑了吗 数据修正引发争议
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中华网
-- 时间: 2026-11-29 07:02
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTFBQbWFRVzliQlBIcFpibEtrMXNuQ3BNX0tSV1gwMG4tZVZUOG9QMk5SMVF6RGFCcmM4d0xna2I4X1hTSndwUm1RZ3RsT3FBTm9VUlFjRWJNTkpuZHRvUmMzbjhzeDNRUXk4X0NJYWlCOWQ?oc=5>
-
-### 特朗普又连发深圳APEC照片：一周过去了，他还沉浸其中
+### 美三季度GDP上修至4.3%，特朗普怒斥：选前数据造假，要求彻查
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 浙江在线
-- 时间: 2026-11-29 02:01
-- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTE41MzhuYUxUNXJ4Tk1SQmx5TlZyZ3IxWjJjUWVwd0RsUnhXT3MzNDltMldhcGpNUnlyMnpzRzBBTDBzNW5TQXc4N3VIY0RWWVQza3IyRDRObVJMbVlKQVJZWklwbG9DblR3bFNfOWNYQQ?oc=5>
-
-### 特朗普承认在幕后出手保黄仁勋复职：我为世界做了件大好事
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-11-27 07:52
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpbUNYMHdId3RacWtDanJESUo0UVhiTnBWcXdJbmVlb0tzT05Zb1R3cGN6ajVSTnNaUDk0QWhzSlROY3hPaS1nS0JMRUE?oc=5>
+- 场馆: Sohu
+- 时间: 2026-11-29 16:15
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTU0WWFzbEZYMU1EME4zRGY3c2FVRlZkVmROWXNPbU5Zb0Q5cEdyTUdOWUhUc2xITGp5R21oc2diQjhheld2U09tQmNWUURRSzY5OXpMTnNJdXJiUEczVHN5WWFUTjRLMnAyeVdFcU5KMmcxWlJzaVVwWnNWWVZlOGRTLTlyazU0SkN6Yw?oc=5>
 
 ### 不满特朗普称普京“朋友” 泽连斯基敦促美对俄施压
 
@@ -419,52 +587,165 @@
 - 来源: `googlenews`
 - 场馆: 中国经济网
 - 时间: 2026-11-29 01:00
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwZjU5SXBsUUl2VGVEbkdzVHQ4N1lEbGlydXZwdktfUjVkVFQyOTUyVGNHVjMtWnZLUFVnS09sV2VuenY1a1p1WkpKZ1hrOGVzOTNNM3VRSzZ3QnlQbV9MODRDMA?oc=5>
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ySUtyVFJwZTZnVURVVTBOdy03S2lxOUZ6VzZfWlFoNC1TSjAzbC10NTg0MHVDM0JPOUVRZjVpMG14OXJoOVROVDFmREwzY3NzQ1FHeWY3SjhFaUg4cEgyNw?oc=5>
 
-### 特朗普动了“小心思”，偷改和吕特的联合声明：原本只警告俄罗斯不要扩大战事范围，特朗普特意加上乌克兰，凸显与泽连斯基关系持续紧张
+### 特朗普的和平特使库什纳盛赞普京，乌克兰、欧洲大怒
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪财经
+- 时间: 2026-11-29 15:35
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE95R20xcGJxSlE1amI3bGZ5dWUtVGcwQWxYSU10T0pEbmlYQV9CZ0s5UzVRSWtiVkw3ODY0WkJWU3dJdHhzbUFKaUxVZ2lKTktUT0R6dDFlZkt6TGlEQWdqdExaYUNfN1htYnBQd0lzNmNTRWR2M1l0aQ?oc=5>
+
+### 特朗普动了“小心思”，偷改和吕特的联合声明
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: Sohu
-- 时间: 2026-11-29 09:58
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxON1QzQTYyQnVjZFFxZTlGRTROY05LQkJLNFlkWHhJOWc1S1hBaElMOHdXWGx6Y1pPcHJrMlM0NEV1NEJjXy1ScUhxY0ZBTnBpbkMwZndvMUJ4bEpza3JpYXpDb29jZWNzUjhESENjemc2QjhPcHIybFJqdUVwY1otelBVQmdTc2U4R2x1OQ?oc=5>
+- 时间: 2026-11-29 15:39
+- 链接: <https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDJRcm9pWlllSDJXWmE0VlJsSnA4ZVdSeHBXZDU2Z1BaSWowaUpfV3FGRktCTW1GX3BsYkFxaFhNME04Y015c01oY3dFUkhQNDNiSDMyQnd6NWJJYzdBZDNuTU1QcloxaFR1SDM1S0I2VFVmRjBkbkVTNFZIOWRZU29KZWdvcVlST3h4Nm51MA?oc=5>
 
-### 特朗普称美证交会拟强制使用“超级智能”取代“人工智能”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-11-29 03:40
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE43Q2hFTW9uQklaUk4xc2h3NDg5RzNiOEJhaWQ5R0hxNDdHY3lNZzVUT3RtZlQ2cDh4X1VucUJ4OWJtcVBnZTY3MHoyOEVwQ0RDbjN2Uk9NS1dRMUVfVGw3QjU5WEpQRi1UVTRB?oc=5>
-
-### 中期选举刚输，泽连斯基开始给特朗普甩脸色了？
+### 不再“忠诚” 多名共和党议员反对特朗普的关税
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 腾讯新闻
-- 时间: 2026-11-28 03:51
-- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwbDRHRUZRV2QxanNITWVySVRRb2w1cUxEX3diWUxwZkF6MnZCNXJoYkNKQnc3bnZNSndCd0dpcGQzbWNRVTVUQVlHZXVQYmhIYTBCYVBR?oc=5>
+- 场馆: 文学城
+- 时间: 2026-11-28 15:41
+- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa3hDaldTNmU3UkxobTRZOWs2S0hnYXltbzdwTUtQZGFHVm40V29sRV85MkJ3Wl9Ob19uaXp4WVJNaUlfXzVNWWQ1NFRVUGpQbU1TaVFOd2w3cmNLU3U0NGo0dTFCbGFz?oc=5>
 
-### TRUMP逼近0.68美元支撑位，跌势持续
+### 习近平迎接美国总统特朗普
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 中华人民共和国外交部
+- 时间: 2026-11-18 08:00
+- 链接: <https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRm9oUUtNcVNTek1hV05oc21lcFNwSlhfTUxxZThRSmJic0lyV0NwOFhZMjAzMUtYLVg4TFo5VFVtSFB6SzBHUGpYdkdoRWZNMzJKUkc0cXdUQ2ZrZlg1dVFkczRoV0RJRV9sbmVR?oc=5>
+
+### Gold strengthens after Donald Trump victory in the US
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Traders Union
-- 时间: 2026-11-29 07:01
-- 链接: <https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1JFRGNwU2FZTTRKQWpVLXc3ZVZpeVpmQWMwSjVwaUVoTXFSWVNjeHpVMkdvNTA3aUpxenpOamc3WFRnc1luWG5KcFd6VVJkQTluZDNEWXJsMU9RMGtoQUtPZ1dhamNPaWIwQXJCNjdwQlZLeEhPbVlSaVFRNE5kRnFsTWlhbVBUdTF5TEJRWGg3VzAyOUVUU2d1MHlaM3E5cnhZNA?oc=5>
+- 场馆: Mining Review Africa
+- 时间: 2026-11-29 16:40
+- 链接: <https://news.google.com/rss/articles/CBMinAFBVV95cUxQRF9RaG0teWY3QUNGWi13UUVVOVlQTUozRzRyRWtPTmVvS1AxUDJLV05tLWx4N1E0OFl0Szl3WXJLRXFNck9BY1hOUEtSTlJ6dkdnV0lKdk1vdS1tR2paZGtMeWkzR09lTHg4SWF1WGZjQVlDUU9ib1o5Vl9VZ2Nma2RzXzRDUEpNQ0x0Y2REcmV2U2ZrWUhsUzhYUjg?oc=5>
 
-### Trump Media明天可能面临8.835亿美元现金回购：BTC会被迫卖出吗？
+### 在穆罕默德·本·萨勒曼访问沙特阿拉伯之前，特朗普的沙特核协议面临参议院的挑战。
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Binance
-- 时间: 2026-11-29 07:49
-- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ca3FwNVJSMDBfWUhtM0h4QUpOZTNoWU9mVUZ6ZWlhQ28ydW14d01DTE9FRzlDcWlPc285VlUzS0NOeU5tNzI4LVBUOGdCTlFYVkJBVnZweWJlLVBPMWFPaHcyRHBSWFd0?oc=5>
+- 场馆: Al-Monitor
+- 时间: 2026-11-29 17:12
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XZm9QWGI3eFN3Z2J1UmJoUC1qNDB1QU9FMzhDVmxXRFBfcFhtQXFSWXdsVWNWeTg3ZHdvMU1JeDk3ZThmWkd5NTNEY2NDdWd2OG1ldVF4ZWR0Y1RiZEZnZlo1Z2tRUQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-11-29 21:04  (102 条)
+
+- **王一博** | 王一博新歌LET GO完整版什么时候上线，在哪个平台可以听？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aura.html>
+- **王一博** | 王一博上一首个人单曲是什么时候发布的，和LET GO相隔多久？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aur9.html>
+- **王一博** | 王一博LET GO新歌片段释出，歌词一句道尽释怀 <https://k.sina.com.cn/article_7879776356_1d5abd86406801aur5.html>
+- **王一博** | 王一博新歌《LET GO》完整版在哪里可以收听？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aupo.html>
+- **王一博** | 王一博LET GO新歌片段释出，歌词“来则应去难留”引热议 <https://k.sina.com.cn/article_7879776356_1d5abd86406801aupn.html>
+- **王一博** | 王一博新歌《LET GO》的歌词传达了怎样的情感主题？ <https://k.sina.com.cn/article_7879923119_1d5ae15af068020dq3.html>
+- **王一博** | 王一博新歌《LET GO》为什么选择在汽水音乐独家上线？ <https://k.sina.com.cn/article_7879923119_1d5ae15af068020dq2.html>
+- **王一博** | 王一博时隔两年回归！新歌《LET GO》定档12月2日 <https://k.sina.com.cn/article_7879923119_1d5ae15af068020dq1.html>
+- **王一博** | 王一博新歌《LET GO》什么时候上线？概念风格与联动信息解析 <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f5fw.html>
+- **王一博** | 王一博新歌《LET GO》何时上线完整版？最新进展解读 <https://k.sina.com.cn/article_7879923377_1d5ae16b106801d39f.html>
+- **王一博** | 王一博近期有哪些新动态？新歌与赛车进展解析 <https://k.sina.com.cn/article_7879923375_1d5ae16af0680222fc.html>
+- **王一博** | 王一博这次新歌的曲风和以往有什么不同？ <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f5ew.html>
+- **王一博** | 王一博新歌《LET GO》完整版在哪里可以听？ <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f5ev.html>
+- **王一博** | 王一博新歌《LET GO》走心转型？歌词唱尽聚散引热议 <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f5et.html>
+- **王一博** | 王一博新歌LET GO的完整歌词什么时候能听到？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qycb.html>
+- **王一博** | 王一博新歌LET GO为什么选择在汽水音乐独家上线？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qyc9.html>
+- **王一博** | 王一博新歌LET GO的创作背景和灵感来源是什么？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qycp.html>
+- **王一博** | 王一博新歌LET GO海报暗藏深意！破损鸟笼配文引猜测 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qyc3.html>
+- **王一博** | 王一博新歌LETGO为什么选择在汽水音乐独家上线？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukv.html>
+- **王一博** | 王一博这次以汽水音乐超级会员合伙人身份参与宣发，如何预约新歌？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qyby.html>
+- **王一博** | 王一博新歌LETGO海报中的破损鸟笼有什么特殊含义？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801auku.html>
+- **王一博** | 王一博新歌LETGO的曲风和之前作品相比有什么变化？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukr.html>
+- **王一博** | 王一博新歌《LET GO》的歌词片段表达了怎样的情感？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qybx.html>
+- **王一博** | 王一博新歌《LET GO》的有声歌词海报透露了哪些歌词信息？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukp.html>
+- **王一博** | 王一博新歌《LET GO》为什么选择用破损鸟笼作为海报主体？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801auko.html>
+- **王一博** | 王一博新歌LET GO海报暗藏玄机：破损鸟笼与消散碎屑寓意何为？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukn.html>
+- **王一博** | 王一博新歌《LET GO》海报暗藏深意：破损鸟笼与放手释然 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qybv.html>
+- **王一博** | 王一博新歌LET GO海报藏玄机：破损鸟笼暗喻什么？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qybw.html>
+- **王一博** | 王一博新歌LETGO海报暗藏玄机？破损鸟笼配文引猜测 <https://k.sina.com.cn/article_7879776356_1d5abd86406801auki.html>
+- **王一博** | 王一博新歌LET GO海报暗藏深意？破损鸟笼配文“当你消散”引猜想 <https://k.sina.com.cn/article_7879776356_1d5abd86406801aukh.html>
+- **王一博** | 王一博新歌LetGo周末亮相皇城恒隆 <https://k.sina.com.cn/article_7811142420_m1d194931403301fxqm.html>
+- **王一博** | 王一博LET GO新歌片段释出，有声歌词版海报发布 <https://k.sina.com.cn/article_7811142420_m1d194931403301fxmy.html>
+- **蔡徐坤** | 王家卫现身蔡徐坤演唱会，半个娱乐圈都来了 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qykg.html>
+- **蔡徐坤** | 破次元同框！王家卫现身蔡徐坤演唱会台下举手机拍摄 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qyiq.html>
+- **蔡徐坤** | 蔡徐坤的演唱会在哪些城市举办？ <https://k.sina.com.cn/article_7879776724_1d5abd9d406801ozv9.html>
+- **蔡徐坤** | 蔡徐坤和青你2学员在演唱会上还聊了什么？ <https://k.sina.com.cn/article_7879776730_1d5abd9da0680427xm.html>
+- **蔡徐坤** | 蔡徐坤演唱会上安崎许佳琪戴萌跳了什么舞？ <https://k.sina.com.cn/article_7879923375_1d5ae16af0680222ge.html>
+- **蔡徐坤** | 蔡徐坤在演唱会上是怎么认出安崎许佳琪戴萌的？ <https://k.sina.com.cn/article_7879776730_1d5abd9da0680427xi.html>
+- **蔡徐坤** | 青你2学员现身蔡徐坤演唱会 即兴重跳六年前舞台 <https://k.sina.com.cn/article_7879923375_1d5ae16af0680222gd.html>
+- **蔡徐坤** | 青你2学员现身蔡徐坤演唱会，即兴重跳《情人》梦回2020 <https://k.sina.com.cn/article_7879776730_1d5abd9da0680427xh.html>
+- **蔡徐坤** | 苏见信和蔡徐坤在演唱会上的换外套约定是怎么回事？ <https://k.sina.com.cn/article_7879923379_1d5ae16b306801nagk.html>
+- **蔡徐坤** | 张碧晨在蔡徐坤演唱会上被点名互动发生了什么？ <https://k.sina.com.cn/article_7879923379_1d5ae16b306801nagj.html>
+- **蔡徐坤** | 半个娱乐圈齐聚蔡徐坤演唱会，王家卫张碧晨都来了 <https://k.sina.com.cn/article_7879923379_1d5ae16b306801nagi.html>
+- **蔡徐坤** | 蔡徐坤在演唱会上如何向王家卫致谢的？ <https://k.sina.com.cn/article_7879849298_1d5acf55206801azyh.html>
+- **蔡徐坤** | 王家卫现身蔡徐坤演唱会，台下举手机拍摄画面曝光 <https://k.sina.com.cn/article_7879849298_1d5acf55206801azyg.html>
+- **蔡徐坤** | 窝趣蔡徐坤王子异演唱会结束一起吃饭了，都是团队的人只有他们两个明星 <https://k.sina.com.cn/article_3956055188_mebcc9c9403301fty0.html>
+- **蔡徐坤** | 王家卫现身蔡徐坤演唱会：二人有何交集与渊源？ <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i19o.html>
+- **蔡徐坤** | 婧妹许佳琪安崎戴萌吴艳现身蔡徐坤演唱会 <https://k.sina.com.cn/article_7879924004_m1d5ae192403302etl9.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会Deadman高音又炸又有情绪 <https://k.sina.com.cn/article_7879924004_m1d5ae192403302etkr.html>
+- **蔡徐坤** | 昨天杜海涛、沈梦辰、李晨、阿信、王子异都去看了蔡徐坤的演唱会 <https://k.sina.com.cn/article_7879924009_m1d5ae192903301igt5.html>
+- **蔡徐坤** | 蔡徐坤TheDeadman演唱会现场Live魅力爆发 <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330216fn.html>
+- **蔡徐坤** | 网友怎么评价蔡徐坤和阿云嘎这段演唱会互动？ <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i19c.html>
+- **蔡徐坤** | 阿云嘎为什么在蔡徐坤演唱会上选《情人》这首歌？ <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i198.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会清唱情人，许佳琪安崎戴萌跟跳原版舞 <https://k.sina.com.cn/article_2868370350_aaf7dbae04001y4oj.html>
+- **蔡徐坤** | 半个娱乐圈歌手齐聚蔡徐坤香港巡演现场 <https://k.sina.com.cn/article_2868370350_aaf7dbae04001y4oe.html>
+- **蔡徐坤** | 安崎许佳琪戴萌和蔡徐坤在演唱会还有哪些互动细节？ <https://k.sina.com.cn/article_7879849295_1d5acf54f06801kyza.html>
+- **蔡徐坤** | 蔡徐坤演唱会这次合体是否意味着节目会有后续？ <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i18q.html>
+- **蔡徐坤** | 蔡徐坤演唱会上安崎许佳琪戴萌跳《情人》是提前安排的吗？ <https://k.sina.com.cn/article_7879849295_1d5acf54f06801kyz9.html>
+- **蔡徐坤** | 蔡徐坤演唱会上安崎许佳琪戴萌是怎么被cue上台的？ <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i18o.html>
+- **蔡徐坤** | 梦回青你2！蔡徐坤演唱会领舞安崎许佳琪即兴合体 <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i18m.html>
+- **蔡徐坤** | 蔡徐坤演唱会抽查张碧晨青你团 <https://k.sina.com.cn/article_6581023006_m18842711e03302ghix.html>
+- **蔡徐坤** | 张碧晨去了蔡徐坤演唱会 姐姐突然被cue唱歌有点懵懵的哈哈 <https://k.sina.com.cn/article_2147113173_m7ffa58d5033037mii.html>
+- **蔡徐坤** | 蔡徐坤在演唱会上点名致谢王家卫时说了什么？ <https://k.sina.com.cn/article_7880068588_1d5b04dec06801vasc.html>
+- **蔡徐坤** | 王家卫现身蔡徐坤演唱会台下举手机拍摄，台上点名致谢 <https://k.sina.com.cn/article_7880068588_1d5b04dec06801vas8.html>
+- **蔡徐坤** | 蔡徐坤演唱会唱响我 半个娱乐圈歌手在看 <https://k.sina.com.cn/article_7785372469_m1d00b5b3503302ncob.html>
+- **蔡徐坤** | 安崎、许佳琪和戴萌在蔡徐坤演唱会上跳了什么舞？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qye2.html>
+- **蔡徐坤** | 青你2学员现身蔡徐坤演唱会，即兴重跳六年前舞台引回忆杀 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qye0.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会翻唱张国荣我并演唱Remedy <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330216ek.html>
+- **蔡徐坤** | 蔡徐坤TheDeadman演唱会舞台Jasmine引全场沸腾 <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330216ei.html>
+- **蔡徐坤** | 蔡徐坤Hong Kong演唱会Jasmine引爆全场 <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330216eh.html>
+- **蔡徐坤** | 网友如何评价蔡徐坤和阿云嘎在演唱会上的互动？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801auly.html>
+- **蔡徐坤** | 蔡徐坤在演唱会上cue王子异吃醋是怎么回事？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aulx.html>
+- **蔡徐坤** | 王家卫现身蔡徐坤演唱会 <https://k.sina.com.cn/article_5538407782_m14a1d656603301qb69.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会唱了张国荣的《我》 KUN好浑厚的嗓音 <https://k.sina.com.cn/article_1846916142_m6e15b42e05301cp5x.html>
+- **蔡徐坤** | 蔡徐坤在演唱会上翻唱张国荣的《我》的视频 <https://k.sina.com.cn/article_7879776356_1d5abd86406801auji.html>
+- **蔡徐坤** | 许佳琪和安崎为什么会作为嘉宾出现在蔡徐坤的演唱会？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy8w.html>
+- **蔡徐坤** | 下次见咯 蔡徐坤演唱会 蔡徐坤 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vmxt.html>
+- **蔡徐坤** | 蔡徐坤演唱会无人送花篮？主动远离圈子还是人缘不佳 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy82.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会首次献唱他人歌曲致敬张国荣 <https://k.sina.com.cn/article_1793049857_m6adfc50103301mat5.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会 王家卫姜涛到场 <https://k.sina.com.cn/article_5617768139_m14ed856cb03301vsiy.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会王家卫携爱人到场 <https://k.sina.com.cn/article_2027480085_m78d8e415033057uc2.html>
+- **蔡徐坤** | 蔡徐坤演唱会上没有明星送花篮是怎么回事？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qy6k.html>
+- **蔡徐坤** | 好吓人王子异连续看了两天蔡徐坤演唱会 <https://k.sina.com.cn/article_6121864111_m16ce43baf03302m5bm.html>
+- **蔡徐坤** | 张碧晨现身蔡徐坤演唱会 被cue唱歌记不住词随口哼唱 <https://k.sina.com.cn/article_1645770900_m6218789403301yjgd.html>
+- **蔡徐坤** | 网友如何评价张碧晨在蔡徐坤演唱会上的哼唱表现？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aueq.html>
+- **蔡徐坤** | 张碧晨在蔡徐坤演唱会上被点名后唱了什么歌？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801auep.html>
+- **蔡徐坤** | 张碧晨现身蔡徐坤演唱会，被点名后哼唱引全场惊呼 <https://k.sina.com.cn/article_7879776356_1d5abd86406801auem.html>
+- **蔡徐坤** | 沈梦辰杜海涛王子异张碧晨等现身蔡徐坤演唱会 <https://k.sina.com.cn/article_2332566353_8b08235104001lnvz.html>
+- **蔡徐坤** | 黄龄阿云嘎同场，张碧晨现身蔡徐坤演唱会，热闹的音乐聚会 <https://k.sina.com.cn/article_2092947541_m7cbfd85503302lts5.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会粉丝这波明显是拿到大结果了 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vmmx.html>
+- **蔡徐坤** | 李晨没有缺席任何一场跑男成员的演唱会 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vms8.html>
+- **周杰伦** | 周杰伦2023演唱会门票怎么买？上海站9月12日18点开抢，3个维度说清+FAQ <https://k.sina.com.cn/article_7879923685_1d5ae17e506801fnwx.html>
+- **周杰伦** | 介绍一下2023年周杰伦演唱会的门票购买渠道和时间 <https://k.sina.com.cn/article_7880068378_1d5b04d1a06801azpy.html>
+- **特朗普** | 民主党刚赢下两院，就盯上特朗普金主，白宫警告别用传票搞骚扰 <https://news.google.com/rss/articles/CBMickFVX3lxTFBDNXI4UDZFbGM0LWJSRm1aYlBOeHZha3FvQWU4ajVGMFdMOUlkc242aTc5YlZLSjVvV1NOVzZyRFFoTzZkMFZvUV9zQkxPV0lVblR2TDhPWFB1d1M4dDVtc094Ymh2LUctWWFQQk9VZVlIdw?oc=5>
+- **特朗普** | 美三季度GDP上修至4.3%，特朗普怒斥：选前数据造假，要求彻查 <https://news.google.com/rss/articles/CBMijAFBVV95cUxOcTU0WWFzbEZYMU1EME4zRGY3c2FVRlZkVmROWXNPbU5Zb0Q5cEdyTUdOWUhUc2xITGp5R21oc2diQjhheld2U09tQmNWUURRSzY5OXpMTnNJdXJiUEczVHN5WWFUTjRLMnAyeVdFcU5KMmcxWlJzaVVwWnNWWVZlOGRTLTlyazU0SkN6Yw?oc=5>
+- **特朗普** | 不满特朗普称普京“朋友” 泽连斯基敦促美对俄施压 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ySUtyVFJwZTZnVURVVTBOdy03S2lxOUZ6VzZfWlFoNC1TSjAzbC10NTg0MHVDM0JPOUVRZjVpMG14OXJoOVROVDFmREwzY3NzQ1FHeWY3SjhFaUg4cEgyNw?oc=5>
+- **特朗普** | 特朗普的和平特使库什纳盛赞普京，乌克兰、欧洲大怒 <https://news.google.com/rss/articles/CBMieEFVX3lxTE95R20xcGJxSlE1amI3bGZ5dWUtVGcwQWxYSU10T0pEbmlYQV9CZ0s5UzVRSWtiVkw3ODY0WkJWU3dJdHhzbUFKaUxVZ2lKTktUT0R6dDFlZkt6TGlEQWdqdExaYUNfN1htYnBQd0lzNmNTRWR2M1l0aQ?oc=5>
+- **特朗普** | 特朗普动了“小心思”，偷改和吕特的联合声明 <https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDJRcm9pWlllSDJXWmE0VlJsSnA4ZVdSeHBXZDU2Z1BaSWowaUpfV3FGRktCTW1GX3BsYkFxaFhNME04Y015c01oY3dFUkhQNDNiSDMyQnd6NWJJYzdBZDNuTU1QcloxaFR1SDM1S0I2VFVmRjBkbkVTNFZIOWRZU29KZWdvcVlST3h4Nm51MA?oc=5>
+- **特朗普** | 不再“忠诚” 多名共和党议员反对特朗普的关税 <https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa3hDaldTNmU3UkxobTRZOWs2S0hnYXltbzdwTUtQZGFHVm40V29sRV85MkJ3Wl9Ob19uaXp4WVJNaUlfXzVNWWQ1NFRVUGpQbU1TaVFOd2w3cmNLU3U0NGo0dTFCbGFz?oc=5>
+- **特朗普** | 习近平迎接美国总统特朗普 <https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRm9oUUtNcVNTek1hV05oc21lcFNwSlhfTUxxZThRSmJic0lyV0NwOFhZMjAzMUtYLVg4TFo5VFVtSFB6SzBHUGpYdkdoRWZNMzJKUkc0cXdUQ2ZrZlg1dVFkczRoV0RJRV9sbmVR?oc=5>
+- **Trump** | Gold strengthens after Donald Trump victory in the US <https://news.google.com/rss/articles/CBMinAFBVV95cUxQRF9RaG0teWY3QUNGWi13UUVVOVlQTUozRzRyRWtPTmVvS1AxUDJLV05tLWx4N1E0OFl0Szl3WXJLRXFNck9BY1hOUEtSTlJ6dkdnV0lKdk1vdS1tR2paZGtMeWkzR09lTHg4SWF1WGZjQVlDUU9ib1o5Vl9VZ2Nma2RzXzRDUEpNQ0x0Y2REcmV2U2ZrWUhsUzhYUjg?oc=5>
+- **Trump** | 在穆罕默德·本·萨勒曼访问沙特阿拉伯之前，特朗普的沙特核协议面临参议院的挑战。 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XZm9QWGI3eFN3Z2J1UmJoUC1qNDB1QU9FMzhDVmxXRFBfcFhtQXFSWXdsVWNWeTg3ZHdvMU1JeDk3ZThmWkd5NTNEY2NDdWd2OG1ldVF4ZWR0Y1RiZEZnZlo1Z2tRUQ?oc=5>
 
 ### 2026-11-29 12:51  (72 条)
 
