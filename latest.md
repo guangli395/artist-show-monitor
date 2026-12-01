@@ -1,360 +1,278 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-11-30 12:47**
-- 本轮扫到 16920 条, 新增 **53** 条
+- 最近更新: **2026-12-01 03:27**
+- 本轮扫到 16953 条, 新增 **33** 条
 
 ---
 
-## 本轮新发现 (53 条)
+## 本轮新发现 (33 条)
 
-### 王一博新歌LETGO的完整版什么时候在哪个平台上线？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avs1.html>
-
-### 王一博新歌LETGO告别无感风格？预约破20万听众直呼反差太大
+### 王一博新歌letgo口碑，热爱眼神坚定持之以恒
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avs0.html>
-
-### 王一博新歌预约人数已超23万
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5876448064_m15e437b4003301wly6.html>
-
-### 王一博新歌预约人数超23万
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2011075080_m77de920803301qq3d.html>
-
-### 王一博新歌LET GO预约人数超23万
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1496814565_593793e5040029d13.html>
-
-### 王一博新歌《LET GO》与《无感》的曲风有什么不同？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avi6.html>
-
-### 王一博新歌发布后会有哪些宣传活动或舞台首秀？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avi5.html>
-
-### 王一博新歌《LET GO》正式上线时间确定了吗？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avi4.html>
-
-### 王一博新歌《LET GO》试听曝光，治愈曲风能否超越《无感》？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avi3.html>
-
-### 王一博新歌LETGO试听首曝！治愈曲风能否超越《无感》
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avi2.html>
-
-### 王一博新歌《LET GO》试听片段释出
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1280846847_m4c582bff03302luaj.html>
-
-### 王一博新歌LET GO抢先试听上线 12.2将发整首
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6891885433_m19ac9d37903302da7r.html>
-
-### 王一博新歌LET GO12月2日上线汽水音乐
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2106115754_m7d88c6aa03301f7z2.html>
-
-### 《LET GO》试听 新歌上线倒计时两天，翘首以待ing
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5103645868_m1303374ac03309fx13.html>
-
-### 王一博LET GO新歌试听视频发布，12月2日12:00上线
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5909342713_m1603969f903301l5lm.html>
-
-### 王一博新歌LET GO发布有声歌词海报 12月2日12时上线
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1645773865_6218842904001k91a.html>
+- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301tr4a.html>
 
 ### 王一博新歌LETGO口碑
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://video.sina.com.cn/p/finance/2026-11-30/detail-inkapcie7925358.d.html>
+- 链接: <https://k.sina.com.cn/article_2685336121_ma00efa3905302085y.html>
 
-### 蔡徐坤在演唱会上是如何向王家卫致谢的？
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qzc3.html>
-
-### 王家卫不戴墨镜现身蔡徐坤演唱会，台下举手机拍摄
+### 蔡徐坤的《The Deadman》巡演还有哪些城市？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qzc2.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r0ht.html>
 
-### 安崎和许佳琪在演唱会现场是如何回应蔡徐坤的？
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avh3.html>
-
-### 蔡徐坤在演唱会上具体对安崎说了什么话？
+### 蔡徐坤香港演唱会介绍王子异，称我最好的兄弟子异并夸他低调帅
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avh0.html>
+- 链接: <https://k.sina.com.cn/article_7857201851_1d45362bb06801lp3m.html>
 
-### 蔡徐坤演唱会点名安崎：她是我选出来的THE9队长
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avgy.html>
-
-### 安崎和许佳琪在演唱会现场如何回应蔡徐坤的互动？
+### 还有哪些明星被拍到坐在蔡徐坤演唱会观众席？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qz7c.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801awe0.html>
 
-### 蔡徐坤巡演现场有哪些粉丝互动的应援环节？
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qz7b.html>
-
-### 蔡徐坤演唱会高调提及安崎队长旧事，现场清唱引回忆杀
+### 王家卫携爱人空降蔡徐坤演唱会 半个娱乐圈都来了
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qz77.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801awdx.html>
 
-### 蔡徐坤巡演状态被赞一直在最佳赏味期
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qz71.html>
-
-### 邓紫棋演唱会的门票价格是多少？
+### 蔡徐坤演唱会点名张碧晨互动，现场发生了什么？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801avcm.html>
+- 链接: <https://k.sina.com.cn/article_7879923112_1d5ae15a80680259tb.html>
 
-### 蔡徐坤和王子异此次演唱会互动背后的兄弟情背景是怎样的？
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qz6n.html>
-
-### 蔡徐坤演唱会调侃王子异吃醋？本人当场回应
+### 网友苏州偶遇李晨探店，前天香港看蔡徐坤演唱会
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qz6m.html>
+- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301tqxa.html>
 
-### 蔡徐坤演唱会全场荧光棒汇成星海
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1502793162_m5992cdca03301a4l6.html>
-
-### 看蔡徐坤演唱会直接泪目了 这个视频怎么看得我泪流满面的
+### 王家卫罕见摘墨镜现身蔡徐坤演唱会，半个娱乐圈都来了
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5450389695_m144de58bf03301y534.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qzxx.html>
 
-### 蔡徐坤香港演唱会名场面：阿云嘎大胆“表白”，王子异被兄弟调侃
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924010_1d5ae192a02002da48.html>
-
-### 蔡徐坤香港演唱会现场熟人齐聚
+### 蔡徐坤在演唱会上还表演了哪些歌曲？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5450389695_m144de58bf03301y4zw.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aw7z.html>
 
-### 蔡徐坤香港演唱会众星云集，王家卫吴艳妮张碧晨到场
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811049324_m1d193276c03301fuxn.html>
-
-### 蔡徐坤香港演唱会超长饭撒牌互动，红浴袍飞吻
+### 蔡徐坤香港演唱会唱响Spotlight，2023年发行英文作品
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5888328091_15ef8c19b04003li5l.html>
+- 链接: <https://k.sina.com.cn/article_1876131803_m6fd37fdb03301gheq.html>
 
-### 蔡徐坤演唱会下沉口碑好，上座率高
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2766575417_a4e6973904001fx5r.html>
-
-### 蔡徐坤香港演唱会 上座率高观众口碑好
+### 蔡徐坤的演唱会在哪些城市举办？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5767104671_157bf089f04003nwqi.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801aw2m.html>
 
-### 青你2学员组团看蔡徐坤演唱会，台上领舞情人
+### 许佳琪回应看蔡徐坤演唱会，开场落泪赞顶顶好
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2147113173_m7ffa58d5033037mid.html>
+- 链接: <https://k.sina.com.cn/article_2653906910_m9e2f67de033029dec.html>
 
-### 周杰伦湘女多情MV与娘子跨岁月呼应
+### 蔡徐坤香港演唱会首场唱张国荣《我》致敬跨世代
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1828960842_m6d03ba4a03301y5ih.html>
+
+### 带Coldy找爸爸蔡徐坤香港演唱会蔡徐坤thedeadman演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033022g72.html>
+
+### 吴艳妮现身蔡徐坤香港演唱会，被点名表扬音色很好
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6810958786_m195f6fbc2033019o9g.html>
+
+### 蔡徐坤香港演唱会Day2唱我加Remedy
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6363486338_m17b4b188205301yuk9.html>
+
+### 周杰伦中国风新曲《湘女多情》杭州演唱会震撼现场！
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1742566624_m67dd74e00330239h9.html>
+- 链接: <https://k.sina.com.cn/article_3218669447_mbfd8ff8703302giuc.html>
 
-### 周杰伦湘女多情MV杭州大莲花舞台设计曝光
+### 演唱会带火商圈？天河路演绎“演艺+”消费新范式
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1742566624_m67dd74e00530239ha.html>
+- 链接: <https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkaqvsk3119389.shtml>
 
-### 趁民主党还没上台，特朗普政府抓紧给总统批工程
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-11-29 00:38
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1PSVozby11dURQakM2di1namRxTzg4VEQ1WExTazA4c0FBVWlwV3loMkd6MENpNktKanpfeExkU015bVRITk54S1dmVmFuT25XU2lkTjJUTGtQQUNpR3gxT0RKcUJpY0FkdVU3Qm1lcWhEUnM?oc=5>
-
-### 金正恩将访问中国，特朗普外交示好遇冷
+### 特朗普念念不忘的中国菜，卖爆了
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 纽约时报中文网
-- 时间: 2026-11-29 18:02
-- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnRBSVYxRWNtN1VsM05TN0tJUkhPaDhyTm9mbVNLMlh4YXBud204YlVhX05FQW83TWZIUzFNVWNNdXpHeGRkM2NqWGp0aWxzVEwwbFRJQ1BPSmJfWXVaZEJtYkRpM0NMRVhFMW9YOU1YUUF3NGMyaE01MnRLQnFEQ1cyRkp4bGlf?oc=5>
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-11-30 04:49
+- 链接: <https://news.google.com/rss/articles/CBMidEFVX3lxTE1xUk9rejZiWEdrV0JZQU5iWU0xWVlOeVlpckpDdmpwd2ZRWER4QllabmY3cWpqQjdmSTJnbHlrZC1uSGNMMGE1T0xQcG1ILW5RM2cxOWN4eDRoMVpzb2lRQUlXUVJ6SVhSYkp5aGIyYnV1bnF5?oc=5>
 
-### 马斯克现身海湖庄园，与特朗普同框合照
+### 特朗普再次为黄仁勋发声：希望“棒球之神”站在我们这边黄仁勋新一代产品即将问世，会让其他产品显得过时
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪财经
-- 时间: 2026-11-30 11:45
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTFBxbWxDZjZKbW8zdlJkRHhwNWN1bDNNTjFxc0NGSWo5d3hYNWw0SU5uM2ZHS3V0V0M1d29FRnpXZnF6MXRQbnY5LUVEMS1uMlMwbXJlY2N0a1JMeF8tUC1oek5LNmtINi1halpmQVV6NlQ1NXVBbXFUQmZRekRLdkE?oc=5>
+- 时间: 2026-11-30 00:55
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE81U0xhSXN2cFc4ZEZyQXJUdTlocHJlRzdmZTZWbjdDcWZYOVZFRjdOS3lKTVF1SlBreGJCQnh3a25Rd0RzVkM5U2ROaXZnSDY0SXptRjNsYVg4SWhZR2YtYnR4QVhCd0FXWUZxS2EycS1pWnNiMTFCOQ?oc=5>
 
-### 马斯克与特朗普最新合影曝光
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网科技
-- 时间: 2026-11-30 10:39
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1R2c0M1dZcWFINENja1VpZjAtZUpDTXJBUm1md2VLX1hPTzBNQzhaVThoZHpFbm85VU11UmpubjBudG8yTjR2UzBXRzE?oc=5>
-
-### 齐利斯宣布分手不到两个月 马斯克在特朗普的海湖庄园揽着她合影
+### 黄仁勋本周接受国会质询，《纽约时报》揭特朗普家族与英伟达多处利益关联
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 驱动之家
-- 时间: 2026-11-30 10:26
-- 链接: <https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nOHloR01VV3NlLXFUbThsTWY1V2VBbzNfc3VKV1pVMTJELVRrZDNyTDFxMEFqMjJ0Z3BoUUJSMGVObGFNci1KVU0wQ283Q1FiNW9QVzUwQTk?oc=5>
+- 场馆: DW.com
+- 时间: 2026-11-30 14:03
+- 链接: <https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeHJWeFM2NjY2VEd6QjJXQTFBNm1DM2hjalo3NjVIX24tWUFWd0c0Z0VZMnUta3lLYWdheWZjX2k0Yk9pc3A1eVpBUHBiS2U5SldVQWZVNXdjM0JKdE52TDNHR3VWNHRiMVNoNk9zdV9kdnI3cGdQVmhjQ3k1Wmdzbkk5RzRGdnpMckZKZnljbEpncmNLNFAtTWd2MGRjQ0lMcGlpZkVnYk1fNmVDM2RCTDV3M1VFSC1CcTdQRWhZODVxeG1ocDZELXc3TlZ6QTZrZ2M0XzJZTE1rYlJ4UEZjZDh1MzFGQXJ6VndIclpGVklaanFEbExDdUdYSmdMMXA2MzhaV25VSEEtaGxaNEVDcWFHX285d2J4XzQ2ZmlkbnFBTi04bXZtcHd0WTMxdDdTcnZfUjYyeF81NDZmT1dPZ1BLUkZtWWw4QUhXbHFUYWM3dS1LRUFJbWRJb0hEeW4zWXNSUzRSV3M5d9IB6gJBVV95cUxNXzRSa3RPX2RVbWdwTnF3RWZpcGtfU1VycmVnWmpnOEx0ekZNY0t1b3B6em44LW9oVEJfQWE1Zll6R0JZaW9IQTBxZWpNR0FpeTJiSUpOYmgwYXFGQ1hJRm1SUDZmYU9hbXl3LUVwWGlXc2VaVDVoVm12TVRPMXhHR1J2SE9IVFV2emhUamhObVBVMERRYVdGSHdrYkYyczFudmljdUwzbkdWb1p1WVZRQkZIUURtVTE1TzhMTjMwZTF2dWVMMmtWTXZkeVhYcGk1Q01rTEtldUU1cTI4SmRJWjVXbzNGYzkwZjVzMWhmMHVibURRMzFBUlVnQmxHOHhvdDFZWG9zbWRBQ2NPb3ZRWExRcE9HaVhoTm1DdnI2Y3JxTzdsRHRzbmhITGZEWFA0VEFNT0gtUFB6S0FaVGhDUmNwSGdQV0xWcHdTd2xRZXIwVG9pQjc5aG90U1BkaGtmbnhwOTdqRjE4Zw?oc=5>
 
-### 伊朗最高安全官员向特朗普发出强力信息
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-11-30 12:38
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ua202emF3cU9SN2JYRmFPN2gtbnNkUUZBY0hhOG0tV202UUFoUW5sU0pYd1k5b3dFX3VVbElZQS01V19SZTFTclc4VGhHamN4eVpWSWtrQ3FRWGx1QTZBbFVqMzltNWpCaU1FT2c5QlA1cXM?oc=5>
-
-### 特朗普，准备“让好莱坞再次伟大”
+### 特朗普建议以色列在组成新政府前不要打击伊朗
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-11-30 11:30
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE93WGpBM2dTYU45UjRWbHR1aG1hR0RsLWhqdm81Y2MxYlRvSkYxSWdDSVFaalZDTDNpWW1xR1BJcU1xbkc0dDczdm9JMkI?oc=5>
+- 场馆: 美国之音
+- 时间: 2026-11-30 16:22
+- 链接: <https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1Q1NS13U3Z5SVZnLXk1aDNMbDdWaExYSlMya0swdlpaQ3ZpdENIbkhMc25MMmhzWEZwS3Z0a2gxZlF4Z3dRbnlac2pSWVVMRzhMem1HZDRPQnRLYVZsYzRERHhzWGJhSUFVSEtaVWJzcTA2NVRBbm5Reld0bFlsVXpsbnBiaTczRUYyZmRwc3Y3YWxvNWR4aVA3SHhUR2RWY1Y0VUZ0c2JqUU1UMGFZVHNfY0xMQVRQQVBoTjJWN2JhUdIBxAFBVV95cUxNLTRqX21sTi12Ulc5NXJROUZTcFkxTWNpWGxYYWxBQUlVSnZkSUVjNEpQV21CbUREN0xXSlpWUzhxYUtJOHFOaU9vc3d4RU1hS0NsOV9NQmpmTU1mWW91TnZFSVdZanRpbXU5a085R3haNnM5ZGpZeDZwR1c2NlEzb1Y2VV84N0hFOXREc3RIMXhibEVxWTN2U1N3ZmlUSjBIZXlUa012MndKeXdOSlk2VzdmNllKd1J6STJTTlZjZmxmZ3V3?oc=5>
 
-### 特朗普认为以色列组建新政府前不应打击伊朗
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中国网新闻中心
-- 时间: 2026-11-30 11:20
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE9JX3pLeDZWRi1wUWRxMkhPT2ItSGUxMV9EWUc0SUhPR2ltcnluZ3QtQUtELXg3d0dreHlGVm1oNmZxNjkzcGFlMU1uYjRiNlJ6VXN6VmF4XzRYOU83Y2dzOUNpaUQ3aG5yalcw?oc=5>
-
-### 特朗普帮黄仁勋“做宣传”：英伟达即将推出全新芯片，性能超越Blackwell！
+### 《外交事务》：北京为中美关系再度恶化做准备，抓紧特朗普任期最后两年的时机
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 财联社
-- 时间: 2026-11-30 01:22
-- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zeURLb1MwNTV3LTFUZXF3VTVIb00zT2h0emdIblhOdjA3Z2h4eTFVRFBrSVBvc2lOV25ycGE0ZU51eTIxXzBkaQ?oc=5>
+- 场馆: 加美财经
+- 时间: 2026-11-30 01:37
+- 链接: <https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LU3Y0b2VXbjZpZEgyZ0hsSjdONHpRQUhjVmFGcXpIVTI0cVZIU3M2QU13VzlybXpfRDlwMTdiYWpoNEZGLXd0ajZTc2ZtdmIzOXBFN29FeW9KZw?oc=5>
 
-### 特朗普：黄仁勋，将推出新芯片
+### 马克龙喊话特朗普：不要“干涉”法国总统选举
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪财经_金融信息服务商
-- 时间: 2026-11-30 09:48
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE14bTc0QjZRZU1zTDk3QlBqbDFObTJNM3hidjdCeExTRU5Xb05NN0l1a21zbDJYRzNadTA1ZE5aTU1fVVBKVnduanhuaVE0R2tZNENfRl9yQnRIWFJuczZlTHlUNXJsdi1GV3RjWTgybFItcU5ZM2tTYw?oc=5>
+- 场馆: 中国新闻网
+- 时间: 2026-12-01 00:14
+- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TU0lqd2pqalo3eGhqZ0VWU29vSjJuUllYR2IzMnRZX293UWt2VFZ3RVA5T29ZbzBpVkkyWDhzbVNOWFc1U3FGNGlUeXNFQVlnTlB6ZXlSNUtqTzdOd3JKZktDdXhSZEtq?oc=5>
 
-### 特朗普女儿晒马斯克与特朗普家族共度感恩节派对合照
+### 特朗普将召集“和平委员会”推动落实加沙和平计划
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-11-30 21:22
+- 链接: <https://news.google.com/rss/articles/CBMi3gJBVV95cUxQRW9tWW85WHhxZ3lzalBzUnZVSFU5STZLUjROODJ5V29xcnpvdWhoV2hmTG5qbTNpTXVFT2hackZKSUJBN2pKLXJmMDh1ZGF0MmQ0X0lIWlVQLXlRTDZnV09RTDkzaXJGZGFQOC16Q2VvdXoxamNPakNxOXc0Qm5sdml6eFB2eXNpa2NXYWlPQ1FKRnVWaFEwRFNkcnpMZExnTG9tVHkxenNfSWhJMDAxQWpkd3YxUURnUTdnaWs3clJOMzJOMTZpWnBoS0pIVF9DOWdORWxrbTJFdVpxcHdlNmN4X0M0ZXdZV1haOHJiR3gtMXhMdGNkc1d6NUxueVpPWHZ6V1lYN2RmLW1SS0JncU1MMWw0VFN3ZXhfNFlYSDM3bmR6R21FaTA5MmVBVTAxVXByYWtheUpQUGROWFVqYVltVUVxd2h3eDZ3dTU1bGlGTHJsczBxdC1OZUV0QQ?oc=5>
+
+### 和平委员会就以色列在加沙国际部队问题上做出让步向特朗普汇报情况
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 格隆汇
-- 时间: 2026-11-30 03:06
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nS0xfb3JqOU1iaTRUenVuQ095X0ZLRXB5M3F3Zlk2OVZyRE1JQzBBMVRKSFRnaC1fYmN2TTItSVB2X0JhQ3hVejBoMnEteDA?oc=5>
+- 场馆: Al-Monitor
+- 时间: 2026-11-30 22:38
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE44R0pmeTZwSjRlRk4xNDBTT29aT1F4VF9UaE9PT1NOV0ZPeFZkaUgyR3RUSjlKLVM4OEhDS1pwVWNiRzNpckdzaXhWQnRfZHlZWFJpT2N6ZGFfaWNEZEl5RVN3eFhudw?oc=5>
 
-### 特朗普：英伟达即将推出两款更先进新晶片
+### 英伟达Blackwell芯片疑似流入上海，特朗普总统重申中国不应获得该芯片
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-11-30 21:22
+- 链接: <https://news.google.com/rss/articles/CBMirwFBVV95cUxOWS1heW9kaVNVd1lRamkzakYyR1ZwRmpUdVNNdDNPS04tUkVpTE1GdTVWb2ZOd09FYkVsd2FzZktlU3h0Z3JidXpQSlBtQkl3R0hZd25DSDNQQlFYRkNESXhGa0hsLU8xUi1CZkMyQi0wRzlkVU5HRjRNUEhvWk9KZU81VEtwN2g4MkZNRE5aZ19XNk5zWnBWQVp6MXBhaEZmRERZTFg5REcwMjh1WGlZ0gGyAUFVX3lxTFAyQmpab2x5b2lnWUtocVFEOFozdmk2amJ5QzFETERGdDQwSEkycUN2ODl2NFFDNy1EVVFkRVRoc0MybkZGSk9VVzJ6NVo4X0p5a0RYdy1ZU2RyVFBzcjB0aWVvckRwYXQ1Qm96dG00YzItUWxFdUFQUHFhSHBsMnY2V0E3N2FjMjFPVWlfaGZxcDhUN1FDcVJhYXJva09jM1YxTWUzMWRXS0g4OE5Oc3g1dGc?oc=5>
+
+### Trump Media Obtains About $450M in New Financing, Secured by Bitcoin
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 富途牛牛
+- 时间: 2026-11-30 21:34
+- 链接: <https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk5fNmRBQ1JuS0hjdXhXWjQxaWliQlFsLUotbFJPZEJ4T1ZqWHgxNDM0aDZ4VG1wV19tSUhTWkROWFl4WHFSd1hfNnRPYmI4bkRjR04zRGlaR3ZGb29ZbVkxTFBzTUNXcUhOeGR6YkJvQnltWmNmTFdHaTdPNjdUYnpHWkVHbllydzhWRWR0UWl0NjNCQkJFYldDS2EzYTg?oc=5>
+
+### 里程碑协议重申美菲联盟关系
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: VOA - Voice of America English News
+- 时间: 2026-11-30 18:34
+- 链接: <https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXUtbXlSQ3hDaUowNE5aa2Q4TlhIeVZkSHhvSy1YZlpyRWI4Mk9IQmMxdVcxQ1dmVU5nQV9hMVRsZGZIQ2wyRS1QWG9vblkzZGxlV2ZvWlVJS3BWSGd6UDl1M3Vlc3YxMmQ0MGQ0a3lOYmQ5MFptUjdnZFVTLTFFSFoyU3dCbmE2b3dTOFJlWllGOFktdXlJejZhYlhDMlVvSldtR3NNRUVSczdTSFgzSzhkbnBDVzItWUtyS1VWeGjSAcMBQVVfeXFMTW5ZSFh4dlpsSmNTaTRzYzVtQUJHN0c5dmdhNnppN2o2cjVacnhKdmtBdi16bkNQdWxWcllncW5XNmJhZ3BadHFfTzRua3RpcThPVmpTajMweGszNVotbF9vemVmMDk4dEZ5dERhWDNUeVdMaUlWNElpUUJYbTZJM3h2Wi1SbkdHMlgtckRfX1VRZUtfQmdIc01nNE83MEhsM2ljbU9XbWVPS2hHSlM4a1BPTVhuWlF6T0pHZ1hIYU04X0NN?oc=5>
+
+### 马克龙敦促特朗普勿干涉法国总统选举
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: 8world
-- 时间: 2026-11-30 03:29
-- 链接: <https://news.google.com/rss/articles/CBMipgFBVV95cUxPTnNTMFlWWXNLZnZodEJxVEJQaXllUkI2NFRVODhrT3R0d1V6QTk4Y2VDY05PU0JLaUFOaS1BZS1CZ1lKaEhCcVUtUXZsR2puT0tHdVdJYkJfZG5SZlZVUHVxZkZtTGlVN0c1MmpSTzU3NXhlTEZ3Q3dVUi0tczloZXNPVnZFR2xndVVKY3REeElUVTdIRWRoaWtwdnFBRWlYd2pxVW9n?oc=5>
+- 时间: 2026-12-01 02:19
+- 链接: <https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGt6NnI5dW1adm50aHhhVmpfWThXaWlBbG9EMTB6REtKSXRmbjZYaE5tNGZ6aFdkLUx5ZWFBcTdvSHhuN0FTdS11aVBkVXBDTWxPTldBdjQ3dmt4dHVsUkFDdHAxTVBWcXBIRUZNWWJVa29MeV9wTUpRQXRCRFhEZWhBSXU3dFlQRjlCMUdsNnNjWG4ybnc?oc=5>
 
-### 特朗普女儿Tiffany Trump贴上合照 揭马斯克与特朗普共度感恩节
+### 美国警告：中国加强监管 美企在华经营风险上升
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 星島頭條
-- 时间: 2026-11-30 07:23
-- 链接: <https://news.google.com/rss/articles/CBMihwNBVV95cUxNOG9tUkxDekVRejVBUUotYXBHQmFYS2FGUURQME5nM3NHT01tbTF1UXQzYjJTXzVzNEhPeWFQS3N6T1p3UGdkaDRqZGl5ZTNnY3dKLXBzV196WkRQMGtoenRUZ2pjNFNQa21NNkhDM0lRbk9sRUNpMnV0bmpMOWh3cjRhWXYwbmtqNUFQSHNFTnUwNjc1UHIwclphWWhtWUlPUHpuUTdTb2d4NC1DUjN1MlRMckdtWWtaT2RBN0xONFI4M3RvV29kQW81RGtyc052ZUF3ZDZNenpPSlpMTnQ1T2hSUEx5STNVUS1aQU5YaWJHbjNKYXdPU09HTVNJSXpvaGpXVGdpZEVPeDJNa3RwSVJJdXlwVnNMelNHR0F2X0RnbDhldVN0VlRLZmg0NXJtZ01vaTRSTmNRSWd6Zi0yM2RkWmdrMXRJejNNRVhXOWhKaDZEMHhvdGszbGxvZVhmekJqUnd0VEVWMTBZeEI5SW9jUFg2YVVTa2l3dV8wa0xlTjZ5WVJF?oc=5>
+- 场馆: RFI
+- 时间: 2026-11-30 21:17
+- 链接: <https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMDc3bXJEYk84T3hrQi1wYXpxandjV1gzRXlHQ2FkMDVRUV9vWDN0OERlV1JzRGpTRXp3ekw2clVSaFRfRzZYSW11RG1NcmNkLXRBT1JPZWszemR3cWtBNkg3TnRZbWxUdmZnT1RDNl9iNkNfUU9icjlZU29aQlJkTU95eUsxbXhpZDZzTUNHWllQZEp6eS0wejY2Vmg0cGI1d2xrU2FDS0Q4OVZGNlpzbjRLQ29tVU5QQktzNXhxNXhqTE9LQmhpYjhCd1NWTWxBVUtiOVI4QXB3S0dtYUJCdDdPZ3B1SlpJUFItdHg0WW9yNnFkV1llUkFjMVlHdVJQb0F0YmVaNTd2NXdVNTRUaDFOWVJHc0pjbV9mUjZjZ2RrRlE0ajh1VG5OTFN1Rm9Qb1dPQV80ZWtQV01rUllQVTNVaW5kQWQwb09yRWpNMDZ1dw?oc=5>
+
+### 特朗普家族与英伟达的关系引发质疑和批评
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 纽约时报中文网
+- 时间: 2026-12-01 02:44
+- 链接: <https://news.google.com/rss/articles/CBMihAFBVV95cUxNZjU4OElCaHhGbVZqc2pMTzRMMkpXaW1GejJjcS0wcFRkeFdBNzM4ZW8zS0lnaktpdzgwYUpORnYxRDc2bGJ0MlprbHFuakxabHdITF9NV1RCTDl0YzZmTi1adk5GeS1XTzlpdk92MHA5REMxVmN0WnNvWmRGZmpiSHQ5d0o?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-01 03:27  (33 条)
+
+- **王一博** | 王一博新歌letgo口碑，热爱眼神坚定持之以恒 <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301tr4a.html>
+- **王一博** | 王一博新歌LETGO口碑 <https://k.sina.com.cn/article_2685336121_ma00efa3905302085y.html>
+- **蔡徐坤** | 蔡徐坤的《The Deadman》巡演还有哪些城市？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r0ht.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会介绍王子异，称我最好的兄弟子异并夸他低调帅 <https://k.sina.com.cn/article_7857201851_1d45362bb06801lp3m.html>
+- **蔡徐坤** | 还有哪些明星被拍到坐在蔡徐坤演唱会观众席？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801awe0.html>
+- **蔡徐坤** | 王家卫携爱人空降蔡徐坤演唱会 半个娱乐圈都来了 <https://k.sina.com.cn/article_7879776356_1d5abd86406801awdx.html>
+- **蔡徐坤** | 蔡徐坤演唱会点名张碧晨互动，现场发生了什么？ <https://k.sina.com.cn/article_7879923112_1d5ae15a80680259tb.html>
+- **蔡徐坤** | 网友苏州偶遇李晨探店，前天香港看蔡徐坤演唱会 <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301tqxa.html>
+- **蔡徐坤** | 王家卫罕见摘墨镜现身蔡徐坤演唱会，半个娱乐圈都来了 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801qzxx.html>
+- **蔡徐坤** | 蔡徐坤在演唱会上还表演了哪些歌曲？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aw7z.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会唱响Spotlight，2023年发行英文作品 <https://k.sina.com.cn/article_1876131803_m6fd37fdb03301gheq.html>
+- **蔡徐坤** | 蔡徐坤的演唱会在哪些城市举办？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801aw2m.html>
+- **蔡徐坤** | 许佳琪回应看蔡徐坤演唱会，开场落泪赞顶顶好 <https://k.sina.com.cn/article_2653906910_m9e2f67de033029dec.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会首场唱张国荣《我》致敬跨世代 <https://k.sina.com.cn/article_1828960842_m6d03ba4a03301y5ih.html>
+- **蔡徐坤** | 带Coldy找爸爸蔡徐坤香港演唱会蔡徐坤thedeadman演唱会 <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033022g72.html>
+- **蔡徐坤** | 吴艳妮现身蔡徐坤香港演唱会，被点名表扬音色很好 <https://k.sina.com.cn/article_6810958786_m195f6fbc2033019o9g.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会Day2唱我加Remedy <https://k.sina.com.cn/article_6363486338_m17b4b188205301yuk9.html>
+- **周杰伦** | 周杰伦中国风新曲《湘女多情》杭州演唱会震撼现场！ <https://k.sina.com.cn/article_3218669447_mbfd8ff8703302giuc.html>
+- **周杰伦** | 演唱会带火商圈？天河路演绎“演艺+”消费新范式 <https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkaqvsk3119389.shtml>
+- **特朗普** | 特朗普念念不忘的中国菜，卖爆了 <https://news.google.com/rss/articles/CBMidEFVX3lxTE1xUk9rejZiWEdrV0JZQU5iWU0xWVlOeVlpckpDdmpwd2ZRWER4QllabmY3cWpqQjdmSTJnbHlrZC1uSGNMMGE1T0xQcG1ILW5RM2cxOWN4eDRoMVpzb2lRQUlXUVJ6SVhSYkp5aGIyYnV1bnF5?oc=5>
+- **特朗普** | 特朗普再次为黄仁勋发声：希望“棒球之神”站在我们这边黄仁勋新一代产品即将问世，会让其他产品显得过时 <https://news.google.com/rss/articles/CBMieEFVX3lxTE81U0xhSXN2cFc4ZEZyQXJUdTlocHJlRzdmZTZWbjdDcWZYOVZFRjdOS3lKTVF1SlBreGJCQnh3a25Rd0RzVkM5U2ROaXZnSDY0SXptRjNsYVg4SWhZR2YtYnR4QVhCd0FXWUZxS2EycS1pWnNiMTFCOQ?oc=5>
+- **特朗普** | 黄仁勋本周接受国会质询，《纽约时报》揭特朗普家族与英伟达多处利益关联 <https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeHJWeFM2NjY2VEd6QjJXQTFBNm1DM2hjalo3NjVIX24tWUFWd0c0Z0VZMnUta3lLYWdheWZjX2k0Yk9pc3A1eVpBUHBiS2U5SldVQWZVNXdjM0JKdE52TDNHR3VWNHRiMVNoNk9zdV9kdnI3cGdQVmhjQ3k1Wmdzbkk5RzRGdnpMckZKZnljbEpncmNLNFAtTWd2MGRjQ0lMcGlpZkVnYk1fNmVDM2RCTDV3M1VFSC1CcTdQRWhZODVxeG1ocDZELXc3TlZ6QTZrZ2M0XzJZTE1rYlJ4UEZjZDh1MzFGQXJ6VndIclpGVklaanFEbExDdUdYSmdMMXA2MzhaV25VSEEtaGxaNEVDcWFHX285d2J4XzQ2ZmlkbnFBTi04bXZtcHd0WTMxdDdTcnZfUjYyeF81NDZmT1dPZ1BLUkZtWWw4QUhXbHFUYWM3dS1LRUFJbWRJb0hEeW4zWXNSUzRSV3M5d9IB6gJBVV95cUxNXzRSa3RPX2RVbWdwTnF3RWZpcGtfU1VycmVnWmpnOEx0ekZNY0t1b3B6em44LW9oVEJfQWE1Zll6R0JZaW9IQTBxZWpNR0FpeTJiSUpOYmgwYXFGQ1hJRm1SUDZmYU9hbXl3LUVwWGlXc2VaVDVoVm12TVRPMXhHR1J2SE9IVFV2emhUamhObVBVMERRYVdGSHdrYkYyczFudmljdUwzbkdWb1p1WVZRQkZIUURtVTE1TzhMTjMwZTF2dWVMMmtWTXZkeVhYcGk1Q01rTEtldUU1cTI4SmRJWjVXbzNGYzkwZjVzMWhmMHVibURRMzFBUlVnQmxHOHhvdDFZWG9zbWRBQ2NPb3ZRWExRcE9HaVhoTm1DdnI2Y3JxTzdsRHRzbmhITGZEWFA0VEFNT0gtUFB6S0FaVGhDUmNwSGdQV0xWcHdTd2xRZXIwVG9pQjc5aG90U1BkaGtmbnhwOTdqRjE4Zw?oc=5>
+- **特朗普** | 特朗普建议以色列在组成新政府前不要打击伊朗 <https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1Q1NS13U3Z5SVZnLXk1aDNMbDdWaExYSlMya0swdlpaQ3ZpdENIbkhMc25MMmhzWEZwS3Z0a2gxZlF4Z3dRbnlac2pSWVVMRzhMem1HZDRPQnRLYVZsYzRERHhzWGJhSUFVSEtaVWJzcTA2NVRBbm5Reld0bFlsVXpsbnBiaTczRUYyZmRwc3Y3YWxvNWR4aVA3SHhUR2RWY1Y0VUZ0c2JqUU1UMGFZVHNfY0xMQVRQQVBoTjJWN2JhUdIBxAFBVV95cUxNLTRqX21sTi12Ulc5NXJROUZTcFkxTWNpWGxYYWxBQUlVSnZkSUVjNEpQV21CbUREN0xXSlpWUzhxYUtJOHFOaU9vc3d4RU1hS0NsOV9NQmpmTU1mWW91TnZFSVdZanRpbXU5a085R3haNnM5ZGpZeDZwR1c2NlEzb1Y2VV84N0hFOXREc3RIMXhibEVxWTN2U1N3ZmlUSjBIZXlUa012MndKeXdOSlk2VzdmNllKd1J6STJTTlZjZmxmZ3V3?oc=5>
+- **特朗普** | 《外交事务》：北京为中美关系再度恶化做准备，抓紧特朗普任期最后两年的时机 <https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LU3Y0b2VXbjZpZEgyZ0hsSjdONHpRQUhjVmFGcXpIVTI0cVZIU3M2QU13VzlybXpfRDlwMTdiYWpoNEZGLXd0ajZTc2ZtdmIzOXBFN29FeW9KZw?oc=5>
+- **特朗普** | 马克龙喊话特朗普：不要“干涉”法国总统选举 <https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TU0lqd2pqalo3eGhqZ0VWU29vSjJuUllYR2IzMnRZX293UWt2VFZ3RVA5T29ZbzBpVkkyWDhzbVNOWFc1U3FGNGlUeXNFQVlnTlB6ZXlSNUtqTzdOd3JKZktDdXhSZEtq?oc=5>
+- **特朗普** | 特朗普将召集“和平委员会”推动落实加沙和平计划 <https://news.google.com/rss/articles/CBMi3gJBVV95cUxQRW9tWW85WHhxZ3lzalBzUnZVSFU5STZLUjROODJ5V29xcnpvdWhoV2hmTG5qbTNpTXVFT2hackZKSUJBN2pKLXJmMDh1ZGF0MmQ0X0lIWlVQLXlRTDZnV09RTDkzaXJGZGFQOC16Q2VvdXoxamNPakNxOXc0Qm5sdml6eFB2eXNpa2NXYWlPQ1FKRnVWaFEwRFNkcnpMZExnTG9tVHkxenNfSWhJMDAxQWpkd3YxUURnUTdnaWs3clJOMzJOMTZpWnBoS0pIVF9DOWdORWxrbTJFdVpxcHdlNmN4X0M0ZXdZV1haOHJiR3gtMXhMdGNkc1d6NUxueVpPWHZ6V1lYN2RmLW1SS0JncU1MMWw0VFN3ZXhfNFlYSDM3bmR6R21FaTA5MmVBVTAxVXByYWtheUpQUGROWFVqYVltVUVxd2h3eDZ3dTU1bGlGTHJsczBxdC1OZUV0QQ?oc=5>
+- **Trump** | 和平委员会就以色列在加沙国际部队问题上做出让步向特朗普汇报情况 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE44R0pmeTZwSjRlRk4xNDBTT29aT1F4VF9UaE9PT1NOV0ZPeFZkaUgyR3RUSjlKLVM4OEhDS1pwVWNiRzNpckdzaXhWQnRfZHlZWFJpT2N6ZGFfaWNEZEl5RVN3eFhudw?oc=5>
+- **Trump** | 英伟达Blackwell芯片疑似流入上海，特朗普总统重申中国不应获得该芯片 <https://news.google.com/rss/articles/CBMirwFBVV95cUxOWS1heW9kaVNVd1lRamkzakYyR1ZwRmpUdVNNdDNPS04tUkVpTE1GdTVWb2ZOd09FYkVsd2FzZktlU3h0Z3JidXpQSlBtQkl3R0hZd25DSDNQQlFYRkNESXhGa0hsLU8xUi1CZkMyQi0wRzlkVU5HRjRNUEhvWk9KZU81VEtwN2g4MkZNRE5aZ19XNk5zWnBWQVp6MXBhaEZmRERZTFg5REcwMjh1WGlZ0gGyAUFVX3lxTFAyQmpab2x5b2lnWUtocVFEOFozdmk2amJ5QzFETERGdDQwSEkycUN2ODl2NFFDNy1EVVFkRVRoc0MybkZGSk9VVzJ6NVo4X0p5a0RYdy1ZU2RyVFBzcjB0aWVvckRwYXQ1Qm96dG00YzItUWxFdUFQUHFhSHBsMnY2V0E3N2FjMjFPVWlfaGZxcDhUN1FDcVJhYXJva09jM1YxTWUzMWRXS0g4OE5Oc3g1dGc?oc=5>
+- **Trump** | Trump Media Obtains About $450M in New Financing, Secured by Bitcoin <https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk5fNmRBQ1JuS0hjdXhXWjQxaWliQlFsLUotbFJPZEJ4T1ZqWHgxNDM0aDZ4VG1wV19tSUhTWkROWFl4WHFSd1hfNnRPYmI4bkRjR04zRGlaR3ZGb29ZbVkxTFBzTUNXcUhOeGR6YkJvQnltWmNmTFdHaTdPNjdUYnpHWkVHbllydzhWRWR0UWl0NjNCQkJFYldDS2EzYTg?oc=5>
+- **Trump** | 里程碑协议重申美菲联盟关系 <https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXUtbXlSQ3hDaUowNE5aa2Q4TlhIeVZkSHhvSy1YZlpyRWI4Mk9IQmMxdVcxQ1dmVU5nQV9hMVRsZGZIQ2wyRS1QWG9vblkzZGxlV2ZvWlVJS3BWSGd6UDl1M3Vlc3YxMmQ0MGQ0a3lOYmQ5MFptUjdnZFVTLTFFSFoyU3dCbmE2b3dTOFJlWllGOFktdXlJejZhYlhDMlVvSldtR3NNRUVSczdTSFgzSzhkbnBDVzItWUtyS1VWeGjSAcMBQVVfeXFMTW5ZSFh4dlpsSmNTaTRzYzVtQUJHN0c5dmdhNnppN2o2cjVacnhKdmtBdi16bkNQdWxWcllncW5XNmJhZ3BadHFfTzRua3RpcThPVmpTajMweGszNVotbF9vemVmMDk4dEZ5dERhWDNUeVdMaUlWNElpUUJYbTZJM3h2Wi1SbkdHMlgtckRfX1VRZUtfQmdIc01nNE83MEhsM2ljbU9XbWVPS2hHSlM4a1BPTVhuWlF6T0pHZ1hIYU04X0NN?oc=5>
+- **Trump** | 马克龙敦促特朗普勿干涉法国总统选举 <https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGt6NnI5dW1adm50aHhhVmpfWThXaWlBbG9EMTB6REtKSXRmbjZYaE5tNGZ6aFdkLUx5ZWFBcTdvSHhuN0FTdS11aVBkVXBDTWxPTldBdjQ3dmt4dHVsUkFDdHAxTVBWcXBIRUZNWWJVa29MeV9wTUpRQXRCRFhEZWhBSXU3dFlQRjlCMUdsNnNjWG4ybnc?oc=5>
+- **Trump** | 美国警告：中国加强监管 美企在华经营风险上升 <https://news.google.com/rss/articles/CBMi0gJBVV95cUxNMDc3bXJEYk84T3hrQi1wYXpxandjV1gzRXlHQ2FkMDVRUV9vWDN0OERlV1JzRGpTRXp3ekw2clVSaFRfRzZYSW11RG1NcmNkLXRBT1JPZWszemR3cWtBNkg3TnRZbWxUdmZnT1RDNl9iNkNfUU9icjlZU29aQlJkTU95eUsxbXhpZDZzTUNHWllQZEp6eS0wejY2Vmg0cGI1d2xrU2FDS0Q4OVZGNlpzbjRLQ29tVU5QQktzNXhxNXhqTE9LQmhpYjhCd1NWTWxBVUtiOVI4QXB3S0dtYUJCdDdPZ3B1SlpJUFItdHg0WW9yNnFkV1llUkFjMVlHdVJQb0F0YmVaNTd2NXdVNTRUaDFOWVJHc0pjbV9mUjZjZ2RrRlE0ajh1VG5OTFN1Rm9Qb1dPQV80ZWtQV01rUllQVTNVaW5kQWQwb09yRWpNMDZ1dw?oc=5>
+- **Trump** | 特朗普家族与英伟达的关系引发质疑和批评 <https://news.google.com/rss/articles/CBMihAFBVV95cUxNZjU4OElCaHhGbVZqc2pMTzRMMkpXaW1GejJjcS0wcFRkeFdBNzM4ZW8zS0lnaktpdzgwYUpORnYxRDc2bGJ0MlprbHFuakxabHdITF9NV1RCTDl0YzZmTi1adk5GeS1XTzlpdk92MHA5REMxVmN0WnNvWmRGZmpiSHQ5d0o?oc=5>
 
 ### 2026-11-30 12:47  (53 条)
 
