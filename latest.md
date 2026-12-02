@@ -1,292 +1,631 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-01 21:47**
-- 本轮扫到 16992 条, 新增 **39** 条
+- 最近更新: **2026-12-02 17:10**
+- 本轮扫到 17074 条, 新增 **82** 条
 
 ---
 
-## 本轮新发现 (39 条)
+## 本轮新发现 (82 条)
 
-### 王一博新歌我的回响录音室藏心声
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924004_m1d5ae192403302evkg.html>
-
-### 王一博新歌我的回响录音室氛围感拉满
+### 王一博新歌《LET GO》的歌词想表达什么主题？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5934541885_m161b9ec3d03301fu8m.html>
+- 链接: <https://k.sina.com.cn/article_7879923373_1d5ae16ad06801fudj.html>
 
-### 十二月的一天 ，和一博一起守护力量！期待明天12.00王一博新歌！
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301trrh.html>
-
-### 王一博早到发布会现场，成龙称呼小领导并拥抱
+### 王一博新歌《LET GO》引猜测，歌词到底在暗示什么？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5103645868_m1303374ac03309fz3r.html>
+- 链接: <https://k.sina.com.cn/article_7879923373_1d5ae16ad06801fudh.html>
 
-### 王一博新歌LET GO歌词海报发布，12月2日中午上线
+### 王一博新歌歌词引解读，原意写灵魂隔河
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_3666565210_mda8b585a03301dpnk.html>
+- 链接: <https://k.sina.com.cn/article_1768046883_m6962412303301msw5.html>
 
-### 蔡徐坤演唱会是集齐了各行各业的顶流吗
+### 王一博新歌《LET GO》为什么选择全英文演唱？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776731_1d5abd9db06801fwwq.html>
+
+### 王一博新歌为什么选择全英文演唱？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879849291_1d5acf54b06801ldx0.html>
+
+### 王一博新歌《LET GO》是什么曲风？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879849291_1d5acf54b06801ldwz.html>
+
+### 王一博携手汽水音乐解锁合伙人新身份，全英文新歌同步上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923377_1d5ae16b106801d47s.html>
+
+### 王一博全英文新歌LET GO上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6144301079_m16e3a981703301k10o.html>
+
+### 王一博新歌《LET GO》的80s复古曲风具体是什么感觉？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r339.html>
+
+### 王一博时隔两年全英文新歌上线，解锁汽水音乐超级会员合伙人
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r332.html>
+
+### 王一博新歌被断章取义式审判
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301c9gj.html>
+
+### 感谢热搜，听了听新歌，感觉不错，很有生命力！
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_3099488525_mb8be710d03301f60c.html>
+
+### 观察 | 王一博新歌被断章取义式审判
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1497087080_m593bbc6803301jz8q.html>
+
+### 王一博新歌歌词是否越界：反对断章取义，公众人物也应守住分寸
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301c9fy.html>
+
+### 王一博新歌歌词引争议 艺术表达与公共责任都应考虑到位｜热点评
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1496814565_593793e5020029g3o.html>
+
+### 王一博新歌LET GO打开河南 游览老家魅力风光
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1733763180_m6757206c03301dd05.html>
+
+### 王一博新歌被指尺度大合理吗？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301c9fn.html>
+
+### 王一博新歌《LET GO》的80年代复古曲风有什么特点？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801ays1.html>
+
+### 王一博的新歌《LET GO》是什么曲风？
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801ays0.html>
+
+### 王一博时隔两年回归歌手身份，全英文新歌独家上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801ayry.html>
+
+### 王一博时隔两年发全英文新歌，解锁汽水音乐超级合伙人
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801ayrz.html>
+
+### 王一博新歌LET GO单句歌词引争议，媒体评不应断章取义
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1496814565_m593793e5033029fze.html>
+
+### 王一博新歌LET GO跳出情歌框架
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5212464514_m136afe58203301d45t.html>
+
+### 王一博解锁汽水音乐新身份，全英文新歌同步上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r2ta.html>
+
+### 律师解读王一博新歌歌词尺度 呼吁给艺术创作空间
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5876448064_15e437b4004001wmw3.html>
+
+### 律师解读王一博新歌歌词尺度呼吁给艺术空间
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1496814565_593793e5040029fty.html>
+
+### 王一博新歌翻译引期待，粉丝问MV何时有
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5522810625_1492f670104001jmhd.html>
+
+### 王一博新歌LETGO上线，新代言新舞台引期待
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879924061_m1d5ae195d03301qw4y.html>
+
+### 王一博全英文新歌《LET GO》今天中午上线，歌词尺度引发网友讨论
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1680430844_642956fc01901np5u.html>
+
+### 王一博新歌LETGO从回击到放手
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301c9b4.html>
+
+### 王一博新歌LETGO直面爱里隔阂与放手
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5888328091_m15ef8c19b03303ll8n.html>
+
+### 王一博LETGO新歌上线并成汽水音乐合伙人
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_3666565210_mda8b585a03301dpwd.html>
+
+### 12月2日王一博任汽水音乐首位代言人，新歌LET GO独家上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2064511863_m7b0df37703301bhve.html>
+
+### 王一博新歌LET GO今日12:00上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5300969049_m13bf65e5903301np4z.html?from=ent>
+
+### 王一博任汽水音乐首位代言人，新歌诠释放下和解
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2239410971_m857ab31b03301qg3k.html>
+
+### 王一博新歌《LET GO》全英文演唱！好听
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5767104671_m157bf089f03303nzet.html>
+
+### 王一博解锁汽水音乐新身份，新歌LET GO独家上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801ayff.html>
+
+### 王一博任汽水音乐首位代言人并推新歌
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6027598621_m16745db1d03301ua07.html>
+
+### 王一博全英文新歌开唱，口碑质感双丰收
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5522810625_1492f670104001jmbk.html>
+
+### 王一博成汽水音乐首位代言人，新歌LET GO独家上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7024707570_m1a2b487f203301ohcj.html?from=tech>
+
+### 王一博新歌LET GO正式上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6891885433_m19ac9d37903302dc8y.html>
+
+### 王一博解锁汽水音乐新身份，新歌《LET GO》独家上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r2gp.html>
+
+### 王一博新歌全英文燃炸开唱 口碑质感双收
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_3774265241_e0f6b79904001nv7f.html>
+
+### 王一博新歌LETGO上线，全英文演唱音色含少年感
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2342610415_8ba165ef04001wt5p.html>
+
+### 王一博新歌LETGO上线，全英文演唱音色尽显少年感
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5888328091_m15ef8c19b03303ll3i.html>
+
+### 王一博全英文新歌开唱，重回歌手身份口碑燃炸
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2342610415_m8ba165ef03301wt53.html>
+
+### 王一博官宣汽水音乐首位代言人 新歌LET GO独家上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_3979866498_med37f1820330209ee.html>
+
+### 王一博新歌LETGO上线，你亦有回响
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6511173552_184189fb004001k67p.html>
+
+### 王一博汽水音乐新歌LET GO上线，声音清亮干净
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6511455704_m1841cedd805301y7r6.html>
+
+### 王一博新歌LET GO汽水音乐上线，声线清亮干净适合反复听
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6511455704_m1841cedd803301y7et.html>
+
+### 王一博英文单曲旋律封面发布，浅蓝底色配灰白磁铁视觉清冷
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_3723380045_ddee454d04001ibhg.html>
+
+### 王一博英文单曲旋律 新歌主题Let Go具象了
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_3985236467_ed89e1f304001wuvy.html>
+
+### 王一博英文单曲封面发布，旋律艺术感拉满
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5110866828_130a1a38c04001qg07.html>
+
+### 多地文旅用上王一博新歌LETGO
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkauhku6716615.shtml>
+
+### 只摘单句审判王一博新歌片面吗？封面评：王一博新歌不该断章取义
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkauaca9272599.shtml>
+
+### 王一博新歌LETGO上线反响
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://video.sina.com.cn/p/finance/2026-12-02/detail-inkatrpf2536541.d.html>
+
+### 王一博新歌letgo上线
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://video.sina.com.cn/p/finance/2026-12-02/detail-inkatmfk9389236.d.html>
+
+### 刘雨昕主题曲考核，命运直接反转，顺利杀回A班级
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301trs0.html>
+- 链接: <https://k.sina.com.cn/article_6579089051_m18824ee9b033029g5b.html>
 
-### 吴艳妮在蔡徐坤演唱会上台互动细节有哪些？
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879995911_1d5af3207068037x96.html>
-
-### 蔡徐坤给演唱会取名“亡者”，是在给自己挖坑
+### 支持蔡徐坤全球巡演！
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1301666333_4d95da1d02701axer.html>
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vr1o.html>
 
-### 王家卫看演唱会为何罕见没有戴墨镜？
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r154.html>
-
-### 王家卫罕见摘墨镜现身蔡徐坤演唱会，上台致谢引爆全场
+### 看完蔡徐坤演唱会回川，落地成都见到了王子异，跟他说下次蔡徐坤演唱会见
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r151.html>
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vq94.html>
 
-### 请两个粉丝一起和我看蔡徐坤演唱会
+### 19岁娜然出演周杰伦告白气球MV
 
-- 艺人/关键词: **蔡徐坤**
+- 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vpp8.html>
+- 链接: <https://k.sina.com.cn/article_5893057439_m15f40eb9f03301q7dz.html>
 
-### 蔡徐坤香港演唱会座无虚席，阿云嘎王子异黄龄姜涛吴艳妮王家卫夫妇到场
+### 他们居然是同一时代 张学良听过周杰伦的演唱会
 
-- 艺人/关键词: **蔡徐坤**
+- 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6382735725_m17c70d16d03302gjx7.html>
+- 链接: <https://k.sina.com.cn/article_7811205057_m1d19587c103301jx32.html>
 
-### 蔡徐坤香港演唱会开场前大屏展示画面曝光
+### 广州周杰伦演唱会彩排来了，抢不到票的上来我这里看
 
-- 艺人/关键词: **蔡徐坤**
+- 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vpt0.html>
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vpze.html>
 
-### 吴艳妮在蔡徐坤演唱会上唱了什么歌？
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879995911_1d5af3207068037wc5.html>
-
-### 蔡徐坤香港演唱会唱《我》致敬张国荣
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1835415447_m6d66379703301jvg7.html>
-
-### 蔡徐坤香港演唱会深情演绎了张国荣的《我》巧妙衔接了《Remedy》！
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vpje.html>
-
-### 蔡徐坤演唱会粉丝发文我拿到大结果了
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vpnd.html>
-
-### 何为张力 蔡徐坤 蔡徐坤香港演唱会 蹦迪
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vor1.html>
-
-### 特朗普政府就对华商业往来罕见发出直白警告
+### 北京自以为已搞定特朗普，但很快会发现他无法掌控全局
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 华尔街日报中文网
-- 时间: 2026-12-01 01:30
-- 链接: <https://news.google.com/rss/articles/CBMivgJBVV95cUxOc1lHV2lYc0hnWTBxX0FYRzgybHRmMFM4Zzhxa1B0dGZ1d25VQ1p4aUFXZGNHclEzZVVHTGhhd21XSHAwME4zLWRvZm5sZlBBMzdmQTVKOVQ0eUs2a1Zla2pOY1ZfcVZDbWVWS3ZJOUJuVGZuTjZCdXpsSmxnb3BFZDlnVTI0MWw0M2JLd1dPbHFOemgzalBiaUJObXphQ1h4UTBxblRENWVsZVB6SnVJSkJNMXB6czNqVVB0aWJ4NFN5djZKTU81UzFSa1hJYVB1d01Ga0xKVG5PdkJJUVR2bXUzNlRGT25KdW9WaW15UVdyYXd2Y1ZuTmYweTd1VVJQejJYWFFiWlJqTk8yZ0pkTTRaOEVFVmxpa3pOd3ZLRXlCUW9NTGxzY2JxUDI2MGhmVlN3WjZFcnU5dG9BRFE?oc=5>
+- 时间: 2026-12-02 02:48
+- 链接: <https://news.google.com/rss/articles/CBMi7wJBVV95cUxQNUgwSUFRYTBGSUlxNHpRczdtd1hyN09oYXkxNmVoWWptaDYtWGhkZ2pSbmZZeDU0SEItM0diYzd2VWotMFVjcmRGTFl3eFNHNGV2dzRySzRWLTNLSEQ4LTQ1Tk96YzlzWTJPQlJwblJhQ1dSX0o4UklkbVlZcWZwX2txUjRZa252QzNRaGpSY245ZW00bTBweWpoajcyU0dIN3AzT05xc0xISV9nNnhIS0pvbHk0bXh4MEFJNXl5aFlZYjNCazlSTkhaVmRwTzhXVG56VENmMkYxdlRWcllid2VwU2tjeS1XZHJsZGg2QkMzeEcteXhaZUtGeGdXbFV2N21yUkhTYlp3eWZtVFVpYlU1Qm5CTkhyUW1ESUhTNVlIR1NNRHVsejhRUWctdnByX2ZKRTVyQzVLczZFN0VIU1AwX2d5SjhYVHZYNHBVOEN2N3VaSHNWVElKemRrZ1NRSl9nMy1XRXR0ZTFNb0hB?oc=5>
 
-### 美国总统特朗普特朗普......_7x24快讯_新浪财经
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-01 21:16
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEVHIxck9UMko0eE5zcUZZVm5yaVN0c1FndDN5R3VlS3Y0UFVPaTc3SXM5MUlUNjF2OUNrbm5xYTdtWHR2b2FYUzNOek9NQ3M?oc=5>
-
-### 特朗普：土耳其将放弃俄S-400以换取美F-35
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-01 20:49
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MRWoxbllVX0ktNVFseU1iazJKeTlFS0J1dmU2QTM1dnpoUmtEMGUyUmNRN2JSdkEzZ2FjVDdLbFZ0OFdpbHZCSTBEOW9tTUlwSldYaVlRdVRES0dXNzlxdQ?oc=5>
-
-### 特朗普称黄仁勋国会陈述“非常诚恳”鲁比奥称芯片转供问题须调查
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-01 21:30
-- 链接: <https://news.google.com/rss/articles/CBMisgNBVV95cUxNd3ZWLUEwY05vWW82cm82VWJocDlqWXpPNEFSZDFCRC1mX29KZTduVy1rUXV2UHFpbWR4VW9UUHlSaE1hb1N2RHpTTXdud083T3IyeDQ1V1VlVTJvLUtDc2QxUE9pZjdoUklQYjZ6WXowcElwMk1GM2JpdzZsaDE3SjBWZGd3RkptWElqenJPX3VqLUg2Q3A1NDFjUlU4TnllbTFqczY1RnMxREFPR3pubUNPSW94QzJvTjhUeWtaandCZU45Ym9LRGhnWEVESTlDcngxZl9DSUNaZS1vUHZ4OFVFS1lpeXlid29YU19Zalc1Nkp5cDVRd0wwTjZnMzRZaGY2eUJtTFdmZWJZTmNUeEJjTTBNcmNTNVZYNmRLc3lYZmRodlBBVVhmVThWa3N4eTYxaTduWkRYRnhldi1JMHFqRlZNUDZPMmxSeE80ZHYzaGR5Y01xbF9UN1phcVNIemFDbkdsTlNGVnV1X2tLZl9PMzh3WE5ocF9kZGxMZkxoaFVsakxZZzlJM3hLUTFVblplYTlSVXUwVkc4S0tETnVfSHJNZGc2cW9kR19QTUlvQQ?oc=5>
-
-### 中方是否愿意促成金正恩与特朗普之间的会晤，外交部回应
+### 特朗普力挺接受质询的黄仁勋：非常诚实，若没有问题就应该让他回去工作
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-01 07:25
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWTTZBYU9Nd2ZhWE1vQWgyYkJoQ0prZjFVRlk1WjdfeHpCTmtMNUJkZ2g2alZHZTZYeUlrVlNoWEdlSlQ4bU5LQW9aUXk?oc=5>
+- 时间: 2026-12-02 01:13
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lRGh6WDVBb0FhaU5tWXNwbUFrY0dYbjg3Sl9Hdk5aQ3hmV1RuMG53S01aUExyUzFDQ08tbFNNRmNMaGpUdmdyTTlERng?oc=5>
 
-### 马克龙喊话特朗普：不要干涉法国总统选举，“外国领导人不应干涉他国政治”
+### 特朗普称赞黄仁勋国会证词 敦促议员让其“回去忙正事”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪财经
+- 时间: 2026-12-01 17:21
+- 链接: <https://news.google.com/rss/articles/CBMihwFBVV95cUxORHpldXBzeGZvREVyUHNpaEdUQWZwblJDNXVqRy1QN1o3cTViR1k0RUJteXVfWHNXTEJsZjlYNmt5dGR1YU4tSGJPdnR2MF9nX1QxTVlhRHl0bW1hRTI5OGZ5eXlVdENFMFY4V0VMWWdWS01pRHZ0N3oxaUFFYktueUlqdFVrZm8?oc=5>
+
+### 特朗普政府考虑入股英伟达 业内人士怎么看？
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪财经_金融信息服务商
-- 时间: 2026-12-01 19:27
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE5xeXRWUU1RcGZNeUxCS3R4SC1hSWF3UXJNanhGZXlPTk90TVJVeWF1ckVCeDgxNnU0akgxT25RLVRDTmJsaE5tQWwtM0kyUE8zaC1OcTZaS29qMXF6ampDOUVQWldNQktNcWRwUl9PTmpzbEtvV1hLRA?oc=5>
+- 时间: 2026-12-02 06:13
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTFA0bzllUGVMMWp0MmNfY21Td3Nha2RJakVsVDJXVWlmX1c3Nk5zSTZiRUdrQVhURE1vVDlPTU9sb0tyMGt4djMtRUtNaXRlRUY3d0w0ZnJhamQ3X09SaVNTVnhnd1J3eVBCT09zcFdMbVRDUQ?oc=5>
 
-### 马克龙警告特朗普不应“干涉”法国总统选举
+### 阿塞拜疆总统访问美国，特朗普获赠一张印有自己肖像的地毯：我问能否踩在上面，他们说最好挂墙上
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 央视网
-- 时间: 2026-12-01 04:08
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE9rTXhSUjN1QzBCSDBmeXdjd0c3aFc1bVFCdl9EWGVDaW9lekUtYWx0ajF3a2puTjNucXVhX1ppX3hqdUR0WFN1YWlYSEFEdHZOdVFWdDJidzU5WGRQcW9NRjJHT1JNZjctOGpBU1NlWGhRMU5TUy1hcw?oc=5>
+- 场馆: Sohu
+- 时间: 2026-12-02 12:07
+- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHZna1VXbHNLdjlFaG5WRncxYTFvTlRLenFRcFVBWWV0XzI1SjNDTVpGRUVyT2NiS2VMZnFhclQ0alpQd0xPbTdjVHhnV0NpUmdXekpKRWNiNllPMVJybElnNHYxcUp6SWtaVktDVUNraWx1VW1KUVExLXRweml3Rnd2di1ON1Rx?oc=5>
 
-### 马克龙敦促特朗普：不要“干涉”法国大选
+### 特朗普问阿塞拜疆总统：这地毯，能踩吗？
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 观察者网
-- 时间: 2026-11-30 23:38
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBNVkY5MEJnNHMydERBdDN1d2d1cGdzaWxnRjdwb2xfLXp2VGpfZTU1UXVDY0gwOVo4bzNCcUYyUmxaYWhIVlFpQjFqZVJidWlsUF9mWHRQSnRtVzVBR0lxN0l4eXlTa0FDLUJ5UV9hZ0pNN1U?oc=5>
+- 时间: 2026-12-02 11:51
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9mYzAxZ0lZRXczTHA3c29fYzdCSG5iUVVRY1FTZlVTdVFIVUlZRWZmemxfc0pLbWRQSFJjMkltSVRZVWItSmtHT210SS0tdkRuOHdQUHQtWUx5VkpXcmRSR2s4QW1kczZqbU5LdmI3X2FXNjQ?oc=5>
 
-### 马斯克现身海湖庄园，与特朗普同框合照
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-01 09:40
-- 链接: <https://news.google.com/rss/articles/CBMiggFBVV95cUxNSzUtMzBRNDBuUmFCT0xpa0VkMW84aWx3Y2YzVlN0SnUtVUpsZFRMc3p0S1RUMWpTN0RjclBRTmd5Q2NhX2xSbnFFZkkxREFCT2dXM3VZMWdZaXdaY1k2VnhCNHAyc1BBamZ1RkVFSlpCbHk3QTJYY044M1NsRnA1VTF3?oc=5>
-
-### 伊朗警告：若特朗普重启战争 美国将爆发“21世纪最严重经济危机”
+### 阿利耶夫向特朗普赠送印有其肖像的波斯风格地毯，特朗普称不愿脸被踩
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 财联社
-- 时间: 2026-11-30 06:52
-- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE52OTNaako4bzBRNGhoLTVGTzlZaUdZaDJoZ0RGdUMxVGl0V016dTdWZlJic1pTeUg5UDdRQmJzOVJVcG5mc3ZSOA?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-02 09:41
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ITG9kQUFibFZmZHRVZnVCbURVdDRrNFYtM1hhQzFkZ2VxR2dMNDQxdEpJWlotcXZXekhRSV9MMWUzMmEyTlhkTTUwMGVzMlAwQkE?oc=5>
 
-### 特朗普：正在寻求解决与伊朗冲突的长久方案
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-01 20:29
-- 链接: <https://news.google.com/rss/articles/CBMiugFBVV95cUxPdjhUNDVoN1hmUWxJWVFRNnZCT0ZoekNrSWp6amJ0by1BSjFkUzRrM3VuRTM5Um5jRlctVVpjOENySWZkREduRzVLSGNUZEFpVDI4UVBwb1R6a0hPMldxWHQtbWV2eTRqZzduNlRmOVhHSGVwNGFZQU1tc2ZCek1YRlprc2RXMlBBTGMyWWp4OHVQSF84V0RDbGRpSFRvRmNoSGRoV1dmc2hLWDV5YVBBUTZzM2ZXb29UbEHSAbwBQVVfeXFMT0ZaQ0pLT2ZyVHE4UDRRWlZRVFVQTXRTZmRrZE51dXYyZFAxaV9KWm8zdXRfY0RvSXRXWGI5ZFJ2UUkyRTZoaUg5cnlOTkpYUExCRE82cXJBbVZCRnoyVW51ZnJVMEVGWmVGYUxfOEtVVlhUNlMwbmlXeFhpTXRWczNWbDN2Y0lsRjZyN1hGb2MtaTJ4djRwU25GeVZPWmNZRHdPanNmcGV6QVcteFRjdlo1YUVodjNudFZhUXI?oc=5>
-
-### 继英特尔之后，特朗普政府据称考虑入股英伟达
+### 特朗普称美国“在太空中测试武器”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 财联社
-- 时间: 2026-12-01 13:05
-- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yc0I1TnhmaVFTRWhRdWE2MjVjSFBPNkJrTW1xeEZ4aVMzdVo2VXF4Yk5Lalh3eXQ3YjBmeFpHSGMzQnVfV2R5Sg?oc=5>
+- 场馆: 新华网
+- 时间: 2026-12-02 02:30
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9VQnI4dlZVOFZGSWpocmJIR2FVei1RMjVOaUJWT3RfOXJoUE5lTXNMRElTRjlKTG9XVUp0UXdvcFpZcXpQWVY2dnJYSEFmbUNwZ2RQWC03Y09TaXdxSGdydUlUTHJqS2RoT3VvNnN3OHdUd2xobjVVcTFtOGZRQ3M?oc=5>
 
-### 特朗普解除对阿塞拜疆防务关系的限制，这对俄罗斯和伊朗都是打击。
+### 特朗普：美国“在太空中测试武器”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: Al-Monitor
-- 时间: 2026-12-01 21:18
-- 链接: <https://news.google.com/rss/articles/CBMizgFBVV95cUxPT0g2OG1rdFpONmhuQkpNTHUzRW5aR3R2cDY4aklMamhULVRQMm40aUxzQ0FSaXpEdHk5QzlqZWFnQUlsV2xDVDJVY2lwUmdma3RIWHU0Vmg2c1VyeTYxeUQ3VHJjTXVoUnlRdG1wOUx6TDdQNGFhbW80NFZaODVtc3dEZlc5LV9PR0tGekhlLVc2N3BDR014eG43eU1rbVgyVEx1SV83VEZtNXZ1WmtkdV9OZ3JfcWJTbzZJU1hLbHcyYnZIVmtjSE10dWpMdw?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-02 02:57
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aR3pSQzhJaDlKNzRMbEJHcGNMWFh1VS00N1lYXzBZd1VZY2dsRVZPTnkyZnNqQTNMSkdUNXg4aUI4QzJGamZpMmRlMA?oc=5>
 
-### Money Quote: Trump on the Jensen Huang Hearings -- WSJ
+### 新闻加油站｜特朗普称美国正在太空中测试武器
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: Sohu
+- 时间: 2026-12-02 05:50
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RYlpvTXRuMGVXU0tTTHBXZXdYZTFvYnppRm5LbVN6NFJSME1RMzQ2ZmFvSnhsRkYzOEhEM25WdEFNWGo1YWRlUnV4dXdkNVNDMmNGamxZa1kyaFdWOFRjYnMwU09PcmM?oc=5>
+
+### 特朗普表示不着急任命新白宫发言人：我自己开记者会，说错话也怪不了别人
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-02 02:15
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzZ3ZCY05KeTBrb3lMSnQzTlhnVjFPYnZDaEl2eVpyTHVkY2lKdHY2YXBXdWVOdklKZ3otOURXNnZ0cGkzYkZQd3pBVTA?oc=5>
+
+### 特朗普：不再寻求以任何形式与伊朗达成协议
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-01 22:21
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1obzYyR0w2dXp5dzY5RUU0Q256aHZQRmlHZTZVMkdkRXdNSDREZUdZOXJUc2tQZ0Nrb3k5azZrNG82c1U4YzQtaU1FMDAzb1E3NlZRaXA3NDhSVG5jNHVqMmtuX1oxZ1dueUVzMEFLNWUxTlk?oc=5>
+
+### 特朗普：美国已无意与伊朗达成协议以结束冲突
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-01 20:55
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KcXlGOS12S3RxeGxFQkV6SlV4NzZWbk13QlhXRnBuaEZFV1NXQjdMWFIwUEZlYXQwcXZHeUp3MzcxMXhfbHVLYUFPVTc?oc=5>
+
+### 新华社消息丨特朗普：美国已无意与伊朗达成协议以结束冲突
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新华网
+- 时间: 2026-12-02 02:37
+- 链接: <https://news.google.com/rss/articles/CBMid0FVX3lxTFBienNBM2lvMldMNGRMVElRR0hGdE1VV0V2MlJPY0poMnQ0RnZxSzJRX1JkRFBkaUZteXhCVmhpZnRqWlZMZ1BCRGVGZ3B3MzVHUUpibWtMTGxNSjI5YnJ6bkFkOTJ4SUpQOW5JRXdsZXAxbENlRldZ?oc=5>
+
+### Trump says he's 'on same wavelength' with Israeli opposition leader
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: TVB
+- 时间: 2026-12-02 13:12
+- 链接: <https://news.google.com/rss/articles/CBMikAFBVV95cUxORkRIRWg5ampvcm5TYnZJUkc5QWRMU2hKUGpsYnNLXzhxNHR6TmFWX2JmdWlTUElIWEJyUFZXYkRnMzd3dVRNUWc5a3lvYnFuXzlpY1FrX21TaTNTcTFpZXN1REFIeFluVkdlREJ0M0NmUnR1d1JVeTFXWnh0MlNIYVE4WTRsRThqSkRGMGllZUQ?oc=5>
+
+### Trump Accounts获捐款人注资数十亿美元 惟大多数美国儿童尚未认领资金
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: AAstocks
+- 时间: 2026-12-02 01:24
+- 链接: <https://news.google.com/rss/articles/CBMifEFVX3lxTE9MeG14MHNFVXBMU0pNeC0tVGRKUEhtVU02bl95MTNPcnRTc3RnMW42Mm90VnhsYVFsZlVwM1FaeFpwNTgycmZENGV3MkEwemo0ZkhIV19OeDYtRzVpcUNsV2RaVURFM18zV2RGSnB3Y2hsbklwMVJxanlyTVU?oc=5>
+
+### 突发：🇺🇸 特朗普总统的模因币$OFFICIAL TRUMP (TRUMP.CC)$今天上涨了30%以上！ 就在大...
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: Moomoo
-- 时间: 2026-12-01 17:18
-- 链接: <https://news.google.com/rss/articles/CBMioAFBVV95cUxPMjlJRm5tbGhsYjE5Q21uZjFlXzhnVHVrR0dKUnh2X3dELXVqRFhpQ2hLU0diOU5Rcy1FQ2ZVRmJCUXBfNXNYNWc3RWJ1NTJPcVVDRzVqTVM5Y3BxSUpxTGUzYU5RNlJ1eXhkTFFkc1pmUmJFQ1dGVEJXSnFUQVlMa2NQa0ZYME1GZndwNHhiMnJIcW9HTHVESkVtOEd6NlRm?oc=5>
+- 时间: 2026-12-01 15:55
+- 链接: <https://news.google.com/rss/articles/CBMivgFBVV95cUxNSGZBUHM4dzc2WklkVUZEamJzclYtTElCSERRTlNsN191d3lUdU1ORVNDUnUwZzFqMXZ6VzVxcVN3Mi1DWGtrYWdZU0piSUFRNFotM05PV2lPUFlRN2hwc0NzTzE4UzdFZUtLQlpEOElmOFpNaUU5WWEwLXJPd0NLSUNOb0hFdDItLWRtcU45aDREcXBfTWIzRlRHOHdjMUxxeWQxcVp6MzYyNFhTVENfVi1MM1prWmlSbnVBd1B3?oc=5>
 
-### Trump Media(DJT.US) 清债 8.83 亿：BTC 质押释放与 TAE 合并前夜 提供者 智通财经
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 英为财情 Investing.com
-- 时间: 2026-12-01 08:05
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE1RVi13bzdpdnJFREhsQU5GMFBzaGNRUmJtY2tMZ0xCNDZjSGJCQjVXbVNUWC1Yc2YxZHQ0ZHFpaGV6dkh4al9OemxnNmJvajlOalU2S2V2MHcxZzl0MHdMMW1wV2ZwVFJjU2pTbXhuWVg?oc=5>
-
-### 特朗普特使向美国议员通报乌克兰会谈情况，北约警告俄罗斯可能“绝望”行事
+### 特朗普总统称与以色列亚沙尔党领袖艾森科特首次通话“非常好”，后者正争取组建新政府
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: 美国之音
-- 时间: 2026-12-01 20:12
-- 链接: <https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX3hVYlJUa2VWc2FIMHNvMzgxQUJwT0lqS2NkWnczaDJydXRaOFpMeDVteWNHeW91RVU1V2NWd191bmRfbGI2eXVPUGlxQV9uQUF5OEtYbk03enQtcm9Qd2hveHRsa3BNRlVYc1k2bHpoVFV2dGN4SUZFeDJaeC1CMGp0RXh2VjdGUnIwbVk0dmNVMW8zNXdSYTNXYTlCaGhwNGRSTkhVQWlOVlJPbEJfM3JwQmdkNlE1WWtqbURMOUhMdVl4c2tycU5Xa0pLa29IMVHSAdQBQVVfeXFMTnZDNjM5eEtrOGxHQU91cV94Vk03aGg3UGdJZGRrcy1JN0JPSEZoRERWNF9VY2JOdEI2YmhveEI1OWdvTGdKYzQzMHZqTXhOUkxNU2tESHJHVlY3WkZzdnk2b2NvbllYVHpTeTNfOV9EbnpiOG84WGFrbDFOcEhycUgwdTFTVFRNcWF6Tkg1Nk51UXYwSVBudlprM1JZdFJySWRXU2FReTlFVWNzNVgxVmFFc1N2aGdETkt4cTZzSm9kRVpkRkVhOHBUcE5JWXB2QlVDdDI?oc=5>
+- 时间: 2026-12-01 22:09
+- 链接: <https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV242OUl2WlRfLXlNS3FXZ3Q1T0k4N3RPTGNSZVJfdTIzWW9EWDNxQVV0WTJMSmQtVlRmN0ktUmpFWmNPSEU2ZWJVYTk0S3V6Uk0yckFYeC1ueFJhZ3ViYjdTS1hTYlZvWGRHaFd4QUVTcGQxWkF1cTVnUUMweTZrWXktMFNXYXlkakdiUlRGdnBGQUhENTRnQ3c5dktsRDBmN0RtS0dTUGVoRXJoVlczMlFXMVl0a3d3NjZpZVFSc0ZhZGhTZlpMWGZEdVlhSDV6a015dHV0M0h5S2Nh?oc=5>
 
-### 为什么 TRUMP 价格今天上涨了 10%？
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Traders Union
-- 时间: 2026-12-01 08:43
-- 链接: <https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNUw3azdwNEtJa0tOaDRzdWd4YUtKRlRXczhXemZORDYzNzl6cFVSTmszajlZal9ocl96MlpmMXp6RDg0eDJYUFV3U3RxUHdVM29QNGs4OWR0ZFhjWFVwTVRkdUlGSjRiQzJjbkFQNnptb0EyU3BVRTJ0Ym0wU1FTbDFYM3hUMUp2V1A4SHF0cXB4TG1NcnZYTUpGc0tuRTM3cXg2MVp6NVdnUQ?oc=5>
-
-### 首先，特朗普表示土耳其将放弃俄罗斯的S-400导弹系统。
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Al-Monitor
-- 时间: 2026-12-01 18:42
-- 链接: <https://news.google.com/rss/articles/CBMiugFBVV95cUxPYThkNXdEYklzSUV4WUl5UVg0YzFhU3dPUEMySWtKZXBqcE5lb0YtWEN6MkxwYWNJXzVUNUVqWEMyQVc1cm85T1E4LU1WMHV3TmxsT2M2aGg5N1JWN3hmcjNtWjhvblBrTlBtWmEyRGk2cElHaHctMVdGbk1TT05SSnJzb3Y5WTJmcEFnckl3MUxIT2twUTFNSkJudHRZMTRUaVRhUnhjTjRYYmVkUnRJa0RvSHJtQ0J4SUE?oc=5>
-
-### 白宫：特朗普总统致力于推动加沙和平议程，包括解除哈马斯武装及部署稳定部队
+### 美智库报告：领导人频密会晤缓和美中紧张 北京对台倾向渐进施压
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: 美国之音
-- 时间: 2026-12-01 17:33
-- 链接: <https://news.google.com/rss/articles/CBMigAJBVV95cUxQbVlpZEJnN3Y0YjBmUndaeFlvdWVZUW5zbEF0WnlpMDA2R1BMZ3daUnFhUHRzMTE0VXpnMzRDcmQ2bW52WjFjOV9QRTNlTUNtenZnbmlxemR5YVM1TE1xY0tUaVctRkhKdHZaUTZyN2JZWHBzbU85dmRSWlc0NGRJT1BlUDFUMW1PSjFUOUtsM3dGVTZTcWJSWWtENGNjLTdURE9BZ1IwakJIYjE3WS1MLUNFdFBzc3N4Mjh2OUlpbXVLNHBPOHlyRUI0WUdvYlBfNnhlSDFUbFBxOFo4LUw3eDlTZ0pKdWMtb1NpYWVjY2Z3Z3BZSDE1eW5RVmdxNHpG0gGDAkFVX3lxTFBWN3J6dGVFZWU4TENBMm00ekxYeWJEQ2lINkdzeWcyaW1uclNSSnBIX3NkaUt0Y3A4M2paLWxhLVhPVW5ta3EzRkhLa2VaS2tOc1VDUHFiY1VkZEhUYUQ1LTNMeXE3cnZtMTZabmpBZmJpVmFmQnM2aUkzbUVmbW10a3lXSGhnZEJlQ2twMnc3RnpUa01xVmNScGVmamU5U25IX3FXRnhHLU85OWh1SGFBT1lza2l2anpHaWlqSkR6WXJhUGVCamRnaVd6Q1QwTFBpRnkxUDlCeWpZT3Y5T3RCQmJycndWbzBYd3k2UHgxYmJwUHVBUjBBX2wwQVlURXNqeXM?oc=5>
-
-### 美国两党议员关注黄仁勋闭门听证会
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-01 21:35
-- 链接: <https://news.google.com/rss/articles/CBMinwJBVV95cUxNdS1VQ3pkYWF5VUJnWWV5UjlGUWZEOUxUeXNjZnhFTTZEb0paMjJDWi1iWV9VS294R1hNYno2ZUtTVks0Zndsb253SlBlUklITFdGTlRmNFJJQnBvclREcHR5OGZkOXp4bXgwcldnZzR6ODlXdk5NT1ljQ3h6dGdMa0xCVTVJeEs5QWpTdlhaYThzUk9YOVV3MzdyRjFicTNXSHZaMmlDLUxwNE1fRTk4dmk3NzZNUzdNTThxaVdOOWlDMXF3cmFTLXdfZ2h6VHhYaG5PZ2ZpbHFUX3U5QXhlS3RDZjVLc2lCVXZhYWhVZTY0eDdzU2ZTRVRHOUpITDNYNmRuN25lRnVLMEVGUVlsZmp0VERpOXB4YkVoaVpfRQ?oc=5>
-
-### TRUMP逼近0.83美元阻力位，强劲上行动能与超买状况并存
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Traders Union
-- 时间: 2026-12-01 06:02
-- 链接: <https://news.google.com/rss/articles/CBMipAFBVV95cUxNbVhqRXZhZDhWMjBiTW9HdWFPYUMzcFRtWmh5Mk1wd2Mxb1JVcHFXY2szU0UyVm9hbk9vcDg0dkFtYXRHSnEyNTA0T1FwcVEtTm5zLTlNSU8wWjhwcHZPbjB1Um9ObGpjQk9RX2pOR0xhQTU3RTRQa2VpdkR0RjRrdXY2RG1VcGNqR0l6aExsY2NmOGU4aHViTWZMMFdMU2RyRHRoLQ?oc=5>
+- 时间: 2026-12-02 02:23
+- 链接: <https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcEhJNnplbEFOTjVrNWRhYjc4SzNsbWQzX3ZaQ0VyZDNRQUtfdnJiYTJRQTZsbUNFVnlDcnJiNVdFMlR2a3lubngtdjZ3VTRzQ0NUUy1vT1Rwdy1ReE4zcXBUb19GOTUxZGZsRVc5cnBINkFWdEpZSTZXUi1ucmFLYm02bWh0SWI2aXVCQ1JlNmg0QXZIU3hEbXg2Nm5RWUw2amp6YTc4NEc3Wi16MU4yRldpbDc3enFjTmY00gG-AUFVX3lxTFBHako5NmFoV3pyQVA5UDFxMHUyazRLNkVJb1NVQnFZUUwtbDQxeEkxVU16SzJrWUQ2UkFmaWVYeUF5NTFjRDVCdGItUmtXVnc3QUtvdTY2S09CeDJIYmVZdUVnZXVRNjhZZEpSYzFiMlo0WkxMYVpXeDZGdURqTnFXeE1hTk9RTmVaV2hyeGNWX3A0dy1LMzNpZDhkRnBDQUZlUjJEUWlaZ1FZRmFDYzhIRlh5OS1IWURDdTl5RWc?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-02 17:10  (82 条)
+
+- **王一博** | 王一博新歌《LET GO》的歌词想表达什么主题？ <https://k.sina.com.cn/article_7879923373_1d5ae16ad06801fudj.html>
+- **王一博** | 王一博新歌《LET GO》引猜测，歌词到底在暗示什么？ <https://k.sina.com.cn/article_7879923373_1d5ae16ad06801fudh.html>
+- **王一博** | 王一博新歌歌词引解读，原意写灵魂隔河 <https://k.sina.com.cn/article_1768046883_m6962412303301msw5.html>
+- **王一博** | 王一博新歌《LET GO》为什么选择全英文演唱？ <https://k.sina.com.cn/article_7879776731_1d5abd9db06801fwwq.html>
+- **王一博** | 王一博新歌为什么选择全英文演唱？ <https://k.sina.com.cn/article_7879849291_1d5acf54b06801ldx0.html>
+- **王一博** | 王一博新歌《LET GO》是什么曲风？ <https://k.sina.com.cn/article_7879849291_1d5acf54b06801ldwz.html>
+- **王一博** | 王一博携手汽水音乐解锁合伙人新身份，全英文新歌同步上线 <https://k.sina.com.cn/article_7879923377_1d5ae16b106801d47s.html>
+- **王一博** | 王一博全英文新歌LET GO上线 <https://k.sina.com.cn/article_6144301079_m16e3a981703301k10o.html>
+- **王一博** | 王一博新歌《LET GO》的80s复古曲风具体是什么感觉？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r339.html>
+- **王一博** | 王一博时隔两年全英文新歌上线，解锁汽水音乐超级会员合伙人 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r332.html>
+- **王一博** | 王一博新歌被断章取义式审判 <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301c9gj.html>
+- **王一博** | 感谢热搜，听了听新歌，感觉不错，很有生命力！ <https://k.sina.com.cn/article_3099488525_mb8be710d03301f60c.html>
+- **王一博** | 观察 | 王一博新歌被断章取义式审判 <https://k.sina.com.cn/article_1497087080_m593bbc6803301jz8q.html>
+- **王一博** | 王一博新歌歌词是否越界：反对断章取义，公众人物也应守住分寸 <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301c9fy.html>
+- **王一博** | 王一博新歌歌词引争议 艺术表达与公共责任都应考虑到位｜热点评 <https://k.sina.com.cn/article_1496814565_593793e5020029g3o.html>
+- **王一博** | 王一博新歌LET GO打开河南 游览老家魅力风光 <https://k.sina.com.cn/article_1733763180_m6757206c03301dd05.html>
+- **王一博** | 王一博新歌被指尺度大合理吗？ <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301c9fn.html>
+- **王一博** | 王一博新歌《LET GO》的80年代复古曲风有什么特点？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801ays1.html>
+- **王一博** | 王一博的新歌《LET GO》是什么曲风？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801ays0.html>
+- **王一博** | 王一博时隔两年回归歌手身份，全英文新歌独家上线 <https://k.sina.com.cn/article_7879776356_1d5abd86406801ayry.html>
+- **王一博** | 王一博时隔两年发全英文新歌，解锁汽水音乐超级合伙人 <https://k.sina.com.cn/article_7879776356_1d5abd86406801ayrz.html>
+- **王一博** | 王一博新歌LET GO单句歌词引争议，媒体评不应断章取义 <https://k.sina.com.cn/article_1496814565_m593793e5033029fze.html>
+- **王一博** | 王一博新歌LET GO跳出情歌框架 <https://k.sina.com.cn/article_5212464514_m136afe58203301d45t.html>
+- **王一博** | 王一博解锁汽水音乐新身份，全英文新歌同步上线 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r2ta.html>
+- **王一博** | 律师解读王一博新歌歌词尺度 呼吁给艺术创作空间 <https://k.sina.com.cn/article_5876448064_15e437b4004001wmw3.html>
+- **王一博** | 律师解读王一博新歌歌词尺度呼吁给艺术空间 <https://k.sina.com.cn/article_1496814565_593793e5040029fty.html>
+- **王一博** | 王一博新歌翻译引期待，粉丝问MV何时有 <https://k.sina.com.cn/article_5522810625_1492f670104001jmhd.html>
+- **王一博** | 王一博新歌LETGO上线，新代言新舞台引期待 <https://k.sina.com.cn/article_7879924061_m1d5ae195d03301qw4y.html>
+- **王一博** | 王一博全英文新歌《LET GO》今天中午上线，歌词尺度引发网友讨论 <https://k.sina.com.cn/article_1680430844_642956fc01901np5u.html>
+- **王一博** | 王一博新歌LETGO从回击到放手 <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301c9b4.html>
+- **王一博** | 王一博新歌LETGO直面爱里隔阂与放手 <https://k.sina.com.cn/article_5888328091_m15ef8c19b03303ll8n.html>
+- **王一博** | 王一博LETGO新歌上线并成汽水音乐合伙人 <https://k.sina.com.cn/article_3666565210_mda8b585a03301dpwd.html>
+- **王一博** | 12月2日王一博任汽水音乐首位代言人，新歌LET GO独家上线 <https://k.sina.com.cn/article_2064511863_m7b0df37703301bhve.html>
+- **王一博** | 王一博新歌LET GO今日12:00上线 <https://k.sina.com.cn/article_5300969049_m13bf65e5903301np4z.html?from=ent>
+- **王一博** | 王一博任汽水音乐首位代言人，新歌诠释放下和解 <https://k.sina.com.cn/article_2239410971_m857ab31b03301qg3k.html>
+- **王一博** | 王一博新歌《LET GO》全英文演唱！好听 <https://k.sina.com.cn/article_5767104671_m157bf089f03303nzet.html>
+- **王一博** | 王一博解锁汽水音乐新身份，新歌LET GO独家上线 <https://k.sina.com.cn/article_7879776356_1d5abd86406801ayff.html>
+- **王一博** | 王一博任汽水音乐首位代言人并推新歌 <https://k.sina.com.cn/article_6027598621_m16745db1d03301ua07.html>
+- **王一博** | 王一博全英文新歌开唱，口碑质感双丰收 <https://k.sina.com.cn/article_5522810625_1492f670104001jmbk.html>
+- **王一博** | 王一博成汽水音乐首位代言人，新歌LET GO独家上线 <https://k.sina.com.cn/article_7024707570_m1a2b487f203301ohcj.html?from=tech>
+- **王一博** | 王一博新歌LET GO正式上线 <https://k.sina.com.cn/article_6891885433_m19ac9d37903302dc8y.html>
+- **王一博** | 王一博解锁汽水音乐新身份，新歌《LET GO》独家上线 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r2gp.html>
+- **王一博** | 王一博新歌全英文燃炸开唱 口碑质感双收 <https://k.sina.com.cn/article_3774265241_e0f6b79904001nv7f.html>
+- **王一博** | 王一博新歌LETGO上线，全英文演唱音色含少年感 <https://k.sina.com.cn/article_2342610415_8ba165ef04001wt5p.html>
+- **王一博** | 王一博新歌LETGO上线，全英文演唱音色尽显少年感 <https://k.sina.com.cn/article_5888328091_m15ef8c19b03303ll3i.html>
+- **王一博** | 王一博全英文新歌开唱，重回歌手身份口碑燃炸 <https://k.sina.com.cn/article_2342610415_m8ba165ef03301wt53.html>
+- **王一博** | 王一博官宣汽水音乐首位代言人 新歌LET GO独家上线 <https://k.sina.com.cn/article_3979866498_med37f1820330209ee.html>
+- **王一博** | 王一博新歌LETGO上线，你亦有回响 <https://k.sina.com.cn/article_6511173552_184189fb004001k67p.html>
+- **王一博** | 王一博汽水音乐新歌LET GO上线，声音清亮干净 <https://k.sina.com.cn/article_6511455704_m1841cedd805301y7r6.html>
+- **王一博** | 王一博新歌LET GO汽水音乐上线，声线清亮干净适合反复听 <https://k.sina.com.cn/article_6511455704_m1841cedd803301y7et.html>
+- **王一博** | 王一博英文单曲旋律封面发布，浅蓝底色配灰白磁铁视觉清冷 <https://k.sina.com.cn/article_3723380045_ddee454d04001ibhg.html>
+- **王一博** | 王一博英文单曲旋律 新歌主题Let Go具象了 <https://k.sina.com.cn/article_3985236467_ed89e1f304001wuvy.html>
+- **王一博** | 王一博英文单曲封面发布，旋律艺术感拉满 <https://k.sina.com.cn/article_5110866828_130a1a38c04001qg07.html>
+- **王一博** | 多地文旅用上王一博新歌LETGO <https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkauhku6716615.shtml>
+- **王一博** | 只摘单句审判王一博新歌片面吗？封面评：王一博新歌不该断章取义 <https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkauaca9272599.shtml>
+- **王一博** | 王一博新歌LETGO上线反响 <https://video.sina.com.cn/p/finance/2026-12-02/detail-inkatrpf2536541.d.html>
+- **王一博** | 王一博新歌letgo上线 <https://video.sina.com.cn/p/finance/2026-12-02/detail-inkatmfk9389236.d.html>
+- **蔡徐坤** | 刘雨昕主题曲考核，命运直接反转，顺利杀回A班级 <https://k.sina.com.cn/article_6579089051_m18824ee9b033029g5b.html>
+- **蔡徐坤** | 支持蔡徐坤全球巡演！ <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vr1o.html>
+- **蔡徐坤** | 看完蔡徐坤演唱会回川，落地成都见到了王子异，跟他说下次蔡徐坤演唱会见 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vq94.html>
+- **周杰伦** | 19岁娜然出演周杰伦告白气球MV <https://k.sina.com.cn/article_5893057439_m15f40eb9f03301q7dz.html>
+- **周杰伦** | 他们居然是同一时代 张学良听过周杰伦的演唱会 <https://k.sina.com.cn/article_7811205057_m1d19587c103301jx32.html>
+- **周杰伦** | 广州周杰伦演唱会彩排来了，抢不到票的上来我这里看 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vpze.html>
+- **特朗普** | 北京自以为已搞定特朗普，但很快会发现他无法掌控全局 <https://news.google.com/rss/articles/CBMi7wJBVV95cUxQNUgwSUFRYTBGSUlxNHpRczdtd1hyN09oYXkxNmVoWWptaDYtWGhkZ2pSbmZZeDU0SEItM0diYzd2VWotMFVjcmRGTFl3eFNHNGV2dzRySzRWLTNLSEQ4LTQ1Tk96YzlzWTJPQlJwblJhQ1dSX0o4UklkbVlZcWZwX2txUjRZa252QzNRaGpSY245ZW00bTBweWpoajcyU0dIN3AzT05xc0xISV9nNnhIS0pvbHk0bXh4MEFJNXl5aFlZYjNCazlSTkhaVmRwTzhXVG56VENmMkYxdlRWcllid2VwU2tjeS1XZHJsZGg2QkMzeEcteXhaZUtGeGdXbFV2N21yUkhTYlp3eWZtVFVpYlU1Qm5CTkhyUW1ESUhTNVlIR1NNRHVsejhRUWctdnByX2ZKRTVyQzVLczZFN0VIU1AwX2d5SjhYVHZYNHBVOEN2N3VaSHNWVElKemRrZ1NRSl9nMy1XRXR0ZTFNb0hB?oc=5>
+- **特朗普** | 特朗普力挺接受质询的黄仁勋：非常诚实，若没有问题就应该让他回去工作 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lRGh6WDVBb0FhaU5tWXNwbUFrY0dYbjg3Sl9Hdk5aQ3hmV1RuMG53S01aUExyUzFDQ08tbFNNRmNMaGpUdmdyTTlERng?oc=5>
+- **特朗普** | 特朗普称赞黄仁勋国会证词 敦促议员让其“回去忙正事” <https://news.google.com/rss/articles/CBMihwFBVV95cUxORHpldXBzeGZvREVyUHNpaEdUQWZwblJDNXVqRy1QN1o3cTViR1k0RUJteXVfWHNXTEJsZjlYNmt5dGR1YU4tSGJPdnR2MF9nX1QxTVlhRHl0bW1hRTI5OGZ5eXlVdENFMFY4V0VMWWdWS01pRHZ0N3oxaUFFYktueUlqdFVrZm8?oc=5>
+- **特朗普** | 特朗普政府考虑入股英伟达 业内人士怎么看？ <https://news.google.com/rss/articles/CBMickFVX3lxTFA0bzllUGVMMWp0MmNfY21Td3Nha2RJakVsVDJXVWlmX1c3Nk5zSTZiRUdrQVhURE1vVDlPTU9sb0tyMGt4djMtRUtNaXRlRUY3d0w0ZnJhamQ3X09SaVNTVnhnd1J3eVBCT09zcFdMbVRDUQ?oc=5>
+- **特朗普** | 阿塞拜疆总统访问美国，特朗普获赠一张印有自己肖像的地毯：我问能否踩在上面，他们说最好挂墙上 <https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHZna1VXbHNLdjlFaG5WRncxYTFvTlRLenFRcFVBWWV0XzI1SjNDTVpGRUVyT2NiS2VMZnFhclQ0alpQd0xPbTdjVHhnV0NpUmdXekpKRWNiNllPMVJybElnNHYxcUp6SWtaVktDVUNraWx1VW1KUVExLXRweml3Rnd2di1ON1Rx?oc=5>
+- **特朗普** | 特朗普问阿塞拜疆总统：这地毯，能踩吗？ <https://news.google.com/rss/articles/CBMic0FVX3lxTE9mYzAxZ0lZRXczTHA3c29fYzdCSG5iUVVRY1FTZlVTdVFIVUlZRWZmemxfc0pLbWRQSFJjMkltSVRZVWItSmtHT210SS0tdkRuOHdQUHQtWUx5VkpXcmRSR2s4QW1kczZqbU5LdmI3X2FXNjQ?oc=5>
+- **特朗普** | 阿利耶夫向特朗普赠送印有其肖像的波斯风格地毯，特朗普称不愿脸被踩 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ITG9kQUFibFZmZHRVZnVCbURVdDRrNFYtM1hhQzFkZ2VxR2dMNDQxdEpJWlotcXZXekhRSV9MMWUzMmEyTlhkTTUwMGVzMlAwQkE?oc=5>
+- **特朗普** | 特朗普称美国“在太空中测试武器” <https://news.google.com/rss/articles/CBMif0FVX3lxTE9VQnI4dlZVOFZGSWpocmJIR2FVei1RMjVOaUJWT3RfOXJoUE5lTXNMRElTRjlKTG9XVUp0UXdvcFpZcXpQWVY2dnJYSEFmbUNwZ2RQWC03Y09TaXdxSGdydUlUTHJqS2RoT3VvNnN3OHdUd2xobjVVcTFtOGZRQ3M?oc=5>
+- **特朗普** | 特朗普：美国“在太空中测试武器” <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aR3pSQzhJaDlKNzRMbEJHcGNMWFh1VS00N1lYXzBZd1VZY2dsRVZPTnkyZnNqQTNMSkdUNXg4aUI4QzJGamZpMmRlMA?oc=5>
+- **特朗普** | 新闻加油站｜特朗普称美国正在太空中测试武器 <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RYlpvTXRuMGVXU0tTTHBXZXdYZTFvYnppRm5LbVN6NFJSME1RMzQ2ZmFvSnhsRkYzOEhEM25WdEFNWGo1YWRlUnV4dXdkNVNDMmNGamxZa1kyaFdWOFRjYnMwU09PcmM?oc=5>
+- **特朗普** | 特朗普表示不着急任命新白宫发言人：我自己开记者会，说错话也怪不了别人 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzZ3ZCY05KeTBrb3lMSnQzTlhnVjFPYnZDaEl2eVpyTHVkY2lKdHY2YXBXdWVOdklKZ3otOURXNnZ0cGkzYkZQd3pBVTA?oc=5>
+- **特朗普** | 特朗普：不再寻求以任何形式与伊朗达成协议 <https://news.google.com/rss/articles/CBMic0FVX3lxTE1obzYyR0w2dXp5dzY5RUU0Q256aHZQRmlHZTZVMkdkRXdNSDREZUdZOXJUc2tQZ0Nrb3k5azZrNG82c1U4YzQtaU1FMDAzb1E3NlZRaXA3NDhSVG5jNHVqMmtuX1oxZ1dueUVzMEFLNWUxTlk?oc=5>
+- **特朗普** | 特朗普：美国已无意与伊朗达成协议以结束冲突 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KcXlGOS12S3RxeGxFQkV6SlV4NzZWbk13QlhXRnBuaEZFV1NXQjdMWFIwUEZlYXQwcXZHeUp3MzcxMXhfbHVLYUFPVTc?oc=5>
+- **特朗普** | 新华社消息丨特朗普：美国已无意与伊朗达成协议以结束冲突 <https://news.google.com/rss/articles/CBMid0FVX3lxTFBienNBM2lvMldMNGRMVElRR0hGdE1VV0V2MlJPY0poMnQ0RnZxSzJRX1JkRFBkaUZteXhCVmhpZnRqWlZMZ1BCRGVGZ3B3MzVHUUpibWtMTGxNSjI5YnJ6bkFkOTJ4SUpQOW5JRXdsZXAxbENlRldZ?oc=5>
+- **Trump** | Trump says he's 'on same wavelength' with Israeli opposition leader <https://news.google.com/rss/articles/CBMikAFBVV95cUxORkRIRWg5ampvcm5TYnZJUkc5QWRMU2hKUGpsYnNLXzhxNHR6TmFWX2JmdWlTUElIWEJyUFZXYkRnMzd3dVRNUWc5a3lvYnFuXzlpY1FrX21TaTNTcTFpZXN1REFIeFluVkdlREJ0M0NmUnR1d1JVeTFXWnh0MlNIYVE4WTRsRThqSkRGMGllZUQ?oc=5>
+- **Trump** | Trump Accounts获捐款人注资数十亿美元 惟大多数美国儿童尚未认领资金 <https://news.google.com/rss/articles/CBMifEFVX3lxTE9MeG14MHNFVXBMU0pNeC0tVGRKUEhtVU02bl95MTNPcnRTc3RnMW42Mm90VnhsYVFsZlVwM1FaeFpwNTgycmZENGV3MkEwemo0ZkhIV19OeDYtRzVpcUNsV2RaVURFM18zV2RGSnB3Y2hsbklwMVJxanlyTVU?oc=5>
+- **Trump** | 突发：🇺🇸 特朗普总统的模因币$OFFICIAL TRUMP (TRUMP.CC)$今天上涨了30%以上！ 就在大... <https://news.google.com/rss/articles/CBMivgFBVV95cUxNSGZBUHM4dzc2WklkVUZEamJzclYtTElCSERRTlNsN191d3lUdU1ORVNDUnUwZzFqMXZ6VzVxcVN3Mi1DWGtrYWdZU0piSUFRNFotM05PV2lPUFlRN2hwc0NzTzE4UzdFZUtLQlpEOElmOFpNaUU5WWEwLXJPd0NLSUNOb0hFdDItLWRtcU45aDREcXBfTWIzRlRHOHdjMUxxeWQxcVp6MzYyNFhTVENfVi1MM1prWmlSbnVBd1B3?oc=5>
+- **Trump** | 特朗普总统称与以色列亚沙尔党领袖艾森科特首次通话“非常好”，后者正争取组建新政府 <https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV242OUl2WlRfLXlNS3FXZ3Q1T0k4N3RPTGNSZVJfdTIzWW9EWDNxQVV0WTJMSmQtVlRmN0ktUmpFWmNPSEU2ZWJVYTk0S3V6Uk0yckFYeC1ueFJhZ3ViYjdTS1hTYlZvWGRHaFd4QUVTcGQxWkF1cTVnUUMweTZrWXktMFNXYXlkakdiUlRGdnBGQUhENTRnQ3c5dktsRDBmN0RtS0dTUGVoRXJoVlczMlFXMVl0a3d3NjZpZVFSc0ZhZGhTZlpMWGZEdVlhSDV6a015dHV0M0h5S2Nh?oc=5>
+- **Trump** | 美智库报告：领导人频密会晤缓和美中紧张 北京对台倾向渐进施压 <https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcEhJNnplbEFOTjVrNWRhYjc4SzNsbWQzX3ZaQ0VyZDNRQUtfdnJiYTJRQTZsbUNFVnlDcnJiNVdFMlR2a3lubngtdjZ3VTRzQ0NUUy1vT1Rwdy1ReE4zcXBUb19GOTUxZGZsRVc5cnBINkFWdEpZSTZXUi1ucmFLYm02bWh0SWI2aXVCQ1JlNmg0QXZIU3hEbXg2Nm5RWUw2amp6YTc4NEc3Wi16MU4yRldpbDc3enFjTmY00gG-AUFVX3lxTFBHako5NmFoV3pyQVA5UDFxMHUyazRLNkVJb1NVQnFZUUwtbDQxeEkxVU16SzJrWUQ2UkFmaWVYeUF5NTFjRDVCdGItUmtXVnc3QUtvdTY2S09CeDJIYmVZdUVnZXVRNjhZZEpSYzFiMlo0WkxMYVpXeDZGdURqTnFXeE1hTk9RTmVaV2hyeGNWX3A0dy1LMzNpZDhkRnBDQUZlUjJEUWlaZ1FZRmFDYzhIRlh5OS1IWURDdTl5RWc?oc=5>
 
 ### 2026-12-01 21:47  (39 条)
 
