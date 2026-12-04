@@ -1,262 +1,202 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-04 09:52**
-- 本轮扫到 17189 条, 新增 **36** 条
+- 最近更新: **2026-12-04 18:37**
+- 本轮扫到 17212 条, 新增 **23** 条
 
 ---
 
-## 本轮新发现 (36 条)
+## 本轮新发现 (23 条)
 
-### 快来跳新歌
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301tto4.html>
-
-### 王一博新歌释怀解读，深情不及久伴厚爱无需多言
+### 王一博新歌LET GO歌词走心越听越有感触
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330219hs.html>
+- 链接: <https://k.sina.com.cn/article_5934541885_m161b9ec3d03301funa.html>
 
-### 合着王一博肖战的新歌都适配婚礼mv啊
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330205az.html>
-
-### 曝王一博开体育场演唱会，今年不去跨年晚会
+### 王一博新歌LET GO上线，人声直击心灵诉说告别执念
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2611791490_9bacc68204002243d.html>
+- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301g2z0.html>
 
-### 哲学视角深度解析王一博新歌歌词尺度 详解王一博新歌.
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c0330388tp.html>
-
-### 哲学视角深度解析王一博新歌歌词尺度
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vt49.html>
-
-### 蔡徐坤演唱会《我》衔接《Remedy》的舞台设计有何用意？
+### 跟随蔡徐坤的《Spotlight》打开河南美丽风景 期待能来河南开一次演唱会呀
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b0k8.html>
+- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301a7tj.html>
 
-### 盘点蔡徐坤演唱会服饰，宝贝们喜欢哪一套呢？ 后面有彩蛋哦
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811154182_m1d194c106033023ce7.html>
-
-### 吴艳妮现身蔡徐坤演唱会 合唱情人获赞唱功OK
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_3082734034_mb7bec9d203301ug6o.html>
-
-### 蔡徐坤香港演唱会翻唱张国荣金曲王家卫台下聆听
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330204lj.html>
-
-### 蔡徐坤香港演唱会29号开唱，王子异阿云嘎黄龄姜涛王家卫等现身
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301ubac.html>
-
-### 蔡徐坤香港演唱会安崎许佳琪同台跳情人
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302kgp4.html>
-
-### 蔡徐坤香港演唱会阿云嘎张碧晨等现身观众席
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301a7lp.html>
-
-### 演唱会门票秒空歌单循环，两岸年轻人走近走亲是大势所趋
+### 周杰伦演唱会门票为何被称为青春入场券？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923944_m1d5ae18e8033025dcx.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b131.html>
 
-### 2005头文字D发布会陈冠希余文乐陈小春周杰伦同框
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301ttnv.html>
-
-### 佛山广州12月演唱会怎么选？周深周杰伦林峯扎堆开唱，3个维度说清+FAQ
+### 周杰伦广州演唱会有人打开场地围挡强行闯入，警方介入处理
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923682_1d5ae17e206801fece.html>
+- 链接: <https://k.sina.com.cn/article_1644114654_61ff32de01902e5fv.html>
 
-### 周杰伦谢霆锋广州演唱会多次开票才售完，张韶涵直接挂优惠价
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2194868354_82d30882040025v3e.html>
-
-### 抢票堪比周杰伦演唱会，媒体探营秒空——当航展变成全民参与的‘国家叙事嘉年华’，它如何重塑公众对国防科技的情感认知？
+### 周杰伦广州演唱会天河体育场开唱 粉丝场外大合唱粤语歌
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://news.sina.cn/bignews/insight/2026-12-04/detail-inkaxxmn9632472.d.html>
+- 链接: <https://k.sina.com.cn/article_1691507817_m64d25c6903301vpz3.html>
 
-### 2026广州周杰伦演唱会观演攻略（检票时间、入场分区、出行贴士）
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://finance.sina.com.cn/wm/2026-12-04/doc-inkaxtct5880717.shtml>
-
-### 抢票堪比周杰伦演唱会、C909灭火机首秀、18公斤大口径机枪‘推你一把’——这届航展为何让Z世代突然集体破防了？
+### 广州地铁因演唱会散场客流大执行客控
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://news.sina.cn/bignews/insight/2026-12-04/detail-inkaxnvs9734719.d.html>
+- 链接: <https://k.sina.com.cn/article_1652484947_627eeb53040023d5q.html>
 
-### 八一飞行表演队凌空翻飞，媒体探营名额秒空，航展门票抢票堪比周杰伦演唱会——当全民围观歼-20B货舱与运油-20A加力起飞，这届军迷的热情背后是何种时代情绪在共振？
+### 周杰伦演唱会倒计时！广州应援打卡全攻略
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://news.sina.cn/bignews/insight/2026-12-04/detail-inkaxnvs9659541.d.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b0xd.html>
 
-### 特朗普隔空声援“黄仁勋听证会”：若无违规，就赶紧让他回去工作！
+### 周杰伦广州演唱会应援攻略：打卡点、歌友会与防骗指南
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 财联社
-- 时间: 2026-12-04 03:24
-- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE16U2NWUTFnOGp5aU8zNzgySHd3MHAzWExyYTNLQ2txaWpQUFJoeHN5anpfTkowT1FnNXoxLTdwNGg1ek5Damc1Sw?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r52p.html>
 
-### 特朗普：中国4年11座，美国有人等审批等一辈子…
+### 周杰伦广州演唱会应援攻略：免费歌友会与打卡点全指南
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-04 05:10
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9KRXRVV05heU8xYUhGbm1BS0FiQ0h1RVBrdk5QeGtrcWZSc0FLdTljaGQtd24wVnVxQkhIdWhBR2RtaDNxbVdDdmlMT1QzbnRxR1hvbm1QS1pJRWIxcU1fTlczc0d6VElqZkdTc2szWkFheEk?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r52o.html>
 
-### 特朗普对比中美基建速度：中国4年建11座核电站，美国40年建了1座
+### 周杰伦广州演唱会有人强行闯入
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-04 02:30
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lOUtZRmFxTW0ydmlWcXZPRjN5OC11eXpjNnZkX3BiVTI2UmtYb3VQS1FZcDBnMmc3X055X3dwT3g3eDRvOVFUWlR2OXk?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://video.sina.com.cn/p/finance/2026-12-05/detail-inkayyxf5024259.d.html>
 
-### 特朗普说审批要17 年，可星舰基地怎么咔咔就建好了？|史密斯专员|特朗普|马斯克|基建_新浪新闻
+### 刚刚 | 周杰伦演唱会突发！警方已介入
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-04 06:03
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZbGJYRTFkb0R0YVJWaWd0UmdrTVRzR0hKUk04bWk2NlVTWExTU2dYdGNjRzJrZGh4Y0Z3bGNJcjBBTlpZcm5XVkZkWnVfYm5jdVpIWDctNU9Yb2N0Q3NERnREYw?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://finance.sina.com.cn/wm/2026-12-04/doc-inkayyxf5024936.shtml>
 
-### 特朗普总统与第一夫人出席国家圣诞树点灯仪式
+### 特朗普指对黄仁勋支持有限度，台积电动土两人是否同台受关注
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 美国之音
-- 时间: 2026-12-04 02:00
-- 链接: <https://news.google.com/rss/articles/CBMi6AFBVV95cUxOamhjakQwZENmZU9FODRpdmxOeWt5NDVyNDdEVkJzVDhnU05tM0RneWJQeTVmTW1BVlVqQWc1VGlXNTIwYlVkU2c4RGRjOXpqZ1ZHRkEyRmJrRXpwckJRbkVtbmZWamhiSXBDbktlNHd0enlaN0kxQ2wyR3lJSnp5bmRrRnV5aHN0QV9wb0JGOWx5Mk9FVVNyMHlIZG80S2t6dmdBRDZvMDhhV2ZudlF4VGdKS0NOakFUaHVJNk4zeWR5RXhwdF9ibXVBY1NsT0ZfdUstUW4tWGdkLWpvTXJLU2JoaFhTQmt20gHrAUFVX3lxTE8tR0ZFckFyTlF2S2lsSE1DOXJMc3JHWV9YdWRjTUxNbmpXdXFJMmE2aUZkMmlGQmdpV3JjQlNyUl9rLTJpdVphelJneU95QjBrMnFzcDJyR3FFcHB4dWRmNVpUdU5fNEJhT2N4OFhCRTYxZnNWQ0FMeW1ETWRQYm16RW9JN1N0ejZDMTdDemxGalFMT0V3bkJWeHRrWjZmam15OGRHZ3hzZmtPTjROM2s5QXZ4ZlBEWVcyaDlXdGgxM2t1aVM1aU5DTzFpem5DLXZpSHhxV3NfVVNncGh2c3B0UFFmeVc1eWtfVlU?oc=5>
+- 时间: 2026-12-04 13:01
+- 链接: <https://news.google.com/rss/articles/CBMivAFBVV95cUxPaE91Q3RCZzJMMV9qRmY4MGFBckQ3WFFPWHYwX2Q0a052OHlpMl9CbUFwc1VGQ2Nta3pWV0FITF8tZWJZZXF1QjQ0ZU9hZVJtc3BJbmk3cXdPS1JWbjdIUlNtaGZCb2RlSGtIUFRZSGJMQVBfeXBuaktyMllnNGkyaTVpcFh6TncyeVFmWDk2SlBWb09HYWFsV1FjdGgwUnVaOFM1a2RvUUlZSy1weEp2TElOb1hJNy05M2hNOdIBvwFBVV95cUxQaks4REs3TENJZElpLUpPQzQxUDN0RG1WdGZEdEk4MXo1ZS0xRDZrNTBaX21MWGtBbVNzQnZsRGFfQnNsbXllTUQ1OTlPaGo5dG5LV3dfckpfOWpHYXNVODBQT0h3RUpSdkZJc2N5UmxlX3Q0RFc1VVFoMkVVNnNxMktrR3pldHVpaUlibFZLeGxkQzdqTVBxcE54dFk2aWlDV3A1bS1XSlNPbWtqSWFFZzlRR2JWSElSS0RSbjFVWQ?oc=5>
 
-### 中期选举后，美国两党内部却分裂了
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-03 16:56
-- 链接: <https://news.google.com/rss/articles/CBMidEFVX3lxTE1tSmlJVmlkbm9KVDFIUGVsbzBQX1BpZ3pfYnhOU3ozaW80bUlYUUV2TGYxZjVrUVJfSWdIZjhnc2pHeXZwQWhBZ0NIVVZFVXZoVG1nRktZZHM3eURqWl9KbzN6RkY1NlEwVWFocHFBZ3pUZ0xV?oc=5>
-
-### 特朗普再现“拔河式握手”
+### 特朗普称接到美联储主席电话，降息诉求撞上加息预期
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-04 06:15
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xSmN0amdZa1Vickx3Ql9EblkyOENvaHhISV82UW1tQUlYVDAxbXRMMVBaUHhibENUZXVPTFJjelZvUV84aGZySGRqLS0?oc=5>
+- 场馆: 新浪财经
+- 时间: 2026-12-04 18:30
+- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0stRGhrMk9sQkVWUWRTQkZRSVZ1cHdiR2F0QUFXcXRxbGRXajQ5UEs5MkxBRjh3eFpfM3FaYlRhOE5LTWRiUnUwT3JZSHVPam1IVllUQ2dhbFFLaGVPQUNPc2ItWTZFWV91TVBHeGcyc1Q2eGEyRlpjbDcwaW5JSXJmenpDN2g0TGxSU3pacUhQMmw4azUwRkRuUVFlOGlaZEdwUkdEdw?oc=5>
 
-### 特朗普否认考虑撤换防长
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新华网
-- 时间: 2026-12-03 15:07
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9GMWcxZ2loek5NSXZuWk5ndmNIZXRmV3ZCemVEek9oZUxDaHhUaXlHRmZZRkNoRU5FWU1WYm44bWhSRG5NX1I2bTdrMlhObEdIUExSbUdsZ2NLR2Ruam1ncWFVWHg5c3dVdjNROWpKWXVFcldBWnY3OWYzNVpHalU?oc=5>
-
-### 特朗普否认考虑撤换美防长赫格塞思
+### 美国总统特朗普：库珀法官做了正确的事。肯尼迪中心即将开工建设。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 央视网
-- 时间: 2026-12-03 14:43
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTFBmYlBCdlBZaURNdEU2dUxYRDlCZTg2aXBmejdUZTNKMjY4SnNPZnpMSE5pNXhOT0x5eFFoTnZCNGQzandHRV9XMzR5a2dWaWJfMDNfM0lPMXVLb2JzeFFrR1hKR1J2dmp1Sm5LRXlwRDhpbjJnMjcydA?oc=5>
+- 场馆: 新浪网
+- 时间: 2026-12-04 18:30
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SS0M1eGx5dWdqRGFxZXU2QklzSnU1bjEwd2RCeXVJcEJ4aWlrbnh6M0xhREtmNFd1dVNtZ0FWbHhNazRYNS05XzJxX3YyMm8?oc=5>
 
-### 意图拉拢 特朗普认定叙利亚符合军援条件
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中国网
-- 时间: 2026-12-03 08:51
-- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTE1RNVNsUGVUVXFkZjQ0Z0NBQnFOenZxTjNDUHJ5b3dvZGtPN2NxREc5Uy11WjlVQUEtbTdzZ0p2UGNLeS11MWVoRk0xUzRGWDBIMjhJZEE4YzNxc1lHSmM3aDJPNkJsd2NuTkdSN3lYQQ?oc=5>
-
-### 特朗普是否签涉爱泼斯坦新法案？美媒：白宫拒绝透露
+### 美国法官判处前特朗普顾问约翰·博尔顿6个月监禁，因其非法保留机密记录。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: Sohu
-- 时间: 2026-12-04 03:00
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWNJeWo1aEpIZnpPOVNQOGRHel9Dbk5FQU1zUFVYOHlnalJlQTl0cGw0TW1nV2pxdXFBRnlZandPN0dGWGVMMXpESFdpOFd6VHpqMnNubVUyeWN5V3RhdjZnRXRKakF2RGNzcmMwTnY0Sl9FZ3dHSVFkYWtQNU9hdUVlLUotRkl6UlJZNQ?oc=5>
+- 场馆: 新浪网
+- 时间: 2026-12-04 18:30
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxNElEcVk5bExuTWVhVzdNLXBjNTBtMVZjeXJxN3RwVUN6T3hXVEd5bDQwaDZxaVAzMThTWGY5S1Nsb1hNSDllUmVnYVI3UkE?oc=5>
 
-### 美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-04 01:03
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE44QXQxWHpDUllUajFzd3p5VXhOem4xaldFVDU2NDN2UmI5blQ1QjhCT3RYel9ZcnBlN2FyY3dXNFM1Q1R5SDBzNFVqUmk0M3h4RElxNFA2ZzRPMnY1RWdQUEpfVjZQUHByMnJZ?oc=5>
-
-### 特朗普态度转变，称对黄仁勋的支持有限度
+### 特朗普：中国能很快建成大型工程，而在美国新建一条输电线路需要17年，修建一条公路需要26年，开发一座新矿山甚至需要29年
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 纽约时报中文网
-- 时间: 2026-12-04 01:54
-- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTE03QmJ0bFFOU01NLXh2M1NIM0hCX3FMRnpvSGRlUkVMLTYzLTM2NWNDUEdqSm9qaHEzRWhQVU5KVUFKRlZMMm9vcXFuWGFrVDhsNTRkb0JMWGRXSGtrQkc1ZW42LXdsNEZxY3BPSEV3WQ?oc=5>
+- 场馆: ThePaper.cn
+- 时间: 2026-12-04 15:56
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZDkwSnNEUHBPQzhsZkU1cmJDOU5FcGphMmIyaVQ0QTZ4NGo3ZzZPaG5NRjNKMFlSYVlSZkJrSmxhdWo4M1JsXzBtMFlFenFVU3lpT1Z5bUh5WEw1Y2k3RA?oc=5>
 
-### 特朗普签署两党支持的许可改革法案，以加速能源和基础设施项目
+### 特朗普炫耀“80星信函”，称“史上首次”，催国会打钱
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-04 11:37
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5BX050ME5XUEhwZkV4a0sxbTd3ZFR1aVo0NEFHYmVRWDFxLTMyUjY2VXVTdnB6S3Z1WXdVS1ItMXpKSHUwYnBUelZKTTdweWRmMktqWnBJTWNaR1djcFVzN1IybmRtbmlyZnNkMTFsREUxM2s?oc=5>
+
+### 特朗普称撤换防长报道“毫无根据” ，美媒此前曝其已物色继任人选
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: ThePaper.cn
+- 时间: 2026-12-04 02:11
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DOGpuRzZ5aXFHd0IxNDFyY0hmemJGN3drMFVPeHhId2piNjRzaVJlbktKMHNEclA0Tnd1bl82d180VmhLMnd5Ulc3b2U0TGRRNjV4OXlWd01aVWxWamo3NQ?oc=5>
+
+### 涉及俄记者，特朗普：我对此毫不知情
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2026-12-04 11:16
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5PR2wtTkhqR3lWMy1VVHI4ckRzbHlaRTVha25Yeno0bTJEel9YNW03QjY1WWZsemxWQ3YtbERhWENORkdFSGZPSTdrQkRlVHN2dlEzMGxLWC1SU205ZnlDUjVxUHFtTHdIc2tZa05nNFNDczQ?oc=5>
+
+### 特朗普一天赦免63人，涉毒品犯罪与《清洁空气法》违法者
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: ThePaper.cn
+- 时间: 2026-12-04 05:24
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXV2N2UThiVnJ0ZVNDbEZ4YWMtYlNjSU1jbTc5N3ZyU3QzZ3UtSy1uMTFENEpxNTBrNEltYm9kbXZ2R2syMlJtcjV5SHdBTFFkYUt1Z0FxakhmTVJrMVFQWg?oc=5>
+
+### 特朗普力挺黄仁勋：未发现犯罪行为 不希望他离开英伟达
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Moomoo
-- 时间: 2026-12-04 06:50
-- 链接: <https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeVlid3VIVTUtLXZWeGpjcnRqMnJoZFJ3aTZySF81b0laSVB6Ri1BUllxSWpmQ0UzLUZiSHA0cXcwR3BaYnhzNlQ2VUg1dTFJSHlYUFdQNDFfTExKdERNMVk1V2JuOTJJUmVRVDNBU3hhc1pHNGI3SnRHTEFhZ01qRXNvMUNnUlpPbzJ6dlB1TVZpbmhaMXJQZ21KV25PQVQ4dktYZWhmc3pMODEtdzc5dEx0Q2dYaEl4N25felc5bUxteEU?oc=5>
+- 场馆: 8world
+- 时间: 2026-12-04 15:33
+- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE9POFpyQVk3S3RYZXVhUWVjWE9rbHJnYXYyN1FUS3VTX0hCNUZsZjZNRmZvc0JGU3JUdUpVbkVaYURUS0F4UjJQQ0w4dm14SE5jOUQ1S3NfVTlxOUZQOUxOVjREbGdrX1dBb1RqeThuSFo?oc=5>
 
-### 特朗普媒体从两大加密货币巨头处筹集4.5亿美元
+### 保不保黄仁勋 特朗普说自己非常容易改变主意
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: IDNFinancials
-- 时间: 2026-12-04 08:40
-- 链接: <https://news.google.com/rss/articles/CBMi1wJBVV95cUxQOVRUUnNNNlYwYUJ3dUNJUVFFb0QtaHc2WGU1bnR0XzhmMDlOVWU1ZF9uelNyanJJaXk0Znlsd2JpSEdFa0FtZ2J4RGlUbXFrZU5YdEZzRGdmaWdlTnY5czI2bjQ3OTRia25HUWFqZ3Z4ZXAwcEUyeUNmUXg5TGdqN1E2RWJrMWZfM0ozSlAtR3BORWMtZVVvTDlJUFk0TVFrekNZeWo0SWVjcmlwSW1QOE01djIzbHpxZm8wQmtXeUJ6Tk1BSDlKYUFEWThmMHVzc0o2a0NLWDFGZ1NnTVdoSXFzWVNFeF9MR3p6T3hCNmFmVEhwSFBwWWVqQU9LQlkyeEtpNGlsR0ZWRUxYclk4YzllV0tZUWpOUENfTFpXTUk1OVBKUHJYa2pJMWhCX05KMUw2dlV3UEh4Q3l4cGdxRzA4RmJXSUpHQ0dpbkZZSndfT2Z2MWFz?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-04 12:16
+- 链接: <https://news.google.com/rss/articles/CBMixAJBVV95cUxNWVNZVWdGWEF4MzlwcVRESEw0R2VDNUIyNkd1b21kUXRsbWRDVlVGQi1jX2M5NXNldHpVYlJpTmgyVUFzc09sTEw4VVhfM0xyOWltS1BNVHhhVXhPaDQ2YV9INmlBVFd5Y2RYVmsySE1aZE15dDVvTGJXdXc5ME1SV0xTQ1pPYTFmWHFqVWVHaGRyeFg1WTBxUllzQ3RlNWVxQXdGRVkxbmlpVWZvQzMxYUJYeGVMejFjdWdXcDhQS2NvNTI5WkpZSXhwSE5XNkpIc0xmeUpsMm1Rc0luOUlrSWNGcWdVNHRHV29KMTlIcWxEV0I2Z0VXaVZQMzhSWkpZQWVhU0tNc084WGxqTXJpZFVWUGotRkFfVUVWZzFrMklic0F4TVYzU1diWlVPQzd3eTRIanAzX2IwclRZRnBPeXhHelM?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-04 18:37  (23 条)
+
+- **王一博** | 王一博新歌LET GO歌词走心越听越有感触 <https://k.sina.com.cn/article_5934541885_m161b9ec3d03301funa.html>
+- **王一博** | 王一博新歌LET GO上线，人声直击心灵诉说告别执念 <https://k.sina.com.cn/article_7811142420_m1d194931403301g2z0.html>
+- **蔡徐坤** | 跟随蔡徐坤的《Spotlight》打开河南美丽风景 期待能来河南开一次演唱会呀 <https://k.sina.com.cn/article_7785517961_m1d00d938903301a7tj.html>
+- **周杰伦** | 周杰伦演唱会门票为何被称为青春入场券？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801b131.html>
+- **周杰伦** | 周杰伦广州演唱会有人打开场地围挡强行闯入，警方介入处理 <https://k.sina.com.cn/article_1644114654_61ff32de01902e5fv.html>
+- **周杰伦** | 周杰伦广州演唱会天河体育场开唱 粉丝场外大合唱粤语歌 <https://k.sina.com.cn/article_1691507817_m64d25c6903301vpz3.html>
+- **周杰伦** | 广州地铁因演唱会散场客流大执行客控 <https://k.sina.com.cn/article_1652484947_627eeb53040023d5q.html>
+- **周杰伦** | 周杰伦演唱会倒计时！广州应援打卡全攻略 <https://k.sina.com.cn/article_7879776356_1d5abd86406801b0xd.html>
+- **周杰伦** | 周杰伦广州演唱会应援攻略：打卡点、歌友会与防骗指南 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r52p.html>
+- **周杰伦** | 周杰伦广州演唱会应援攻略：免费歌友会与打卡点全指南 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r52o.html>
+- **周杰伦** | 周杰伦广州演唱会有人强行闯入 <https://video.sina.com.cn/p/finance/2026-12-05/detail-inkayyxf5024259.d.html>
+- **周杰伦** | 刚刚 | 周杰伦演唱会突发！警方已介入 <https://finance.sina.com.cn/wm/2026-12-04/doc-inkayyxf5024936.shtml>
+- **特朗普** | 特朗普指对黄仁勋支持有限度，台积电动土两人是否同台受关注 <https://news.google.com/rss/articles/CBMivAFBVV95cUxPaE91Q3RCZzJMMV9qRmY4MGFBckQ3WFFPWHYwX2Q0a052OHlpMl9CbUFwc1VGQ2Nta3pWV0FITF8tZWJZZXF1QjQ0ZU9hZVJtc3BJbmk3cXdPS1JWbjdIUlNtaGZCb2RlSGtIUFRZSGJMQVBfeXBuaktyMllnNGkyaTVpcFh6TncyeVFmWDk2SlBWb09HYWFsV1FjdGgwUnVaOFM1a2RvUUlZSy1weEp2TElOb1hJNy05M2hNOdIBvwFBVV95cUxQaks4REs3TENJZElpLUpPQzQxUDN0RG1WdGZEdEk4MXo1ZS0xRDZrNTBaX21MWGtBbVNzQnZsRGFfQnNsbXllTUQ1OTlPaGo5dG5LV3dfckpfOWpHYXNVODBQT0h3RUpSdkZJc2N5UmxlX3Q0RFc1VVFoMkVVNnNxMktrR3pldHVpaUlibFZLeGxkQzdqTVBxcE54dFk2aWlDV3A1bS1XSlNPbWtqSWFFZzlRR2JWSElSS0RSbjFVWQ?oc=5>
+- **特朗普** | 特朗普称接到美联储主席电话，降息诉求撞上加息预期 <https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0stRGhrMk9sQkVWUWRTQkZRSVZ1cHdiR2F0QUFXcXRxbGRXajQ5UEs5MkxBRjh3eFpfM3FaYlRhOE5LTWRiUnUwT3JZSHVPam1IVllUQ2dhbFFLaGVPQUNPc2ItWTZFWV91TVBHeGcyc1Q2eGEyRlpjbDcwaW5JSXJmenpDN2g0TGxSU3pacUhQMmw4azUwRkRuUVFlOGlaZEdwUkdEdw?oc=5>
+- **特朗普** | 美国总统特朗普：库珀法官做了正确的事。肯尼迪中心即将开工建设。 <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SS0M1eGx5dWdqRGFxZXU2QklzSnU1bjEwd2RCeXVJcEJ4aWlrbnh6M0xhREtmNFd1dVNtZ0FWbHhNazRYNS05XzJxX3YyMm8?oc=5>
+- **特朗普** | 美国法官判处前特朗普顾问约翰·博尔顿6个月监禁，因其非法保留机密记录。 <https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxNElEcVk5bExuTWVhVzdNLXBjNTBtMVZjeXJxN3RwVUN6T3hXVEd5bDQwaDZxaVAzMThTWGY5S1Nsb1hNSDllUmVnYVI3UkE?oc=5>
+- **特朗普** | 特朗普：中国能很快建成大型工程，而在美国新建一条输电线路需要17年，修建一条公路需要26年，开发一座新矿山甚至需要29年 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZDkwSnNEUHBPQzhsZkU1cmJDOU5FcGphMmIyaVQ0QTZ4NGo3ZzZPaG5NRjNKMFlSYVlSZkJrSmxhdWo4M1JsXzBtMFlFenFVU3lpT1Z5bUh5WEw1Y2k3RA?oc=5>
+- **特朗普** | 特朗普炫耀“80星信函”，称“史上首次”，催国会打钱 <https://news.google.com/rss/articles/CBMic0FVX3lxTE5BX050ME5XUEhwZkV4a0sxbTd3ZFR1aVo0NEFHYmVRWDFxLTMyUjY2VXVTdnB6S3Z1WXdVS1ItMXpKSHUwYnBUelZKTTdweWRmMktqWnBJTWNaR1djcFVzN1IybmRtbmlyZnNkMTFsREUxM2s?oc=5>
+- **特朗普** | 特朗普称撤换防长报道“毫无根据” ，美媒此前曝其已物色继任人选 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DOGpuRzZ5aXFHd0IxNDFyY0hmemJGN3drMFVPeHhId2piNjRzaVJlbktKMHNEclA0Tnd1bl82d180VmhLMnd5Ulc3b2U0TGRRNjV4OXlWd01aVWxWamo3NQ?oc=5>
+- **特朗普** | 涉及俄记者，特朗普：我对此毫不知情 <https://news.google.com/rss/articles/CBMic0FVX3lxTE5PR2wtTkhqR3lWMy1VVHI4ckRzbHlaRTVha25Yeno0bTJEel9YNW03QjY1WWZsemxWQ3YtbERhWENORkdFSGZPSTdrQkRlVHN2dlEzMGxLWC1SU205ZnlDUjVxUHFtTHdIc2tZa05nNFNDczQ?oc=5>
+- **特朗普** | 特朗普一天赦免63人，涉毒品犯罪与《清洁空气法》违法者 <https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXV2N2UThiVnJ0ZVNDbEZ4YWMtYlNjSU1jbTc5N3ZyU3QzZ3UtSy1uMTFENEpxNTBrNEltYm9kbXZ2R2syMlJtcjV5SHdBTFFkYUt1Z0FxakhmTVJrMVFQWg?oc=5>
+- **Trump** | 特朗普力挺黄仁勋：未发现犯罪行为 不希望他离开英伟达 <https://news.google.com/rss/articles/CBMicEFVX3lxTE9POFpyQVk3S3RYZXVhUWVjWE9rbHJnYXYyN1FUS3VTX0hCNUZsZjZNRmZvc0JGU3JUdUpVbkVaYURUS0F4UjJQQ0w4dm14SE5jOUQ1S3NfVTlxOUZQOUxOVjREbGdrX1dBb1RqeThuSFo?oc=5>
+- **Trump** | 保不保黄仁勋 特朗普说自己非常容易改变主意 <https://news.google.com/rss/articles/CBMixAJBVV95cUxNWVNZVWdGWEF4MzlwcVRESEw0R2VDNUIyNkd1b21kUXRsbWRDVlVGQi1jX2M5NXNldHpVYlJpTmgyVUFzc09sTEw4VVhfM0xyOWltS1BNVHhhVXhPaDQ2YV9INmlBVFd5Y2RYVmsySE1aZE15dDVvTGJXdXc5ME1SV0xTQ1pPYTFmWHFqVWVHaGRyeFg1WTBxUllzQ3RlNWVxQXdGRVkxbmlpVWZvQzMxYUJYeGVMejFjdWdXcDhQS2NvNTI5WkpZSXhwSE5XNkpIc0xmeUpsMm1Rc0luOUlrSWNGcWdVNHRHV29KMTlIcWxEV0I2Z0VXaVZQMzhSWkpZQWVhU0tNc084WGxqTXJpZFVWUGotRkFfVUVWZzFrMklic0F4TVYzU1diWlVPQzd3eTRIanAzX2IwclRZRnBPeXhHelM?oc=5>
 
 ### 2026-12-04 09:52  (36 条)
 
