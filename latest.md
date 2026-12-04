@@ -1,522 +1,301 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-03 18:58**
-- 本轮扫到 17153 条, 新增 **79** 条
+- 最近更新: **2026-12-04 09:52**
+- 本轮扫到 17189 条, 新增 **36** 条
 
 ---
 
-## 本轮新发现 (79 条)
+## 本轮新发现 (36 条)
 
-### 王一博2026年新歌《LET GO》的曲风有什么变化？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923112_1d5ae15a8068025cti.html>
-
-### 王一博新歌首日数据亮眼，10小时破千万纪录背后
+### 快来跳新歌
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923112_1d5ae15a8068025ctf.html>
+- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301tto4.html>
 
-### 陈情令2019年爆剧主题曲天涯一曲共悠扬
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924049_m1d5ae1951033019pg0.html>
-
-### 王一博新歌《LET GO》的预约人数和线下宣发覆盖了哪些城市？
+### 王一博新歌释怀解读，深情不及久伴厚爱无需多言
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923107_1d5ae15a30680472s9.html>
+- 链接: <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330219hs.html>
 
-### 王一博新歌《LET GO》上线半天的具体销量和收藏数据是多少？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923107_1d5ae15a30680472s7.html>
-
-### 王一博新歌首日数据亮眼，全英文单曲《LET GO》能否超越《无感》纪录？
+### 合着王一博肖战的新歌都适配婚礼mv啊
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923107_1d5ae15a30680472s3.html>
+- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330205az.html>
 
-### 王一博新歌首日数据亮眼，10小时破千万纪录再引热议
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801azx7.html>
-
-### 乐评人对王一博新歌《LET GO》的评价是怎样的？
+### 曝王一博开体育场演唱会，今年不去跨年晚会
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801azwi.html>
+- 链接: <https://k.sina.com.cn/article_2611791490_9bacc68204002243d.html>
 
-### 王一博2026年新歌《LET GO》的曲风有什么特点？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801azuk.html>
-
-### 粉丝如何看待王一博新歌《LET GO》的首日数据表现？
+### 哲学视角深度解析王一博新歌歌词尺度 详解王一博新歌.
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801azui.html>
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c0330388tp.html>
 
-### 王一博新歌《LET GO》首日收藏破23万，再创纪录
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801azuf.html>
-
-### 王一博新歌上线，户外人健身人旅行博主齐参与
+### 哲学视角深度解析王一博新歌歌词尺度
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302kfgx.html>
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vt49.html>
 
-### 多地文旅用王一博新歌当bgm
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6294758863_m1773265cf03301e1eq.html>
-
-### 王一博新歌海报用磁铁演绎聚散，同极相斥也要捆绑
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301g202.html>
-
-### 深度解析：王一博新歌《LET GO》究竟在暗示什么含义？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r3n9.html>
-
-### 王一博《LET GO》新歌解读：磁极隐喻与自我成长暗示了什么？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r3n7.html>
-
-### 王一博时隔两年发全英文新歌，解锁汽水音乐首位代言人
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r3le.html>
-
-### 王一博新歌被指尺度大合理吗 ？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7472856103_m1bd6abc2703301gj2t.html>
-
-### 王一博全英文新歌上线歌词尺度引讨论
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301c9kk.html>
-
-### 王一博新歌《LET GO》引争议，歌词被指尺度大像在暗示什么，网友吵翻了
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923942_m1d5ae18e603302hpbr.html>
-
-### 王一博新歌上线各地文旅发力中!每个都好适配，还是太火爆了哇塞
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5352758859_m13f0c9e4b033025c3b.html>
-
-### 王一博新歌上线各地文旅发力中
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5351798445_13efdf6ad04001nxwx.html>
-
-### 律师谈王一博新歌尺度争议：没必要一上来就做否定式的审判
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5953466437_v162dab0450670bj8xj.html>
-
-### 王一博全英文新歌上线，歌词直译引不同解读
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1451977335_m568b6a7703302nedl.html>
-
-### 王一博新歌海报同极相斥也要捆绑
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301xqnb.html>
-
-### 王一博新歌《LET GO》的完整版歌词
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801az84.html>
-
-### 王一博新歌LET GO全英文咬字 循环播放适配探索新境
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301xqgk.html>
-
-### 王一博这波新歌直接把我拿捏得死死的
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301uai5.html>
-
-### 王一博新歌去掉伴奏声线清晰干净气息很稳
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301a6ds.html>
-
-### 王一博 新歌听了吗，磁铁封面看了吗，听懂了吗
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330203i4.html>
-
-### 王一博新歌《LET GO》正式上线，粉丝已经开始循环收听
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301g1rz.html>
-
-### 为什么网友会把王一博新歌歌词与特定人物关系对号入座？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i1zy.html>
-
-### 王一博新歌LET GO歌词含义深度解析：从情歌拉扯到自我和解
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879849291_1d5acf54b06801ldxv.html>
-
-### 王一博新歌《LET GO》的完整歌词到底表达了什么主题？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7880068588_1d5b04dec06801vdjo.html>
-
-### 王一博新歌《LET GO》在暗示什么？深度解析其自我和解与人生转向
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923379_1d5ae16b306801nbeo.html>
-
-### 王一博新歌《LET GO》歌词引猜测，本人回应了吗？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7880068588_1d5b04dec06801vdjk.html>
-
-### 王一博新歌《LET GO》被过度解读？媒体呼吁别断章取义
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i1zv.html>
-
-### 深度解析：王一博新歌《LET GO》放手意象的关键信息
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923118_1d5ae15ae06801qrvh.html>
-
-### 王一博新歌《LET GO》为什么选择全英文演唱？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801b0bq.html>
-
-### 王一博时隔两年发全英文新歌，解锁汽水音乐超级会员合伙人
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801b0bp.html>
-
-### 王一博新歌LET GO被指尺度大 实为断句翻译所致
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301g1rm.html>
-
-### 王一博新歌letgo上线并任汽水音乐合伙人
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330203sz.html>
-
-### 王一博新歌LET GO挑战80s复古摇滚
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301uacy.html>
-
-### 一博新歌太好听啦 我先跳了！
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vs05.html>
-
-### 心理学视角深度解析王一博新歌歌词翻译
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vrgb.html>
-
-### 用王一博的新歌《LET GO》打开河南 游览老家魅力风光
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303840u.html>
-
-### 蔡徐坤演唱会翻唱张国荣《我》的现场表现怎么样？
+### 蔡徐坤演唱会《我》衔接《Remedy》的舞台设计有何用意？
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801b0g2.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b0k8.html>
 
-### 蔡徐坤演唱会各行各业都来了，顶流归来依旧是顶流
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7880068820_m1d5b04ed403301qh7n.html>
-
-### 蔡徐坤香港演唱会：翻唱张国荣的我，衔接Remedy，厚嗓含金量
+### 盘点蔡徐坤演唱会服饰，宝贝们喜欢哪一套呢？ 后面有彩蛋哦
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7857201853_1d45362bd068020flz.html>
+- 链接: <https://k.sina.com.cn/article_7811154182_m1d194c106033023ce7.html>
 
-### 沈梦辰杜海涛现身蔡徐坤演唱会，后台工作餐丰富多样
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302kf3n.html>
-
-### 蔡徐坤演唱会厚嗓含金量现场唱功实力展现
+### 吴艳妮现身蔡徐坤演唱会 合唱情人获赞唱功OK
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1502793162_m5992cdca03301a629.html>
+- 链接: <https://k.sina.com.cn/article_3082734034_mb7bec9d203301ug6o.html>
 
-### 蔡徐坤演唱会厚嗓含金量 扎实胸声沉稳厚重
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1502793162_m5992cdca05301a63c.html>
-
-### 蔡徐坤香港演唱会王家卫台下聆听
+### 蔡徐坤香港演唱会翻唱张国荣金曲王家卫台下聆听
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811247772_m1d1962e9c03301yxgt.html>
+- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330204lj.html>
 
-### 蔡徐坤香港演唱会二刷被本尊指认说认识你们
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301xqhi.html>
-
-### 二刷了蔡徐坤的演唱会后 我们的感想是….. CODE IN HK 口德勇闯香港【口德VLOG】 二刷了蔡徐坤的演唱会后
+### 蔡徐坤香港演唱会29号开唱，王子异阿云嘎黄龄姜涛王家卫等现身
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vrzf.html>
+- 链接: <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301ubac.html>
 
-### 蔡徐坤TheDeadman演唱会
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vqzw.html>
-
-### 在蔡徐坤演唱会上，麦毫无音响，心酸的不得了！
+### 蔡徐坤香港演唱会安崎许佳琪同台跳情人
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6579089032_m18824ee8803308wiw0.html>
+- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302kgp4.html>
 
-### 蔡徐坤香港演唱会深情开唱Spotlight
+### 蔡徐坤香港演唱会阿云嘎张碧晨等现身观众席
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301xqef.html>
+- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301a7lp.html>
 
-### 十年了！周杰伦广州演唱会今天开唱，全城应援攻略来了
+### 演唱会门票秒空歌单循环，两岸年轻人走近走亲是大势所趋
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923118_1d5ae15ae06801qsew.html>
+- 链接: <https://k.sina.com.cn/article_7879923944_m1d5ae18e8033025dcx.html>
 
-### 等了十年！周杰伦广州演唱会明晚开唱，全城应援攻略来了
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923116_1d5ae15ac06801msrr.html>
-
-### 时光机｜共赴周杰伦广州演唱会的限定快闪之旅
+### 2005头文字D发布会陈冠希余文乐陈小春周杰伦同框
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1712223474_660e74f201901zcs4.html>
+- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301ttnv.html>
 
-### 易烊千玺26岁生日单曲《Namuuhan》MV上线，多种形象更新，有网友觉得像周杰伦
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301tslg.html>
-
-### 当《长空王者》响起，航展门票秒空堪比抢周杰伦演唱会——这场全民参与的‘蓝天嘉年华’，究竟激活了哪些被日常遮蔽的国家认同感与科技共情力？
+### 佛山广州12月演唱会怎么选？周深周杰伦林峯扎堆开唱，3个维度说清+FAQ
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://news.sina.cn/bignews/insight/2026-12-02/detail-inkauhku6722995.d.html>
+- 链接: <https://k.sina.com.cn/article_7879923682_1d5ae17e206801fece.html>
 
-### 阿利耶夫当特朗普面“泼冷水”：“不，这不可接受”
+### 周杰伦谢霆锋广州演唱会多次开票才售完，张韶涵直接挂优惠价
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2194868354_82d30882040025v3e.html>
+
+### 抢票堪比周杰伦演唱会，媒体探营秒空——当航展变成全民参与的‘国家叙事嘉年华’，它如何重塑公众对国防科技的情感认知？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://news.sina.cn/bignews/insight/2026-12-04/detail-inkaxxmn9632472.d.html>
+
+### 2026广州周杰伦演唱会观演攻略（检票时间、入场分区、出行贴士）
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://finance.sina.com.cn/wm/2026-12-04/doc-inkaxtct5880717.shtml>
+
+### 抢票堪比周杰伦演唱会、C909灭火机首秀、18公斤大口径机枪‘推你一把’——这届航展为何让Z世代突然集体破防了？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://news.sina.cn/bignews/insight/2026-12-04/detail-inkaxnvs9734719.d.html>
+
+### 八一飞行表演队凌空翻飞，媒体探营名额秒空，航展门票抢票堪比周杰伦演唱会——当全民围观歼-20B货舱与运油-20A加力起飞，这届军迷的热情背后是何种时代情绪在共振？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://news.sina.cn/bignews/insight/2026-12-04/detail-inkaxnvs9659541.d.html>
+
+### 特朗普隔空声援“黄仁勋听证会”：若无违规，就赶紧让他回去工作！
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-03 12:10
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1BaUloN1ExOGlzeGdIVHpHbk5mRk1ydEo1VEQxV2doMGhBZUJ5OXIyUUo4MlJHdnhPNWFBeFBlLURyMF8zUTU2RTgxSFYyVWJ3QWp2NUtDTmtxNENUSFlPa1k5enFGbTg0b2FXclpScUZrSU0?oc=5>
+- 场馆: 财联社
+- 时间: 2026-12-04 03:24
+- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE16U2NWUTFnOGp5aU8zNzgySHd3MHAzWExyYTNLQ2txaWpQUFJoeHN5anpfTkowT1FnNXoxLTdwNGg1ek5Damc1Sw?oc=5>
 
-### 炒掉“狠角色”赫格塞思？特朗普发声
+### 特朗普：中国4年11座，美国有人等审批等一辈子…
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-03 17:41
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9odG9CMUJNeFdZTjNrYm5reVpjbTM2VnMtcVRZYWZtTEVJckNBa1lDeGhra1JDSkh2dnFjM2dabmhUQVJGald3MmV0MzhJUWthUDlYYlJpYTg3Z3BDTGgzWFV5VWNPSDA3aGU3R0h1RU5xYlU?oc=5>
+- 场馆: 观察者网
+- 时间: 2026-12-04 05:10
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9KRXRVV05heU8xYUhGbm1BS0FiQ0h1RVBrdk5QeGtrcWZSc0FLdTljaGQtd24wVnVxQkhIdWhBR2RtaDNxbVdDdmlMT1QzbnRxR1hvbm1QS1pJRWIxcU1fTlczc0d6VElqZkdTc2szWkFheEk?oc=5>
 
-### 特朗普：如果什么都没发现，就应结束调查英伟达
+### 特朗普对比中美基建速度：中国4年建11座核电站，美国40年建了1座
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-03 16:25
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fT3owdVF4WmNOTTNZb3FsZUYydDlscFE0S2xZd0VLVjRJN0V4d1hJa3k3VzY3dXZTcVBDRkNkaHVOOGF4YlVDQnZ4MDE?oc=5>
+- 时间: 2026-12-04 02:30
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lOUtZRmFxTW0ydmlWcXZPRjN5OC11eXpjNnZkX3BiVTI2UmtYb3VQS1FZcDBnMmc3X055X3dwT3g3eDRvOVFUWlR2OXk?oc=5>
 
-### 美国总统特朗普表示，参议员们应在黄仁勋相关事务上采取必要行动。
+### 特朗普说审批要17 年，可星舰基地怎么咔咔就建好了？|史密斯专员|特朗普|马斯克|基建_新浪新闻
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-03 18:22
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCYWJSb09yNkpZdUw1MXFmZGN3S2JtdkxfMmVNTElkUUhrMDNmRG9IdVBFeE1OVEVkb21oMjY1QTlNamFSMFFnQjkwSQ?oc=5>
+- 时间: 2026-12-04 06:03
+- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZbGJYRTFkb0R0YVJWaWd0UmdrTVRzR0hKUk04bWk2NlVTWExTU2dYdGNjRzJrZGh4Y0Z3bGNJcjBBTlpZcm5XVkZkWnVfYm5jdVpIWDctNU9Yb2N0Q3NERnREYw?oc=5>
+
+### 特朗普总统与第一夫人出席国家圣诞树点灯仪式
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-04 02:00
+- 链接: <https://news.google.com/rss/articles/CBMi6AFBVV95cUxOamhjakQwZENmZU9FODRpdmxOeWt5NDVyNDdEVkJzVDhnU05tM0RneWJQeTVmTW1BVlVqQWc1VGlXNTIwYlVkU2c4RGRjOXpqZ1ZHRkEyRmJrRXpwckJRbkVtbmZWamhiSXBDbktlNHd0enlaN0kxQ2wyR3lJSnp5bmRrRnV5aHN0QV9wb0JGOWx5Mk9FVVNyMHlIZG80S2t6dmdBRDZvMDhhV2ZudlF4VGdKS0NOakFUaHVJNk4zeWR5RXhwdF9ibXVBY1NsT0ZfdUstUW4tWGdkLWpvTXJLU2JoaFhTQmt20gHrAUFVX3lxTE8tR0ZFckFyTlF2S2lsSE1DOXJMc3JHWV9YdWRjTUxNbmpXdXFJMmE2aUZkMmlGQmdpV3JjQlNyUl9rLTJpdVphelJneU95QjBrMnFzcDJyR3FFcHB4dWRmNVpUdU5fNEJhT2N4OFhCRTYxZnNWQ0FMeW1ETWRQYm16RW9JN1N0ejZDMTdDemxGalFMT0V3bkJWeHRrWjZmam15OGRHZ3hzZmtPTjROM2s5QXZ4ZlBEWVcyaDlXdGgxM2t1aVM1aU5DTzFpem5DLXZpSHhxV3NfVVNncGh2c3B0UFFmeVc1eWtfVlU?oc=5>
+
+### 中期选举后，美国两党内部却分裂了
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-03 16:56
+- 链接: <https://news.google.com/rss/articles/CBMidEFVX3lxTE1tSmlJVmlkbm9KVDFIUGVsbzBQX1BpZ3pfYnhOU3ozaW80bUlYUUV2TGYxZjVrUVJfSWdIZjhnc2pHeXZwQWhBZ0NIVVZFVXZoVG1nRktZZHM3eURqWl9KbzN6RkY1NlEwVWFocHFBZ3pUZ0xV?oc=5>
+
+### 特朗普再现“拔河式握手”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-04 06:15
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xSmN0amdZa1Vickx3Ql9EblkyOENvaHhISV82UW1tQUlYVDAxbXRMMVBaUHhibENUZXVPTFJjelZvUV84aGZySGRqLS0?oc=5>
+
+### 特朗普否认考虑撤换防长
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新华网
+- 时间: 2026-12-03 15:07
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9GMWcxZ2loek5NSXZuWk5ndmNIZXRmV3ZCemVEek9oZUxDaHhUaXlHRmZZRkNoRU5FWU1WYm44bWhSRG5NX1I2bTdrMlhObEdIUExSbUdsZ2NLR2Ruam1ncWFVWHg5c3dVdjNROWpKWXVFcldBWnY3OWYzNVpHalU?oc=5>
+
+### 特朗普否认考虑撤换美防长赫格塞思
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 央视网
+- 时间: 2026-12-03 14:43
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTFBmYlBCdlBZaURNdEU2dUxYRDlCZTg2aXBmejdUZTNKMjY4SnNPZnpMSE5pNXhOT0x5eFFoTnZCNGQzandHRV9XMzR5a2dWaWJfMDNfM0lPMXVLb2JzeFFrR1hKR1J2dmp1Sm5LRXlwRDhpbjJnMjcydA?oc=5>
 
 ### 意图拉拢 特朗普认定叙利亚符合军援条件
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新华网
-- 时间: 2026-12-03 08:10
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE1TSUYxemJzV3l0UmdtRnk1aHpwOXE5ZV9tdEt5VXJ1eDZyeFAtWUxVYmZISUlNZmxIdUZ0RVpiamhxQkp5dnlSUUxDRXkwZlhZM2picXM4dWVFVkdZcF80Nk52QVJuWDluUWdGVEZsUUZBa01ORVFVZXNxMXdyN28?oc=5>
+- 场馆: 中国网
+- 时间: 2026-12-03 08:51
+- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTE1RNVNsUGVUVXFkZjQ0Z0NBQnFOenZxTjNDUHJ5b3dvZGtPN2NxREc5Uy11WjlVQUEtbTdzZ0p2UGNLeS11MWVoRk0xUzRGWDBIMjhJZEE4YzNxc1lHSmM3aDJPNkJsd2NuTkdSN3lYQQ?oc=5>
 
-### 特朗普：《华盛顿邮报》关于我打算撤换美国防长赫格塞思的报道是虚假的、“毫无根据”，对赫格塞思的工作表现“非常满意”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经_金融信息服务商
-- 时间: 2026-12-03 15:11
-- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxNblNhdVNka0lfSTVjOUVCTFJWZDlicFhWOE45X1hfV3YxVnlnOC1RZFlLZGVubVpCYzJPY0pLQ0lIMllNZWllZG5tdk1pcTNMZGNhSUJlUzVlUVBFWjFOMUR1UmY5T1ZHVk9xQlZDckxhX1daVlZJWFJqZjZWbU9meUFYcw?oc=5>
-
-### 特朗普政府提出美国首个超加工食品定义，包装食品行业面临新挑战
+### 特朗普是否签涉爱泼斯坦新法案？美媒：白宫拒绝透露
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 虎嗅网
-- 时间: 2026-12-03 02:31
-- 链接: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE1waXdQbkZ2WE02WFFqU0oyQnJpRkxWR2NTOG1pdlotSjZaNHk4aGNXdE16bUdMX250SlU3R2NZbFZoaTRpVHJlWUpBWTBGemhkaG9FUg?oc=5>
+- 场馆: Sohu
+- 时间: 2026-12-04 03:00
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWNJeWo1aEpIZnpPOVNQOGRHel9Dbk5FQU1zUFVYOHlnalJlQTl0cGw0TW1nV2pxdXFBRnlZandPN0dGWGVMMXpESFdpOFd6VHpqMnNubVUyeWN5V3RhdjZnRXRKakF2RGNzcmMwTnY0Sl9FZ3dHSVFkYWtQNU9hdUVlLUotRkl6UlJZNQ?oc=5>
 
-### 金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话
+### 美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-11-30 21:18
-- 链接: <https://news.google.com/rss/articles/CBMitwFBVV95cUxPRFh4NGVjY3puV1UyOG5LOENmSGxyV0thQ0JnMkdIaEExNi0xMkYzenNjLVNXQ0tJNnBsVXd6V0NEYWx1S3AtaHBpU1RoY29fNThHVU51TFJncXNzaWhOckVDdC1wVC00YWQybTdySExmaGRwRWt6UWpucmdUS1lLMGFxWGVFMVo3SWtaSnl1TXRSeThQSkJDWXJrSWhYbUp3MGZTSklPOTl2UmdNVkM1NlpFQzV2eUnSAboBQVVfeXFMUFBBNFVKZ1AzUW9QYnU1a0pid3d3a29QaUNIU1NqbHhRMEl4NFlUcG1saERVM0FfanB3anlBOWZEX1NYR3BaaVdEdjF5M3BtTTRpeE4tNmRUMTQ0NXZRNHNqTHpRQXMtUVpOZ2FFQ3VHWFdlM25FOUdVME1KYV84bDNZR3ZuVm9PU2tsdmxicTNoeDZLRXZMU0p4R3RGS3JJQU82SWJtcm85Y2VJR1cxZmhSTU5XUThwVzZR?oc=5>
+- 场馆: 联合早报
+- 时间: 2026-12-04 01:03
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE44QXQxWHpDUllUajFzd3p5VXhOem4xaldFVDU2NDN2UmI5blQ1QjhCT3RYel9ZcnBlN2FyY3dXNFM1Q1R5SDBzNFVqUmk0M3h4RElxNFA2ZzRPMnY1RWdQUEpfVjZQUHByMnJZ?oc=5>
 
-### Trump Media & Technology Group Corp股价今日为何大幅下挫？ 提供者 Investing.com
+### 特朗普态度转变，称对黄仁勋的支持有限度
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 英为财情 Investing.com
-- 时间: 2026-12-03 14:12
-- 链接: <https://news.google.com/rss/articles/CBMid0FVX3lxTFBoMm9WaERXc2x1SkV3MWswNDVUWFRYOUJfbHcyUXlLWkJqQVNzaGJvNnk1anZ5eFQzNHNiRDhHMC14WWVfWnJEVkMzSGRmdTVGeEhVeXdlVV9FYnYxbjRSREo4OWg4enhnLWprUEU1dEt6NUJuMVYw?oc=5>
+- 场馆: 纽约时报中文网
+- 时间: 2026-12-04 01:54
+- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTE03QmJ0bFFOU01NLXh2M1NIM0hCX3FMRnpvSGRlUkVMLTYzLTM2NWNDUEdqSm9qaHEzRWhQVU5KVUFKRlZMMm9vcXFuWGFrVDhsNTRkb0JMWGRXSGtrQkc1ZW42LXdsNEZxY3BPSEV3WQ?oc=5>
 
-### Nvidia CEO Says He Didn't Talk to Trump About Alice Huang Before News Broke -- WSJ
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Moomoo
-- 时间: 2026-12-03 15:52
-- 链接: <https://news.google.com/rss/articles/CBMimgFBVV95cUxOTk5Kc2JiUnB0U282X3E3Tlc1eTlsOVFqaU02UkhUVkQ5eUpZZTZTRVZvRlNSQl9rOU8zNnJ5SzViYmJvdFB1VUpDUkRCOXNyYktxX3pWcUZzUzhTUDZtSW10bHRTZENRX3BrWG05TVNsVHVJNV9VVUpqVG13bHd4UmRCWkM3YzlmM2hXcUx3MFl6YlA0V3JyeXVR?oc=5>
-
-### 重磅：Trump Media 直接把比特币所有权移交 Blockchain.com，换取 2 亿美元贷款
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 区块周刊BlockWeeks
-- 时间: 2026-12-03 15:26
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vbkNWY251RVhaZHM2Zm9nTVpFV1g5WGt4RkVfRnA5MjAxNV9hcHBmdVhHZzVueG5iSXdHbDZFOUl3djNKaWg3ekxkZzEtcFk?oc=5>
-
-### 麦考密克促成Meta与特朗普握手言和，如今民主党的攻势来了
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 华尔街日报中文网
-- 时间: 2026-12-03 04:13
-- 链接: <https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYjJyRFVGNVlNWkVxQTRDS1ZieDZxeHo1M3pyVkpzZzBaRWNPb20xQVpETExjenNwVjAtLWw2eVY2VUR6SnZsUnlncW5INjdraGlMU3hhMzdxYjdWX0hZNXpJb2loRW5QNWVBSnBpSXVHQzAyMjlLSXFDLUdYcnBKNTJralRsR0RqaDhz?oc=5>
-
-### Trump Media回购8.835亿美元可转债
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: TradingView
-- 时间: 2026-11-30 21:41
-- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zZ05ZTUJCYVdkNDNXWGs3RHE0TGtSbkp6VGlGYTR1WTFvMzJGbmc2ZDlqTFlTeEdIcUVhQkljdjNza2FiazJHOHdzSjBEU3V4Y2ZvbW1rNVg0TThSRGJScDZkdVZZZw?oc=5>
-
-### TRUMP OFFICIAL TRUMP价格、走势、市值和最新消息
+### 特朗普签署两党支持的许可改革法案，以加速能源和基础设施项目
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: Moomoo
-- 时间: 2026-12-03 00:31
-- 链接: <https://news.google.com/rss/articles/CBMivgJBVV95cUxNSDhMZ0xycThQamMxZTlBalpHOFQyLUZKbVMwOGhWQ3o1SVBuVmNFRjctVUNVTm1QSVNmSDFCQ3g5TW1IVDRreUZpQjJjc0M0WjlxeldUd1hnMGUyalpwTHlRdEVsZzVERS1vczlMRnBRT21jTzUxOUt0YWJIQXpVdi14TExtSDZGRDRTWGotMEJEUnE4aExlTGgwcS1wbkJnSjJCWWN5QjZiUWF3WHUya3J2MG03cDlidEhYR19pd0lIc2JDaGpyczhoSXlfLWsyR1ZWUzAyX3Vkcko3LVB4QUJYZjluMDVYWHg3WXlZRDhYaW1CaFpZQnc5UUhCZG1EZEZRekFabG0yQ2NnRGpxcTFZR0pqUUhoNEpjY2p4ZTRCdlJHXzZSTXdVNmF5RkxSN0hKZTc4SFJOVDFvOHc?oc=5>
+- 时间: 2026-12-04 06:50
+- 链接: <https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeVlid3VIVTUtLXZWeGpjcnRqMnJoZFJ3aTZySF81b0laSVB6Ri1BUllxSWpmQ0UzLUZiSHA0cXcwR3BaYnhzNlQ2VUg1dTFJSHlYUFdQNDFfTExKdERNMVk1V2JuOTJJUmVRVDNBU3hhc1pHNGI3SnRHTEFhZ01qRXNvMUNnUlpPbzJ6dlB1TVZpbmhaMXJQZ21KV25PQVQ4dktYZWhmc3pMODEtdzc5dEx0Q2dYaEl4N25felc5bUxteEU?oc=5>
 
-### OFFICIAL TRUMP (TRUMP) Price Today | Quotes & News
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Moomoo
-- 时间: 2026-12-03 05:21
-- 链接: <https://news.google.com/rss/articles/CBMiogJBVV95cUxQYzlEZ19Gd2ViSnlQZGJRRmJoNk41UnVpVlN2U2J5Ukk1dXR3Q2VPMXZGTmdya1g2alVITUQxUlB1ZXpVTkR6QWlwQmQyMldSNTVlMUdUa293Vms3clR4c1haSG82ZS1Ycl8yc1ZaZlpQSGRmN2xGWWU2VTAtRHhvMGlqNmxZUmZGbmxXc2xZQmoydWR6YUZaTE93UWJOcU5uZTZBU3Exb2pUNFA4NkZJUGVDSUpGNGxkbF9ONDZRQUg1ZURnY2JnNG9EeXRpQkI4YUxlYWVPcDNKZUJnbVg1OXZxSUwwcDktb25ITEd6TzI0M2hrQ0ZZbm5Eekt4VGl3cUhBZTNHYzBVT0pValZ0Q3NMdURoZlNpNkE5UnJWYzNpUQ?oc=5>
-
-### Trump Goes After Sen. Elizabeth Warren, Defends Huang on Truth Social -- WSJ
+### 特朗普媒体从两大加密货币巨头处筹集4.5亿美元
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Moomoo
-- 时间: 2026-12-03 16:44
-- 链接: <https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVBsZjNndEctaERoS0dLaDRydUVSbjZkTWoyaXhoaHBCZmtJa1NiTFR6Vi1CV0UzYTNXeGxaQjh0a1E0ZDVTLUxpeWN2S1NrdzRPY0FRVmd5MFozVFE5X3ZSMGd4ckZFczVkbzdITGZ4aVhsV3N6WEdVNy1URXpvWS1QSzlQTzUyMEVOWVdKRF85Q3l6Y001Y3pqNGZDSGlBWnJubXFDcUUyX00yS0E?oc=5>
+- 场馆: IDNFinancials
+- 时间: 2026-12-04 08:40
+- 链接: <https://news.google.com/rss/articles/CBMi1wJBVV95cUxQOVRUUnNNNlYwYUJ3dUNJUVFFb0QtaHc2WGU1bnR0XzhmMDlOVWU1ZF9uelNyanJJaXk0Znlsd2JpSEdFa0FtZ2J4RGlUbXFrZU5YdEZzRGdmaWdlTnY5czI2bjQ3OTRia25HUWFqZ3Z4ZXAwcEUyeUNmUXg5TGdqN1E2RWJrMWZfM0ozSlAtR3BORWMtZVVvTDlJUFk0TVFrekNZeWo0SWVjcmlwSW1QOE01djIzbHpxZm8wQmtXeUJ6Tk1BSDlKYUFEWThmMHVzc0o2a0NLWDFGZ1NnTVdoSXFzWVNFeF9MR3p6T3hCNmFmVEhwSFBwWWVqQU9LQlkyeEtpNGlsR0ZWRUxYclk4YzllV0tZUWpOUENfTFpXTUk1OVBKUHJYa2pJMWhCX05KMUw2dlV3UEh4Q3l4cGdxRzA4RmJXSUpHQ0dpbkZZSndfT2Z2MWFz?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-04 09:52  (36 条)
+
+- **王一博** | 快来跳新歌 <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301tto4.html>
+- **王一博** | 王一博新歌释怀解读，深情不及久伴厚爱无需多言 <https://k.sina.com.cn/article_7811144604_m1d1949b9c0330219hs.html>
+- **王一博** | 合着王一博肖战的新歌都适配婚礼mv啊 <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330205az.html>
+- **王一博** | 曝王一博开体育场演唱会，今年不去跨年晚会 <https://k.sina.com.cn/article_2611791490_9bacc68204002243d.html>
+- **王一博** | 哲学视角深度解析王一博新歌歌词尺度 详解王一博新歌. <https://k.sina.com.cn/article_7810739724_m1d18e6e0c0330388tp.html>
+- **王一博** | 哲学视角深度解析王一博新歌歌词尺度 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vt49.html>
+- **蔡徐坤** | 蔡徐坤演唱会《我》衔接《Remedy》的舞台设计有何用意？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801b0k8.html>
+- **蔡徐坤** | 盘点蔡徐坤演唱会服饰，宝贝们喜欢哪一套呢？ 后面有彩蛋哦 <https://k.sina.com.cn/article_7811154182_m1d194c106033023ce7.html>
+- **蔡徐坤** | 吴艳妮现身蔡徐坤演唱会 合唱情人获赞唱功OK <https://k.sina.com.cn/article_3082734034_mb7bec9d203301ug6o.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会翻唱张国荣金曲王家卫台下聆听 <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330204lj.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会29号开唱，王子异阿云嘎黄龄姜涛王家卫等现身 <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301ubac.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会安崎许佳琪同台跳情人 <https://k.sina.com.cn/article_7811249616_m1d19635d003302kgp4.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会阿云嘎张碧晨等现身观众席 <https://k.sina.com.cn/article_7785517961_m1d00d938903301a7lp.html>
+- **周杰伦** | 演唱会门票秒空歌单循环，两岸年轻人走近走亲是大势所趋 <https://k.sina.com.cn/article_7879923944_m1d5ae18e8033025dcx.html>
+- **周杰伦** | 2005头文字D发布会陈冠希余文乐陈小春周杰伦同框 <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301ttnv.html>
+- **周杰伦** | 佛山广州12月演唱会怎么选？周深周杰伦林峯扎堆开唱，3个维度说清+FAQ <https://k.sina.com.cn/article_7879923682_1d5ae17e206801fece.html>
+- **周杰伦** | 周杰伦谢霆锋广州演唱会多次开票才售完，张韶涵直接挂优惠价 <https://k.sina.com.cn/article_2194868354_82d30882040025v3e.html>
+- **周杰伦** | 抢票堪比周杰伦演唱会，媒体探营秒空——当航展变成全民参与的‘国家叙事嘉年华’，它如何重塑公众对国防科技的情感认知？ <https://news.sina.cn/bignews/insight/2026-12-04/detail-inkaxxmn9632472.d.html>
+- **周杰伦** | 2026广州周杰伦演唱会观演攻略（检票时间、入场分区、出行贴士） <https://finance.sina.com.cn/wm/2026-12-04/doc-inkaxtct5880717.shtml>
+- **周杰伦** | 抢票堪比周杰伦演唱会、C909灭火机首秀、18公斤大口径机枪‘推你一把’——这届航展为何让Z世代突然集体破防了？ <https://news.sina.cn/bignews/insight/2026-12-04/detail-inkaxnvs9734719.d.html>
+- **周杰伦** | 八一飞行表演队凌空翻飞，媒体探营名额秒空，航展门票抢票堪比周杰伦演唱会——当全民围观歼-20B货舱与运油-20A加力起飞，这届军迷的热情背后是何种时代情绪在共振？ <https://news.sina.cn/bignews/insight/2026-12-04/detail-inkaxnvs9659541.d.html>
+- **特朗普** | 特朗普隔空声援“黄仁勋听证会”：若无违规，就赶紧让他回去工作！ <https://news.google.com/rss/articles/CBMiSEFVX3lxTE16U2NWUTFnOGp5aU8zNzgySHd3MHAzWExyYTNLQ2txaWpQUFJoeHN5anpfTkowT1FnNXoxLTdwNGg1ek5Damc1Sw?oc=5>
+- **特朗普** | 特朗普：中国4年11座，美国有人等审批等一辈子… <https://news.google.com/rss/articles/CBMic0FVX3lxTE9KRXRVV05heU8xYUhGbm1BS0FiQ0h1RVBrdk5QeGtrcWZSc0FLdTljaGQtd24wVnVxQkhIdWhBR2RtaDNxbVdDdmlMT1QzbnRxR1hvbm1QS1pJRWIxcU1fTlczc0d6VElqZkdTc2szWkFheEk?oc=5>
+- **特朗普** | 特朗普对比中美基建速度：中国4年建11座核电站，美国40年建了1座 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lOUtZRmFxTW0ydmlWcXZPRjN5OC11eXpjNnZkX3BiVTI2UmtYb3VQS1FZcDBnMmc3X055X3dwT3g3eDRvOVFUWlR2OXk?oc=5>
+- **特朗普** | 特朗普说审批要17 年，可星舰基地怎么咔咔就建好了？|史密斯专员|特朗普|马斯克|基建_新浪新闻 <https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZbGJYRTFkb0R0YVJWaWd0UmdrTVRzR0hKUk04bWk2NlVTWExTU2dYdGNjRzJrZGh4Y0Z3bGNJcjBBTlpZcm5XVkZkWnVfYm5jdVpIWDctNU9Yb2N0Q3NERnREYw?oc=5>
+- **特朗普** | 特朗普总统与第一夫人出席国家圣诞树点灯仪式 <https://news.google.com/rss/articles/CBMi6AFBVV95cUxOamhjakQwZENmZU9FODRpdmxOeWt5NDVyNDdEVkJzVDhnU05tM0RneWJQeTVmTW1BVlVqQWc1VGlXNTIwYlVkU2c4RGRjOXpqZ1ZHRkEyRmJrRXpwckJRbkVtbmZWamhiSXBDbktlNHd0enlaN0kxQ2wyR3lJSnp5bmRrRnV5aHN0QV9wb0JGOWx5Mk9FVVNyMHlIZG80S2t6dmdBRDZvMDhhV2ZudlF4VGdKS0NOakFUaHVJNk4zeWR5RXhwdF9ibXVBY1NsT0ZfdUstUW4tWGdkLWpvTXJLU2JoaFhTQmt20gHrAUFVX3lxTE8tR0ZFckFyTlF2S2lsSE1DOXJMc3JHWV9YdWRjTUxNbmpXdXFJMmE2aUZkMmlGQmdpV3JjQlNyUl9rLTJpdVphelJneU95QjBrMnFzcDJyR3FFcHB4dWRmNVpUdU5fNEJhT2N4OFhCRTYxZnNWQ0FMeW1ETWRQYm16RW9JN1N0ejZDMTdDemxGalFMT0V3bkJWeHRrWjZmam15OGRHZ3hzZmtPTjROM2s5QXZ4ZlBEWVcyaDlXdGgxM2t1aVM1aU5DTzFpem5DLXZpSHhxV3NfVVNncGh2c3B0UFFmeVc1eWtfVlU?oc=5>
+- **特朗普** | 中期选举后，美国两党内部却分裂了 <https://news.google.com/rss/articles/CBMidEFVX3lxTE1tSmlJVmlkbm9KVDFIUGVsbzBQX1BpZ3pfYnhOU3ozaW80bUlYUUV2TGYxZjVrUVJfSWdIZjhnc2pHeXZwQWhBZ0NIVVZFVXZoVG1nRktZZHM3eURqWl9KbzN6RkY1NlEwVWFocHFBZ3pUZ0xV?oc=5>
+- **特朗普** | 特朗普再现“拔河式握手” <https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xSmN0amdZa1Vickx3Ql9EblkyOENvaHhISV82UW1tQUlYVDAxbXRMMVBaUHhibENUZXVPTFJjelZvUV84aGZySGRqLS0?oc=5>
+- **特朗普** | 特朗普否认考虑撤换防长 <https://news.google.com/rss/articles/CBMif0FVX3lxTE9GMWcxZ2loek5NSXZuWk5ndmNIZXRmV3ZCemVEek9oZUxDaHhUaXlHRmZZRkNoRU5FWU1WYm44bWhSRG5NX1I2bTdrMlhObEdIUExSbUdsZ2NLR2Ruam1ncWFVWHg5c3dVdjNROWpKWXVFcldBWnY3OWYzNVpHalU?oc=5>
+- **特朗普** | 特朗普否认考虑撤换美防长赫格塞思 <https://news.google.com/rss/articles/CBMieEFVX3lxTFBmYlBCdlBZaURNdEU2dUxYRDlCZTg2aXBmejdUZTNKMjY4SnNPZnpMSE5pNXhOT0x5eFFoTnZCNGQzandHRV9XMzR5a2dWaWJfMDNfM0lPMXVLb2JzeFFrR1hKR1J2dmp1Sm5LRXlwRDhpbjJnMjcydA?oc=5>
+- **特朗普** | 意图拉拢 特朗普认定叙利亚符合军援条件 <https://news.google.com/rss/articles/CBMib0FVX3lxTE1RNVNsUGVUVXFkZjQ0Z0NBQnFOenZxTjNDUHJ5b3dvZGtPN2NxREc5Uy11WjlVQUEtbTdzZ0p2UGNLeS11MWVoRk0xUzRGWDBIMjhJZEE4YzNxc1lHSmM3aDJPNkJsd2NuTkdSN3lYQQ?oc=5>
+- **特朗普** | 特朗普是否签涉爱泼斯坦新法案？美媒：白宫拒绝透露 <https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWNJeWo1aEpIZnpPOVNQOGRHel9Dbk5FQU1zUFVYOHlnalJlQTl0cGw0TW1nV2pxdXFBRnlZandPN0dGWGVMMXpESFdpOFd6VHpqMnNubVUyeWN5V3RhdjZnRXRKakF2RGNzcmMwTnY0Sl9FZ3dHSVFkYWtQNU9hdUVlLUotRkl6UlJZNQ?oc=5>
+- **特朗普** | 美国进口商起诉特朗普政府 讨要据关税政策征收的300多亿税款 <https://news.google.com/rss/articles/CBMia0FVX3lxTE44QXQxWHpDUllUajFzd3p5VXhOem4xaldFVDU2NDN2UmI5blQ1QjhCT3RYel9ZcnBlN2FyY3dXNFM1Q1R5SDBzNFVqUmk0M3h4RElxNFA2ZzRPMnY1RWdQUEpfVjZQUHByMnJZ?oc=5>
+- **特朗普** | 特朗普态度转变，称对黄仁勋的支持有限度 <https://news.google.com/rss/articles/CBMib0FVX3lxTE03QmJ0bFFOU01NLXh2M1NIM0hCX3FMRnpvSGRlUkVMLTYzLTM2NWNDUEdqSm9qaHEzRWhQVU5KVUFKRlZMMm9vcXFuWGFrVDhsNTRkb0JMWGRXSGtrQkc1ZW42LXdsNEZxY3BPSEV3WQ?oc=5>
+- **Trump** | 特朗普签署两党支持的许可改革法案，以加速能源和基础设施项目 <https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeVlid3VIVTUtLXZWeGpjcnRqMnJoZFJ3aTZySF81b0laSVB6Ri1BUllxSWpmQ0UzLUZiSHA0cXcwR3BaYnhzNlQ2VUg1dTFJSHlYUFdQNDFfTExKdERNMVk1V2JuOTJJUmVRVDNBU3hhc1pHNGI3SnRHTEFhZ01qRXNvMUNnUlpPbzJ6dlB1TVZpbmhaMXJQZ21KV25PQVQ4dktYZWhmc3pMODEtdzc5dEx0Q2dYaEl4N25felc5bUxteEU?oc=5>
+- **Trump** | 特朗普媒体从两大加密货币巨头处筹集4.5亿美元 <https://news.google.com/rss/articles/CBMi1wJBVV95cUxQOVRUUnNNNlYwYUJ3dUNJUVFFb0QtaHc2WGU1bnR0XzhmMDlOVWU1ZF9uelNyanJJaXk0Znlsd2JpSEdFa0FtZ2J4RGlUbXFrZU5YdEZzRGdmaWdlTnY5czI2bjQ3OTRia25HUWFqZ3Z4ZXAwcEUyeUNmUXg5TGdqN1E2RWJrMWZfM0ozSlAtR3BORWMtZVVvTDlJUFk0TVFrekNZeWo0SWVjcmlwSW1QOE01djIzbHpxZm8wQmtXeUJ6Tk1BSDlKYUFEWThmMHVzc0o2a0NLWDFGZ1NnTVdoSXFzWVNFeF9MR3p6T3hCNmFmVEhwSFBwWWVqQU9LQlkyeEtpNGlsR0ZWRUxYclk4YzllV0tZUWpOUENfTFpXTUk1OVBKUHJYa2pJMWhCX05KMUw2dlV3UEh4Q3l4cGdxRzA4RmJXSUpHQ0dpbkZZSndfT2Z2MWFz?oc=5>
 
 ### 2026-12-03 18:58  (79 条)
 
