@@ -1,176 +1,273 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-04 18:37**
-- 本轮扫到 17212 条, 新增 **23** 条
+- 最近更新: **2026-12-05 01:29**
+- 本轮扫到 17242 条, 新增 **30** 条
 
 ---
 
-## 本轮新发现 (23 条)
+## 本轮新发现 (30 条)
 
-### 王一博新歌LET GO歌词走心越听越有感触
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5934541885_m161b9ec3d03301funa.html>
-
-### 王一博新歌LET GO上线，人声直击心灵诉说告别执念
+### 王一博新歌被指尺度大
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301g2z0.html>
+- 链接: <https://k.sina.com.cn/article_7879923563_m1d5ae176b03301z0yb.html>
 
-### 跟随蔡徐坤的《Spotlight》打开河南美丽风景 期待能来河南开一次演唱会呀
+### 蔡徐坤香港演唱会翻唱我，饱满胸声拉麦厚嗓硬控5分钟
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301a7tj.html>
+- 链接: <https://k.sina.com.cn/article_7857201853_1d45362bd068020h2n.html>
 
-### 周杰伦演唱会门票为何被称为青春入场券？
+### 姜涛蔡徐坤香港演唱会现场被点名 大屏切到他当场红温
 
-- 艺人/关键词: **周杰伦**
+- 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b131.html>
+- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302khzv.html>
 
 ### 周杰伦广州演唱会有人打开场地围挡强行闯入，警方介入处理
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1644114654_61ff32de01902e5fv.html>
+- 链接: <https://k.sina.com.cn/article_5953189932_v162d6782c067055prx.html>
 
-### 周杰伦广州演唱会天河体育场开唱 粉丝场外大合唱粤语歌
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1691507817_m64d25c6903301vpz3.html>
-
-### 广州地铁因演唱会散场客流大执行客控
+### 第十六届中国航展珠海举办，媒体探营名额秒空，抢票对比周杰伦演唱会
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1652484947_627eeb53040023d5q.html>
+- 链接: <https://k.sina.com.cn/article_7857201853_1d45362bd068020h4d.html>
 
-### 周杰伦演唱会倒计时！广州应援打卡全攻略
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b0xd.html>
-
-### 周杰伦广州演唱会应援攻略：打卡点、歌友会与防骗指南
+### 周杰伦广州演唱会12月4日至6日具体几点开场？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r52p.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b1as.html>
 
-### 周杰伦广州演唱会应援攻略：免费歌友会与打卡点全指南
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r52o.html>
-
-### 周杰伦广州演唱会有人强行闯入
+### 周杰伦、孙燕姿同晚开唱：广州的“演唱会经济”藏不住了！
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://video.sina.com.cn/p/finance/2026-12-05/detail-inkayyxf5024259.d.html>
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vunu.html>
 
-### 刚刚 | 周杰伦演唱会突发！警方已介入
+### 周杰伦广州演唱会突发意外状况，有人打开场地围挡强行闯入，警方已介入
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://finance.sina.com.cn/wm/2026-12-04/doc-inkayyxf5024936.shtml>
+- 链接: <https://finance.sina.com.cn/wm/2026-12-05/doc-inkazwcm1730931.shtml>
 
-### 特朗普指对黄仁勋支持有限度，台积电动土两人是否同台受关注
+### 特朗普力挺黄仁勋留任英伟达 白宫同步推进AI监管
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 美国之音
-- 时间: 2026-12-04 13:01
-- 链接: <https://news.google.com/rss/articles/CBMivAFBVV95cUxPaE91Q3RCZzJMMV9qRmY4MGFBckQ3WFFPWHYwX2Q0a052OHlpMl9CbUFwc1VGQ2Nta3pWV0FITF8tZWJZZXF1QjQ0ZU9hZVJtc3BJbmk3cXdPS1JWbjdIUlNtaGZCb2RlSGtIUFRZSGJMQVBfeXBuaktyMllnNGkyaTVpcFh6TncyeVFmWDk2SlBWb09HYWFsV1FjdGgwUnVaOFM1a2RvUUlZSy1weEp2TElOb1hJNy05M2hNOdIBvwFBVV95cUxQaks4REs3TENJZElpLUpPQzQxUDN0RG1WdGZEdEk4MXo1ZS0xRDZrNTBaX21MWGtBbVNzQnZsRGFfQnNsbXllTUQ1OTlPaGo5dG5LV3dfckpfOWpHYXNVODBQT0h3RUpSdkZJc2N5UmxlX3Q0RFc1VVFoMkVVNnNxMktrR3pldHVpaUlibFZLeGxkQzdqTVBxcE54dFk2aWlDV3A1bS1XSlNPbWtqSWFFZzlRR2JWSElSS0RSbjFVWQ?oc=5>
+- 时间: 2026-12-05 00:24
+- 链接: <https://news.google.com/rss/articles/CBMihAFBVV95cUxPWFFFSkhudmwycTYyX3B4V0hrY0lYVThPd1VMTmIwZm9CLTMxZmpsakNCOGdSSkVla2NLNE5iTFZTeDZVdnl4Yld3N0w0RmVWV3VnY19STFRrMXRGdzUyTXdXWEJuVnQ3eF90ZGhyOFFJb1NqWlVzT2NBTXlHNDU1ZUxELTXSAYcBQVVfeXFMTUpNMkl5VjlTWXRQV3J4WVhVYlM4MTdBcFE5c3Y2akVkR1I4Q051dmdKeDdKNXlXZWhBQmtLejlkRHBEckt2RjVXYlU0aThURXVROGNpU0pOYlF0SF9hQWtUQkxPOEQxN3F6ZzNqWnZidHJPSlJWZ0xHYVFFbXlXd3pzQjVfVFBr?oc=5>
 
-### 特朗普称接到美联储主席电话，降息诉求撞上加息预期
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-04 18:30
-- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0stRGhrMk9sQkVWUWRTQkZRSVZ1cHdiR2F0QUFXcXRxbGRXajQ5UEs5MkxBRjh3eFpfM3FaYlRhOE5LTWRiUnUwT3JZSHVPam1IVllUQ2dhbFFLaGVPQUNPc2ItWTZFWV91TVBHeGcyc1Q2eGEyRlpjbDcwaW5JSXJmenpDN2g0TGxSU3pacUhQMmw4azUwRkRuUVFlOGlaZEdwUkdEdw?oc=5>
-
-### 美国总统特朗普：库珀法官做了正确的事。肯尼迪中心即将开工建设。
+### 特朗普证实一架F16坠毁
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-04 18:30
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SS0M1eGx5dWdqRGFxZXU2QklzSnU1bjEwd2RCeXVJcEJ4aWlrbnh6M0xhREtmNFd1dVNtZ0FWbHhNazRYNS05XzJxX3YyMm8?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-05 00:09
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4cVJUVWJkZzlwUGtyNVotNzRta3c1ek1YUTlfR0xhN29mZm1jQk9OcjRMTTJHVk12akJwNlhVZmFqQ0VCNzFQY0lKem4?oc=5>
 
-### 美国法官判处前特朗普顾问约翰·博尔顿6个月监禁，因其非法保留机密记录。
+### 特朗普谈F-16战机坠毁：只要射得够多，偶尔总能打中点什么。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-04 18:30
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxNElEcVk5bExuTWVhVzdNLXBjNTBtMVZjeXJxN3RwVUN6T3hXVEd5bDQwaDZxaVAzMThTWGY5S1Nsb1hNSDllUmVnYVI3UkE?oc=5>
+- 时间: 2026-12-05 00:58
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE44ZmRWcGZoaTI4RF8tUTctNzVZbkVyVTZNUjN1amVmOWgxRDN2ejFPbHE0QTRla2V2SlhYRnUzeENGWWlPQUtjdnVUNA?oc=5>
 
-### 特朗普：中国能很快建成大型工程，而在美国新建一条输电线路需要17年，修建一条公路需要26年，开发一座新矿山甚至需要29年
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-04 15:56
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZDkwSnNEUHBPQzhsZkU1cmJDOU5FcGphMmIyaVQ0QTZ4NGo3ZzZPaG5NRjNKMFlSYVlSZkJrSmxhdWo4M1JsXzBtMFlFenFVU3lpT1Z5bUh5WEw1Y2k3RA?oc=5>
-
-### 特朗普炫耀“80星信函”，称“史上首次”，催国会打钱
+### 特朗普：美军F-16战机坠毁原因不明
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-04 11:37
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5BX050ME5XUEhwZkV4a0sxbTd3ZFR1aVo0NEFHYmVRWDFxLTMyUjY2VXVTdnB6S3Z1WXdVS1ItMXpKSHUwYnBUelZKTTdweWRmMktqWnBJTWNaR1djcFVzN1IybmRtbmlyZnNkMTFsREUxM2s?oc=5>
+- 场馆: Sohu
+- 时间: 2026-12-05 01:14
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRaHlVSnlHVG11R1BIU1VpWW9yWW5TTERyNGwxUGNJcWJLWWozd1lMYkNGTm05M0NSOTNoWXBYWWxRaklHVnpJNGFxaDREUDRrZ2c?oc=5>
 
-### 特朗普称撤换防长报道“毫无根据” ，美媒此前曝其已物色继任人选
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-04 02:11
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DOGpuRzZ5aXFHd0IxNDFyY0hmemJGN3drMFVPeHhId2piNjRzaVJlbktKMHNEclA0Tnd1bl82d180VmhLMnd5Ulc3b2U0TGRRNjV4OXlWd01aVWxWamo3NQ?oc=5>
-
-### 涉及俄记者，特朗普：我对此毫不知情
+### 美国总统特朗普谈伊朗：上周开战前我们已运走更多石油。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-04 11:16
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5PR2wtTkhqR3lWMy1VVHI4ckRzbHlaRTVha25Yeno0bTJEel9YNW03QjY1WWZsemxWQ3YtbERhWENORkdFSGZPSTdrQkRlVHN2dlEzMGxLWC1SU205ZnlDUjVxUHFtTHdIc2tZa05nNFNDczQ?oc=5>
+- 时间: 2026-12-05 00:43
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OUmZpZmgzbjdJQ0w2V2YtXzgwMktPRDBqLVBCNUlzdVRuQnhnUDlfMXozelJ2M19xOEhPUWhvRzBhell5eHJqQ3pLV0kyYVk?oc=5>
 
-### 特朗普一天赦免63人，涉毒品犯罪与《清洁空气法》违法者
+### 特朗普签署能源及基础设施项目审批改革法案
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-04 05:24
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXV2N2UThiVnJ0ZVNDbEZ4YWMtYlNjSU1jbTc5N3ZyU3QzZ3UtSy1uMTFENEpxNTBrNEltYm9kbXZ2R2syMlJtcjV5SHdBTFFkYUt1Z0FxakhmTVJrMVFQWg?oc=5>
+- 场馆: 新浪网
+- 时间: 2026-12-04 23:02
+- 链接: <https://news.google.com/rss/articles/CBMijwFBVV95cUxNWElBMmNBQVdiRjlDS1BKek8xTUVYNWRyTTlCOUgtT0xxM0lMbm9UVUl3RzU0Q1BhZ0FOR3RlSUdzNGMwSXNIYm0tbGpCRUNFLXFYYURnc0YzZEptYUNFZDcwUzZNYi16QWdzMk55NUc4OEpXUHVwOGZDN0NFRmdmRWthN3JvMllaZlBFQjhSYw?oc=5>
 
-### 特朗普力挺黄仁勋：未发现犯罪行为 不希望他离开英伟达
+### 美国总统特朗普：荣幸能与台积电董事长一起出席仪式。
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2026-12-04 18:29
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LUmE0V2pFLTA0bFhicHR0emdteXlNdFZLNTBCd25EanJzZmhnRmFWV0xBR3JELWRINmVRRmZNblpGUjNyUWd2V0xnVQ?oc=5>
+
+### 特朗普出席台积电亚利桑那扩厂动土，称美国芯片制造将很快取得全球重要地位
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-04 21:53
+- 链接: <https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3pzcnl1U3lZN2V4T1haTlBhS2QwdGxsOGFoTFhzQUd6OGY4bGx2N2lFLWVTU1ZLVnR0T1FtaGdUOXlyaUhPeXlObEItRDlPRU1YTzFHRnIxSE5hX2FJcjc5NndPM0NldXBKbDhXRXhRNkJnMmJ3YmQ0YWRGc0x3ckhIWTJRMEozcXZZZmY1WHRrTzR6WTlGdlZqeWYxa3RQV2dIMkx3eVlvOE1V0gGvAUFVX3lxTE9IczJtWjczVHJMYzJ2RzdyYVJYY2F3Vlk5cHBXTmtST3pfT2pRb3JUdEJoamNrRGo5YXdTYVR4aVFtaFFSbUVqMDhDanA3VHFEVjhjbnFZaU5CQVMwcXlQbFZrUFNFSW5naVJ5NkNXb3hNSzV5UTNvb3BUdGZLQkhQZU9LUXQ2emZIX0ItQy1ybzg5WGktT2Y1WXRud1A5VjlYR1UyTks5MklVY3lSQzg?oc=5>
+
+### VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-04 22:23
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTFA2YjBoc3NmMFdOVkwyQ296cmdXN19iRDByc3lZNDhNNUxrVDRXOFJBLTNFY1EzTDQwU2l3VzhRemc5NnRaRlZwdml5Xzd3NG1RVG5McDdYZldIeWJlSE45Z2tzcmxZeG9HMWZZ0gFuQVVfeXFMT0hEQnNjb3dEY0tFalUtY1AxWWxpdF9LaUJpdTVXNHpnV1cwNml3clU0enpFTzZkbEFfNnlEbUlNYVlvNjhLdE1FdHlHaHNqNnFqRmxYTnZMRkJNSjVkS0NRVG9DY2FGQ000emR6YkE?oc=5>
+
+### 美国与阿塞拜疆签署全面战略伙伴关系宪章并解除第907条援助限制
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 虎嗅网
+- 时间: 2026-12-04 11:41
+- 链接: <https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUXdINEhrNTVVSEJBR0lVRWRoUTdYc2EyQS1DN2x4bXZPSzFSTTlfRzUteWlsZWRRWjRBVEhFTG5CTm9wMDRPZEZIaXhKRy1FQkxxTw?oc=5>
+
+### [朝闻天下]美国 特朗普否认考虑撤换防长
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 央视网
+- 时间: 2026-12-04 00:46
+- 链接: <https://news.google.com/rss/articles/CBMidkFVX3lxTE9PQTJDRm5DdkFPLTVEa1BhNmR2eE1SWWJwanpIalR3cTF3Q1NUSXpOZ3FRdE9xZXdrbkRhNVpTWWp3VmVidmYtMW5QbjQ2U241U3czRVExNC04N0EwSERTeXAyV3hZQXlOWXRteE5MOWdyMWtwZlE?oc=5>
+
+### 特朗普非农前夕再催美联储降息 炮轰FED患有“通胀焦虑”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 财联社
+- 时间: 2026-12-04 00:18
+- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BdlVZa3ZZR0psRVNsaGo3TXpXZnNpNEpyNTFMNWlPZXlEMUd3N1B6R2lrZTVXZmZMT29KS0F6d2hLa1U1MHJfTA?oc=5>
+
+### 特朗普总统表示，支持以色列恢复对伊朗的打击
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2026-12-04 15:33
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE9POFpyQVk3S3RYZXVhUWVjWE9rbHJnYXYyN1FUS3VTX0hCNUZsZjZNRmZvc0JGU3JUdUpVbkVaYURUS0F4UjJQQ0w4dm14SE5jOUQ1S3NfVTlxOUZQOUxOVjREbGdrX1dBb1RqeThuSFo?oc=5>
+- 场馆: 美国之音
+- 时间: 2026-12-04 20:54
+- 链接: <https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2NkdUIzd21OaWRVMnJqano2a0Z5dVNPYmNLbXFKTy1icHdKRGZ3Sjl0QnhEMUpvTk4ycTlqRHlYaldZVzVJN0FyTk16SVNpY1hZbnh1WS1uREYzb1pRd1FzQnl3NENBMmZLUFJLZG9Mc1NKSjB5Q0hUNUZwTnRacFBPYVY0R05hOWdmQllUOU5fVmktUG9NU0UwN0p4RmVTYm1td1ByTldFZjhl0gGvAUFVX3lxTFB0XzdfY2dLTFhVYWc1NlYtTDJrVzNBZFZzSllwdklLaFlCTWxrODM4WnRfNlJvX1Nla3RUSUNtTERiSkRIT3owaU51REpmZmoyQ2lMSlJueHJ1TlJHR2wwblRZV3VhbFRZVmxCekFvYzBQdmZFbU8welhIakdubHBidWhQRE52XzBhVnQyVEZ2VFphWF96LWhUU2hSTlhKU0JGcWV3ME5ManRUVjlDWXc?oc=5>
 
-### 保不保黄仁勋 特朗普说自己非常容易改变主意
+### TRUMP OFFICIAL TRUMP价格、走势、市值和最新消息
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: Moomoo
+- 时间: 2026-12-04 15:55
+- 链接: <https://news.google.com/rss/articles/CBMi9AJBVV95cUxNNWt5dzBFSzMybWlSa3FiTmRQMVlneFZFZUgzU0xiNndCR1BEdGFta2F3d0t1QzJ4Rk1lZjJGWkdaR0M1dVBEeWNmYnhrV1lGWVhza25IV0ZGRDJ2cUJZeVpDNl9IZHUwc0M0SFNBTGwtUkF0WFp1bUtSbngwOVBSRV9hZmlSaU9STWtBcXBYZVVoS0JvQmFKUXVyUHd6dC00dDlsb1A1SmV0R0pzdXhvZmM1SEpta0k1eE9qN3dPczU3d0xoMGw1RTdIOHdqR0NMSDJZc29LLWtHbWVFX2xhM1JIZ1k3NXQ5X0lpQWFsNEhtVXo1SUc2UGg0OVBqNFQzMWhIYUFDbUpEUFZfcFRqTkE1amdDWFJtdEY3YVhOOGtsRTNGb3ZPaHJzczVYclMyeWtoYVVLbld5cDdCUWtCc0owNWdjb1ljRWZTajlRNWxpa2VaXzFsNDJnM2RVZmxJaFEyc000MlpSQk9kbllCNHJVX1U?oc=5>
+
+### 特朗普：英伟达完全依赖黄仁勋
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: RFI
-- 时间: 2026-12-04 12:16
-- 链接: <https://news.google.com/rss/articles/CBMixAJBVV95cUxNWVNZVWdGWEF4MzlwcVRESEw0R2VDNUIyNkd1b21kUXRsbWRDVlVGQi1jX2M5NXNldHpVYlJpTmgyVUFzc09sTEw4VVhfM0xyOWltS1BNVHhhVXhPaDQ2YV9INmlBVFd5Y2RYVmsySE1aZE15dDVvTGJXdXc5ME1SV0xTQ1pPYTFmWHFqVWVHaGRyeFg1WTBxUllzQ3RlNWVxQXdGRVkxbmlpVWZvQzMxYUJYeGVMejFjdWdXcDhQS2NvNTI5WkpZSXhwSE5XNkpIc0xmeUpsMm1Rc0luOUlrSWNGcWdVNHRHV29KMTlIcWxEV0I2Z0VXaVZQMzhSWkpZQWVhU0tNc084WGxqTXJpZFVWUGotRkFfVUVWZzFrMklic0F4TVYzU1diWlVPQzd3eTRIanAzX2IwclRZRnBPeXhHelM?oc=5>
+- 时间: 2026-12-04 20:57
+- 链接: <https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTlNWa2JxZkQwdFhYa0xReGs3TGZFSG8zRnBLZzVNV0dvbnpWV1lxNFN3Q3llQnhXYVp5RzZ6aGVHYTBBOTVmZ2NFQS1jT2pEektiQm1rOHhPRmxaX0JKOG4xTWFwUGF1WXFsclQzcm1NdjNsSFlUazBFSE44Q19ua2lkQTFNaERIdUxNSEtwWFloZEV4bWx5YklFV29NMDdxanZBV1ZldjFZWGp5Z2JCRlhsb2YzNjA2SVdickx3YnFsV3hOLU1uSFVxUTRtMEQ0UFU3S2oxT0czcDM5cmxSOTZpcGRrYUdxU1VLMDdYOGFfSVgycjBfVU9UX1k?oc=5>
+
+### 数据：Trump Media过去一小时转移575.5枚BTC，仍持约8773.5枚
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: TradingView
+- 时间: 2026-12-04 22:08
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vc0xkMFFnbG82R2xIdllLX2c4OHRWY3JGSmdpZWJENm5UbXhsSUVjU3dwT0hDWHFGczVqNHFZdTV5OExqMHl4Z1daSGJtaER0b2dHd3BCYjNzY2tEd0JMNjdwOU5YQzQ?oc=5>
+
+### 特朗普媒体据报因一笔2亿美元的比特币抵押贷款被要求追加保证金
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: CoinDesk
+- 时间: 2026-12-04 23:51
+- 链接: <https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1czZ083NV9INmJ3Y0pfVXlXcFdTd2ZQcmNjZlYwU1VDeU56aklCRTlyeU51VTNzQlI2QW9EYnZ6Q1RBRzdzNUlBTVZRTGJNQjlNMk9pS2JPNDRkY3paakdNN19GNUl6MzROVmllWm43QkU1azVQbWhOdFFXZVVLSWx2VVg1aWRUa24yMlEtekU4aGpHa1ByTW9NdmhvdjlCN3M2RmFfWW1INk9FZFpQbjRucUxabVdkTmw2NklienNLMDRQSTBLNHZB?oc=5>
+
+### 比特币暴跌击穿抵押线！Trump Media 紧急划转2500万美元应对 Blockchain.com 追加保证金
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 区块周刊BlockWeeks
+- 时间: 2026-12-04 23:58
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtMlhfU1dtck1najhuWmdBaW1OTzRTc1ZiQWtiVzhzMGIyRjZpMzVzcHNFc21DS3BvT2tmdFRRNlRfcnlnWGFtZnZkWGFiX28?oc=5>
+
+### 比特币暴跌加剧特朗普媒体$2亿贷款的清算风险
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: Moomoo
+- 时间: 2026-12-04 20:29
+- 链接: <https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0dXcXo2U3F1X3EzenFQdGZaVDZvQlVfR09DV2E1eFItUGhkNDZLUm5zUW42NDlPMUZrcUt0RGo5Q3k2WlAyTGdDazJfSmNJOG5jZW10aGpSemE5dHBOVW11bDJSWTdEQkxjUS1lS0lxVl8tVk9iX0E4bEVXVl9PT1AxOGc0aV9Lenp5ZXVUT0d1VVZlbFlrWWhLUkFYYjV6YmNJZ2kzUUFVLVE?oc=5>
+
+### 特朗普总统给予63人赦免或减刑
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-04 18:50
+- 链接: <https://news.google.com/rss/articles/CBMimwFBVV95cUxQeDdFZE05cXkxdGhMR2dGa2JvY0g5NDgzb3UydUd4dF9jNFZqVGhQRDZYbmt5aUNJN0NqVDZDQUg1OGJxeWo4X1JWUjNWcmdISF9paVdiTENjVzBPY1B1ckNQbDRhWXdrc2RPbDVlSTZpSW5YYThaWDRaY052ZVk4RVVNczN1QTQxbjNPU0pOUVRGMDE5THMzVFluRdIBngFBVV95cUxQdUpjWEhVR0l3WU9EMUQ3ZmdrUGh2azJFclBVOUJWbm1mZjZoaVRzcWZsTHFOOGR5dVBfV29QcV9IY1hLWDVCcE9rTmJxWWVNSlNyZXdzdlQ2Xy13U2tkdHVqZFZOTVdRbHhvamliYS1TOW5wOW9yb19pQ0lHbU9EYWlnbWxVd1NzbnRDNEN3U3NwdDhNMjY5NVgtMTRVdw?oc=5>
+
+### 美法官批准肯尼迪中心关闭翻修两年
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-04 20:43
+- 链接: <https://news.google.com/rss/articles/CBMinwJBVV95cUxNNGlIUXFGbkg1ZG9FN3Z2ZVI2b3RBblk3czFVd0tqOGk1OEpUQ2o5UF9nblFLbWpBNmFOdjVGS0tRY1BEazVMd0FXN0dJS0RPdXlOS0gzY2JxNEFvbWNhd3VhRFVlRGNqNldpa2xXMGk0dG1TdEhGRGZZWDhXMkU0cWc5ZUJJeENrZnVmd0JVdGJQTEJfVENYVFByVnBIWGp5SHBXYnV6YThqVTBZZmJMUmQ2OU1lVGFETGUxNElXSzdwNlJZejFHUDdERUlRRktjODkxbFBweFFnX3lLcHFOeDItNkx6cG0yVXhtRjZfS21WODFzWElJbHRmVTVFUEhpMG5QT05WbmIzelI5RHZUVjV5SWc1WWNzaW1NUHBUbw?oc=5>
+
+### 特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-04 19:31
+- 链接: <https://news.google.com/rss/articles/CBMirwFBVV95cUxNUHB0U1Vzb2xreHZsRWRDdjdPbkp4WDY2WG1YLWtjR0w2NFpjck9UM3Y1TDBQQ1VRN2dOaTFlTjFXUnhSNnAxU2pLeDBCNC1BU3BFYnBQSjhTYlAwYnROTHBocTAzekdEZkE3RE1FVWU1SWR1UHpiUVFWWXpjRkVTZlpfVUNXM0ROMk8wZ092VFlGMFY1WHRTTENyWFlsYVJQY00yZnBJckFzNXc4azJz0gGyAUFVX3lxTFBCWnRCWDFNZ2NqLWY3c0FQaGxRN3JnUURjOHFrR3Y5X0c5allfUF9lZUw5WE80cmpGUl9TakNabW5nOXpKT2dCM2tEZWZ1Yll0OG5HWWlCS3RPbWhQR0JvekNPa2ZVRXF4dTNaaXF5TUdubzhiNXkzXzh5Zm8teVItN01mN1FnaGVDS0MtSTkwMGEwTFplMGwwNVhRb2VNN2tIcFBkY1pRY0pnYUhidl9YdEE?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-05 01:29  (30 条)
+
+- **王一博** | 王一博新歌被指尺度大 <https://k.sina.com.cn/article_7879923563_m1d5ae176b03301z0yb.html>
+- **蔡徐坤** | 蔡徐坤香港演唱会翻唱我，饱满胸声拉麦厚嗓硬控5分钟 <https://k.sina.com.cn/article_7857201853_1d45362bd068020h2n.html>
+- **蔡徐坤** | 姜涛蔡徐坤香港演唱会现场被点名 大屏切到他当场红温 <https://k.sina.com.cn/article_7811249616_m1d19635d003302khzv.html>
+- **周杰伦** | 周杰伦广州演唱会有人打开场地围挡强行闯入，警方介入处理 <https://k.sina.com.cn/article_5953189932_v162d6782c067055prx.html>
+- **周杰伦** | 第十六届中国航展珠海举办，媒体探营名额秒空，抢票对比周杰伦演唱会 <https://k.sina.com.cn/article_7857201853_1d45362bd068020h4d.html>
+- **周杰伦** | 周杰伦广州演唱会12月4日至6日具体几点开场？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801b1as.html>
+- **周杰伦** | 周杰伦、孙燕姿同晚开唱：广州的“演唱会经济”藏不住了！ <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vunu.html>
+- **周杰伦** | 周杰伦广州演唱会突发意外状况，有人打开场地围挡强行闯入，警方已介入 <https://finance.sina.com.cn/wm/2026-12-05/doc-inkazwcm1730931.shtml>
+- **特朗普** | 特朗普力挺黄仁勋留任英伟达 白宫同步推进AI监管 <https://news.google.com/rss/articles/CBMihAFBVV95cUxPWFFFSkhudmwycTYyX3B4V0hrY0lYVThPd1VMTmIwZm9CLTMxZmpsakNCOGdSSkVla2NLNE5iTFZTeDZVdnl4Yld3N0w0RmVWV3VnY19STFRrMXRGdzUyTXdXWEJuVnQ3eF90ZGhyOFFJb1NqWlVzT2NBTXlHNDU1ZUxELTXSAYcBQVVfeXFMTUpNMkl5VjlTWXRQV3J4WVhVYlM4MTdBcFE5c3Y2akVkR1I4Q051dmdKeDdKNXlXZWhBQmtLejlkRHBEckt2RjVXYlU0aThURXVROGNpU0pOYlF0SF9hQWtUQkxPOEQxN3F6ZzNqWnZidHJPSlJWZ0xHYVFFbXlXd3pzQjVfVFBr?oc=5>
+- **特朗普** | 特朗普证实一架F16坠毁 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4cVJUVWJkZzlwUGtyNVotNzRta3c1ek1YUTlfR0xhN29mZm1jQk9OcjRMTTJHVk12akJwNlhVZmFqQ0VCNzFQY0lKem4?oc=5>
+- **特朗普** | 特朗普谈F-16战机坠毁：只要射得够多，偶尔总能打中点什么。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE44ZmRWcGZoaTI4RF8tUTctNzVZbkVyVTZNUjN1amVmOWgxRDN2ejFPbHE0QTRla2V2SlhYRnUzeENGWWlPQUtjdnVUNA?oc=5>
+- **特朗普** | 特朗普：美军F-16战机坠毁原因不明 <https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRaHlVSnlHVG11R1BIU1VpWW9yWW5TTERyNGwxUGNJcWJLWWozd1lMYkNGTm05M0NSOTNoWXBYWWxRaklHVnpJNGFxaDREUDRrZ2c?oc=5>
+- **特朗普** | 美国总统特朗普谈伊朗：上周开战前我们已运走更多石油。 <https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OUmZpZmgzbjdJQ0w2V2YtXzgwMktPRDBqLVBCNUlzdVRuQnhnUDlfMXozelJ2M19xOEhPUWhvRzBhell5eHJqQ3pLV0kyYVk?oc=5>
+- **特朗普** | 特朗普签署能源及基础设施项目审批改革法案 <https://news.google.com/rss/articles/CBMijwFBVV95cUxNWElBMmNBQVdiRjlDS1BKek8xTUVYNWRyTTlCOUgtT0xxM0lMbm9UVUl3RzU0Q1BhZ0FOR3RlSUdzNGMwSXNIYm0tbGpCRUNFLXFYYURnc0YzZEptYUNFZDcwUzZNYi16QWdzMk55NUc4OEpXUHVwOGZDN0NFRmdmRWthN3JvMllaZlBFQjhSYw?oc=5>
+- **特朗普** | 美国总统特朗普：荣幸能与台积电董事长一起出席仪式。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LUmE0V2pFLTA0bFhicHR0emdteXlNdFZLNTBCd25EanJzZmhnRmFWV0xBR3JELWRINmVRRmZNblpGUjNyUWd2V0xnVQ?oc=5>
+- **特朗普** | 特朗普出席台积电亚利桑那扩厂动土，称美国芯片制造将很快取得全球重要地位 <https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3pzcnl1U3lZN2V4T1haTlBhS2QwdGxsOGFoTFhzQUd6OGY4bGx2N2lFLWVTU1ZLVnR0T1FtaGdUOXlyaUhPeXlObEItRDlPRU1YTzFHRnIxSE5hX2FJcjc5NndPM0NldXBKbDhXRXhRNkJnMmJ3YmQ0YWRGc0x3ckhIWTJRMEozcXZZZmY1WHRrTzR6WTlGdlZqeWYxa3RQV2dIMkx3eVlvOE1V0gGvAUFVX3lxTE9IczJtWjczVHJMYzJ2RzdyYVJYY2F3Vlk5cHBXTmtST3pfT2pRb3JUdEJoamNrRGo5YXdTYVR4aVFtaFFSbUVqMDhDanA3VHFEVjhjbnFZaU5CQVMwcXlQbFZrUFNFSW5naVJ5NkNXb3hNSzV5UTNvb3BUdGZLQkhQZU9LUXQ2emZIX0ItQy1ybzg5WGktT2Y1WXRud1A5VjlYR1UyTks5MklVY3lSQzg?oc=5>
+- **特朗普** | VOA今日焦点 (2026年12月4日) 特朗普总统和美国科技业高管 齐聚台积电亚历桑那州扩厂典礼 <https://news.google.com/rss/articles/CBMia0FVX3lxTFA2YjBoc3NmMFdOVkwyQ296cmdXN19iRDByc3lZNDhNNUxrVDRXOFJBLTNFY1EzTDQwU2l3VzhRemc5NnRaRlZwdml5Xzd3NG1RVG5McDdYZldIeWJlSE45Z2tzcmxZeG9HMWZZ0gFuQVVfeXFMT0hEQnNjb3dEY0tFalUtY1AxWWxpdF9LaUJpdTVXNHpnV1cwNml3clU0enpFTzZkbEFfNnlEbUlNYVlvNjhLdE1FdHlHaHNqNnFqRmxYTnZMRkJNSjVkS0NRVG9DY2FGQ000emR6YkE?oc=5>
+- **特朗普** | 美国与阿塞拜疆签署全面战略伙伴关系宪章并解除第907条援助限制 <https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGUXdINEhrNTVVSEJBR0lVRWRoUTdYc2EyQS1DN2x4bXZPSzFSTTlfRzUteWlsZWRRWjRBVEhFTG5CTm9wMDRPZEZIaXhKRy1FQkxxTw?oc=5>
+- **特朗普** | [朝闻天下]美国 特朗普否认考虑撤换防长 <https://news.google.com/rss/articles/CBMidkFVX3lxTE9PQTJDRm5DdkFPLTVEa1BhNmR2eE1SWWJwanpIalR3cTF3Q1NUSXpOZ3FRdE9xZXdrbkRhNVpTWWp3VmVidmYtMW5QbjQ2U241U3czRVExNC04N0EwSERTeXAyV3hZQXlOWXRteE5MOWdyMWtwZlE?oc=5>
+- **特朗普** | 特朗普非农前夕再催美联储降息 炮轰FED患有“通胀焦虑” <https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BdlVZa3ZZR0psRVNsaGo3TXpXZnNpNEpyNTFMNWlPZXlEMUd3N1B6R2lrZTVXZmZMT29KS0F6d2hLa1U1MHJfTA?oc=5>
+- **Trump** | 特朗普总统表示，支持以色列恢复对伊朗的打击 <https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2NkdUIzd21OaWRVMnJqano2a0Z5dVNPYmNLbXFKTy1icHdKRGZ3Sjl0QnhEMUpvTk4ycTlqRHlYaldZVzVJN0FyTk16SVNpY1hZbnh1WS1uREYzb1pRd1FzQnl3NENBMmZLUFJLZG9Mc1NKSjB5Q0hUNUZwTnRacFBPYVY0R05hOWdmQllUOU5fVmktUG9NU0UwN0p4RmVTYm1td1ByTldFZjhl0gGvAUFVX3lxTFB0XzdfY2dLTFhVYWc1NlYtTDJrVzNBZFZzSllwdklLaFlCTWxrODM4WnRfNlJvX1Nla3RUSUNtTERiSkRIT3owaU51REpmZmoyQ2lMSlJueHJ1TlJHR2wwblRZV3VhbFRZVmxCekFvYzBQdmZFbU8welhIakdubHBidWhQRE52XzBhVnQyVEZ2VFphWF96LWhUU2hSTlhKU0JGcWV3ME5ManRUVjlDWXc?oc=5>
+- **Trump** | TRUMP OFFICIAL TRUMP价格、走势、市值和最新消息 <https://news.google.com/rss/articles/CBMi9AJBVV95cUxNNWt5dzBFSzMybWlSa3FiTmRQMVlneFZFZUgzU0xiNndCR1BEdGFta2F3d0t1QzJ4Rk1lZjJGWkdaR0M1dVBEeWNmYnhrV1lGWVhza25IV0ZGRDJ2cUJZeVpDNl9IZHUwc0M0SFNBTGwtUkF0WFp1bUtSbngwOVBSRV9hZmlSaU9STWtBcXBYZVVoS0JvQmFKUXVyUHd6dC00dDlsb1A1SmV0R0pzdXhvZmM1SEpta0k1eE9qN3dPczU3d0xoMGw1RTdIOHdqR0NMSDJZc29LLWtHbWVFX2xhM1JIZ1k3NXQ5X0lpQWFsNEhtVXo1SUc2UGg0OVBqNFQzMWhIYUFDbUpEUFZfcFRqTkE1amdDWFJtdEY3YVhOOGtsRTNGb3ZPaHJzczVYclMyeWtoYVVLbld5cDdCUWtCc0owNWdjb1ljRWZTajlRNWxpa2VaXzFsNDJnM2RVZmxJaFEyc000MlpSQk9kbllCNHJVX1U?oc=5>
+- **Trump** | 特朗普：英伟达完全依赖黄仁勋 <https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTlNWa2JxZkQwdFhYa0xReGs3TGZFSG8zRnBLZzVNV0dvbnpWV1lxNFN3Q3llQnhXYVp5RzZ6aGVHYTBBOTVmZ2NFQS1jT2pEektiQm1rOHhPRmxaX0JKOG4xTWFwUGF1WXFsclQzcm1NdjNsSFlUazBFSE44Q19ua2lkQTFNaERIdUxNSEtwWFloZEV4bWx5YklFV29NMDdxanZBV1ZldjFZWGp5Z2JCRlhsb2YzNjA2SVdickx3YnFsV3hOLU1uSFVxUTRtMEQ0UFU3S2oxT0czcDM5cmxSOTZpcGRrYUdxU1VLMDdYOGFfSVgycjBfVU9UX1k?oc=5>
+- **Trump** | 数据：Trump Media过去一小时转移575.5枚BTC，仍持约8773.5枚 <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vc0xkMFFnbG82R2xIdllLX2c4OHRWY3JGSmdpZWJENm5UbXhsSUVjU3dwT0hDWHFGczVqNHFZdTV5OExqMHl4Z1daSGJtaER0b2dHd3BCYjNzY2tEd0JMNjdwOU5YQzQ?oc=5>
+- **Trump** | 特朗普媒体据报因一笔2亿美元的比特币抵押贷款被要求追加保证金 <https://news.google.com/rss/articles/CBMiygFBVV95cUxPc1czZ083NV9INmJ3Y0pfVXlXcFdTd2ZQcmNjZlYwU1VDeU56aklCRTlyeU51VTNzQlI2QW9EYnZ6Q1RBRzdzNUlBTVZRTGJNQjlNMk9pS2JPNDRkY3paakdNN19GNUl6MzROVmllWm43QkU1azVQbWhOdFFXZVVLSWx2VVg1aWRUa24yMlEtekU4aGpHa1ByTW9NdmhvdjlCN3M2RmFfWW1INk9FZFpQbjRucUxabVdkTmw2NklienNLMDRQSTBLNHZB?oc=5>
+- **Trump** | 比特币暴跌击穿抵押线！Trump Media 紧急划转2500万美元应对 Blockchain.com 追加保证金 <https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtMlhfU1dtck1najhuWmdBaW1OTzRTc1ZiQWtiVzhzMGIyRjZpMzVzcHNFc21DS3BvT2tmdFRRNlRfcnlnWGFtZnZkWGFiX28?oc=5>
+- **Trump** | 比特币暴跌加剧特朗普媒体$2亿贷款的清算风险 <https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0dXcXo2U3F1X3EzenFQdGZaVDZvQlVfR09DV2E1eFItUGhkNDZLUm5zUW42NDlPMUZrcUt0RGo5Q3k2WlAyTGdDazJfSmNJOG5jZW10aGpSemE5dHBOVW11bDJSWTdEQkxjUS1lS0lxVl8tVk9iX0E4bEVXVl9PT1AxOGc0aV9Lenp5ZXVUT0d1VVZlbFlrWWhLUkFYYjV6YmNJZ2kzUUFVLVE?oc=5>
+- **Trump** | 特朗普总统给予63人赦免或减刑 <https://news.google.com/rss/articles/CBMimwFBVV95cUxQeDdFZE05cXkxdGhMR2dGa2JvY0g5NDgzb3UydUd4dF9jNFZqVGhQRDZYbmt5aUNJN0NqVDZDQUg1OGJxeWo4X1JWUjNWcmdISF9paVdiTENjVzBPY1B1ckNQbDRhWXdrc2RPbDVlSTZpSW5YYThaWDRaY052ZVk4RVVNczN1QTQxbjNPU0pOUVRGMDE5THMzVFluRdIBngFBVV95cUxQdUpjWEhVR0l3WU9EMUQ3ZmdrUGh2azJFclBVOUJWbm1mZjZoaVRzcWZsTHFOOGR5dVBfV29QcV9IY1hLWDVCcE9rTmJxWWVNSlNyZXdzdlQ2Xy13U2tkdHVqZFZOTVdRbHhvamliYS1TOW5wOW9yb19pQ0lHbU9EYWlnbWxVd1NzbnRDNEN3U3NwdDhNMjY5NVgtMTRVdw?oc=5>
+- **Trump** | 美法官批准肯尼迪中心关闭翻修两年 <https://news.google.com/rss/articles/CBMinwJBVV95cUxNNGlIUXFGbkg1ZG9FN3Z2ZVI2b3RBblk3czFVd0tqOGk1OEpUQ2o5UF9nblFLbWpBNmFOdjVGS0tRY1BEazVMd0FXN0dJS0RPdXlOS0gzY2JxNEFvbWNhd3VhRFVlRGNqNldpa2xXMGk0dG1TdEhGRGZZWDhXMkU0cWc5ZUJJeENrZnVmd0JVdGJQTEJfVENYVFByVnBIWGp5SHBXYnV6YThqVTBZZmJMUmQ2OU1lVGFETGUxNElXSzdwNlJZejFHUDdERUlRRktjODkxbFBweFFnX3lLcHFOeDItNkx6cG0yVXhtRjZfS21WODFzWElJbHRmVTVFUEhpMG5QT05WbmIzelI5RHZUVjV5SWc1WWNzaW1NUHBUbw?oc=5>
+- **Trump** | 特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会 <https://news.google.com/rss/articles/CBMirwFBVV95cUxNUHB0U1Vzb2xreHZsRWRDdjdPbkp4WDY2WG1YLWtjR0w2NFpjck9UM3Y1TDBQQ1VRN2dOaTFlTjFXUnhSNnAxU2pLeDBCNC1BU3BFYnBQSjhTYlAwYnROTHBocTAzekdEZkE3RE1FVWU1SWR1UHpiUVFWWXpjRkVTZlpfVUNXM0ROMk8wZ092VFlGMFY1WHRTTENyWFlsYVJQY00yZnBJckFzNXc4azJz0gGyAUFVX3lxTFBCWnRCWDFNZ2NqLWY3c0FQaGxRN3JnUURjOHFrR3Y5X0c5allfUF9lZUw5WE80cmpGUl9TakNabW5nOXpKT2dCM2tEZWZ1Yll0OG5HWWlCS3RPbWhQR0JvekNPa2ZVRXF4dTNaaXF5TUdubzhiNXkzXzh5Zm8teVItN01mN1FnaGVDS0MtSTkwMGEwTFplMGwwNVhRb2VNN2tIcFBkY1pRY0pnYUhidl9YdEE?oc=5>
 
 ### 2026-12-04 18:37  (23 条)
 
