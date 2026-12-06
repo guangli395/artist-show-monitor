@@ -1,186 +1,247 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-06 08:27**
-- 本轮扫到 17371 条, 新增 **25** 条
+- 最近更新: **2026-12-06 17:22**
+- 本轮扫到 17401 条, 新增 **30** 条
 
 ---
 
-## 本轮新发现 (25 条)
+## 本轮新发现 (30 条)
 
-### 周杰伦广州演唱会惊喜献唱《爱琴海》，歌迷直呼终于听到现场版
+### 王一博12月2日发新歌赵丽颖现身民政局当证婚人
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301aa5u.html>
+
+### 周杰伦广州演唱会大秀粤语90后的青春都刻在周杰伦的歌里
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r6tf.html>
+- 链接: <https://k.sina.com.cn/article_1887790981_m7085678503301erob.html>
 
-### 周杰伦广州演唱会首唱《爱琴海》，歌迷直呼终于听上现场版
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r6t4.html>
-
-### 周杰伦新专辑中《爱琴海》为何被歌迷称为最好听？
+### 张之臻周意现身周杰伦演唱会，周意不太会七里香
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b2qc.html>
+- 链接: <https://k.sina.com.cn/article_3744035207_mdf297187033016ug1.html>
 
-### 周杰伦广州演唱会《爱琴海》首唱，歌迷直呼新专辑最佳
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b2qa.html>
-
-### 周杰伦广州演唱会点歌环节连唱了哪些歌曲？
+### 周杰伦演唱会我终于看到了
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r6pi.html>
+- 链接: <https://k.sina.com.cn/article_2194868354_82d30882040025w8l.html>
 
-### 周杰伦在演唱会现场后台秀肌肉 刘畊宏：所以@ 周同學 平时都有在悄悄健身吗？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1308889783_m4e0412b703301l7qf.html>
-
-### 周杰伦广州演唱会嗓音状态两极评价：“超预期”与“破嗓”同现
+### 周杰伦广州演唱会问歌迷喜好，随即唱响黑色毛衣
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r6m8.html>
+- 链接: <https://k.sina.com.cn/article_1691507817_m64d25c6903301vsz2.html>
 
-### 周杰伦广州演唱会用粤语打招呼
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2605594314_m9b4e36ca03301b2gi.html>
-
-### 孙燕姿演唱会加价超周杰伦
+### 从周杰伦MV主角到饰演妖妃妲己 娜然嫁给霍启山绝不只是豪门花瓶
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2194868354_82d30882040025w0s.html>
+- 链接: <https://k.sina.com.cn/article_1699342637_6549e92d00101k3bg.html>
 
-### 周杰伦赚钱能力被低估，版权演唱会和代言成收入重心，年均5亿元居首
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7857201851_1d45362bb06801ltkm.html>
-
-### 多人强闯周杰伦演唱会绕过人脸检票
+### 从周杰伦MV主角到饰演妖妃妲己，娜然嫁给霍启山绝不只是豪门花瓶
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924060_m1d5ae195c03302hzof.html>
+- 链接: <https://k.sina.com.cn/article_3012540093_b38fb6bd00101ojek.html>
 
-### 广州演唱会多人破围挡硬闯！目击者：闯过人脸识别就能进场
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924075_1d5ae196b02001s7hj.html>
-
-### 周杰伦广州演唱会有人打开场地围栏强行闯入，民警已介入处理 广州地铁：因演唱会散场客流较大，邻近场馆地铁站将采取客流管控
+### 湖北12月演唱会门票价格大概是多少？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923944_1d5ae18e8020025fc4.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r702.html>
 
-### 当周杰伦站在我面前唱《枫》。今晚点歌夯爆了。周杰伦广州演唱会 周杰伦演唱会现场live 周杰伦演唱会点歌环节
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923942_m1d5ae18e602002hzy4.html>
-
-### 广州周杰伦演唱会偶遇拖总和新女朋友璐宝甜蜜约会 周杰伦广州演唱会 人字拖 榨菜厂
+### 周杰伦演唱会《等你下课》现场，温柔的旋律，唤醒学生时代的心动
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da02001tvae.html>
+- 链接: <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6qj.html>
 
-### 特朗普：美国已经切断了伊朗所有资金来源，伊朗总统在办公室穿着冬衣，因为他们没有暖气、没有钱也没有未来
+### 周杰伦广州演唱会点歌环节唱了多少首歌？
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-06 07:34
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE91TGptVjBVQmp3RjQ5NzdLWlBvVHlIR1RRWjlSekE0am9NS1dtNVBQMW0xV1AtMF9zX1J5T1kwbTlHaWY0SVBuYjJiSjZLZGlaZHJ2M2pCRk1lMWluWUY1aA?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b2v6.html>
 
-### 特朗普削减风能太阳能支持，美国新增电力装机却九成以上来自可再生能源，“阳光和风不必经过霍尔木兹海峡”
+### 周杰伦演唱会《以父之名》现场，万人屏息，等这一段横跨时代的序曲
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: DW.com
-- 时间: 2026-12-06 08:03
-- 链接: <https://news.google.com/rss/articles/CBMiugJBVV95cUxOX1ppNGNaOHJqcFBNLVVhYWlqc1R1MW9lYzhjOVVRQTF4dnRJcmV3TjBFYkp3Qkg1Zk9vYmhmVjVvRWVkeWFIWWFSeVJoVnBIRXk0cEVPc0ZaNElWTEpnR1Q4RUdJMXNpelRsNXhDbWFJaFZJRlFyRXlzekpzaEtOQXhJbE04LXNuaVd6UTI1aG1xVEIwVlFmbVJHcUdhMmVmMUNVcWJxSjBNeVRJRkZ3empjMWtqTUM3LVJFRUNvTlkzR1M4NGNzTFY0ZmMwdW92bHc1MktyQ2p6d2ExTm5Kc05sUmRvSm5LWFF6dFJyVEFybDJYLUdIYkM5UWhlZXNLYmVTbXhyeFZ5ZTRyWnRXVXJYeW9oZTRmQzdyMlZhMGh2N1hkMjB6UzFIeW1WejE0S0VydXkyS2RaUdIBugJBVV95cUxQUldOM3lMYjBEdXE4YzhlWFo1UFpiaGxrZWJaaWlCeldPXzBOVEhTM3VhRmtHZG5BemtDSXktRi1hSGdBdTR6ZUpHbWNsMmFIRFhQU2ZjWDFsVzJOcUNNNGFmLTlFUGJXaFd5VkE4MU5odVYxbFF6UmJWQzBIU0RjOHgteGR0RTZPWjBFLVN4enNUUXlWbVB4NnhUNkluUFRDU0hIOVRpdzhPR0xwdm01Mmw5N0tMQWZtd2owdW5jVHNoanlnSnlKRVdTd0RyLWV2Y0xjaTBhc3htNE04cHUwb1VXNVAwS05hQjZwV2tRbS1Hd01ndy1HeWtEVVY0ZGJUOEhJcUZtTEFqci1zel9zdENfSGJhYzdHNkFLdy0xVUlXRTc1TXFUZTNpeUZjSUxKUHVUbGJ0QWNQUQ?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6pz.html>
 
-### 78 岁前助手获刑半年，特朗普：没好好效力，这就是下场|唐纳德·J·特朗普|约翰·博尔顿_新浪新闻
+### 周杰伦演唱会《一路向北》，万人齐唱，所有遗憾都有了声音
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6pu.html>
+
+### 一场演唱会，把天河挤成什么样
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923944_1d5ae18e8020025fuj.html>
+
+### 周杰伦新歌圣徒现场，意气风发如20年前少年
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2640993657_m9d6a5d7903301f16q.html>
+
+### 周杰伦2026世界巡回演唱会广州站12月4日连开三场
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7295052889_m1b2d1ac590330224e6.html>
+
+### 有歌迷第一次带自家最小歌迷去看周杰伦演唱会，晒出这场亲子同框
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c033038ie9.html>
+
+### 周杰伦嘉年华演唱会广州站天河体育中心连开 周边交通拥堵
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301xt16.html>
+
+### 周杰伦广州演唱会Day2歌迷点歌《不能说的秘密》，海报制作用了心思喔周杰伦演唱会现场 周杰伦周杰伦广州演唱会热门
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879924061_m1d5ae195d02001r2zn.html>
+
+### 周杰伦广州演唱会，歌迷串烧三首歌把杰伦唱嗨了
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923674_1d5ae17da02001tvbe.html>
+
+### 是见到周杰伦的可爱女人 演唱会 从耳机到现场的青春 周杰伦演唱会 广州周杰伦演唱会
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879924061_m1d5ae195d02001r2xt.html>
+
+### 在周杰伦演唱会，当摩的de一晚
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vwkp.html>
+
+### 特朗普指责美联储利率过高，呼吁大幅降息
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-06 02:58
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mQkdWbE9jYy12UlFIaDYxZlcwQTQtM2N6UWR6ejMyNENiUHFVOW1rWUxVa25TSnZIU2tMOVphMW5DYUpxYkQxRmRRX2VWYXNRSUJIWVNOcEhjVG1Fd1NzOTZpbw?oc=5>
+- 时间: 2026-12-06 15:18
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wQ3BjS29CeEZsYmlkcC1xWGpxUUdYaTg5YWk2QzRtLVRLaXZpR0RCVGpZZkJuX1hDUEZnRnpWWVdWeEpPOWpyUXFScw?oc=5>
 
-### 特朗普对前顾问博尔顿被定罪表示他是“人渣”
+### 特朗普敦促美联储大幅降息
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-04 20:54
-- 链接: <https://news.google.com/rss/articles/CBMixAJBVV95cUxNQm9kTFlHc1JCaWlxTXhlX2FteUd2YXlJR3hkZ3BxYW5CTEQ0YUNWay1kYXJQMWl2Ny1tLVU2SUFtejItVHJ6YjdmRTBRU0Q1czFRcWVVRHV0NHNZMU5RU3hGMGZXVXI2V0ZMaUVkSy1wQkhCNDZZRGhiSEs2S2J0dUdIZUJGanBDcVRRTGt0bk9CSEd3M183M0NQeUR5cU5ZLWpNOExoWDB3MEZvZUR2VjVrMG04MFFHXzNlem9vZVpneHA0ZmNsSm5TeDhUOTNmMktMOG9tYlZnQmZlNDFSZFk4ZW5iNmpYWE5QZ3BVSHRwejBVU3NLZDRVeER4Q1RTNWlZOVV2UnlKOHJRRERjSHBIam9GVElwQjI5aC0xNGlkc19RbnVsMkJraDZMT0FXZGhZeHhVUFI5UEJKY3Z1RUd0YzQ?oc=5>
+- 场馆: 每日经济新闻
+- 时间: 2026-12-06 15:57
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE81MjUwVzNidVlsenZsYWVjbWdxYmdhdUtLUDhldlpFUEF4aV9SbzRKYVpoNjctV0s3YTZUYzVkcm15T0lsTkNFYXhfb2tOcGpybnNrMEJSTmxSZHNHT0RFYktsTUE5UQ?oc=5>
 
-### 特朗普儿媳力挺新任白宫新闻秘书：他知道如何在压力下发挥
+### 这个反华鹰派，被判刑了！特朗普发声
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-05 04:01
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE1NVFN1aGZ6WEozWHNzU0ZFa01XUVR3aVpqcnp2b1BjSHM5QnBIN2w0R2pzVEotNWZTRUwyM0hVUzR1cWNqTS0tS2gwX1JqNUdmSmx6MmhDcXMwSjYzSW01V3JqUW5wWkpOdUhEX19PMy05el91UU1wdA?oc=5>
+
+### 特朗普前国安顾问博尔顿获刑6个月
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-05 16:34
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1N0tELWlDRTVlQlE2eHhzYk52T0UyRVV5NkxtVXA1aGYta01abFVLbU1QWVlEX0k1bUpCMzc3Q2hrSVVzMHN0UjVHOFY?oc=5>
+- 时间: 2026-12-04 22:22
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzb2ZlZktQOTdWdVBtX0dnUGZYNFpScjNINmhvcDRJbUxabFRGNzJMZkIwaVpsUzJIbUd1X3dGNTAtZFVSV0VLSV9RMWlodl9kS0E?oc=5>
 
-### 特朗普：台积电将在美国生产全球首颗1.4纳米芯片
+### 台积电美国第五座晶圆厂奠基：将产1.4纳米芯片，投资总额说法现分歧
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网科技
-- 时间: 2026-12-06 02:07
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3ZXJYN0ZmSG5tRTZVZUpPNVBseDBvOGpfenU0Qk1Wb1NOZm9MQV90Y080WmM2YWJmclV4dVNfWmJUTlgwOHY5Q1RNRWI?oc=5>
+- 时间: 2026-12-06 02:42
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHczJkMFYycWRDYUpXZEJ0eUlmUXZWVTZkZUV1MUlyQmtRRk96NHZCTTEyUTJqelhmUU9BaGd0OENXdnR2VHZvbFN3S2I?oc=5>
 
-### 特朗普谈对伊军事行动：选举受损是“小代价”，暗示不排除再次动武
+### “我决定留着它”，特朗普顺走台积电动土典礼的“金铲子”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: Sohu
-- 时间: 2026-12-05 10:39
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUhLSVFzX3VDa053Sms4cjlWb0VlV0V2VDM5cTFnSEhkZ1A2TFBwczR2UHpUSlUxLTZoM1JPUUFyTUlQM3FscXhReWNCc2pYVmFMQk51RTlEWXRYb1FUNmwzSEd2V1RYbV9DUFZVNy1JTnNjQV9yRERlNXdzQjJsaDJiVml2dEdrUXhtdA?oc=5>
+- 场馆: 观察者网
+- 时间: 2026-12-06 09:00
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1vWGdLUi1EMmRXMDJmTnBEOEZyaC1McVQ2ZkVteGc0VHJLcldLeHpmRFlTcFZfbmkxZmVzcDZMcTByN1dzREFGUWY5eUhGNmhYOHM1N2U5c2hWUG9LV3RSY1dZNE1DNWRuN21NZllSaTBINkk?oc=5>
 
-### 特朗普任命前国安事务助理华尔兹为白宫新闻秘书 曾因卷入“群聊门”被解职
+### 美军F-16战机坠毁 特朗普轻描淡写神回复：“打得多了 偶尔总能蒙中点什么”网友：概率学原来是这样用的
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2026-12-06 03:55
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9jSlJkQ3NiTkd1dkRpbTVGU0xhQ1FtN1llTjVNZlVpVk1YZzNGRHpYeENmUC1vZEtBeHVOdmlJbFBLQmZkNklMcW5pNzluM2gydy1zTkFDNXN6Y1k5U2kyQWFUZ29FaE9NS3J0NktZVm5Ma1oxZnktRTFyT1NDQk0?oc=5>
+
+### 黄仁勋接受美参议院公开质询 特朗普仍力挺
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 财新
-- 时间: 2026-12-06 00:19
-- 链接: <https://news.google.com/rss/articles/CBMiakFVX3lxTE5oMm9TMjA3ZGluR2lRYnJlUXZzbjhqWE42MDFVQTgtTXFzUV9Qa244M0pOTFhvN0ZqWm1abFI1bTlXTVdZOGJaejBxOWZ3T2dvTXBGS1JTSmNFRHE4ZGVtRVdlSFNUSmhuNlE?oc=5>
+- 时间: 2026-12-04 00:15
+- 链接: <https://news.google.com/rss/articles/CBMiakFVX3lxTFB5NWZOZWxxdDR5MlVFU2kwMXhFN3k5TmVfNVhkTmVrWXR1YlNqdHNxcmloc054Ym1WaTZBdHJZbExyVF8tb1ZNMkdvRVFWSWVaeHFDTnFDNEcyVGhEYWhlQ2xBcVAwVlpfUHc?oc=5>
 
 ### OFFICIAL TRUMP (TRUMP) Price Today | Quotes & News
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: Moomoo
-- 时间: 2026-12-06 05:23
-- 链接: <https://news.google.com/rss/articles/CBMirwJBVV95cUxPQ3JieG91Tk05ZmwxTTI1b0pmRDFGODBneXdnWFlfZUtLZzI5dk1qZVRod2VLNFFkT1hEWjJWSVZBTmFBTzIxU3dEeFpWSmNzVE1nQmZkYTRfUWctM08yN0ZqVGROZE14QWxrZnVPWmRSaVRsSUhCX01UN0FESzRybnlscURJd2ZZOW50dDdlN0Q4aVRWRU9GSzdPZTBPSXNxZTctUGhmTVFuTEJEeEJzdk1HQXJLRWZsekZXbVVKMDNkMjJGem14dENKNEdBSTJ1OGxxeTJnUXJnRlZBZWVYYXJXZWNYenRUby1tU2J1N09CLVUyOF9IZ3NYNktOejE0R2lZYU1BV0YwYUNURGpGRlMwMlRMckJacXdISWQ2QkVQdnY5TFJvSUM2cElzTWM?oc=5>
-
-### Trump Media近1天转出1523.8枚BTC补充保证金，价值约7445万美元
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: TradingView
-- 时间: 2026-12-05 00:08
-- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zWjA0RUJTSl9MTWJzRUZVTmFocHFyVWlfbTBud1Y2Z3oxYy1Bd0pnZmNudjBrTUtHS1laNUVKZ2pDTVlpVVpfM3Z5YjB1UG9yQWZFMEFwYkpGT1BmOGZ6Z0V5bjJwUQ?oc=5>
+- 时间: 2026-12-06 15:00
+- 链接: <https://news.google.com/rss/articles/CBMi_AJBVV95cUxOOHRDSUE5RVNiVUVhV01zVUhZd1UxWmhQdjBRVWotOGNXZ1pBQTVwLV9PbGExWWREeTJXRGNPRzBHSlVBX1NGTVBmekVfUjVTOHdJd0FXcTgyZ1RuTEgzMXByUHZpbm1oaFY0bzRPM2tVd3d1V3lacm1TeEgyajB3Ty1tSUcyYlo2MXdNRkF3clRtTDhDaWE2QWlUb01Ic0N4aVYwaEpHRmo4N2FYdDQxM1VQUkU2bEd3QllDdzQySzAtRENuNkI1TE9kdUJkMXRYa3d3NzZNNThTTnpZUHJjaWVBeUcwYUlmcUlqa1Byb2NOMVVkRFBSdWRxZlhILUcwRGhwcTZBcXMybENRWWFSSzBYc0RleVJRVWVuWDladmMwOV9IQXp4SHhURDBYd1cyLUZMdHJ2NjVlZldVSlc1bU9iUWZpeGdFNTlOdmVyLVZUb050NjNHRjVsWHZZXzRfcU0xZDlpYm5MLVZ3Q1JuM2hDSmpKWERiUE5Zdw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-06 17:22  (30 条)
+
+- **王一博** | 王一博12月2日发新歌赵丽颖现身民政局当证婚人 <https://k.sina.com.cn/article_7785517961_m1d00d938903301aa5u.html>
+- **周杰伦** | 周杰伦广州演唱会大秀粤语90后的青春都刻在周杰伦的歌里 <https://k.sina.com.cn/article_1887790981_m7085678503301erob.html>
+- **周杰伦** | 张之臻周意现身周杰伦演唱会，周意不太会七里香 <https://k.sina.com.cn/article_3744035207_mdf297187033016ug1.html>
+- **周杰伦** | 周杰伦演唱会我终于看到了 <https://k.sina.com.cn/article_2194868354_82d30882040025w8l.html>
+- **周杰伦** | 周杰伦广州演唱会问歌迷喜好，随即唱响黑色毛衣 <https://k.sina.com.cn/article_1691507817_m64d25c6903301vsz2.html>
+- **周杰伦** | 从周杰伦MV主角到饰演妖妃妲己 娜然嫁给霍启山绝不只是豪门花瓶 <https://k.sina.com.cn/article_1699342637_6549e92d00101k3bg.html>
+- **周杰伦** | 从周杰伦MV主角到饰演妖妃妲己，娜然嫁给霍启山绝不只是豪门花瓶 <https://k.sina.com.cn/article_3012540093_b38fb6bd00101ojek.html>
+- **周杰伦** | 湖北12月演唱会门票价格大概是多少？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r702.html>
+- **周杰伦** | 周杰伦演唱会《等你下课》现场，温柔的旋律，唤醒学生时代的心动 <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6qj.html>
+- **周杰伦** | 周杰伦广州演唱会点歌环节唱了多少首歌？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801b2v6.html>
+- **周杰伦** | 周杰伦演唱会《以父之名》现场，万人屏息，等这一段横跨时代的序曲 <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6pz.html>
+- **周杰伦** | 周杰伦演唱会《一路向北》，万人齐唱，所有遗憾都有了声音 <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6pu.html>
+- **周杰伦** | 一场演唱会，把天河挤成什么样 <https://k.sina.com.cn/article_7879923944_1d5ae18e8020025fuj.html>
+- **周杰伦** | 周杰伦新歌圣徒现场，意气风发如20年前少年 <https://k.sina.com.cn/article_2640993657_m9d6a5d7903301f16q.html>
+- **周杰伦** | 周杰伦2026世界巡回演唱会广州站12月4日连开三场 <https://k.sina.com.cn/article_7295052889_m1b2d1ac590330224e6.html>
+- **周杰伦** | 有歌迷第一次带自家最小歌迷去看周杰伦演唱会，晒出这场亲子同框 <https://k.sina.com.cn/article_7810739724_m1d18e6e0c033038ie9.html>
+- **周杰伦** | 周杰伦嘉年华演唱会广州站天河体育中心连开 周边交通拥堵 <https://k.sina.com.cn/article_7811057114_m1d19345da03301xt16.html>
+- **周杰伦** | 周杰伦广州演唱会Day2歌迷点歌《不能说的秘密》，海报制作用了心思喔周杰伦演唱会现场 周杰伦周杰伦广州演唱会热门 <https://k.sina.com.cn/article_7879924061_m1d5ae195d02001r2zn.html>
+- **周杰伦** | 周杰伦广州演唱会，歌迷串烧三首歌把杰伦唱嗨了 <https://k.sina.com.cn/article_7879923674_1d5ae17da02001tvbe.html>
+- **周杰伦** | 是见到周杰伦的可爱女人 演唱会 从耳机到现场的青春 周杰伦演唱会 广州周杰伦演唱会 <https://k.sina.com.cn/article_7879924061_m1d5ae195d02001r2xt.html>
+- **周杰伦** | 在周杰伦演唱会，当摩的de一晚 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vwkp.html>
+- **特朗普** | 特朗普指责美联储利率过高，呼吁大幅降息 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wQ3BjS29CeEZsYmlkcC1xWGpxUUdYaTg5YWk2QzRtLVRLaXZpR0RCVGpZZkJuX1hDUEZnRnpWWVdWeEpPOWpyUXFScw?oc=5>
+- **特朗普** | 特朗普敦促美联储大幅降息 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE81MjUwVzNidVlsenZsYWVjbWdxYmdhdUtLUDhldlpFUEF4aV9SbzRKYVpoNjctV0s3YTZUYzVkcm15T0lsTkNFYXhfb2tOcGpybnNrMEJSTmxSZHNHT0RFYktsTUE5UQ?oc=5>
+- **特朗普** | 这个反华鹰派，被判刑了！特朗普发声 <https://news.google.com/rss/articles/CBMieEFVX3lxTE1NVFN1aGZ6WEozWHNzU0ZFa01XUVR3aVpqcnp2b1BjSHM5QnBIN2w0R2pzVEotNWZTRUwyM0hVUzR1cWNqTS0tS2gwX1JqNUdmSmx6MmhDcXMwSjYzSW01V3JqUW5wWkpOdUhEX19PMy05el91UU1wdA?oc=5>
+- **特朗普** | 特朗普前国安顾问博尔顿获刑6个月 <https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzb2ZlZktQOTdWdVBtX0dnUGZYNFpScjNINmhvcDRJbUxabFRGNzJMZkIwaVpsUzJIbUd1X3dGNTAtZFVSV0VLSV9RMWlodl9kS0E?oc=5>
+- **特朗普** | 台积电美国第五座晶圆厂奠基：将产1.4纳米芯片，投资总额说法现分歧 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHczJkMFYycWRDYUpXZEJ0eUlmUXZWVTZkZUV1MUlyQmtRRk96NHZCTTEyUTJqelhmUU9BaGd0OENXdnR2VHZvbFN3S2I?oc=5>
+- **特朗普** | “我决定留着它”，特朗普顺走台积电动土典礼的“金铲子” <https://news.google.com/rss/articles/CBMic0FVX3lxTE1vWGdLUi1EMmRXMDJmTnBEOEZyaC1McVQ2ZkVteGc0VHJLcldLeHpmRFlTcFZfbmkxZmVzcDZMcTByN1dzREFGUWY5eUhGNmhYOHM1N2U5c2hWUG9LV3RSY1dZNE1DNWRuN21NZllSaTBINkk?oc=5>
+- **特朗普** | 美军F-16战机坠毁 特朗普轻描淡写神回复：“打得多了 偶尔总能蒙中点什么”网友：概率学原来是这样用的 <https://news.google.com/rss/articles/CBMif0FVX3lxTE9jSlJkQ3NiTkd1dkRpbTVGU0xhQ1FtN1llTjVNZlVpVk1YZzNGRHpYeENmUC1vZEtBeHVOdmlJbFBLQmZkNklMcW5pNzluM2gydy1zTkFDNXN6Y1k5U2kyQWFUZ29FaE9NS3J0NktZVm5Ma1oxZnktRTFyT1NDQk0?oc=5>
+- **特朗普** | 黄仁勋接受美参议院公开质询 特朗普仍力挺 <https://news.google.com/rss/articles/CBMiakFVX3lxTFB5NWZOZWxxdDR5MlVFU2kwMXhFN3k5TmVfNVhkTmVrWXR1YlNqdHNxcmloc054Ym1WaTZBdHJZbExyVF8tb1ZNMkdvRVFWSWVaeHFDTnFDNEcyVGhEYWhlQ2xBcVAwVlpfUHc?oc=5>
+- **Trump** | OFFICIAL TRUMP (TRUMP) Price Today | Quotes & News <https://news.google.com/rss/articles/CBMi_AJBVV95cUxOOHRDSUE5RVNiVUVhV01zVUhZd1UxWmhQdjBRVWotOGNXZ1pBQTVwLV9PbGExWWREeTJXRGNPRzBHSlVBX1NGTVBmekVfUjVTOHdJd0FXcTgyZ1RuTEgzMXByUHZpbm1oaFY0bzRPM2tVd3d1V3lacm1TeEgyajB3Ty1tSUcyYlo2MXdNRkF3clRtTDhDaWE2QWlUb01Ic0N4aVYwaEpHRmo4N2FYdDQxM1VQUkU2bEd3QllDdzQySzAtRENuNkI1TE9kdUJkMXRYa3d3NzZNNThTTnpZUHJjaWVBeUcwYUlmcUlqa1Byb2NOMVVkRFBSdWRxZlhILUcwRGhwcTZBcXMybENRWWFSSzBYc0RleVJRVWVuWDladmMwOV9IQXp4SHhURDBYd1cyLUZMdHJ2NjVlZldVSlc1bU9iUWZpeGdFNTlOdmVyLVZUb050NjNHRjVsWHZZXzRfcU0xZDlpYm5MLVZ3Q1JuM2hDSmpKWERiUE5Zdw?oc=5>
 
 ### 2026-12-06 08:27  (25 条)
 
