@@ -1,298 +1,103 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-05 18:34**
-- 本轮扫到 17336 条, 新增 **44** 条
+- 最近更新: **2026-12-06 00:43**
+- 本轮扫到 17346 条, 新增 **10** 条
 
 ---
 
-## 本轮新发现 (44 条)
+## 本轮新发现 (10 条)
 
-### 王一博新歌LET GO上线，歌词写放手
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1780035495_m6a192fa703301suyf.html>
-
-### wngb新歌手势舞Let go 王一博新歌letgo
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301vr7e.html>
-
-### 蔡徐坤香港演唱会Day2开唱，TheDeadman舞台亮相
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6363486338_m17b4b188205301z235.html>
-
-### 吴艳妮在蔡徐坤演唱会清唱情人
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2060029603_m7ac98ea3033021aum.html>
-
-### 周杰伦演唱会串烧通常包含哪些经典曲目？
+### 周杰伦青岛演唱会与校园合唱《稻香》有什么关联？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i2tb.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r6d8.html>
 
-### 周杰伦广州站演唱会的点歌串烧环节发生了什么名场面？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i2t9.html>
-
-### 周杰伦演唱会的点歌环节有哪些令人印象深刻的名场面？
+### 周杰伦为何被低估？版权、演唱会与IP变现的长期赚钱逻辑
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923379_1d5ae16b306801ncax.html>
+- 链接: <https://k.sina.com.cn/article_7879923379_1d5ae16b306801ncbe.html>
 
-### 周杰伦演唱会串烧一响，全场两代人的青春同时被唤醒
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801i2t8.html>
-
-### 周杰伦演唱会串烧响起，两代人的青春为何同时被唤醒？
+### 周杰伦广州演唱会有人打开场地围挡强行闯入，警方介入处理
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923379_1d5ae16b306801ncaw.html>
+- 链接: <https://k.sina.com.cn/article_2182537064_m8216df6803301nw4q.html>
 
-### 娜然如何成为周杰伦告白气球MV女主角？关键经历解析
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879849295_1d5acf54f06801l00q.html>
-
-### 孙燕姿、周杰伦的演唱会你看了吗？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1651428902_m626ece2603301mbcc.html?from=ent>
-
-### 广州周杰伦嘉年华演唱会的门票什么时候开售？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r67s.html>
-
-### 周杰伦广州演唱会嗓音两极评价：是状态下滑还是期待过高？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b23z.html>
-
-### 周杰伦演唱会串烧一响，两代人的青春同时被唤醒
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b23r.html>
-
-### 广州演唱会的门票什么时候开售？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r65h.html>
-
-### 周杰伦演唱会串烧炸出两代人青春，万人合唱泪崩现场
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r63h.html>
-
-### 周杰伦演唱会点歌环节歌迷串烧了哪些歌曲？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r63d.html>
-
-### 周杰伦广州演唱会串烧我不配爱在西元前发如雪
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5450389695_m144de58bf03301ybea.html>
-
-### 2026周杰伦广州演唱会场馆座位图
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r614.html>
-
-### 周杰伦在广州演唱会上唱了哪首粤语歌被称广州限定？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b1wg.html>
-
-### 周杰伦孙燕姿演唱会叠加广州灯光节 36组光影作品亮相
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7492203886_m1be91f56e03301fz6o.html>
-
-### 周杰伦演唱会串烧唱哭全场：谁的青春里没有一首他的歌？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b1vg.html>
-
-### 周杰伦广州演唱会《淘金》，现场酷酷的唱rap太燃了！
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6jj.html>
-
-### 周杰伦广州演唱会粉丝点歌串烧，杰伦开心期待又得意
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811144604_m1d1949b9c033021av5.html>
-
-### 周杰伦时光机广州演唱会歌迷主题列车来了
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1923237421_m72a2462d03301jojm.html>
-
-### 周杰伦10后迷弟演唱会现场求签名
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2060029603_m7ac98ea3033021auf.html>
-
-### 周杰伦广州演唱会点歌环节连唱十首是真的吗？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b1u3.html>
-
-### 为什么同一场演唱会观众对周杰伦嗓音评价差异这么大？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b1u0.html>
-
-### 粉丝晒周杰伦演唱会应援造型，自称Jay的可爱女人
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923681_m1d5ae17e1033058dyv.html>
-
-### 没抢到周董演唱会门票的网友表示，那就先听他的歌，毕竟他来过自己的青春
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301vr79.html>
-
-### 警方回应周杰伦演唱会多人强闯围挡
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1801817195_m6b658c6b05301mb93.html>
-
-### 周杰伦广州演唱会首场点歌不能说的秘密全场大合唱
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c033038e39.html>
-
-### 周杰伦广州演唱会围挡被强闯 民警介入
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6105713761_m16bedcc6105302gp83.html>
-
-### 圆梦了。 周杰伦 周杰伦嘉年华演唱会
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vve0.html>
-
-### 孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://finance.sina.com.cn/roll/2026-12-05/doc-inkcccwf4461024.shtml>
-
-### 特朗普任命新白宫新闻秘书，华尔兹曾是国会对华强硬派议员
+### 美以伊局势：特朗普考虑重启对伊朗大规模打击，正在等待德黑兰表态；伊朗：寻求彻底结束战争，“非战非和”不可接受；胡塞警告沙特不安全
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-05 15:40
-- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxOOTFMTHMxcDhzMm5LV0JqdDVMVGpnQjFSNUxJOUE5d0YtMmVDNElvd0hmb0w1MmQ2Tmd2Z29wNHNVc3p4UWdraE1laEdTOS1oMWxfV3ZDVHJkVEhMbmxKMTE5VjBDamhSUnJrcm9jTDFFYjN3bW5PYVF1TEg4TzlMSkp1dHVwdjQ5bGhLcW5CTVlIZUx6SlJ5MWhNOTZqS09mMHVwalVlWdIBqgFBVV95cUxQNWlKY1V4ZkRfb3BET2ctVXpSb0JVV0Y5Rm40cXdUNXZtWFNjclBsVU5NamNsMTYwNUdNejdING1tcE5RMGdZaEczcWxYak5RZmpHUFhrRHNmUFlfZE40d25YdFpRNHp4anJvT1hPOWl3UmVKUzFRdUIxUTFONVpvSjl3NzZPMmVFdFluY3dxV0dQd21iQjRKbGJKdkc0QlA4dDZ2WURENml4UQ?oc=5>
+- 场馆: ThePaper.cn
+- 时间: 2026-12-05 23:00
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sNkR2QlJSZjhWcVlqZ2VMRkJMTWYySjRnZ3RlZVRsOHBDeUQwd3dHdk5iSi1RSFdwMEVIQUxjMmN1UjAtQzFQdjQ2MDd3M0pZSHdrRjZEdVhXZHNWZ19tTw?oc=5>
 
-### 这个反华鹰派，被判刑了！特朗普发声
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-05 04:01
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTFBNQU1BLXA0VHpzRzlLSUVuSW56ZWYtM21LQUNkLW80VTNrNWU5U3A4azVxQnVYbURKczY0VkZBU0tnRkVQbWZIbnE2dzB6bk1seE5QV2FlbXlUdzZGbmg4LVJsdDdKRjZkcWxpRkZsbFg?oc=5>
-
-### 特朗普称美军F-16战机坠毁原因不明
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新华网
-- 时间: 2026-12-05 00:43
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9Hd1huTUJiRHc1RE9mMlFWNmJoOWM3XzZrRUZFVmk2VkgwbTJyWEFBLXAwdnVfYUV1R2FSdnRiUzJvRjZnQXhzQlRFYl9LYjZJYmFUNmlDWDFqWU1XVHlaTG9KT3hPVVRFRHM2YUZYVWFkbGNaVURmZ1ZJbE1lZEE?oc=5>
-
-### 魏哲家：每次见特朗普 台积电都要追加1000亿美元投资！
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 驱动之家
-- 时间: 2026-12-05 13:47
-- 链接: <https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iRURReEV5cFQ0Umc0YWI5OG05ZjJ1TFpXdGFPWmFTeWlja2lmMVJkTlZIQWJJUkdXZ244Q2hJUktkNFhRajRyMDM3MktJXzc0djR0RmNIalk?oc=5>
-
-### 别人奠基撒土他捧金铲，特朗普这“顺手”带走挺有画面感|特朗普|台积电|金铲子_新浪新闻
+### 美国总统特朗普之子埃里克·特朗普加入一家专注于“特殊机会”投资的纽约对冲基金。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-05 13:57
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lTVlEbjdNRnNCTk9EWHh0cGVnaW5zQ2cyRUJncnpIN1hqSlp0WW44eHhzZHc2SGxZcm5FbW1iRFQ3dGh1cWZIaFNyaGx3UU5NLTBuSWRyR1k0NzZrdWVLWFZ5bw?oc=5>
+- 时间: 2026-12-05 15:39
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pUTJCZ1FXWFRfeXE2aVIzcm5QTzdndHZ0QnU3eHBnZjNPVTVrejAxOG8xdzlzcml6bG00ZWhqVld2Z0QyeWdrRDdXRQ?oc=5>
 
-### 特朗普称中期选举失利是解决伊朗问题的“小代价”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: Sohu
-- 时间: 2026-12-05 11:14
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZekN5a0V1M2lGeTVoX0ZWYlVRRVZZWEZHb3I1TS1YUVRyOW5nX2pFa25mQzhVTHNWWEVndE5QRU8wSzFHQzQ1aDY3U2xDLUhmcEE?oc=5>
-
-### 特朗普：中国4年建11座 美国40年1座 基建差距引反思
+### 特朗普：不赴美设厂企业恐面临300%的关税
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 中华网
-- 时间: 2026-12-04 03:33
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTFBISHBiaFlYSlA0VllCT0dVcnl2dnNOUWVVYWJDLXhjSmRtQVNrX0piNnJ6LXNHNE5xM1BOUVg1NnF5dGs2UEhFNy1ROUxuSVNBNTRUNzZ3azRQeFF0UlJoMlhNX2gtTVNnSXlRRkVoX1c?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-05 20:49
+- 链接: <https://news.google.com/rss/articles/CBMipgJBVV95cUxNLUgyMm0xekdpNWRodW9wQ25Fb0pheEFHaTlTQk94cHBIRThXSEFSUGZSdGlXTnpIY2JoZ2EzSEhKWnFzVWNOYUNiVFU4OWNGS2FzT216MHc0Vnd6Z2gyNVVZRVdGZl96RlkxNWRmSS1aQTlqRHYtZXNXWWlZMTRoUXZ4bWw2aHpJVldEWXRwNEI1SWg2c2ZReGFWNmFNUi00UGNBUlhVdFYzeU5XSkNaMkRLM194UTNWd2F6aG95R0ZxYXNtUzdPdG1NM3phWDZPYU42SWxRVXNZYmZZaXZpNkpFMWw4SHh2TkJBVkY3Qmc2Q0NIdTdzYmIxVFpMckZ5TU01VkJjYjd3YXU5aU5BNHdOd2t5SzdtOVJXYVZUVkhEVU1vbkE?oc=5>
 
-### 特朗普宣布迈克尔·华尔兹出任白宫新闻秘书
+### 特朗普称台积电将对美投资承诺增至3650亿美元
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 中国新闻网
-- 时间: 2026-12-05 15:17
-- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE43RDJCaGYxbXlveDNqU0xaUDhtZ1JRZmNUQ0d2Z2w3cVlWN3BndkxYS3RTaUcyWnpiMXVpLWJhUmZSTUxEbDVFVE9aZnphM0xtVUpKYndKZjZ6OFFwRFNZN054bTNWaTN1?oc=5>
+- 场馆: 新浪财经
+- 时间: 2026-12-04 22:37
+- 链接: <https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlpyYWlzNWVlb3I4OXgtakY2aUVfQXprb2NGNXRZbGd4VXNKLV9UZGhPcDUwOHI5OHMycEdMaVRRZkpfMjNlMFVtYmN4NnJFR0kxX2ZrSzdxanROYmVUcHFuMkhaZXpUUGItWG1nTGdOQW1zZFBlVEV6UTlmcXpVdUItX0taa1ZIWVNkRlhoV2hwV3E3ckhaWVJvbko?oc=5>
+
+### 伊朗拒绝“非战非和” 特朗普考虑恢复打击 美民众不愿战事扩大
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新京报
+- 时间: 2026-12-06 00:06
+- 链接: <https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jR2hBaWdoSnd6M0JOdW9Xc3l6aU5sRFJ3X1pqbUE2LUhZWlBOYjRLck5GV0ZOMk1wdTVJU3pzQWxJUXgwTW0yb3hjenB0eXRyaUhmbGNyYzJDb2lEV2d3cDlzS3o?oc=5>
 
 ### OFFICIAL TRUMP (TRUMP) Price Today | Quotes & News
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: Moomoo
-- 时间: 2026-12-05 04:25
-- 链接: <https://news.google.com/rss/articles/CBMisAJBVV95cUxORllFQW9seDg2anEtUGVScktONG13THRrcUxNd21SU0djZXlOYTcyMzhnN1ljS2VyaEI2a3FRVlJLZ3ZwTVNmcUpzSnNEbW5SajQ3YXZkeHpMUmFHV3pndnN0X01tdmhuc0NxTFMxWncyNExpMVRRZzg5QWZtMTZDNkdpSXE4c21zMWRUVHA1VncwWTlFbmlYWV9IOEMzeHg4dzBrbVBZQjlFSGVQNU14ZlV0ZTBzYjJuRzhyV1dQTXdKWmltQXVnMUhOdmVpdk9TV1E5azN6Smh4Y2ZwNGIwYy0zLW1FS0ZIbjRfNmZlN2d2UHRObm44VUxQaFJaeFIzYWJNVXFTSDhTcjhUWU9VV2lzU1ExZDB3THFCRGhYUjJfcGpBcS1mUloyREszTGYy?oc=5>
+- 时间: 2026-12-05 17:03
+- 链接: <https://news.google.com/rss/articles/CBMingJBVV95cUxOLXkwemVCSjNrZ2F5ZXc3a2ZTeV81TDlES3pfN29hZHM1ckNrSnBRcUJhaGhuRmZEX0RfTFJpSVdUa0NOSTE0N3NCczF6dWVJRFl6OXlINk5vTnJ3M2RNb29UNk5FZHNBRmY4aGdDWHlfQ1VMVkpXNi1JaWlOQVFZaHR5eG5kbTczMFRNVWl1NWtpdnplbW5WanZkNnAtbzRuVEVWMWgySWtqX1c3bGxlT1VOamZPWDEzQy11NW93M3psaWxBazV0TmRnZF9ndEVtNUV5X0szaS0tNFNKUC03WExMbEMxYkp6MWZZci1yZ3gwbThRb00zSUE4ZlJMeHY3SC1XSUVyM3RQVVE0ZllWenZQMFJ6VlRxM2hpbEpn?oc=5>
+
+### Trump Media近1天转出1523.8枚BTC补充保证金，价值约7445万美元
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: TradingView
+- 时间: 2026-12-05 00:08
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Dc0lHQlBzaTUtQlNFc0VVMXBoRDNwWjR4Q212ck5rdVdiN1ZMSFctbzhQVmNLdUJaU0xaczJ5VVlwZ3dPNUlWaV9RMm1Fbkx4VDk1ajNTZWFBN09WbGJuNTk2djktdw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-06 00:43  (10 条)
+
+- **周杰伦** | 周杰伦青岛演唱会与校园合唱《稻香》有什么关联？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r6d8.html>
+- **周杰伦** | 周杰伦为何被低估？版权、演唱会与IP变现的长期赚钱逻辑 <https://k.sina.com.cn/article_7879923379_1d5ae16b306801ncbe.html>
+- **周杰伦** | 周杰伦广州演唱会有人打开场地围挡强行闯入，警方介入处理 <https://k.sina.com.cn/article_2182537064_m8216df6803301nw4q.html>
+- **特朗普** | 美以伊局势：特朗普考虑重启对伊朗大规模打击，正在等待德黑兰表态；伊朗：寻求彻底结束战争，“非战非和”不可接受；胡塞警告沙特不安全 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sNkR2QlJSZjhWcVlqZ2VMRkJMTWYySjRnZ3RlZVRsOHBDeUQwd3dHdk5iSi1RSFdwMEVIQUxjMmN1UjAtQzFQdjQ2MDd3M0pZSHdrRjZEdVhXZHNWZ19tTw?oc=5>
+- **特朗普** | 美国总统特朗普之子埃里克·特朗普加入一家专注于“特殊机会”投资的纽约对冲基金。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pUTJCZ1FXWFRfeXE2aVIzcm5QTzdndHZ0QnU3eHBnZjNPVTVrejAxOG8xdzlzcml6bG00ZWhqVld2Z0QyeWdrRDdXRQ?oc=5>
+- **特朗普** | 特朗普：不赴美设厂企业恐面临300%的关税 <https://news.google.com/rss/articles/CBMipgJBVV95cUxNLUgyMm0xekdpNWRodW9wQ25Fb0pheEFHaTlTQk94cHBIRThXSEFSUGZSdGlXTnpIY2JoZ2EzSEhKWnFzVWNOYUNiVFU4OWNGS2FzT216MHc0Vnd6Z2gyNVVZRVdGZl96RlkxNWRmSS1aQTlqRHYtZXNXWWlZMTRoUXZ4bWw2aHpJVldEWXRwNEI1SWg2c2ZReGFWNmFNUi00UGNBUlhVdFYzeU5XSkNaMkRLM194UTNWd2F6aG95R0ZxYXNtUzdPdG1NM3phWDZPYU42SWxRVXNZYmZZaXZpNkpFMWw4SHh2TkJBVkY3Qmc2Q0NIdTdzYmIxVFpMckZ5TU01VkJjYjd3YXU5aU5BNHdOd2t5SzdtOVJXYVZUVkhEVU1vbkE?oc=5>
+- **特朗普** | 特朗普称台积电将对美投资承诺增至3650亿美元 <https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlpyYWlzNWVlb3I4OXgtakY2aUVfQXprb2NGNXRZbGd4VXNKLV9UZGhPcDUwOHI5OHMycEdMaVRRZkpfMjNlMFVtYmN4NnJFR0kxX2ZrSzdxanROYmVUcHFuMkhaZXpUUGItWG1nTGdOQW1zZFBlVEV6UTlmcXpVdUItX0taa1ZIWVNkRlhoV2hwV3E3ckhaWVJvbko?oc=5>
+- **特朗普** | 伊朗拒绝“非战非和” 特朗普考虑恢复打击 美民众不愿战事扩大 <https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jR2hBaWdoSnd6M0JOdW9Xc3l6aU5sRFJ3X1pqbUE2LUhZWlBOYjRLck5GV0ZOMk1wdTVJU3pzQWxJUXgwTW0yb3hjenB0eXRyaUhmbGNyYzJDb2lEV2d3cDlzS3o?oc=5>
+- **Trump** | OFFICIAL TRUMP (TRUMP) Price Today | Quotes & News <https://news.google.com/rss/articles/CBMingJBVV95cUxOLXkwemVCSjNrZ2F5ZXc3a2ZTeV81TDlES3pfN29hZHM1ckNrSnBRcUJhaGhuRmZEX0RfTFJpSVdUa0NOSTE0N3NCczF6dWVJRFl6OXlINk5vTnJ3M2RNb29UNk5FZHNBRmY4aGdDWHlfQ1VMVkpXNi1JaWlOQVFZaHR5eG5kbTczMFRNVWl1NWtpdnplbW5WanZkNnAtbzRuVEVWMWgySWtqX1c3bGxlT1VOamZPWDEzQy11NW93M3psaWxBazV0TmRnZF9ndEVtNUV5X0szaS0tNFNKUC03WExMbEMxYkp6MWZZci1yZ3gwbThRb00zSUE4ZlJMeHY3SC1XSUVyM3RQVVE0ZllWenZQMFJ6VlRxM2hpbEpn?oc=5>
+- **Trump** | Trump Media近1天转出1523.8枚BTC补充保证金，价值约7445万美元 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Dc0lHQlBzaTUtQlNFc0VVMXBoRDNwWjR4Q212ck5rdVdiN1ZMSFctbzhQVmNLdUJaU0xaczJ5VVlwZ3dPNUlWaV9RMm1Fbkx4VDk1ajNTZWFBN09WbGJuNTk2djktdw?oc=5>
 
 ### 2026-12-05 18:34  (44 条)
 
