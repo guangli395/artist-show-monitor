@@ -1,112 +1,378 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-07 04:29**
-- 本轮扫到 17429 条, 新增 **13** 条
+- 最近更新: **2026-12-07 16:00**
+- 本轮扫到 17478 条, 新增 **49** 条
 
 ---
 
-## 本轮新发现 (13 条)
+## 本轮新发现 (49 条)
 
-### 王一博新歌letgo发布 小蓝猴也跳letgo了
+### 王一博新歌Let Go适配古筝旋律入耳
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923507_m1d5ae173303303o41z.html>
+- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302kn2k.html>
 
-### 周杰伦赚钱能力被低估，版权、演唱会和代言成收入重心
+### 让我们用王一博的新歌《Let go》打开甘孜美景
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811209036_m1d195974c03301q3cn.html>
+
+### 蔡徐坤的演唱会各行各业都来捧场了啊
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301twk9.html>
+
+### 蔡徐坤战胜99人拿下主题曲c位！ 蔡徐坤 ｜张艺兴 ｜偶像练习生
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302kmz1.html>
+
+### 周杰伦演唱会《告白气球》，氛围感拉满的现场！
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7857263936_1d454554006801vgkl.html>
+- 链接: <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6z7.html>
 
-### 周杰伦未来还会在更多城市开演唱会吗？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r7ep.html>
-
-### 周杰伦演唱会首唱2026年新歌《圣徒》
+### 周杰伦郑州演唱会具体是哪几天在奥体中心举办？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2194868354_m82d30882033025wbb.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r88b.html>
 
-### 普京拒绝特朗普：不去！
+### 周杰伦2027郑州演唱会的门票什么时候开始售卖？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r889.html>
+
+### 周杰伦郑州演唱会2027年6月连唱三场？审批信息曝光
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r888.html>
+
+### 周杰伦在广州演唱会前和张之臻一起打网球，感觉是天体？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811107090_m1d194091203301bfqt.html>
+
+### 周杰伦悉尼演唱会《我不配》完整版
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923946_m1d5ae18ea033042phc.html>
+
+### 周杰伦2027郑州演唱会获批 6月18日至20日主题双截棍
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2716593467_a1ebed3b04002lyw6.html>
+
+### 周杰伦演唱会唱回到过去，网友发问怎么回到过去
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6yu.html>
+
+### 周杰伦在演唱会上看到手伤歌迷后具体说了什么关心的话？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b3wy.html>
+
+### 周杰伦嘉年华巡演广州站尾场的点歌环节氛围如何？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b3wx.html>
+
+### 周杰伦广州演唱会歌迷点的《白色风车》为什么被称为稀有曲目？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r84u.html>
+
+### 《白色风车》这首歌周杰伦在前面几场演唱会都没唱过吗？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r84t.html>
+
+### 2027年周杰伦内地巡演还有哪些城市会举办？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b3wo.html>
+
+### 周杰伦郑州演唱会时间曝光！2027年6月连唱三天
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b3wn.html>
+
+### 周杰伦郑州演唱会审批信息曝光！连唱三场时间定了？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r84g.html>
+
+### 周杰伦演唱会《一路向北》，满满都是年轻时的回忆！
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6yc.html>
+
+### 昆凌现身孙燕姿广州收官场 巡演座无虚席
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1645770900_m6218789403301yqbf.html>
+
+### 昆凌现身孙燕姿广州巡演，周杰伦同日开唱
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6579088986_m18824ee5a03309g8jn.html>
+
+### 昆凌没选周杰伦，孙燕姿广州巡演收官
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6579088998_m18824ee6603302knb2.html>
+
+### 周杰伦演唱会明年落地河南
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1733763180_m6757206c03301ddbj.html>
+
+### 周杰伦未发布曲纽约地铁配合纽约华人遇害游行
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923856_m1d5ae189003301pfh5.html>
+
+### 周杰伦2027年郑州演唱会双节棍主题开票
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1835415447_6d66379704001k524.html>
+
+### 周杰伦：演唱会前和 张之臻 简单打一会儿球，热热身！
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1850268574_m6e48db9e03302ev9t.html>
+
+### 歌是王牌，球是彩蛋，周杰伦演唱会上秀球技，歌可以晚点唱，球不能不投
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1646880181_m622965b503301fzlz.html>
+
+### 再见了广州的歌迷 明年广州见周杰伦广州演唱会 周杰伦
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f02001vtza.html>
+
+### 爱你没差 周杰伦广州时光机演唱会点歌
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vytq.html>
+
+### 华师图书馆外文学院乐器演奏，周末省考广外考点，返程顺路听周杰伦演唱会，舍友带回本科最爱凉拌
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811159558_m1d194d60603301r7pt.html>
+
+### 周杰伦广州演唱会大秀粤语90后的青春都刻在周杰伦的歌里
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5822812020_m15b110f7405301nwlv.html>
+
+### 幸运广州 能和哥说上几句话真的很感动时光机送给广州的歌迷～周杰伦 周杰伦广州演唱会 周杰伦演唱会 jay
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f02001vtyr.html>
+
+### 我看看有多少人会唱这首歌～周杰伦广州演唱会 周杰伦演唱会 爱琴海周杰伦
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923942_m1d5ae18e602002i4v2.html>
+
+### 周杰伦广州演唱会 等你下课
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vyfp.html>
+
+### 多人强闯周杰伦广州演唱会与保安冲突
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2001530981_m774cf06503301lnwy.html>
+
+### 最豪庭的一场《安静》 周杰伦 周杰伦演唱会 周杰伦广州演唱会 安静
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879924057_m1d5ae195902001v0as.html>
+
+### 周杰伦演唱会现场失控！有人强闯铁丝网，高喊付了钱就可以？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923674_1d5ae17da02001twdu.html>
+
+### （时光机）来自潮汕胶己人的点歌 周杰伦 演唱会现场 周杰伦演唱会 广州时光机 广州周杰伦演唱会
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923942_m1d5ae18e602002i4ih.html>
+
+### 周杰伦广州演唱会歌迷玩串烧，直接把周董唱嗨了
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923704_1d5ae17f8020022nxr.html>
+
+### 二级平台最低票价7778，孙燕姿的演唱会溢价，为何比周杰伦还高？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923674_1d5ae17da02001twdv.html>
+
+### 英伟达丑闻令对华鹰派更有底气，特朗普对华休战面临考验
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 华尔街日报中文网
+- 时间: 2026-12-07 02:43
+- 链接: <https://news.google.com/rss/articles/CBMi-wJBVV95cUxPU1VtSUtiRnViSFYydE1OVy1jcDJvNlEyUmlJVEY4SkJDdFJmR05VdFFsd0VsLW9VRDJlM1VXdWZEbmpuT0x6bFpqTnh4VFFtS0paS29lVEh5YXAyTUcwdnlBemVnNHVlWWowVXZ0Mm1UUUJmTHdOYk9pT25ob0dWdVctczdlVjdfWmYtVkFoU2hoVjVUOUthcEw2NDhqdk5UUkU1NlhpVEd0NUxaQlBlMElSLXlkOW1yZnBPSmdkZnV1bTJ4VnFlSEdwRVJPUTZEVnlrOXJjT3pCRWppc1B3UGZlMzRHdGE1MS15enFWVVZLQm1yX3NvcjlLMVhHOG9nbmFJdlN2ZUUzNlJ6VnVsQnZ2eWhmLWlVTy1oV041OVVqWnBKbDFSeEVSTV9kY1JRLS1oNmsyYWJObzRSUkVHRkhFRFJMODBsU2E4S0VQZ2hpdTQ1MEhVWDJFdjBxUTdLY3FIVXp4QUZjQmlycHNpUGE0UFhqWVpRVGlF?oc=5>
+
+### 中国厨师地铁遇袭身亡后，特朗普表示联邦政府愿意协助纽约消除犯罪
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-07 15:03
+- 链接: <https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWUpubmtMT3RrTmYyaTZBS1dYa3dETXNLb1h2UjI3dk90bm5YVFBrTlNWY3BoSy1mZl9oMFRsYWw3RG1RMW5FdmlJTGpIQTRVOVFXeDBpZ3B2dFVrd2xWSUxoZ3I4Ny1lNFV5N3E2dmJaM2pZQTNWMWRpQnZpQlp0a01RbEoxT051a2NjU1NHd0o4bWl1NFhsR05OQ0VTR1BGTlBTY1oyNFdyQlRGYjE2dnF5X0g0aFN0UnpGVm5hdDJ3bmI4bmZDOE5WM3VYRlVQTWRGWjU1bDVKek5p0gHfAUFVX3lxTE01ZGZmeTYzSm52V2ZjWnFLbFdYRUI0bE43WXE3VWhNNEI0dDhHSldnd3Z3eHJJazRLcjM4clNkZGFMZS1jckVfMGJiZ3pkSlBaMk9zLW1uVzZRY010azlFdUlsZ1B3TFhmSzFHRHZzM1k0M2ZBMnpPY1RYQ0VGQTVla2dPU2NnR3dGdHhpc3E1RFM5aTJXR2lnUXZOTi1KZEVFeWJqV0ZoZWp6bklucVN1WVNDQ25TUjlmTlJ5cUNtT2o0UDE4RURWdHRyYXk3ZXVKRWhxVmpWS3pzQ3FzRFE?oc=5>
+
+### 纽约市长称与特朗普通话：已批准为梁杰财家人发放签证
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 中国新闻网
+- 时间: 2026-12-07 05:27
+- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XUkhaMUJUWGFsQkNuS0c3NWQxM0pFMDBJak9adDZwbFhzX0c0UWxubVlURzZER2JKV3Vnd3M2dDlidUFPUy1EalExUUpLbkc3M3I4dXIxV2hramo2S0dXX01TejN4X3pW?oc=5>
+
+### 特朗普女婿称普京“政治大师”，欧盟官员：看他的采访很痛苦
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-06 23:54
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KQmQ3WU9PQjMwX1ltYy1PYkRLZjdlVlZfLTJhMmFYeUZ2c2h6Rlg1TDk3am1nZlZGZ0huOUhvT2ptVV80QVI0YmkzeHo?oc=5>
+- 时间: 2026-12-07 00:46
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCQmV5LVFCOVBEblk4c2Y4VVJ6ZUJ5MVg2ZGVVbW9WanA1VElBTUh5eG13R2ZJbmxwN3VFTjhoZnBsd0hORVh4TlB1eGY?oc=5>
 
-### 美国邀普京出席G20 泽连斯基问特朗普：谁才是老大？
+### 泽连斯基抱怨未获邀请，特朗普顾问明盘了：你又不是成员…
 
 - 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-07 06:35
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBoY0o2UjQ4MG5sRl9WVUxRUG9sd20tUWFDMXowaTlaN3V6dV9vVEJOdDdmZGpmV3I2aVhmYnlsWDZqc05GaExwN2xySjkwVUNQM09WX3EyZURMb0RZTjB1VW5JUkFXZmQxRS05YlFiZVpvUTA?oc=5>
+
+### 胃口越来越大，特朗普喊话台积电再投钱
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-06 22:52
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE41NHF1Q1l3anNrcG1Vb3hEaEMtU1FRbHFCUG5PQkZTZl9aeXVhc09TV1h4MVR5UjhnQ1VHZ09oTV9VLUZhU2EwSzlXVVA?oc=5>
+
+### 埃隆·马斯克：SpaceX股票将在一周内进入Trump Accounts
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: IDNFinancials
+- 时间: 2026-12-07 11:00
+- 链接: <https://news.google.com/rss/articles/CBMimgJBVV95cUxQeDRKX2g4R0pfYVlmMkFQeGpDUG5qZ3pZSlNxRFdfNmQ2Y2hiU2RuTENpQTg5bXFoZkcyMzlSdFpKal9yZjNBeWUxelF0MlRFNGRySlJXOWdKNDBPdVp5cTJPQU84MlJ6ZUlOd3F6bVdkNk9teDVSeEk0a3hjYTFlc2hTUVRzbkFYa1B4QWtDN1pnUE1fY29SUzAzTkdEX3YzMTcxTkVZandUMnAxNUtpaGcyR25EZFRjcjNfMHNZMUNyZ21ZZDhzdTI5dF96RVpKbWJiTUlsR2FuYllzQVIwV1lEbG1KUUpTaWcwYkl5S1hkMjBpVGNURVVfMXNVUlpKb0RlQ0Q1ajh3QWVSNWMxX21fRFBGRXBhc3c?oc=5>
+
+### 美越贸易谈判关键之际 越南领导人苏林拟会晤特朗普次子
+
+- 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: 联合早报
-- 时间: 2026-12-07 01:05
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5QN3RDaDJ4NVAzTldjbzYwTUQyVmd1YUMyeUJzRlcwSnBiT0VqTnphaFlFY00yQVloVjVPakxsZFAzb3VnQVQ3blNUYUh5amZDcS1oZDVKUTEyNnZDWEs1a1ZwNkdEVC1pcEtr?oc=5>
-
-### 世界科先声：为圆特朗普制造回流梦，赴美六年的台积电经历了什么？
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-06 23:31
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE1XNlBlSjQ1dVpodUQxTHhZQVNVR1VZZUxjSjFEQU90Tm13ckpMb0ZRN2dIVlNDeDA2cTZHaG9rUFc1RFFGZy1qcHRta0hfYzIydFFyc040ZWpaSGR5UVc5RVllSEp2a3d2UWZVWUFzdVNVUQ?oc=5>
-
-### 特朗普再批美联储利率过高，要求大幅降息
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-07 03:24
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zOUhOZ2Z5ZGVnRk9sRkdtdUI5UEJqTHRWdXlVazl1bWppV3pBckI3VEFYSUhxalNlSGNsdEgzUTQyWW93VDhKZVlCWUZRekphanJ2VXdPWU82aVZsaGpmYw?oc=5>
-
-### 特朗普怒批美联储利率过高，要求“大幅降息”！-市场参考
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 金十数据
-- 时间: 2026-12-06 07:11
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RRThoN2xNaW5lN3pNemg3OXdXX2xsQ0kxNHFjaDg5TDdsQWFBVUdRWFdqYWk1SndJeVNDZEFhSURseDk0aXZyVEhaTnJTcXc?oc=5>
-
-### 特朗普喊话纽约市长：只要打个电话，我会出手
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-07 02:19
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9yMnF1N0FOeWx4b1NiZU9CX1VsU213Y0ZFTXR1aV9lM1czeTJVTDVrNzE4NDY0ZnFzM1Jtd2dEQW90VXdzWUkwSDVCRTN3VXg1cDBkX1g4R1JYb0RUWEtsSDFMMlExU0pMZWViTWZMVEg2QXM?oc=5>
-
-### 特朗普回应华人厨师遭少年围殴致死案：已做好准备帮纽约摆脱犯罪
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新蓝网
-- 时间: 2026-12-07 02:16
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RcW5Hd3l1T2F2djVJYmJPcUY3X3F5UjFpdldxLUZZMExFcUt4SW1aQkFSSjdaUnhXX3RRUHByRFhlal8tZ0hiTjNpWlY1UGM?oc=5>
-
-### 泽连斯基到访英国
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-06 20:48
-- 链接: <https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2R3QWhpQVNwWWJSUk9FSllFZU9JajkyUzRHNmdzUGphbDFZV0ViVHhTajVaclJaWWU2aG5RY1NoYzdIOE1GUkw4Z1ZOekExcHV5OHVleTJOaDlYdk1HajNrZWowSXdVTVlIVW14ZnNqc3EzdW1Udk50UU1oVjROei1zOG9WdF9haVhJLTVaaVpkLWd6eG8wOWx1Nmx2VFdlUkwxV0p0RXllbGx6YjEzT1R3NkFGWGtLelpJcnpGMA?oc=5>
-
-### 黄仁勋遭参议院严厉质询　美国科技巨头的考验或才刚开始
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: BBC
-- 时间: 2026-12-07 00:42
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QcXpLdXg5MGh4dnZ5TVVHbjlCYzlpWS10N0NKSVFqazV5SHhQWW4zdXNJM2pnTHJ2YVJwQ1RXUjFHTFBQZHpoUlEzNGphVEJSeEp5UjJOMzBhQll6S2NKTHhGWG9NVW_SAWxBVV95cUxNNllua0I1c3czUXBTVEdNT1lsR3NHc24zdEQzY21GLVd0ZUxrRDVVbm4tSVh2Si0ySmtGZ1FSWTdGQmlDajZ5NG1jTEgtek55TkQzcGg2clNlX01ZdkU2THNXZmVpejNiSnE0a0Q?oc=5>
+- 时间: 2026-12-07 07:31
+- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oMW5jRnVuZTNhVlR4dS1WVi1mZF9GYmRabFViWG1hamhUVm9PN2NfWXNjWVZyeF9sY1phZkNQRFBka0ZhYVdNX1JfTmRRVUxBZm5nelRwWUNkSTdOOXplQWFwd1pDU1JB?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-07 16:00  (49 条)
+
+- **王一博** | 王一博新歌Let Go适配古筝旋律入耳 <https://k.sina.com.cn/article_7811249616_m1d19635d003302kn2k.html>
+- **王一博** | 让我们用王一博的新歌《Let go》打开甘孜美景 <https://k.sina.com.cn/article_7811209036_m1d195974c03301q3cn.html>
+- **蔡徐坤** | 蔡徐坤的演唱会各行各业都来捧场了啊 <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301twk9.html>
+- **蔡徐坤** | 蔡徐坤战胜99人拿下主题曲c位！ 蔡徐坤 ｜张艺兴 ｜偶像练习生 <https://k.sina.com.cn/article_7811249616_m1d19635d003302kmz1.html>
+- **周杰伦** | 周杰伦演唱会《告白气球》，氛围感拉满的现场！ <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6z7.html>
+- **周杰伦** | 周杰伦郑州演唱会具体是哪几天在奥体中心举办？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r88b.html>
+- **周杰伦** | 周杰伦2027郑州演唱会的门票什么时候开始售卖？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r889.html>
+- **周杰伦** | 周杰伦郑州演唱会2027年6月连唱三场？审批信息曝光 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r888.html>
+- **周杰伦** | 周杰伦在广州演唱会前和张之臻一起打网球，感觉是天体？ <https://k.sina.com.cn/article_7811107090_m1d194091203301bfqt.html>
+- **周杰伦** | 周杰伦悉尼演唱会《我不配》完整版 <https://k.sina.com.cn/article_7879923946_m1d5ae18ea033042phc.html>
+- **周杰伦** | 周杰伦2027郑州演唱会获批 6月18日至20日主题双截棍 <https://k.sina.com.cn/article_2716593467_a1ebed3b04002lyw6.html>
+- **周杰伦** | 周杰伦演唱会唱回到过去，网友发问怎么回到过去 <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6yu.html>
+- **周杰伦** | 周杰伦在演唱会上看到手伤歌迷后具体说了什么关心的话？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801b3wy.html>
+- **周杰伦** | 周杰伦嘉年华巡演广州站尾场的点歌环节氛围如何？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801b3wx.html>
+- **周杰伦** | 周杰伦广州演唱会歌迷点的《白色风车》为什么被称为稀有曲目？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r84u.html>
+- **周杰伦** | 《白色风车》这首歌周杰伦在前面几场演唱会都没唱过吗？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r84t.html>
+- **周杰伦** | 2027年周杰伦内地巡演还有哪些城市会举办？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801b3wo.html>
+- **周杰伦** | 周杰伦郑州演唱会时间曝光！2027年6月连唱三天 <https://k.sina.com.cn/article_7879776356_1d5abd86406801b3wn.html>
+- **周杰伦** | 周杰伦郑州演唱会审批信息曝光！连唱三场时间定了？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801r84g.html>
+- **周杰伦** | 周杰伦演唱会《一路向北》，满满都是年轻时的回忆！ <https://k.sina.com.cn/article_5892806894_m15f3d18ee03301f6yc.html>
+- **周杰伦** | 昆凌现身孙燕姿广州收官场 巡演座无虚席 <https://k.sina.com.cn/article_1645770900_m6218789403301yqbf.html>
+- **周杰伦** | 昆凌现身孙燕姿广州巡演，周杰伦同日开唱 <https://k.sina.com.cn/article_6579088986_m18824ee5a03309g8jn.html>
+- **周杰伦** | 昆凌没选周杰伦，孙燕姿广州巡演收官 <https://k.sina.com.cn/article_6579088998_m18824ee6603302knb2.html>
+- **周杰伦** | 周杰伦演唱会明年落地河南 <https://k.sina.com.cn/article_1733763180_m6757206c03301ddbj.html>
+- **周杰伦** | 周杰伦未发布曲纽约地铁配合纽约华人遇害游行 <https://k.sina.com.cn/article_7879923856_m1d5ae189003301pfh5.html>
+- **周杰伦** | 周杰伦2027年郑州演唱会双节棍主题开票 <https://k.sina.com.cn/article_1835415447_6d66379704001k524.html>
+- **周杰伦** | 周杰伦：演唱会前和 张之臻 简单打一会儿球，热热身！ <https://k.sina.com.cn/article_1850268574_m6e48db9e03302ev9t.html>
+- **周杰伦** | 歌是王牌，球是彩蛋，周杰伦演唱会上秀球技，歌可以晚点唱，球不能不投 <https://k.sina.com.cn/article_1646880181_m622965b503301fzlz.html>
+- **周杰伦** | 再见了广州的歌迷 明年广州见周杰伦广州演唱会 周杰伦 <https://k.sina.com.cn/article_7879923551_m1d5ae175f02001vtza.html>
+- **周杰伦** | 爱你没差 周杰伦广州时光机演唱会点歌 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vytq.html>
+- **周杰伦** | 华师图书馆外文学院乐器演奏，周末省考广外考点，返程顺路听周杰伦演唱会，舍友带回本科最爱凉拌 <https://k.sina.com.cn/article_7811159558_m1d194d60603301r7pt.html>
+- **周杰伦** | 周杰伦广州演唱会大秀粤语90后的青春都刻在周杰伦的歌里 <https://k.sina.com.cn/article_5822812020_m15b110f7405301nwlv.html>
+- **周杰伦** | 幸运广州 能和哥说上几句话真的很感动时光机送给广州的歌迷～周杰伦 周杰伦广州演唱会 周杰伦演唱会 jay <https://k.sina.com.cn/article_7879923551_m1d5ae175f02001vtyr.html>
+- **周杰伦** | 我看看有多少人会唱这首歌～周杰伦广州演唱会 周杰伦演唱会 爱琴海周杰伦 <https://k.sina.com.cn/article_7879923942_m1d5ae18e602002i4v2.html>
+- **周杰伦** | 周杰伦广州演唱会 等你下课 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vyfp.html>
+- **周杰伦** | 多人强闯周杰伦广州演唱会与保安冲突 <https://k.sina.com.cn/article_2001530981_m774cf06503301lnwy.html>
+- **周杰伦** | 最豪庭的一场《安静》 周杰伦 周杰伦演唱会 周杰伦广州演唱会 安静 <https://k.sina.com.cn/article_7879924057_m1d5ae195902001v0as.html>
+- **周杰伦** | 周杰伦演唱会现场失控！有人强闯铁丝网，高喊付了钱就可以？ <https://k.sina.com.cn/article_7879923674_1d5ae17da02001twdu.html>
+- **周杰伦** | （时光机）来自潮汕胶己人的点歌 周杰伦 演唱会现场 周杰伦演唱会 广州时光机 广州周杰伦演唱会 <https://k.sina.com.cn/article_7879923942_m1d5ae18e602002i4ih.html>
+- **周杰伦** | 周杰伦广州演唱会歌迷玩串烧，直接把周董唱嗨了 <https://k.sina.com.cn/article_7879923704_1d5ae17f8020022nxr.html>
+- **周杰伦** | 二级平台最低票价7778，孙燕姿的演唱会溢价，为何比周杰伦还高？ <https://k.sina.com.cn/article_7879923674_1d5ae17da02001twdv.html>
+- **特朗普** | 英伟达丑闻令对华鹰派更有底气，特朗普对华休战面临考验 <https://news.google.com/rss/articles/CBMi-wJBVV95cUxPU1VtSUtiRnViSFYydE1OVy1jcDJvNlEyUmlJVEY4SkJDdFJmR05VdFFsd0VsLW9VRDJlM1VXdWZEbmpuT0x6bFpqTnh4VFFtS0paS29lVEh5YXAyTUcwdnlBemVnNHVlWWowVXZ0Mm1UUUJmTHdOYk9pT25ob0dWdVctczdlVjdfWmYtVkFoU2hoVjVUOUthcEw2NDhqdk5UUkU1NlhpVEd0NUxaQlBlMElSLXlkOW1yZnBPSmdkZnV1bTJ4VnFlSEdwRVJPUTZEVnlrOXJjT3pCRWppc1B3UGZlMzRHdGE1MS15enFWVVZLQm1yX3NvcjlLMVhHOG9nbmFJdlN2ZUUzNlJ6VnVsQnZ2eWhmLWlVTy1oV041OVVqWnBKbDFSeEVSTV9kY1JRLS1oNmsyYWJObzRSUkVHRkhFRFJMODBsU2E4S0VQZ2hpdTQ1MEhVWDJFdjBxUTdLY3FIVXp4QUZjQmlycHNpUGE0UFhqWVpRVGlF?oc=5>
+- **特朗普** | 中国厨师地铁遇袭身亡后，特朗普表示联邦政府愿意协助纽约消除犯罪 <https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWUpubmtMT3RrTmYyaTZBS1dYa3dETXNLb1h2UjI3dk90bm5YVFBrTlNWY3BoSy1mZl9oMFRsYWw3RG1RMW5FdmlJTGpIQTRVOVFXeDBpZ3B2dFVrd2xWSUxoZ3I4Ny1lNFV5N3E2dmJaM2pZQTNWMWRpQnZpQlp0a01RbEoxT051a2NjU1NHd0o4bWl1NFhsR05OQ0VTR1BGTlBTY1oyNFdyQlRGYjE2dnF5X0g0aFN0UnpGVm5hdDJ3bmI4bmZDOE5WM3VYRlVQTWRGWjU1bDVKek5p0gHfAUFVX3lxTE01ZGZmeTYzSm52V2ZjWnFLbFdYRUI0bE43WXE3VWhNNEI0dDhHSldnd3Z3eHJJazRLcjM4clNkZGFMZS1jckVfMGJiZ3pkSlBaMk9zLW1uVzZRY010azlFdUlsZ1B3TFhmSzFHRHZzM1k0M2ZBMnpPY1RYQ0VGQTVla2dPU2NnR3dGdHhpc3E1RFM5aTJXR2lnUXZOTi1KZEVFeWJqV0ZoZWp6bklucVN1WVNDQ25TUjlmTlJ5cUNtT2o0UDE4RURWdHRyYXk3ZXVKRWhxVmpWS3pzQ3FzRFE?oc=5>
+- **特朗普** | 纽约市长称与特朗普通话：已批准为梁杰财家人发放签证 <https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XUkhaMUJUWGFsQkNuS0c3NWQxM0pFMDBJak9adDZwbFhzX0c0UWxubVlURzZER2JKV3Vnd3M2dDlidUFPUy1EalExUUpLbkc3M3I4dXIxV2hramo2S0dXX01TejN4X3pW?oc=5>
+- **特朗普** | 特朗普女婿称普京“政治大师”，欧盟官员：看他的采访很痛苦 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCQmV5LVFCOVBEblk4c2Y4VVJ6ZUJ5MVg2ZGVVbW9WanA1VElBTUh5eG13R2ZJbmxwN3VFTjhoZnBsd0hORVh4TlB1eGY?oc=5>
+- **特朗普** | 泽连斯基抱怨未获邀请，特朗普顾问明盘了：你又不是成员… <https://news.google.com/rss/articles/CBMic0FVX3lxTFBoY0o2UjQ4MG5sRl9WVUxRUG9sd20tUWFDMXowaTlaN3V6dV9vVEJOdDdmZGpmV3I2aVhmYnlsWDZqc05GaExwN2xySjkwVUNQM09WX3EyZURMb0RZTjB1VW5JUkFXZmQxRS05YlFiZVpvUTA?oc=5>
+- **特朗普** | 胃口越来越大，特朗普喊话台积电再投钱 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE41NHF1Q1l3anNrcG1Vb3hEaEMtU1FRbHFCUG5PQkZTZl9aeXVhc09TV1h4MVR5UjhnQ1VHZ09oTV9VLUZhU2EwSzlXVVA?oc=5>
+- **Trump** | 埃隆·马斯克：SpaceX股票将在一周内进入Trump Accounts <https://news.google.com/rss/articles/CBMimgJBVV95cUxQeDRKX2g4R0pfYVlmMkFQeGpDUG5qZ3pZSlNxRFdfNmQ2Y2hiU2RuTENpQTg5bXFoZkcyMzlSdFpKal9yZjNBeWUxelF0MlRFNGRySlJXOWdKNDBPdVp5cTJPQU84MlJ6ZUlOd3F6bVdkNk9teDVSeEk0a3hjYTFlc2hTUVRzbkFYa1B4QWtDN1pnUE1fY29SUzAzTkdEX3YzMTcxTkVZandUMnAxNUtpaGcyR25EZFRjcjNfMHNZMUNyZ21ZZDhzdTI5dF96RVpKbWJiTUlsR2FuYllzQVIwV1lEbG1KUUpTaWcwYkl5S1hkMjBpVGNURVVfMXNVUlpKb0RlQ0Q1ajh3QWVSNWMxX21fRFBGRXBhc3c?oc=5>
+- **Trump** | 美越贸易谈判关键之际 越南领导人苏林拟会晤特朗普次子 <https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oMW5jRnVuZTNhVlR4dS1WVi1mZF9GYmRabFViWG1hamhUVm9PN2NfWXNjWVZyeF9sY1phZkNQRFBka0ZhYVdNX1JfTmRRVUxBZm5nelRwWUNkSTdOOXplQWFwd1pDU1JB?oc=5>
 
 ### 2026-12-07 04:29  (13 条)
 
