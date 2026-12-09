@@ -1,114 +1,223 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-09 02:21**
-- 本轮扫到 17550 条, 新增 **13** 条
+- 最近更新: **2026-12-09 15:12**
+- 本轮扫到 17576 条, 新增 **26** 条
 
 ---
 
-## 本轮新发现 (13 条)
+## 本轮新发现 (26 条)
 
-### 首个卫视跨年演唱会官宣，青羊君邀你冬日赏山林画卷
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1906874803_m71a899b303301fv9g.html>
-
-### 王一博新歌发布，万星千辰造访人间
+### 王一博抖音发布酷存内容 1080p高码上线
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033022q2w.html>
+- 链接: <https://k.sina.com.cn/article_7391925585_m1b897d55103301b136.html>
 
-### 王力宏凌晨发文声援梁杰财，将捐赠本周末布鲁克林演唱会收益给其家人及公益机构 周杰伦、刘亦菲、甄子丹、王嘉尔、张艺兴等多人发声
+### 抖更新 多多去点点推荐，完播，并且维护评论区 王一博新歌letgo
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033022qwu.html>
+
+### 原来哥哥早就预告了弟弟新歌封面是磁铁呀
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811154182_m1d194c106033023iaj.html>
+
+### 博君一肖超话新歌紧扣小城良方精神内核
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811192899_m1d195584303301ibak.html>
+
+### 蔡徐坤不愧是顶流 香港演唱会各行各业都来了
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301vxms.html>
+
+### 周杰伦武汉站预约开启后什么时候正式开票？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://news.sina.com.cn/c/2026-12-09/doc-inkcnset2799697.shtml>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b68h.html>
 
-### 美两党参议员促特朗普政府在G20特习峰会前落实对台安全援助、通报军售案
+### 周杰伦2027巡演七城网传曝光，武汉站已上架预约
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b68e.html>
+
+### 周杰伦2027巡演七城曝光！武汉站已可预约
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801b64v.html>
+
+### 周杰伦未发布纽约地铁歌词直击底层无奈
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811161072_m1d194dbf003301scak.html>
+
+### 周杰伦2027巡演目前哪些城市已正式官宣？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rasd.html>
+
+### 周杰伦2027内地巡演网传七城名单靠谱吗？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801ras5.html>
+
+### 周杰伦2027巡演七城曝光！武汉站已上架预约
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801ras3.html>
+
+### 蔡依林武汉演唱会官宣 2027年5月2日、3日连唱2天
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1647210043_m622e6e3b03301tcja.html>
+
+### 颖儿付辛博从如果爱到周杰伦演唱会
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2019042223_m785823af03301ese6.html>
+
+### 周杰伦2027巡演七城名单曝光？武汉站已可预约
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rajn.html>
+
+### 特朗普开启23天“冬季白宫”生活，华盛顿忙着避免停摆，佛州准备迎接G20
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-08 23:54
-- 链接: <https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV2FEZlVHdUp2RVY1QTZnWFlMbmpYdVBTZUhnSEFtU1ZBYXFSZkJQc2g0YTZGVTJHQ0haNWFrYWgyQmgxUS1vWFgzbWdFQUsySXN0RGZZSW4yU2xVYVhYRU5OU0xVWnV5ZHlsZEtmVGdBeU5MZnNfRC1leTFBSGw2U2lZZk1SejZiU04wYkYzOTFkRVJpVGVDWmdXTTQ0X05YRnBLZTF3SWctRDRlREs2ZWo0UGwwSEk1SExpZmpvb0tGaXozMl9RUklRWndiNUtmekRYWl9rRXR6RVdHZmlFR05ockRFWllpM3fSAewBQVVfeXFMTnVBZm9CT3NKT3FOajQ1MUhWdEpGdGxkTjJScks1aTZKSTMxTmRkTDA2WTJjYWJFRGZmdEY5VVFZS2JIWVJIQnRUaWF4cGtrWUVjNUVDQ0RyMGc3NlNNRGVlZHdMajctbHpROFliM2N4RGhsVnlCMWhveEwtaTNoLTdaTE1sV2J6eHAwZGphZnhZTHlOa3lwNU02OHZ2bjRaSWtpRWZKU25aN3dSZ25oR0NoSmFEVE1VcE5nODgzT0tpbWhvdmI0MEtWSHFRNTNBNHR4R2ljeC1fbzZpM1NZOFdvN0hlZVdndi1zcGI?oc=5>
+- 场馆: 上观新闻
+- 时间: 2026-12-09 10:23
+- 链接: <https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVbFlFd3doSnl0aFAyTHdLajVpR1J2bVFxcHM4MmxCbUhseGVIYl9tRng0X2EtekJ4ZHI0NDRrLUQ4a0pjcVFUdVdGTUdvVml0S2g1cGRrOUdpd3hT?oc=5>
 
-### 白宫通讯主任张振熙宣布将离职，被称为特朗普的“相扑手”
+### 特朗普将赴佛州停留23天，创两届任期最长纪录！海湖庄园成“冬季白宫”-市场参考
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 金十数据
+- 时间: 2026-12-09 05:30
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LT3Bidmh2Z2ZlYzFCa1hBbXliako3eUtHc0hTX3JqZ1BPZlpLTjJXNGpWSktmX1pudUxwbjZOODVyMnEzVUJGMUxtZmZsb3M?oc=5>
+
+### 美国“战争部”更名条款，删了
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-09 05:36
+- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE5NVlJ2RWhpbGZFUlF0MDlxZjNuT3JIN1Q0SlhybWdQVkRyMS1wa3ZFOHFNeF9TWFJDczFVdlVieEZNV0ljRlNlMzQtTi1WQzJ6OTE0dllwNEFXYS1pMjh2alJ2UURRUG8tZTBnazFjNTE?oc=5>
+
+### 事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 财联社
+- 时间: 2026-12-09 03:08
+- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5>
+
+### 特朗普威胁撤军，北约秘书长：我仍完全信任美国政府
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-09 06:26
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1FMy1ZOFR3T2xyQ2VyRUpQMzV2RjlVcVc0V3BiVnpEM2VfUFpKUXhYaXNQcERXTnlEcUVpTVpmckF2QnY0OWI3cG9BaWZHbGVBN0xoZEJRMTZEQ0VoU1N3MTNxdVdoN1p4eVBNTXJXeTczNDg?oc=5>
+
+### 美国政府再面临停摆 特朗普恫言从欧亚撤军中断援乌
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-08 13:14
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE92UGtWOGFGdkxZSTdpLTdZZ1FOTnI2UXBKZm5YV2J2OGtmbEVad1RHSXU5WjdnVGVCbW5YVHMwMkkzUjdCdDBialdQZklIZ1YxQW8taU8wUllEZTZLWHRsMGZCWk5MRVhBanJZ?oc=5>
+
+### 一日之内，特朗普两名“打手”均官宣“跑路”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-08 23:17
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QX2RVMDByWWY4OVY2SVcyMlNOdm1PNmI2ZU92eEpXN2hqazFQSHdkRXhuTHZ3OFpmak1vb3ZIR24tdXozaWN6VXNTeUE?oc=5>
+- 时间: 2026-12-09 05:44
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jSnlMX3k5Mm5rM1BHNElGdlY5MUJCbjNhM1hFM25lTTFBNmxrbnQzcmQ1Wl9kQXI1WHpWX0pnbGo3WFp5M25tejNJTHA?oc=5>
 
-### 以言语好斗著称的白宫通讯主任史蒂文·张明年初离职，已与特朗普共事十年
+### 议息会议前夕 特朗普助理被曝给美联储理事发邮件要求降息
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 财新
+- 时间: 2026-12-09 05:37
+- 链接: <https://news.google.com/rss/articles/CBMiakFVX3lxTE5VOFExbmVHNGpyVlZUUVpzOHRqZV9RYWp1Z0J0eDU0VWRxVEpRaEtNSWVPYXBiaE5yb0ZHdFBhNVRNTGtYN3VCTlF5Q2RLNTR2Q0Y3ZmsyWVltcm13TDlPT0kyUFFPYUVWbXc?oc=5>
+
+### 议息结果揭晓之前，美国总统特朗普再向美联储喊话：利率应该下降
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: ThePaper.cn
-- 时间: 2026-12-09 01:21
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZU1ZzWi1kZFRId3ZsWlk1bnNWakE3SWRWYm0zSVFVZEJfNWtaQjNJYXBTTHE1N0p1LUtpOFdmM1E1SnJ4WWYwSGp3SWFRNG9sM0gzd255cUhGYUVBcTd4ag?oc=5>
+- 时间: 2026-12-09 07:46
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qRWdZZ1g3c3hRbzkzSWNNOUt2OHU2N01qUmlxVERtdi1DZFBpLWZVNnJFY2ttWEI3YWZMcjc0TXdDSmNkcldKTFpxVm5DNXF5SEE2TjVsa0tZN3Vnb1YxTQ?oc=5>
 
-### 为特朗普效力十年 白宫通讯主任宣布将离职
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中国网新闻中心
-- 时间: 2026-12-09 00:23
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE1qOHd3RlVORGYtbzh2R2h2d1FJVTJuM2J0SjlFNEhhRDdCZV9rX3dmdUJDQThfbWxveF9uUm96U04yM2gwdHMzV2hDZDZYZmRlX1pXd3l1WUhjbTlHQ18wNjIxQkpreDFWSVU0?oc=5>
-
-### 以媒曝特朗普拒接内塔尼亚胡电话
+### 特朗普喊话降息 美联储12月仍拟加息25个基点
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新华网
-- 时间: 2026-12-08 08:22
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTFBYWS0wemxDRnRWY2N6ZFBjRTFuT1haVHllQWEyRjZPODB1Y2d3ay1pUHJWX0lyQlZzUDBMa0d3QmxUdlh3WlhSMXZlOW02Y2czNkZaU3Ztb2EwRkxuMi1UUVliUjl1a0Yxd2xuOW9HUlVZSGNHc3dGRW5NSTFmWWc?oc=5>
+- 场馆: 同花顺财经
+- 时间: 2026-12-09 11:33
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zckFHNm5xMkpuTDlfMnB5dHY3cW9TZlBScjdKSE80ZHZkS05nWTVvQmdfOElxdWc4S3ZwWERMV3A0WHk3OEk5alBvdVBwMXl6TUxJNmN0RlBzem5VVDY5Rw?oc=5>
 
-### 美以伊局势：伊朗称核武器禁令已不复存在；美9个航母群14人自杀；特朗普拒接内塔尼亚胡电话，美对伊实施新制裁
+### 俄总统新闻秘书：普京年底前暂无与特朗普的接触安排；尽管特朗普发出邀请，美媒预计普京不会出席迈阿密G20峰会，俄外长将率代表团参会
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: ThePaper.cn
-- 时间: 2026-12-09 00:05
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1WVpjQXJRdFVQbU16WmZQVGhIaUh0U1hfVnBDaHdiTEJETjlhMmp0R2hXNWxOb3BlMkkwbEpHN1NETGV1ZTBIRGVNczRUMTlPSkF3Mks1dDZtem5XSnFIUA?oc=5>
-
-### 内塔尼亚胡离下台仅一步之遥
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经_金融信息服务商
-- 时间: 2026-12-09 02:11
-- 链接: <https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRDZQZ0wySUNwTTRqTTU3MDVIMjFmTVRzdVRMTTlWQW1NVUsxUkxGUHQyLUl3dFAyNjdldDdJN1ZUN3RaMmoxV2xiYnpCZWlaRUt5WUFhQzZNT18yaXBtWHVPZUQxUFZuMjN4VE9mNXdxYXlTZTFxZVZUZXk5VnlOcHFXNW9wTXh6VFBn?oc=5>
-
-### 国际｜特朗普：若政府“停摆”将从全球撤军并停止对乌援助
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新京报
-- 时间: 2026-12-08 07:38
-- 链接: <https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nbW1HSllUR3BJMU1Ud3REN3YwcXRLcXhJMWN4VEYzazR3NTB2NG5zWUpwSlJaeHFWWUdXazRqUzFVVVQ5dFU5cEEwdTNxcGZpajJ3Tm45WENLVTluOFNVSjBtbE0?oc=5>
-
-### 泽连斯基回应特朗普称可能暂停对乌援助：这不是美国第一次发出类似威胁
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-09 01:00
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yM3BiX1FrZXB2RnRuOWF2NnlFY3MtZGlpdm5KTldudGJuRkdSN0xtS3BmUnBWUzJGUnBDc003eFVxaEEzUlZ6M3JsaXI?oc=5>
-
-### 特朗普将在佛罗里达州停留23天，为其任内最长一次
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 华尔街日报中文网
-- 时间: 2026-12-08 23:24
-- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxNdVpDeHFES2tLR0s0c3BSTE1rS1hES2x0YktlNGpQekhPOFplajVwQ3dnek5FRUJta2NtNnBoREpMSnlIWXFleldnbmdxblgwZUVOdk1ub1FrcTdWUW1QVzhPb0w3UWtSVEJ3SEt4b3N2T21pbkI1ei1KdmxKOFR5a2NxeHVGVEI5TW50NUk2bnZnclU5TE1KS3dfWDBKbGt6R3ZqVmhqUQ?oc=5>
+- 时间: 2026-12-08 22:36
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HU25CbkJFR2tjNXdVTVF5WG9nM29NQUNKSUhtS3U4NTFuaUJFUXJ4TTZLal9CVW5wUnBuZUJtTkQ3aUlHVmR6aDdMSk1CVXVIZnZWWUhQUGNLcVBhVzJqaQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-09 15:12  (26 条)
+
+- **王一博** | 王一博抖音发布酷存内容 1080p高码上线 <https://k.sina.com.cn/article_7391925585_m1b897d55103301b136.html>
+- **王一博** | 抖更新 多多去点点推荐，完播，并且维护评论区 王一博新歌letgo <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033022qwu.html>
+- **王一博** | 原来哥哥早就预告了弟弟新歌封面是磁铁呀 <https://k.sina.com.cn/article_7811154182_m1d194c106033023iaj.html>
+- **王一博** | 博君一肖超话新歌紧扣小城良方精神内核 <https://k.sina.com.cn/article_7811192899_m1d195584303301ibak.html>
+- **蔡徐坤** | 蔡徐坤不愧是顶流 香港演唱会各行各业都来了 <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301vxms.html>
+- **周杰伦** | 周杰伦武汉站预约开启后什么时候正式开票？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801b68h.html>
+- **周杰伦** | 周杰伦2027巡演七城网传曝光，武汉站已上架预约 <https://k.sina.com.cn/article_7879776356_1d5abd86406801b68e.html>
+- **周杰伦** | 周杰伦2027巡演七城曝光！武汉站已可预约 <https://k.sina.com.cn/article_7879776356_1d5abd86406801b64v.html>
+- **周杰伦** | 周杰伦未发布纽约地铁歌词直击底层无奈 <https://k.sina.com.cn/article_7811161072_m1d194dbf003301scak.html>
+- **周杰伦** | 周杰伦2027巡演目前哪些城市已正式官宣？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rasd.html>
+- **周杰伦** | 周杰伦2027内地巡演网传七城名单靠谱吗？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801ras5.html>
+- **周杰伦** | 周杰伦2027巡演七城曝光！武汉站已上架预约 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801ras3.html>
+- **周杰伦** | 蔡依林武汉演唱会官宣 2027年5月2日、3日连唱2天 <https://k.sina.com.cn/article_1647210043_m622e6e3b03301tcja.html>
+- **周杰伦** | 颖儿付辛博从如果爱到周杰伦演唱会 <https://k.sina.com.cn/article_2019042223_m785823af03301ese6.html>
+- **周杰伦** | 周杰伦2027巡演七城名单曝光？武汉站已可预约 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rajn.html>
+- **特朗普** | 特朗普开启23天“冬季白宫”生活，华盛顿忙着避免停摆，佛州准备迎接G20 <https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVbFlFd3doSnl0aFAyTHdLajVpR1J2bVFxcHM4MmxCbUhseGVIYl9tRng0X2EtekJ4ZHI0NDRrLUQ4a0pjcVFUdVdGTUdvVml0S2g1cGRrOUdpd3hT?oc=5>
+- **特朗普** | 特朗普将赴佛州停留23天，创两届任期最长纪录！海湖庄园成“冬季白宫”-市场参考 <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LT3Bidmh2Z2ZlYzFCa1hBbXliako3eUtHc0hTX3JqZ1BPZlpLTjJXNGpWSktmX1pudUxwbjZOODVyMnEzVUJGMUxtZmZsb3M?oc=5>
+- **特朗普** | 美国“战争部”更名条款，删了 <https://news.google.com/rss/articles/CBMicEFVX3lxTE5NVlJ2RWhpbGZFUlF0MDlxZjNuT3JIN1Q0SlhybWdQVkRyMS1wa3ZFOHFNeF9TWFJDczFVdlVieEZNV0ljRlNlMzQtTi1WQzJ6OTE0dllwNEFXYS1pMjh2alJ2UURRUG8tZTBnazFjNTE?oc=5>
+- **特朗普** | 事关网络安全！特朗普AI工作组周三召开重磅会议 多行业领袖齐聚 <https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aQjM0ZmQ4UVhGQ1FLRjRQZDloQVVIa0w1NXFaNmhneDhjVDBLWEMxODViTlhQQ28xSDNReDRWampBRXlWZDdGYQ?oc=5>
+- **特朗普** | 特朗普威胁撤军，北约秘书长：我仍完全信任美国政府 <https://news.google.com/rss/articles/CBMic0FVX3lxTE1FMy1ZOFR3T2xyQ2VyRUpQMzV2RjlVcVc0V3BiVnpEM2VfUFpKUXhYaXNQcERXTnlEcUVpTVpmckF2QnY0OWI3cG9BaWZHbGVBN0xoZEJRMTZEQ0VoU1N3MTNxdVdoN1p4eVBNTXJXeTczNDg?oc=5>
+- **特朗普** | 美国政府再面临停摆 特朗普恫言从欧亚撤军中断援乌 <https://news.google.com/rss/articles/CBMia0FVX3lxTE92UGtWOGFGdkxZSTdpLTdZZ1FOTnI2UXBKZm5YV2J2OGtmbEVad1RHSXU5WjdnVGVCbW5YVHMwMkkzUjdCdDBialdQZklIZ1YxQW8taU8wUllEZTZLWHRsMGZCWk5MRVhBanJZ?oc=5>
+- **特朗普** | 一日之内，特朗普两名“打手”均官宣“跑路” <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jSnlMX3k5Mm5rM1BHNElGdlY5MUJCbjNhM1hFM25lTTFBNmxrbnQzcmQ1Wl9kQXI1WHpWX0pnbGo3WFp5M25tejNJTHA?oc=5>
+- **特朗普** | 议息会议前夕 特朗普助理被曝给美联储理事发邮件要求降息 <https://news.google.com/rss/articles/CBMiakFVX3lxTE5VOFExbmVHNGpyVlZUUVpzOHRqZV9RYWp1Z0J0eDU0VWRxVEpRaEtNSWVPYXBiaE5yb0ZHdFBhNVRNTGtYN3VCTlF5Q2RLNTR2Q0Y3ZmsyWVltcm13TDlPT0kyUFFPYUVWbXc?oc=5>
+- **特朗普** | 议息结果揭晓之前，美国总统特朗普再向美联储喊话：利率应该下降 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qRWdZZ1g3c3hRbzkzSWNNOUt2OHU2N01qUmlxVERtdi1DZFBpLWZVNnJFY2ttWEI3YWZMcjc0TXdDSmNkcldKTFpxVm5DNXF5SEE2TjVsa0tZN3Vnb1YxTQ?oc=5>
+- **特朗普** | 特朗普喊话降息 美联储12月仍拟加息25个基点 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zckFHNm5xMkpuTDlfMnB5dHY3cW9TZlBScjdKSE80ZHZkS05nWTVvQmdfOElxdWc4S3ZwWERMV3A0WHk3OEk5alBvdVBwMXl6TUxJNmN0RlBzem5VVDY5Rw?oc=5>
+- **特朗普** | 俄总统新闻秘书：普京年底前暂无与特朗普的接触安排；尽管特朗普发出邀请，美媒预计普京不会出席迈阿密G20峰会，俄外长将率代表团参会 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HU25CbkJFR2tjNXdVTVF5WG9nM29NQUNKSUhtS3U4NTFuaUJFUXJ4TTZLal9CVW5wUnBuZUJtTkQ3aUlHVmR6aDdMSk1CVXVIZnZWWUhQUGNLcVBhVzJqaQ?oc=5>
 
 ### 2026-12-09 02:21  (13 条)
 
