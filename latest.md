@@ -1,312 +1,375 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-14 12:55**
-- 本轮扫到 17777 条, 新增 **42** 条
+- 最近更新: **2026-12-15 10:30**
+- 本轮扫到 17821 条, 新增 **44** 条
 
 ---
 
-## 本轮新发现 (42 条)
+## 本轮新发现 (44 条)
 
-### 王一博微博改名后发布的第一条博文是什么内容？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rihh.html>
-
-### 娜然从周杰伦MV到封神面相变化引讨论
+### 为什么《告白气球》MV播放量这么高却没人记住娜然？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5893057439_m15f40eb9f03301qhls.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801bf1z.html>
 
-### 娜然嫁霍启山后告白气球MV再翻红
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5934541885_m161b9ec3d03301fw4d.html>
-
-### 周杰伦告白气球MV女主是18岁娜然，考古发现早已见过
+### 《告白气球》MV女主竟是娜然！18岁清纯画面曝光
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1720464350_m668c33de03301h5wn.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801bf1w.html>
 
-### 娜然19岁出演告白气球MV，封神上映后身份揭晓
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1283367840_m4c7ea3a003301ub2i.html>
-
-### 付辛博携颖儿看周杰伦演唱会，颖儿亲自为老公化妆
+### 18岁娜然曾是周杰伦告白气球MV女主角
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_3322533482_mc609d66a03301ppgq.html>
+- 链接: <https://k.sina.com.cn/article_3807888787_me2f7c59303301fhjr.html>
 
-### 娜然2016年出演周杰伦告白气球MV女主
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301ajh9.html>
-
-### 娜然当年拍周杰伦《告白气球》MV时为什么没火起来？
+### 夫妻帮买132张周杰伦演唱会门票被骗
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801riit.html>
+- 链接: <https://k.sina.com.cn/article_5953190046_v162d6789e06703zaym.html>
 
-### 娜然告白气球MV女主，颜值能打执行力强悍
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7123521074_m1a8984e3203301d7ym.html>
-
-### 娜然拍摄《告白气球》MV时到底多大？18岁还是19岁？
+### 广东夫妻找人代买演唱会门票被骗46万
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rih1.html>
+- 链接: <https://k.sina.com.cn/article_1769216315_m6974193b03301k58n.html>
 
-### 2.8亿播放MV女主，竟是封神妲己娜然
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1240049410_m49e9a702033018gcs.html>
-
-### 娜然18岁出演周杰伦MV女主
+### 找人代买132张演唱会票被骗46万
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1288429914_m4ccbe15a03301cdtb.html>
+- 链接: <https://k.sina.com.cn/article_5953189932_v162d6782c067056951.html>
 
-### 娜然早年与周杰伦合作MV，美貌清醒努力兼具
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5601366052_m14dde102403301qmxi.html>
-
-### 娜然被认出参演周杰伦告白气球MV
+### 周杰伦郑州演唱会门票什么时候开售？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7275338464_m1b1a4dae003302sphq.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801bemc.html>
 
-### 娜然曾出演周杰伦告白气球MV
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6541609047_m185e9085703301tdz2.html>
-
-### 娜然18岁出演周杰伦告白气球MV女主
+### 周杰伦郑州演唱会具体定档在哪几天？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6515910437_m18460e725033039qlc.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801bem4.html>
 
-### 奚梦瑶与何超欣成闺蜜，同四太看周杰伦演唱会
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301ujxx.html>
-
-### 娜然18岁出演周杰伦MV告白气球女主
+### 周杰伦郑州演唱会主题为什么是《双截棍》？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811192899_m1d195584303301igm9.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801bem3.html>
 
-### 娜然18岁出演周杰伦《告白气球》MV女主
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301ujsc.html>
-
-### 大哥从北京出发去三亚看周杰伦演唱会，为偶像抗大旗，绝对的死忠粉
+### 女子轻信主办方直出一手票被骗47万购158张演唱会票
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924061_m1d5ae195d03301rgah.html>
+- 链接: <https://k.sina.com.cn/article_1691507817_m64d25c6903301w5yf.html>
 
-### 习近平主席抵达迈阿密，特朗普连发两帖欢迎
+### 夫妻找人买179张演唱会票被骗46万
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1738004582_m6797d86603301j0ko.html>
+
+### 《告白气球》MV为什么能成为周杰伦播放量最高的MV之一？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801be8g.html>
+
+### 周杰伦《告白气球》MV女主竟是娜然！当年谁只顾听歌了？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801be8a.html>
+
+### 周杰伦《告白气球》MV的拍摄地点在哪里？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7880068588_1d5b04dec06801vn6a.html>
+
+### 娜然为何被称作周杰伦《告白气球》MV女主？关键信息解读
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f8hc.html>
+
+### 周杰伦《告白气球》MV女主角是谁？娜然与短剧女主区别解析
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923373_1d5ae16ad06801fw77.html>
+
+### 周杰伦2002年甲A开唱并登世界杯壮行演唱会
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811190710_m1d1954fb603301mekk.html>
+
+### 娜然18岁出演周杰伦MV女主后走红
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c033039xzl.html>
+
+### 众星为梁杰财发声，王力宏捐演唱会收益
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c033039wg4.html>
+
+### 花费46.77万元买周杰伦演唱会内部票，对方“人间消失”
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://finance.sina.com.cn/wm/2026-12-15/doc-inkeezzp2120959.shtml>
+
+### 习近平抵美出席G20：特朗普未亲自接机，白宫为何降低“习特会”期待？
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新华网
-- 时间: 2026-12-14 00:11
-- 链接: <https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFlUa19wQ0ZKQ2xFWWNtdWprUTkwb3hESi1fS3hTVDhMOFhGbl9jZy0yaW05UURocFRLOWlLV21kbHk2RFREQWRseUxZM1F1UHF6VkJqS3dFaXQ2Sl95Tm91djhKeHRHeUlxZFREN3pDWDA4MW1nV2ZGbVN1R2NGbGJQeXpySHk4eTJTOHZ3?oc=5>
+- 场馆: BBC
+- 时间: 2026-12-14 07:24
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yRURLcmFDeTZaZzhMbUtYVzNvckJCRlp6bkUtcXF5T1NDOWVpa0tYSFhfbS1keVhLRk9ha21Wb1BtS29GcnJlRmY4MDRNZ2p1SmNueGJtZ2N1bEItcUg3Z0tGZTNkaEXSAWxBVV95cUxQc1ZxSXAtTzFJWmxXWDc4cEFTZFhKSHR2VVd3SGFvVFVJUXF2S3AtbXlreG5hUXJ4bTBWQ2hlaGRHQUc2WVpNUlJZNkU2UlY3bjFnbHFoU1o2Z0NUd0lkZ0dWRWZ4a1EwX041UHI?oc=5>
 
-### 迈阿密特习会前瞻：美中或就涉台红线各自表态
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-14 01:42
-- 链接: <https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLU1HcVZ6a1lDSUNIRjFieWlQUFMyOGlyTFlVczhwMEVGWTF4eHVORXE1cWNSd0ZBbUtXOTFyQ0Uza0tFVFdCLW5mWmlqbjFTb1RhWmxaTEZMOFZnSDI0TXZRNnZFUUl6QVpSLV9ucFRKU1Voa2pnZWpiNlYtOXVGaC1CZ2NyQXdaYjRSalpGOUluLVFtV0EyMlY3S0JqOXJ0dTNGS2N2dGRoanpKUlNpbnVpUG5YT1VjX1VMZ29ENGl5WEkxRjJQVWtsNFE4VDRXc1EwSzhmS2ZBR1XSAd4BQVVfeXFMTXdULWV6Q0NwMFNLdHhET1F4RFJVT01kV1FwaHZmckxtT2RNaTRsYXllOXlQMjdBbUZPVnJicDFLVmliRzc0eXZhVlJiVU0zbHZpUkdQZHc2d2diSkdTdENCeHpicDNrWEVBVE5oMjhpYVB1QWZiLUJLbWtGQlNxMkRidXpSRVIyN0NFWURubkM4YkFPVElrS3RDRC11Q2tEMDVLcWpDMEoyTVBRN0l3RWhIb1dFWmZxeldPMnhQRnVBUTV1VXA3QkozbFlJYVY3Z2tCX3RPQmJJdTBQcU1R?oc=5>
-
-### 法国报纸摘要 - G20迈阿密峰会 习近平特朗普正努力维持脆弱的缓和关系
+### 特朗普称将延长贸易休战，外交部回应|唐纳德·特朗普|外交部发言人|中美元首|郭嘉昆|中方_手机新浪网
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-14 12:11
-- 链接: <https://news.google.com/rss/articles/CBMi2gNBVV95cUxOSTZIOTFMNUxOX04waEpaYVoweWV0b0d6Sm9HQmNBTUZsRjN1MGtVY1dKaHhJREREWXFUcjh6dTJ1bXhqTmQwSHAtbVB4bDM2ZVBzNEV4V0VxQzdqRGkyWnhDbnZTZlR5bWxXSlJMZW9aMEZsZnhwa19aUThpQVQ3QWNqQkR1c2xWSmVGSEgzNG04OWYxaEZORUxtV09VYVVxdnFkUVpzb3JtMHhJRG5NaVlfaEZ5RWY3akF6d3hJMTlnbExKa0o2UjVQb292ci1nWW1VUWlIN1ptS3VGa0x2SFpicTZrWVAzSGVvSDhwbWxBanNEYXd0dFhIVVh3YVJXd2JYaXlPbE9aQy1kOTVMMVI0c2pnby1ZOUZkUWtTdW14VUxUTlFZS2FLcGRtMk5TTlVId255RVhybFAxekdjM25lc0QwWC12SG5NdzN6LVlBRkRaWW5jbTVlaWh4YnRzcXdlZ21LcHB3ZThXMWFkR2pNRVladWpQUVF5WUhOTnhjTFgwVV93V0JQMy1RS0UyY1BSeWZwc2JHa1NHS21pT0ZaUTl1Nm5MSndOZkVKWVQtR1duNlVIaVZaZTFtYUxHQUxLaDk1U1BXMkJEQ0lvRDUzN3B6ZEJWdUE?oc=5>
+- 场馆: 新浪财经_金融信息服务商
+- 时间: 2026-12-15 10:06
+- 链接: <https://news.google.com/rss/articles/CBMikgFBVV95cUxNV2IzWUZBWGlHQVd1ZHJSaHJjZmUxclFuWGR3azRUQW8zV2djSVBHV01obWZqMW42T2UtdTc0cWthWkRiM1JYZDVXeGJWTnFnTFpjZVVwcTI2cXczcmZwR2VvakJxVUdSVDBQTEpmcUxaVDVPSEVhemNISzUyNEhBeGNCQThZYXU5U1Z1dWItQUdtUQ?oc=5>
 
-### 美方：预计特朗普没时间和高市早苗举行正式会谈
+### 特朗普送给每位G20领导人的“东道主礼物”曝光
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-14 21:20
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6TmhfRjZIRWJkczk3R3lFb093V0llVUxuRG9zcTRhT1A0R2ZIVmdXQTVDcDc5OVZxZ3djcnFoeXVfOVl3SmRsZTFRUFI?oc=5>
+
+### 特朗普称要和莫迪竞选：我猜我在印度很受欢迎
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-15 03:35
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XU2JZSEVkd20zTHhJaXA4dkxCZ2I4ZEhZRUFIQl94a3YyZ3NFbHhCd2t3YTBHYThYWWttY2R1SlNwQndoV1ROYzNaTmc?oc=5>
+
+### “我在印度人气很高”！特朗普打趣称卸任后去印度参选，莫迪笑而不语
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: ThePaper.cn
-- 时间: 2026-12-14 12:18
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE82RG9PcUF6NDQyTkxNQy1ObnVIVDNzTkY0SnhDRWo5YnFhOGdGSkltbEpIcnVDMnc2cjlGX3RHcFdob2FUTzlYSnlZQVRSeFpBQkNVYVd3ZXN0dXNYXzZZaA?oc=5>
+- 时间: 2026-12-15 01:29
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PTnF1aUR5anR0RDhZYm8xeDRMOFMtMHNrelRKaEozY3ZqZ0Z3Y2tqZ2Q2bDZTSG5UbUpuRW9GaXQxcXZ4eXRlTFlOdUlmTXBwbjR2MndWRWdUNFVnaExsNw?oc=5>
 
-### 美国没安排日美首脑会谈，高市早苗仍寻求与特朗普单独会面的机会，白宫回应
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-14 05:57
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lTUVtZFhjU19HbGZmRUxIeXlCTW56WTUtUktrNjZ3bThfeDU3TDNHRGlhVDdkM3R6WHQtaTd2Znk1cjJVOTh6ZUlZdE0?oc=5>
-
-### 高市早苗一下飞机转着圈鞠躬6次；其寻求与特朗普单独会面，美方高官：特朗普时间有限，预计不会与她会谈
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: QQ News
-- 时间: 2026-12-14 08:35
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTFB6ZlZCOVl3UnI5REg4UGNTUDNVcUVLVDZ2bk5Td096cDRhQ1NmSzRLelJHSy1kaEVvU2hzZUU3d1JHYVZtdHZwd3hBbmItQXgtTXhpckd5QXp4a1lEdjZrWDVSRWdIZDB0NVdKdDR4UW1UblhVVDVpeA?oc=5>
-
-### 特朗普暗示：若国会限制打击伊朗，将动用否决权
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-14 07:20
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuQU1iZjhvSmdTTV9fVXg3X2hlRWZtUVhUb1ZFOEJlTk13VEkxdkZ3VkNLcHZCSjVPamhNZjBNWGttZ1U3ZkplZTAyQQ?oc=5>
-
-### 特朗普扬言否决国防授权法案 反对限制对伊朗战争拨款
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2026-12-14 11:51
-- 链接: <https://news.google.com/rss/articles/CBMivAFBVV95cUxQQTNDUEpKWVp1X0dNMEdKZExXTjNoMEtSaXZmMDIwR3Z0OW9hV1UwdHhCalhxdS1IZjRULVo4aXRlblVHRUR1eVZmTUZvaFNybUdGWkJ2S2k5SmRMb2hxRERWVFBXVUFZMGVWaXNtQ2lZdG1KaTBLcmZXcnVrV0NJaTNmRjFpNDhuMzVFQ1l5UWkzcnB6YklzS3BQaXZOVk1qd1lIbW9JeUVlSjI4QzRHR1lhVFREWjZ6UTZHbg?oc=5>
-
-### 特朗普放话可能对伊朗转入攻势：“彻底解决问题”！沙特正紧急介入劝阻-市场参考
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 金十数据
-- 时间: 2026-12-14 06:26
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1b3RwdlNuOG96YWhSYl9YZGNieDZZT0hQYTFDTG9DSG9MU0poWXRLa1M4bEhyQkJZZWozUnRhOVRzSDJhS2RqWmlZV0NEeEU?oc=5>
-
-### 黄仁勋暂时安全，但特朗普内阁另一高官岌岌可危
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-14 03:49
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QcG0xTnhFUUtfc19sa1Y2alRtU1RHc2h5X2ZoRkU4Rkt4Tkx2Yk9ZcWpxOGhXRktLNXNLWndpd0ZXdWdMUjMtQldKd1M?oc=5>
-
-### 谷爱凌何错之有？ 观点分享
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-14 02:24
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1LT3NFMkJjanl4T05LU2FzemhmbkQwaUNPWUtqV3JVeVpjblFsd0s5VVhVOGFfNTg3cHhoTV9ZWUxLTUdXeEtXQnl2ME9BS3lSLUI1clZzTWttcjNvY2RnS2hXRE54ME1HaG5QbWdmazVXU0U?oc=5>
-
-### 特朗普指伊万卡或任美常驻联合国代表 本人否认
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-14 06:17
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTFBxVG5iWVdZRm5PMFYwU1lOZUs2cVRPUzdEZGFUcmNzUjROdC12RVhCMV9kV24yaWlGRVRyakVsWVVLSUFGcE1nXzRVWkxnRGhWOEtvdlRQSjFvUnZ3SmZUSzAzTHhMQ05XNDNF?oc=5>
-
-### 特朗普考虑提名女儿伊万卡担任美国驻联合国大使，称将给世界带来和平
+### 美印签署临时贸易协议，特朗普：金额超5000亿美元，“一项非常重大的协议”，莫迪：将为印度创造光明的未来（编辑：阿叶）
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: Sohu
-- 时间: 2026-12-14 03:25
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxQUTNRQmtqUGFGTk16LWdKMzZFY3F5WHU1ZjgydV9MR3lJNzNJb2VCY1lHR3VhUXJMZy1NVkZCc1pRSlpNOG9VX001RmhBdXVTdTNqUGtVLW1aVDdyRWJqWmZNbTFnbmVEeFpvYXd2Tk04aW1nbTdnTGZUMnRuY1RzWl84ZjdvNU0yWk42aQ?oc=5>
+- 时间: 2026-12-15 08:17
+- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSE9uSzFSZUI3NHZqYm9qVlRoOG9qRlByamZkZmE3anVZOVpvZTRad242cFFycDh1dkQ4LTBTSFhNSnE5SUxzT3RTX3VKeUNsT3I4OUIteng4a0FnZjd5RWlxRnJFc2hyMC1aSlM4cVNQTkRnRnFxcjRaSEpPNjZYekJhVXdDV3ZP?oc=5>
 
-### 美国总统特朗普的长女伊万卡表示，她不考虑接受父亲的提议，出任下一任美国驻联合国大使。
+### 特朗普盛赞美越贸易协议为“黄金标准”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-14 03:20
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuaVR4SWxjY2RKcVQtU2drUzVySlR6M0xwa2NnWFducFlJbGdvV00zQmw5MjRXV2JNeDVmdVFObzlIR2M0ZEs5V1NCOA?oc=5>
+- 场馆: 华尔街日报中文网
+- 时间: 2026-12-15 06:36
+- 链接: <https://news.google.com/rss/articles/CBMijwJBVV95cUxPc21ab1YxcjhPT1NGUlBsM2JxSm9pZEppRmY4d2Z3RkkwbnNoRkVzVzY0T3d2Qjd5VUZqX0xUYlUzM0U0VXdfX3pCSmFYM2xiUlhBSHpIU0xmelRxZXBmUGhENzNqSEVJSVk0ZGJhdDNmT0ItT21XeVBTOXlfM0lndVVLdFg5dU9vOEJaSlpBWktFMFB2YkhKbVA5WTJZZXVTMXFjRTZOMlRLQTgxZ0w2OTV6QlVwVFRqcG5VSnR6Ui1LSENkeGprNHNQczc0Qi1GdGswbExTZTBXWkFBUkxsMUkyLUttckVkUnZ0cEJza2JnTHRNdTFWNG1jeU9mVXhJd3BUd2Qtc1NIcnJHX3gw?oc=5>
 
-### 泽连斯基接受特朗普提议的俄乌假日停火，但警告盟友不要轻易欢迎俄罗斯重返国际舞台
+### 特朗普突传大消息！美媒独家：沙特国防大臣游说特朗普缓和对伊朗紧张局势
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2026-12-15 05:05
+- 链接: <https://news.google.com/rss/articles/CBMiggFBVV95cUxNVGJLU0NORUpPWmQzWUdCMzNqODY0eC1SdlgtdHJTeFZ0ZmRBQW4tOFpMbl9QMGdJR09uNGxOWFRSUzlfU1BMTHdsQTBIc2JBSWIzelI2bFpjbjg0VzFCYUl6T2JSZHl5SW5xdUkzbVZVaEUzVk1LRFpKOFd4QkFJLU5B?oc=5>
+
+### 美国财政部：特朗普账户收到首批SpaceX股票-36氪
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 36kr
+- 时间: 2026-12-14 07:14
+- 链接: <https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mbmxWOC1nVGp1Q0Q1UFNzcjNhSHBEUXliUTZVazMtZDBfQXY1cDE4aUM1NnNteGdaYnVzekZERHkzNWgwZkM4WDU5Umo0dV8xZ2hQbUUzV1I?oc=5>
+
+### 英首相宣称将“当面质问普京”，特朗普、佩斯科夫表态
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-14 13:29
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFA1cnc5VTVucmw0RkcwSFdMby1reHA1aVREMDhiSkswaTZXVHB4RmZvT2tFQ1ZtMzhVbGlHUk1DUXNXTmhraDNJd0lnOFJDUHFsLTV2LTJpdVRqVmpsMnJMTGw2N0dxc0JObXRfbUpCRHJpTUk?oc=5>
+
+### G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-14 23:28
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE8zb3JRUzRva1VfMGlCY2Raby1NZUJJWDIzbFpyVTdzUk1LWk90WlhBdUdPNTVhUXJrUmhzb0hvYkRkSlZXWUFIdC14SWs5aFdkV2daQVlFTHhyaFBUOExOcGMweWNYTE15VVNF?oc=5>
+
+### 与特朗普通话后，俄罗斯宣布在乌克兰实施圣诞停火
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 美国之音
-- 时间: 2026-12-13 19:04
-- 链接: <https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc2FlaldkbW4zTXpWQXM3NTZPU2o4UlEwWnpVaDB2endVQkE3MVYtRWtqRlFRNEdIT0M1OXlhdHVhQm1GWXVjQm5SZXdDMmlXSFJSek9OY3JkTGZVM2dsbTJWVHVKM1hQU0FKZ2dTVHVnWC1kUHFPRTNzWVRDeGx0V05zOWFPVjVvZ3Q2d0pYVy1BTDB4bS13dmhYZWpBcmotRjBveFlpUEJzMGdxckNXY1RjeWJWSVdwYVYzMEZBTVhpWTRaR0txblczWXJRVEFwVHlpV0xYTEE?oc=5>
+- 时间: 2026-12-14 18:47
+- 链接: <https://news.google.com/rss/articles/CBMisAFBVV95cUxQRkVpTVBnaUtWbUt6ekwyM1BnRUdZMTRHY0JPVDRLUzdGcm5aNXZnTWVOZlZBRWpxNmxidVpnOEJuNFV6dWhXUTlDQ0dPSk01dWJSWE9LV2hkVWhlMXJ0TDJ4ZlB5dnktYUNnZ1Y1cElvZm5mUFBwYUZuUFNhUFdtUVN2U0EwSC1FWWhLWEF3QnNYY2RkZ1A5UFY1bTFXNFpaam1UOTkwZ3BSNjFRUUZETtIBswFBVV95cUxQbkZUNHphWW1yUHIwQ3pUVzZhcndkQ0RPWDF3ZzNJWXQ3SXE3M0RWbWhTbUd6LVBDbGR1bmlUU2hQRDZFMU5TMll5aW5MTndKNU91ZW1IV0w0VDV1SXBJX25ickh3WkRjOG9LbFRFbHdWM1R5cUN3bjNwRzFkZmV6cF9UVVQxYWpUQUFwQ21OQ2NJWEVQdUQ5dFhVRUVnaE01QmVCb1Y1ZEdRYUE5ajljYXVjVQ?oc=5>
 
-### 特朗普寻求解除库克职务的行动从法庭转向白宫
+### G20领导人晚宴将在海湖庄园举办，特朗普亲自安排座次
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 腾讯新闻
+- 时间: 2026-12-14 23:16
+- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vbFEyamtDbThCQWhvQ3ljT1NlcGVpZ0pRTEZpNUtjMlpjOUZxOTZibDNvQThEYkhUci0ybVAtQWJmU3Q5b1dQSVpfLUYzQktEdHlSRVdB?oc=5>
+
+### G20峰会：特朗普与习近平今年第四度会晤，哪些关键议题攸关双方利益？
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: BBC
+- 时间: 2026-12-15 06:39
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MMTZ6YXlteG5UWFBHSms0SlRyR21pRUxxdXhVR2xCN085V2dYTWViQ1RZajVpajI2U0lqeVdCZTlhTlFsdmU1bS1uMW1EWDJ1aU5CVFBhSjlpS1EwNDMtb1hzb3R4bGPSAWxBVV95cUxQX29EQmZSdEhneWU2b0pYUDdNdkVrakZIZlJvbEFicWY2N2M5M1dYOTNPbVhnNXNwcHBLWnpNWi10TV9tUkZYMUp3ckZadzFiYktEU1RMYVRiSjQ3SWVSUExvQk9BUy1MNkJVX3g?oc=5>
+
+### 特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 华尔街日报中文网
-- 时间: 2026-12-14 12:04
-- 链接: <https://news.google.com/rss/articles/CBMiggFBVV95cUxQeVdJVWNuMHhmeFZyU0ZSNm9GQzdIbEI0cjFvMXd1NjhpZUJSMDk5TFNIc2dlX1ZiNlFiTUpncE5PRE9tckg0OV9ZQ1hJZ1ZvVC1INkhBTHRXOEFUZmFTalZ3TEYwT3FIWTl3ZUx4LWxyQnF2cV80YmlWMEt6QmNlTk9R?oc=5>
+- 场馆: 美国之音
+- 时间: 2026-12-14 18:20
+- 链接: <https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTTQ0SE9ocnZuOFh5Q2xNS3FwY2o5ZXl2d1FjZFk2dVBLbkk0NklDbGhHc3M0TWg0SjVlazNiVk00NkFtQm56ckdaV1ktR2JEaUhzMDNGYThUbXNlaVluNlc5QWpVRTNGUjhCa3BQMUt4NjdDQ2pVZGNNUkNoQTBxYjNKalF3TFlSX3ZDNlozNVZfb1p4bVd4NEtjMzk5VE9fSS13RmJzX005bTDSAa4BQVVfeXFMTm5tS2pNc09rOXE1Uk00Qk13bzFTRzZYTVZrS3gwOUhpdU9rVzM5WDhwQjVieGd4UzBLdVFDZDFTZTczMXNaODNCNjlteldqcm5PeDZheFlVUXdOWEpwQlU2UnkzV2EtMkhxS3dEVWhTcDA1RkRFUml4ZG9SRmZvR1BsZ3Z3YjhhVXRzbjRtQXhOYnB6ZlFfaDhmUGF2ZW56dzQ1ZmpYOFluNE9NTDBR?oc=5>
 
-### 伊万卡重返政坛？“她当美驻联合国大使会很棒”
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 万维读者网
-- 时间: 2026-12-14 03:57
-- 链接: <https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PaDFBZ2IwLV8tWlJhN0d3OVdVaElQMUlSQlp4VEYxdXZUaW0xbVpabDVlSWR3cmc5dmdsblBwTVZGcTJZNDNrVmdiYy1aamlEcWtFZlZ6YkRZWWNHTThYdzZB?oc=5>
-
-### G20峰会看点：川普趁着主场 踢走了他
+### 特朗普：望就向中国输送原油与中方达成交易
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 万维读者网
-- 时间: 2026-12-14 04:39
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GTkladzFnZHE1RlhrRjRKR25aQ3hFRVJoQmoxQXZSZlVEYkpOYjZVWDFCUzR3eFRxOUNQQ25qSG5LZGQ4REpkaHVrVGpWUnVNZ2c?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-14 16:57
+- 链接: <https://news.google.com/rss/articles/CBMixAJBVV95cUxPeXRZbGRMMWREQWxvTGc0MXFHYmxSSEdJTFV2X01SanYtRk1GREtkajJial9nQjZvZG5fT0xuVmJmS0tuWl9xRmFCYVF3RXB4LXQ1WHhrcVZLZzdxM09GRHNJRU9tVlZ3UjhNQ1N3UTNfcmNRVXladTlzNUZPZk9hREZXUlR3R3R1SzQ1a0hWdHhMTWN4QTVVWFhqZGxOYXZGSXFaZGVYVy1QRml1SlN5aGZXdlhMUHZLU2NJSTQyNFNLckdGcU1XLVdJaURNam0tcWVoZFluVEhwSXFJNGJTZ1JFVUhRdmZreUNMOXotNkNob2FhZDhyZDYwSU9ESy1QaDdnUmVzUDNGYUVSRXVRTXlGUS11WGpIRUtzVkFNRDQ1X3BjYXAyRDBNSnBsSFg2b05abmFHYWtldURxcUd5ZF9WMDI?oc=5>
 
-### Trump Media再度向Binance转入150枚BTC，约715万美元
+### 习近平的赌注：与特朗普保持友好，以稳定中美关系
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: BlockBeats
-- 时间: 2026-12-14 07:23
-- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwSFBCRVdGYXVCcjhCSjdqNlFIUklqX3ltb2tSSGdHaFhKb1l1WF9HX19RVi1CM2NGSUdBQmhNeHdhSnlGUEpDbkRIQlBFd0gzRUFCdmhB?oc=5>
+- 场馆: 纽约时报中文网
+- 时间: 2026-12-14 00:50
+- 链接: <https://news.google.com/rss/articles/CBMid0FVX3lxTE9GRmt4VWpCV1RxNVFpRkZoVmZMQnhwSzQ5anVacmh4bHNQb3o2LUl6S0hCM01HZklmQXptRVZxNTVva2VucjRjcTdoZ242TzNNcXNNejBKOWVpdzJKM2cxTm53UjdyNEY5Zl9KQnlqdlB5TU1GZTlj?oc=5>
 
-### G20峰会：特朗普如何将迈阿密变成全球政治中心
+### Trump账户里的5千美元
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 文学城
+- 时间: 2026-12-14 14:20
+- 链接: <https://news.google.com/rss/articles/CBMiZEFVX3lxTE53clJ2NC15YmItVHpEX3RQVHZkOXh1aDBGaF9Dd3dQMFJXMmhoQ2lMV010bFdPWjVPNnNlODB6UWl4YzRBRDR2RGlnYUxWUFFDZHliRUFuZHBGaDhIMzVIS2hyY0c?oc=5>
+
+### Trump Media股东批准与核聚变企业TAE合并
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: AAstocks
+- 时间: 2026-12-15 03:12
+- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZzllOVdjWWh5dnd1YndtRXVFYndVdzhjaHFGa2U2WHNyMVpBV0Fickp2TGlzNHNUNXdFQWUwNnNaOGp3VlJEV1BfbUFUWVFUNGc4VW5yN0JRSGExYTlVLWJ6eVpyTWhtQ1YtNlRoZHc?oc=5>
+
+### G20峰会：普京称乌克兰战争“并非入侵” 安迪·伯纳姆敦促他“立即停止杀戮”
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: BBC
-- 时间: 2026-12-14 04:39
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43WnlfNjlxUHNUOVVGRXo0azBQUEUzMV9KM3BoWW4wT2hQSFpfTjBWNF9QdnBPdjFkY2trS0J6Tm9fSXBmbGVqN3VaOUpBZXZScHE0VGZQNWpwbUxwczVGOTYxajQwdDjSAWxBVV95cUxQWmRGeFhCLS0wdU9yS05EMWp4a01xSjdCSmRyUlNnWlFsdURyVVM1S2dzR3BHaWZKWjZGd1N5cnFadkNDYkRfNTA4c0NYU3VYdmpSaFJId2JONElqdTdWY2JQSl9fTTQzRUFIS0c?oc=5>
+- 时间: 2026-12-15 04:30
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Pcmx6bm9NSFVDRkphc0J0cFZGQ2FaaWRMTGE3cFRNMzVadUt0ZE1KMGhUdzhBUGVZMFV3bGk3cWN3YWNWUEc2WEFWS3Rrc1ZrZVQ4d1NQRkNmejFhUDNkeVRnSzZyMWfSAWxBVV95cUxOS240X2pZeTN4QTBiaTBmT1BWUDBDV2thaXA0cXdNbFUtYXVjNUkxeDFMcWpBUDJnaEN5bFhaQXZBSGRSYnhvME9RNEt0OFJaNGtwZmpzQi1vbUNtWlRnOHByZzlsUVNaSll0S2w?oc=5>
 
-### American Bitcoin股价走软，Eric Trump身家缩水9.7亿美元
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: IDNFinancials
-- 时间: 2026-12-14 10:20
-- 链接: <https://news.google.com/rss/articles/CBMijgJBVV95cUxNUHR2TGhrT0VmdlI3TExMOG5XZ180WE52Q1Y4dzBBelJxMF9TR1Bzd2NYVUEzS0dOWjFyd3VxX1JUeml5NURRZnJlN3c0OFZ1QllQR3o5MzJQUVg2MU11VkNwWmxvV0Y4VlE3NXNmajhNWVY3UUlzNk9wWkE1U1RSYXVoMW8xTllZdmNoUDgzd0hBclZ1VnMyWUszUFRNSjcwZDJQcW1GUkM3RURXQjdvNVJTNk9LTVJIU2JZbFh1NkVoVmFtWHF0aGtWVjA4R1RnaWszQksydFZXRy1McXgxSFdVTnN3RHlSa2RoejRLb09Ed2xyXzJydnZYMDUzQk5SVlFHckR1c3ZrMEpTdlE?oc=5>
-
-### Trump与Xi会晤才是G20峰会的真正重头戏
+### DAR GLOBAL为TRUMP PLAZA JEDDAH 任命主要承包商
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: The Business Times
-- 时间: 2026-12-14 04:48
-- 链接: <https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkh0Sk9lVFM0Z1kweWE5Nk1NVUhPbUNsODJ5UzJrTk1OT1FJU2prRmxLNTRHY0JoczQ5Q0kxNWJpdkY3dVhrRHJhdHNhMWdTZHZsa29meDFjdFkyR3ExbEtuVzVaN3AtZ0YtVDBER0ItdElpQWh0N0trdVk1bWU0aGt6bjFtbUEtUmU1dmVCS1dyOTJKTGtUd19Ra0JybVdpVHc?oc=5>
+- 场馆: 美通社
+- 时间: 2026-12-14 12:48
+- 链接: <https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyVk11dWw5bzNuWVBWS1NnejFvcjFBeUdwZlpGTGFjRlM4Qmh1dzVHWm41U0h4ZDVIcUFEWkJXYk1EWnlFXzlXSVM2REpJMTAyTjdUUkJuNA?oc=5>
+
+### Trump Media连续4日均向Binance存入150枚BTC，累计价值2840万美元
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: BlockBeats
+- 时间: 2026-12-15 02:29
+- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wRWdmbHFjVEJjMjluM290RVdCbnBRZ19Sd1FXYjZvMVdmazFqQWNUNE50TU1TUnhYNGo3V25vQ3AzVXJRS1BGVnh0endvZ3pFYmVXQ2d3?oc=5>
+
+### 美国与印度、越南签署贸易协议，Trump 在 G20 峰会上与其他世界领导人发生冲突
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: The Straits Times
+- 时间: 2026-12-15 00:50
+- 链接: <https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcTU5eEZXcHFER0RYdVowNlg3TXhncng1emRSbVhOejNpaDdiS1dGTHlVVURvd0NtZW9tNV81OXpERlI1bE9mdWNOUkpTSXBPUEI5cTcwQ1dxc2hDTGN2Nk56RGQ1bG5Ga2ctcnFRN1ZDclVURUZuVWljNlFNLVI5LXZtY0plRHZqUDczZXNLb1pZYnNMRzFVaklDdmxQRjdmTUc3aExNc1YtaHRyLXdwNTdjQS1FSnBQVkIwMHA5SS0zWnpKcGlGTGg5WFlybEV0YVJEdEJ0c25WM0k3RmlqYkN4VVE1eXc?oc=5>
+
+### Trump Media过去3天累计向币安存入价值2135万美元的比特币
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: TradingView
+- 时间: 2026-12-14 07:23
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FMFlySERTcnhnU3laU1NyVkNIZ0RLQzdqa2h5Z1VTVHhtd3hNTVBIb3BpQi12VWwwQTZlUGFUR3ZmMXo0ZVVGWlF3XzgxYk8tSjJvaU1nRmE2VW9GZVZna3FGQjRjQQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-15 10:30  (44 条)
+
+- **周杰伦** | 为什么《告白气球》MV播放量这么高却没人记住娜然？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801bf1z.html>
+- **周杰伦** | 《告白气球》MV女主竟是娜然！18岁清纯画面曝光 <https://k.sina.com.cn/article_7879776356_1d5abd86406801bf1w.html>
+- **周杰伦** | 18岁娜然曾是周杰伦告白气球MV女主角 <https://k.sina.com.cn/article_3807888787_me2f7c59303301fhjr.html>
+- **周杰伦** | 夫妻帮买132张周杰伦演唱会门票被骗 <https://k.sina.com.cn/article_5953190046_v162d6789e06703zaym.html>
+- **周杰伦** | 广东夫妻找人代买演唱会门票被骗46万 <https://k.sina.com.cn/article_1769216315_m6974193b03301k58n.html>
+- **周杰伦** | 找人代买132张演唱会票被骗46万 <https://k.sina.com.cn/article_5953189932_v162d6782c067056951.html>
+- **周杰伦** | 周杰伦郑州演唱会门票什么时候开售？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801bemc.html>
+- **周杰伦** | 周杰伦郑州演唱会具体定档在哪几天？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801bem4.html>
+- **周杰伦** | 周杰伦郑州演唱会主题为什么是《双截棍》？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801bem3.html>
+- **周杰伦** | 女子轻信主办方直出一手票被骗47万购158张演唱会票 <https://k.sina.com.cn/article_1691507817_m64d25c6903301w5yf.html>
+- **周杰伦** | 夫妻找人买179张演唱会票被骗46万 <https://k.sina.com.cn/article_1738004582_m6797d86603301j0ko.html>
+- **周杰伦** | 《告白气球》MV为什么能成为周杰伦播放量最高的MV之一？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801be8g.html>
+- **周杰伦** | 周杰伦《告白气球》MV女主竟是娜然！当年谁只顾听歌了？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801be8a.html>
+- **周杰伦** | 周杰伦《告白气球》MV的拍摄地点在哪里？ <https://k.sina.com.cn/article_7880068588_1d5b04dec06801vn6a.html>
+- **周杰伦** | 娜然为何被称作周杰伦《告白气球》MV女主？关键信息解读 <https://k.sina.com.cn/article_7879849292_1d5acf54c06801f8hc.html>
+- **周杰伦** | 周杰伦《告白气球》MV女主角是谁？娜然与短剧女主区别解析 <https://k.sina.com.cn/article_7879923373_1d5ae16ad06801fw77.html>
+- **周杰伦** | 周杰伦2002年甲A开唱并登世界杯壮行演唱会 <https://k.sina.com.cn/article_7811190710_m1d1954fb603301mekk.html>
+- **周杰伦** | 娜然18岁出演周杰伦MV女主后走红 <https://k.sina.com.cn/article_7810739724_m1d18e6e0c033039xzl.html>
+- **周杰伦** | 众星为梁杰财发声，王力宏捐演唱会收益 <https://k.sina.com.cn/article_7810739724_m1d18e6e0c033039wg4.html>
+- **周杰伦** | 花费46.77万元买周杰伦演唱会内部票，对方“人间消失” <https://finance.sina.com.cn/wm/2026-12-15/doc-inkeezzp2120959.shtml>
+- **特朗普** | 习近平抵美出席G20：特朗普未亲自接机，白宫为何降低“习特会”期待？ <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yRURLcmFDeTZaZzhMbUtYVzNvckJCRlp6bkUtcXF5T1NDOWVpa0tYSFhfbS1keVhLRk9ha21Wb1BtS29GcnJlRmY4MDRNZ2p1SmNueGJtZ2N1bEItcUg3Z0tGZTNkaEXSAWxBVV95cUxQc1ZxSXAtTzFJWmxXWDc4cEFTZFhKSHR2VVd3SGFvVFVJUXF2S3AtbXlreG5hUXJ4bTBWQ2hlaGRHQUc2WVpNUlJZNkU2UlY3bjFnbHFoU1o2Z0NUd0lkZ0dWRWZ4a1EwX041UHI?oc=5>
+- **特朗普** | 特朗普称将延长贸易休战，外交部回应|唐纳德·特朗普|外交部发言人|中美元首|郭嘉昆|中方_手机新浪网 <https://news.google.com/rss/articles/CBMikgFBVV95cUxNV2IzWUZBWGlHQVd1ZHJSaHJjZmUxclFuWGR3azRUQW8zV2djSVBHV01obWZqMW42T2UtdTc0cWthWkRiM1JYZDVXeGJWTnFnTFpjZVVwcTI2cXczcmZwR2VvakJxVUdSVDBQTEpmcUxaVDVPSEVhemNISzUyNEhBeGNCQThZYXU5U1Z1dWItQUdtUQ?oc=5>
+- **特朗普** | 特朗普送给每位G20领导人的“东道主礼物”曝光 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6TmhfRjZIRWJkczk3R3lFb093V0llVUxuRG9zcTRhT1A0R2ZIVmdXQTVDcDc5OVZxZ3djcnFoeXVfOVl3SmRsZTFRUFI?oc=5>
+- **特朗普** | 特朗普称要和莫迪竞选：我猜我在印度很受欢迎 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XU2JZSEVkd20zTHhJaXA4dkxCZ2I4ZEhZRUFIQl94a3YyZ3NFbHhCd2t3YTBHYThYWWttY2R1SlNwQndoV1ROYzNaTmc?oc=5>
+- **特朗普** | “我在印度人气很高”！特朗普打趣称卸任后去印度参选，莫迪笑而不语 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PTnF1aUR5anR0RDhZYm8xeDRMOFMtMHNrelRKaEozY3ZqZ0Z3Y2tqZ2Q2bDZTSG5UbUpuRW9GaXQxcXZ4eXRlTFlOdUlmTXBwbjR2MndWRWdUNFVnaExsNw?oc=5>
+- **特朗普** | 美印签署临时贸易协议，特朗普：金额超5000亿美元，“一项非常重大的协议”，莫迪：将为印度创造光明的未来（编辑：阿叶） <https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSE9uSzFSZUI3NHZqYm9qVlRoOG9qRlByamZkZmE3anVZOVpvZTRad242cFFycDh1dkQ4LTBTSFhNSnE5SUxzT3RTX3VKeUNsT3I4OUIteng4a0FnZjd5RWlxRnJFc2hyMC1aSlM4cVNQTkRnRnFxcjRaSEpPNjZYekJhVXdDV3ZP?oc=5>
+- **特朗普** | 特朗普盛赞美越贸易协议为“黄金标准” <https://news.google.com/rss/articles/CBMijwJBVV95cUxPc21ab1YxcjhPT1NGUlBsM2JxSm9pZEppRmY4d2Z3RkkwbnNoRkVzVzY0T3d2Qjd5VUZqX0xUYlUzM0U0VXdfX3pCSmFYM2xiUlhBSHpIU0xmelRxZXBmUGhENzNqSEVJSVk0ZGJhdDNmT0ItT21XeVBTOXlfM0lndVVLdFg5dU9vOEJaSlpBWktFMFB2YkhKbVA5WTJZZXVTMXFjRTZOMlRLQTgxZ0w2OTV6QlVwVFRqcG5VSnR6Ui1LSENkeGprNHNQczc0Qi1GdGswbExTZTBXWkFBUkxsMUkyLUttckVkUnZ0cEJza2JnTHRNdTFWNG1jeU9mVXhJd3BUd2Qtc1NIcnJHX3gw?oc=5>
+- **特朗普** | 特朗普突传大消息！美媒独家：沙特国防大臣游说特朗普缓和对伊朗紧张局势 <https://news.google.com/rss/articles/CBMiggFBVV95cUxNVGJLU0NORUpPWmQzWUdCMzNqODY0eC1SdlgtdHJTeFZ0ZmRBQW4tOFpMbl9QMGdJR09uNGxOWFRSUzlfU1BMTHdsQTBIc2JBSWIzelI2bFpjbjg0VzFCYUl6T2JSZHl5SW5xdUkzbVZVaEUzVk1LRFpKOFd4QkFJLU5B?oc=5>
+- **特朗普** | 美国财政部：特朗普账户收到首批SpaceX股票-36氪 <https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mbmxWOC1nVGp1Q0Q1UFNzcjNhSHBEUXliUTZVazMtZDBfQXY1cDE4aUM1NnNteGdaYnVzekZERHkzNWgwZkM4WDU5Umo0dV8xZ2hQbUUzV1I?oc=5>
+- **特朗普** | 英首相宣称将“当面质问普京”，特朗普、佩斯科夫表态 <https://news.google.com/rss/articles/CBMic0FVX3lxTFA1cnc5VTVucmw0RkcwSFdMby1reHA1aVREMDhiSkswaTZXVHB4RmZvT2tFQ1ZtMzhVbGlHUk1DUXNXTmhraDNJd0lnOFJDUHFsLTV2LTJpdVRqVmpsMnJMTGw2N0dxc0JObXRfbUpCRHJpTUk?oc=5>
+- **特朗普** | G20首日尽显美欧分歧：欧洲促普京停战 特朗普指乌方也须努力 <https://news.google.com/rss/articles/CBMia0FVX3lxTE8zb3JRUzRva1VfMGlCY2Raby1NZUJJWDIzbFpyVTdzUk1LWk90WlhBdUdPNTVhUXJrUmhzb0hvYkRkSlZXWUFIdC14SWs5aFdkV2daQVlFTHhyaFBUOExOcGMweWNYTE15VVNF?oc=5>
+- **特朗普** | 与特朗普通话后，俄罗斯宣布在乌克兰实施圣诞停火 <https://news.google.com/rss/articles/CBMisAFBVV95cUxQRkVpTVBnaUtWbUt6ekwyM1BnRUdZMTRHY0JPVDRLUzdGcm5aNXZnTWVOZlZBRWpxNmxidVpnOEJuNFV6dWhXUTlDQ0dPSk01dWJSWE9LV2hkVWhlMXJ0TDJ4ZlB5dnktYUNnZ1Y1cElvZm5mUFBwYUZuUFNhUFdtUVN2U0EwSC1FWWhLWEF3QnNYY2RkZ1A5UFY1bTFXNFpaam1UOTkwZ3BSNjFRUUZETtIBswFBVV95cUxQbkZUNHphWW1yUHIwQ3pUVzZhcndkQ0RPWDF3ZzNJWXQ3SXE3M0RWbWhTbUd6LVBDbGR1bmlUU2hQRDZFMU5TMll5aW5MTndKNU91ZW1IV0w0VDV1SXBJX25ickh3WkRjOG9LbFRFbHdWM1R5cUN3bjNwRzFkZmV6cF9UVVQxYWpUQUFwQ21OQ2NJWEVQdUQ5dFhVRUVnaE01QmVCb1Y1ZEdRYUE5ajljYXVjVQ?oc=5>
+- **特朗普** | G20领导人晚宴将在海湖庄园举办，特朗普亲自安排座次 <https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vbFEyamtDbThCQWhvQ3ljT1NlcGVpZ0pRTEZpNUtjMlpjOUZxOTZibDNvQThEYkhUci0ybVAtQWJmU3Q5b1dQSVpfLUYzQktEdHlSRVdB?oc=5>
+- **特朗普** | G20峰会：特朗普与习近平今年第四度会晤，哪些关键议题攸关双方利益？ <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MMTZ6YXlteG5UWFBHSms0SlRyR21pRUxxdXhVR2xCN085V2dYTWViQ1RZajVpajI2U0lqeVdCZTlhTlFsdmU1bS1uMW1EWDJ1aU5CVFBhSjlpS1EwNDMtb1hzb3R4bGPSAWxBVV95cUxQX29EQmZSdEhneWU2b0pYUDdNdkVrakZIZlJvbEFicWY2N2M5M1dYOTNPbVhnNXNwcHBLWnpNWi10TV9tUkZYMUp3ckZadzFiYktEU1RMYVRiSjQ3SWVSUExvQk9BUy1MNkJVX3g?oc=5>
+- **Trump** | 特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议 <https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTTQ0SE9ocnZuOFh5Q2xNS3FwY2o5ZXl2d1FjZFk2dVBLbkk0NklDbGhHc3M0TWg0SjVlazNiVk00NkFtQm56ckdaV1ktR2JEaUhzMDNGYThUbXNlaVluNlc5QWpVRTNGUjhCa3BQMUt4NjdDQ2pVZGNNUkNoQTBxYjNKalF3TFlSX3ZDNlozNVZfb1p4bVd4NEtjMzk5VE9fSS13RmJzX005bTDSAa4BQVVfeXFMTm5tS2pNc09rOXE1Uk00Qk13bzFTRzZYTVZrS3gwOUhpdU9rVzM5WDhwQjVieGd4UzBLdVFDZDFTZTczMXNaODNCNjlteldqcm5PeDZheFlVUXdOWEpwQlU2UnkzV2EtMkhxS3dEVWhTcDA1RkRFUml4ZG9SRmZvR1BsZ3Z3YjhhVXRzbjRtQXhOYnB6ZlFfaDhmUGF2ZW56dzQ1ZmpYOFluNE9NTDBR?oc=5>
+- **Trump** | 特朗普：望就向中国输送原油与中方达成交易 <https://news.google.com/rss/articles/CBMixAJBVV95cUxPeXRZbGRMMWREQWxvTGc0MXFHYmxSSEdJTFV2X01SanYtRk1GREtkajJial9nQjZvZG5fT0xuVmJmS0tuWl9xRmFCYVF3RXB4LXQ1WHhrcVZLZzdxM09GRHNJRU9tVlZ3UjhNQ1N3UTNfcmNRVXladTlzNUZPZk9hREZXUlR3R3R1SzQ1a0hWdHhMTWN4QTVVWFhqZGxOYXZGSXFaZGVYVy1QRml1SlN5aGZXdlhMUHZLU2NJSTQyNFNLckdGcU1XLVdJaURNam0tcWVoZFluVEhwSXFJNGJTZ1JFVUhRdmZreUNMOXotNkNob2FhZDhyZDYwSU9ESy1QaDdnUmVzUDNGYUVSRXVRTXlGUS11WGpIRUtzVkFNRDQ1X3BjYXAyRDBNSnBsSFg2b05abmFHYWtldURxcUd5ZF9WMDI?oc=5>
+- **Trump** | 习近平的赌注：与特朗普保持友好，以稳定中美关系 <https://news.google.com/rss/articles/CBMid0FVX3lxTE9GRmt4VWpCV1RxNVFpRkZoVmZMQnhwSzQ5anVacmh4bHNQb3o2LUl6S0hCM01HZklmQXptRVZxNTVva2VucjRjcTdoZ242TzNNcXNNejBKOWVpdzJKM2cxTm53UjdyNEY5Zl9KQnlqdlB5TU1GZTlj?oc=5>
+- **Trump** | Trump账户里的5千美元 <https://news.google.com/rss/articles/CBMiZEFVX3lxTE53clJ2NC15YmItVHpEX3RQVHZkOXh1aDBGaF9Dd3dQMFJXMmhoQ2lMV010bFdPWjVPNnNlODB6UWl4YzRBRDR2RGlnYUxWUFFDZHliRUFuZHBGaDhIMzVIS2hyY0c?oc=5>
+- **Trump** | Trump Media股东批准与核聚变企业TAE合并 <https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZzllOVdjWWh5dnd1YndtRXVFYndVdzhjaHFGa2U2WHNyMVpBV0Fickp2TGlzNHNUNXdFQWUwNnNaOGp3VlJEV1BfbUFUWVFUNGc4VW5yN0JRSGExYTlVLWJ6eVpyTWhtQ1YtNlRoZHc?oc=5>
+- **Trump** | G20峰会：普京称乌克兰战争“并非入侵” 安迪·伯纳姆敦促他“立即停止杀戮” <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Pcmx6bm9NSFVDRkphc0J0cFZGQ2FaaWRMTGE3cFRNMzVadUt0ZE1KMGhUdzhBUGVZMFV3bGk3cWN3YWNWUEc2WEFWS3Rrc1ZrZVQ4d1NQRkNmejFhUDNkeVRnSzZyMWfSAWxBVV95cUxOS240X2pZeTN4QTBiaTBmT1BWUDBDV2thaXA0cXdNbFUtYXVjNUkxeDFMcWpBUDJnaEN5bFhaQXZBSGRSYnhvME9RNEt0OFJaNGtwZmpzQi1vbUNtWlRnOHByZzlsUVNaSll0S2w?oc=5>
+- **Trump** | DAR GLOBAL为TRUMP PLAZA JEDDAH 任命主要承包商 <https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyVk11dWw5bzNuWVBWS1NnejFvcjFBeUdwZlpGTGFjRlM4Qmh1dzVHWm41U0h4ZDVIcUFEWkJXYk1EWnlFXzlXSVM2REpJMTAyTjdUUkJuNA?oc=5>
+- **Trump** | Trump Media连续4日均向Binance存入150枚BTC，累计价值2840万美元 <https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wRWdmbHFjVEJjMjluM290RVdCbnBRZ19Sd1FXYjZvMVdmazFqQWNUNE50TU1TUnhYNGo3V25vQ3AzVXJRS1BGVnh0endvZ3pFYmVXQ2d3?oc=5>
+- **Trump** | 美国与印度、越南签署贸易协议，Trump 在 G20 峰会上与其他世界领导人发生冲突 <https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcTU5eEZXcHFER0RYdVowNlg3TXhncng1emRSbVhOejNpaDdiS1dGTHlVVURvd0NtZW9tNV81OXpERlI1bE9mdWNOUkpTSXBPUEI5cTcwQ1dxc2hDTGN2Nk56RGQ1bG5Ga2ctcnFRN1ZDclVURUZuVWljNlFNLVI5LXZtY0plRHZqUDczZXNLb1pZYnNMRzFVaklDdmxQRjdmTUc3aExNc1YtaHRyLXdwNTdjQS1FSnBQVkIwMHA5SS0zWnpKcGlGTGg5WFlybEV0YVJEdEJ0c25WM0k3RmlqYkN4VVE1eXc?oc=5>
+- **Trump** | Trump Media过去3天累计向币安存入价值2135万美元的比特币 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FMFlySERTcnhnU3laU1NyVkNIZ0RLQzdqa2h5Z1VTVHhtd3hNTVBIb3BpQi12VWwwQTZlUGFUR3ZmMXo0ZVVGWlF3XzgxYk8tSjJvaU1nRmE2VW9GZVZna3FGQjRjQQ?oc=5>
 
 ### 2026-12-14 12:55  (42 条)
 
