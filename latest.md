@@ -1,102 +1,82 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-17 15:56**
-- 本轮扫到 17948 条, 新增 **11** 条
+- 最近更新: **2026-12-17 20:15**
+- 本轮扫到 17955 条, 新增 **7** 条
 
 ---
 
-## 本轮新发现 (11 条)
-
-### JayClub海南歌迷会携手蜈支洲岛应援周杰伦三亚演唱会
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1603067123_m5f8cdcf303301qkgu.html>
+## 本轮新发现 (7 条)
 
 ### 习近平出席美国总统特朗普举行的晚宴
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新华网
-- 时间: 2026-12-16 04:35
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTFB4TGRkYUtvenJhRmRxUjdlUklpSWZzUGFNaFF3S2o1cTNZa2U1a2k3Y0czdXZfV1o0aW4zMkRjc0ZWYms2QXBqcUxJZ25iSjIxek5zSFdmaGtfR2VIem4tUklEYjd5eXd0Z1U3cUZhZTQ3RjFySjk2c2Z2Zmk1ZVU?oc=5>
+- 场馆: 人民日报
+- 时间: 2026-12-16 22:12
+- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxQdll1Q0RIM21POG9zczlkMHZEdVRJbms4Tmwzb3VVM1l6a1M4RFExLVhlNENZek9oZkNfRlg0UkpoeU1seUpwVG1nWDduaG9uaGsxbjlpM29NZmVPRWRxSkRzWmo3ODdrM2dId21meTU0WHB0Sk1RSkE0eHJNRlZDTw?oc=5>
 
-### 特朗普第二次否决爱泼斯坦法案，拒绝公开更多文件
+### 北约秘书长吕特称支持乌克兰仍是首要任务，特朗普与泽连斯基对俄乌和谈意愿看法不一
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-17 19:01
+- 链接: <https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRTVrNUN3ZllTRjcxQ2xFSEpsVHcybzNxeFkzTDBPZjRZdm9vOG03TEo5LS10UDJMTkdsWDRpQzdyY2RLWEZNUTVQamZYa2ZKNEtBMkFqVVJkYkxfbUhuVzNqRGpya1p6SEl2SUFUeFNhY2ZMdmdLODNfaFQ4Q1RlOXAzQXRCODBieDZYYVVRaDBwd201dFBENElxckdrbE5tR3J4amxRVHdxZWFyclV6MEh3YTE1NEpkazRxRWpVelZUOEhkNDlsRU43Rm4zUEt6T3F0MjVXalFUREhwZVlqdWc0NEMzM0p6anBaOXVPUDI3eHfSAfYBQVVfeXFMTlUtUTk1eWZTcVRxSHFvUXpQYWExOVhoaU1LaHc2R19wTXVmZ05LVFdQUEJ1cG5BY0dzdi1wc2hmVjNLWFRocU9KbFhhQ3otbjFLdFNUT3kxNTduOUtjTTdMUnAwanZ0Tk5lQ3RTRFNsWkt4dTVmMlRMSE8tSmJCNG1KcFFLaEc4YVlLbFNnM29DRzhVMmNsVU1KWjZmbTlmZVh6TVg1dHlVZE1fbUN4QXBmcWpiTHl0U2RqZG1GMHN2SEVORV9tbDlHOG4tV2Q3UXE0NzVoa2Z4X0g5ZFItUlVTYjFKNThsdFFDNEpLX2RkRVYzanZB?oc=5>
+
+### 泽连斯基要和特朗普撕破脸？怒批美站在了俄一方，对乌克兰不公平
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-17 05:50
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HNzVUTmg3dVZueVgwUGtseWNqQ1RBa1hBbnZnQmdpUmNJX2JBMWNyX0l1NVlHV1J5a3ZUSXFNYzZYOUphbG5faWNsd2M?oc=5>
+- 时间: 2026-12-17 15:16
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rNVZvT1luSjhiM09GYV8tSDBkRVJ5MTRIc3pDYlYxU0JZbjhTdlp4bFNYdU5KMkpVTTVDejRRRG5RZFRZYnl5bTBuMmk?oc=5>
 
-### 特朗普否决公开爱波斯坦案文件新法案 国会将紧急投票推翻总统的否决
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-17 10:05
-- 链接: <https://news.google.com/rss/articles/CBMi1ANBVV95cUxOQlJmMlVJU25MNTFTREY4ZF9NVFpnZllIYUg3Ry1mY0xHZXl6ZXBtTi1JVHRhVEFqYW1xNVlmaDlMaWJjSzQtaVhSck9ZVllQNm9ZZ0M5SmNxWEpBbzRTUGZ3eEpKbE5FX2lLM0VTNGhxSU80em8xTFhGSjV2Y1RVSmJNRkZEWGMtNU5CMU54ZVlMQTdGa09fbXFOajB5WUdnTHZ1bHFwUkFPU1pzenE1eUZDZmdKLUptMjgxYVJMVEo2eFU2anVabkxra1NFNEpqZ3dfN1VGVW8tSU9YWDVHNXVKZE5OUDVTbXJrRjd5ZzlZdUgwQ1VQQmtIMXMxNUREYWl5dmtESG5EZllQSjNDemotQ1hqVTIxejZMNkZiVks0UVI2RGpHaVNvUVUxRGJNVFZhU3gwRkxDUWliUmMwZU04OHNOeGFKdlFna3RQR2ZRUTI4ZkpmNDJPUkEyTlBYY0V3dnVEdDBQcUdmckdRX2tTd1JYVldmTk1YN0k1UXI0MElBbmFSX1EtSW5EV3ZoVElQNHYtU29vX2tRZ2tDRXd3RUhRcWpyNGh1UlVCMHB6bzBMcFBhaUlBeUdjTmVUbGZRLXdrV2x4RFl5TmVvckYya0E?oc=5>
-
-### 特朗普否决涉爱泼斯坦案文件法案
+### 美国总统特朗普在被问及民主党控制的国会时表示，他拥有否决权。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: www.hkcna.hk
-- 时间: 2026-12-17 13:04
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE16MW1vb0puS09XRkZ0Z25kUWVoUGczMnAycEJ6aXhzOVI2alJ1cFhmLUpwVEVicUF4U2lvV3lYSjFRSDZ6LXVxczg3SENtdjJZX3k5bWVGZGg1M1N0Z2FzbVlLXzIyVnh1T3FTNHlicF93Nk0?oc=5>
+- 场馆: 手机新浪网
+- 时间: 2026-12-17 20:03
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRVkQwTTZFLTAyZUYtTmQtdXFDQjYxdURGbkxpRnlaWmZOMXVNM2RnQ1ZCbjlpVHhhaHRwQk92bF9EM1lBWW5LanByVQ?oc=5>
 
-### 特习会后，中国称将与美国落实贸易休战延期，美方此前表示相信能达成延期
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-17 15:04
-- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDl1TENfc0xPNk83MER4RUNNQTJCZWRTb1VyNjVNbGdVY1g0c0lMYlhpVjVTRzdSd0JuVzhaOHJwZW1BeUJxckgtbFRBenhobXhPWm9kWmhYUE9ubHhvNmdtNjFSRi1FWk1YY1ZHRkVmV0dVU1Z1Mm1mUHdzaFJoU2NLOHd2M0NCQzJ2R21PRFowUW1WWjgwYVRGYmhsZHNzcTlJ0gGmAUFVX3lxTE9BemdJdVdqYUFVcWFDVVRoMzNicjZtOUxqNmJUSlJCM01YZWlOcmVnczNmd1hFT1c4VC03RzdOeGlQcTc3S3FqMjVKbVZUcnhUUTdENHl2TlhsX25QcTRoOHo3Y0ZRZUtiMUM2SVREdm9nZU1pSmxIMWktbHJFNkZuUmxHVWk3Z0FzV1JRNmFSd24yNm1LMnMzeWhBdGw5Z1YzMV9QN2c?oc=5>
-
-### 泽连斯基驳斥特朗普：无稽之谈|唐纳德·特朗普|乌克兰总统|美国总统|普京|战争
+### 特朗普要拿核协议换沙以建交，沙特为何坚决不买账？
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-17 00:27
-- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxOSFM4SVVmaVRoY1pCNXNicC05ZWRIelEta212OW5STVc2b0c0d2NpUENHTTA2MkxneVdHT1dENjB3elFmcFdRUW5sbnlRUzh3WEN1dTZXNU9GR1lTX1ZnZWxXTjVKYU9zSTRuMDZXdkJ4U1VyRFRVMnBvQVo1eFoxb3ZIbnlwUGEyNnZBYjNVNWs5djBidWs5X2MwZEgxMVFocnFV?oc=5>
+- 场馆: 新浪网
+- 时间: 2026-12-17 17:49
+- 链接: <https://news.google.com/rss/articles/CBMiggFBVV95cUxPWGZCREdPcnQ1ZHVYemphcnV4c0lQOGJLVVBSZ2lheTBLRzRMd04tbUZHR19LX3k3Vzk2Mzg5WHRUVjBBLWRtQXZBYmtJcnMzWnJPb21uaEc5YmlhQjY3cFlJVlVoZjFKeHNuMnQwSEkzTU5vaV9rLXE0WkVEc0Y3ZHVR?oc=5>
 
-### 泽连斯基：特朗普声称“乌克兰不想结束战争”是无稽之谈
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-17 05:34
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE44UHRDazdEVUowVjluUHpWV1NZWUtiYmJmdVM5MGFFVS0tNFBoYndULU45M3ZsQmk2Y3dLTy10T2UzNDdwV3ZIRUhaZ0RaM1ZpV1ZfR2hVdGpOSUdhZm9ZaA?oc=5>
-
-### 封杀中国汽车15年，特朗普会签字吗？
+### 参议院推翻了特朗普对最新爱泼斯坦法案的否决。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 汽车之家
-- 时间: 2026-12-17 14:52
-- 链接: <https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6WllCN19HdUh4MXozbmNHYUVDU2VQNjI1a0tHMTlMc082OHFSSHJpR003SGdfb1pCV2s5dUpwcjR1SWhSVFVPYkROTmZSV2JGbHZaNEdKeW9VQlk?oc=5>
+- 场馆: 手机新浪网
+- 时间: 2026-12-17 19:02
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CSlljTjRVRXNLQXRHQ2dQWHM2WXl1SWdNWFM5ZkRWU1ltVU1IdWxiUERmS3ZSZUJMcFVRdFAwV2NCU0lTNXdtVXNCWQ?oc=5>
 
-### 特朗普向路透社透露特习会细节：愿与中国合作超级智能安全护栏，台湾没有太多提及
+### Can corruption explain the success of Donald Trump?
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-17 12:46
-- 链接: <https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGc1NHlRdzhJT2JmXzZaLWxucXRpdl9EeDl4a3JuR1RZMGlpeU5obG5nZy13Q0E5eTd5WFdsU0hwbl9RM3lNd3JWY01aeXgxckZCYXE2a3F2TGJVN3N4UHA4R0FYd0NDRk93ZG1vUnFLNFVBd0VUbU5lS3BGTEhVSi1kakMxa2wyeVRaRG5BbXk3eXlqYWdLcUdELXNLelVaT3dJd283Sk42dU1tMkVWS1hPQnVLbm1SY3AtOGE5TFNaSmVGS2JUMUZZV0RzV3lpY0xfdU9ZbF9jZU90bEtlddIB4wFBVV95cUxPaEZqa1FtRktrU3dEUEVvS3Y1VExJVUNEdGNnUEdPWGJicVBPckNCbjVnb1NXVjZodzF4S096dDVfSXFnSzRuenhzR1FmR0FBcHFfbG1Va19vOG9ialExSzRqTU5sbnV0dlFRUS0wdFUzZ3pvbkVEUTVNa3htWm9VRGprWFBhY0RpX1M1ZTVqd1hhNmplcndGNURUWmNqbUdfN3ExZXVZRmRmeFBGeVdySF9XV3BLM3Y3QWRiQW1DLXptQXFUa2JUb1EtNEdSQ2VsNjZLQUFZTWZhbWRxQ00tb0VFSQ?oc=5>
-
-### 特朗普称与习近平会谈时“台湾议题谈得很少” – 普通话主页
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Radio Free Asia
-- 时间: 2026-12-17 08:33
-- 链接: <https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVcxNHdvSUcwUmJpeHRHMTdRNWswVENEUFBQWkNzSUJUNFlYcEJKaW5Uai1STFVhTHVldUpVMlhVZl8wbjNLQS0yQ2RiZHUxWXRfTDRvWTV4SjB1R1BUVmxjQ3Z5VF9WRWR6N2lEZHBSdF8tNDZSSHhGd2ZWN193alN2N1RpcFA4QWhYdVhvRE10RnIxdmF2aTdYTm9DZXR0RjhObVM4UHZ3bi0tM2RRc3FPQnV4akV3NlhfQnJn?oc=5>
+- 场馆: World Economic Forum
+- 时间: 2026-12-09 08:00
+- 链接: <https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0VrWXJYa0tzRHhtTHlpbXNYaWxCSGJMSWtSM0E4bVdObU1kVnJ1Z0tkVUtNa2RzU2wtT1pnQ2V0Sno5VkwyZG5OWFFsdG0waG5NZVMwX3FnRm03TlRzR282VzRWOHlEYWtfZFllcmViTVZUVW41TFllSUFKN1BPMXE4aGVMUzhjUVFjQy02SFpYYk1UUWM3Qk9KZFZvX2xsOXhVWHd6UEdKaHlj?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-17 20:15  (7 条)
+
+- **特朗普** | 习近平出席美国总统特朗普举行的晚宴 <https://news.google.com/rss/articles/CBMigAFBVV95cUxQdll1Q0RIM21POG9zczlkMHZEdVRJbms4Tmwzb3VVM1l6a1M4RFExLVhlNENZek9oZkNfRlg0UkpoeU1seUpwVG1nWDduaG9uaGsxbjlpM29NZmVPRWRxSkRzWmo3ODdrM2dId21meTU0WHB0Sk1RSkE0eHJNRlZDTw?oc=5>
+- **特朗普** | 北约秘书长吕特称支持乌克兰仍是首要任务，特朗普与泽连斯基对俄乌和谈意愿看法不一 <https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRTVrNUN3ZllTRjcxQ2xFSEpsVHcybzNxeFkzTDBPZjRZdm9vOG03TEo5LS10UDJMTkdsWDRpQzdyY2RLWEZNUTVQamZYa2ZKNEtBMkFqVVJkYkxfbUhuVzNqRGpya1p6SEl2SUFUeFNhY2ZMdmdLODNfaFQ4Q1RlOXAzQXRCODBieDZYYVVRaDBwd201dFBENElxckdrbE5tR3J4amxRVHdxZWFyclV6MEh3YTE1NEpkazRxRWpVelZUOEhkNDlsRU43Rm4zUEt6T3F0MjVXalFUREhwZVlqdWc0NEMzM0p6anBaOXVPUDI3eHfSAfYBQVVfeXFMTlUtUTk1eWZTcVRxSHFvUXpQYWExOVhoaU1LaHc2R19wTXVmZ05LVFdQUEJ1cG5BY0dzdi1wc2hmVjNLWFRocU9KbFhhQ3otbjFLdFNUT3kxNTduOUtjTTdMUnAwanZ0Tk5lQ3RTRFNsWkt4dTVmMlRMSE8tSmJCNG1KcFFLaEc4YVlLbFNnM29DRzhVMmNsVU1KWjZmbTlmZVh6TVg1dHlVZE1fbUN4QXBmcWpiTHl0U2RqZG1GMHN2SEVORV9tbDlHOG4tV2Q3UXE0NzVoa2Z4X0g5ZFItUlVTYjFKNThsdFFDNEpLX2RkRVYzanZB?oc=5>
+- **特朗普** | 泽连斯基要和特朗普撕破脸？怒批美站在了俄一方，对乌克兰不公平 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rNVZvT1luSjhiM09GYV8tSDBkRVJ5MTRIc3pDYlYxU0JZbjhTdlp4bFNYdU5KMkpVTTVDejRRRG5RZFRZYnl5bTBuMmk?oc=5>
+- **特朗普** | 美国总统特朗普在被问及民主党控制的国会时表示，他拥有否决权。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRVkQwTTZFLTAyZUYtTmQtdXFDQjYxdURGbkxpRnlaWmZOMXVNM2RnQ1ZCbjlpVHhhaHRwQk92bF9EM1lBWW5LanByVQ?oc=5>
+- **特朗普** | 特朗普要拿核协议换沙以建交，沙特为何坚决不买账？ <https://news.google.com/rss/articles/CBMiggFBVV95cUxPWGZCREdPcnQ1ZHVYemphcnV4c0lQOGJLVVBSZ2lheTBLRzRMd04tbUZHR19LX3k3Vzk2Mzg5WHRUVjBBLWRtQXZBYmtJcnMzWnJPb21uaEc5YmlhQjY3cFlJVlVoZjFKeHNuMnQwSEkzTU5vaV9rLXE0WkVEc0Y3ZHVR?oc=5>
+- **特朗普** | 参议院推翻了特朗普对最新爱泼斯坦法案的否决。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CSlljTjRVRXNLQXRHQ2dQWHM2WXl1SWdNWFM5ZkRWU1ltVU1IdWxiUERmS3ZSZUJMcFVRdFAwV2NCU0lTNXdtVXNCWQ?oc=5>
+- **Trump** | Can corruption explain the success of Donald Trump? <https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0VrWXJYa0tzRHhtTHlpbXNYaWxCSGJMSWtSM0E4bVdObU1kVnJ1Z0tkVUtNa2RzU2wtT1pnQ2V0Sno5VkwyZG5OWFFsdG0waG5NZVMwX3FnRm03TlRzR282VzRWOHlEYWtfZFllcmViTVZUVW41TFllSUFKN1BPMXE4aGVMUzhjUVFjQy02SFpYYk1UUWM3Qk9KZFZvX2xsOXhVWHd6UEdKaHlj?oc=5>
 
 ### 2026-12-17 15:56  (11 条)
 
