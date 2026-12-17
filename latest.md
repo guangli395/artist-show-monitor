@@ -1,72 +1,78 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-17 20:15**
-- 本轮扫到 17955 条, 新增 **7** 条
+- 最近更新: **2026-12-17 23:44**
+- 本轮扫到 17962 条, 新增 **7** 条
 
 ---
 
 ## 本轮新发现 (7 条)
 
-### 习近平出席美国总统特朗普举行的晚宴
+### 蔡徐坤香港演唱会Day1开唱
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6363486338_m17b4b188205301zkaz.html>
+
+### 【新混音】周杰伦&amp;王俊凯《黄金甲+稻香+星晴live》嘉年华演唱会
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://video.sina.com.cn/p/finance/2026-12-17/detail-inkemixp1635617.d.html>
+
+### 特朗普的否决被美国国会推翻了
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 人民日报
-- 时间: 2026-12-16 22:12
-- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxQdll1Q0RIM21POG9zczlkMHZEdVRJbms4Tmwzb3VVM1l6a1M4RFExLVhlNENZek9oZkNfRlg0UkpoeU1seUpwVG1nWDduaG9uaGsxbjlpM29NZmVPRWRxSkRzWmo3ODdrM2dId21meTU0WHB0Sk1RSkE0eHJNRlZDTw?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-17 22:30
+- 链接: <https://news.google.com/rss/articles/CBMihwJBVV95cUxPNUc5cWU5ZjNDOGpRaG15LVF3M2RJdUt2ak53OGNyR3JRTEx0dkRXMzZyNERBVUNyMHg3eG9aUkFtbTAxcEhWQ0ZxVXRTcUV2cjJxdHRndGhvSEJ4ZW5UVFVkTmhqd3I2c3ZkTU1JQ0FmWXNkcmRxaTJTc2FBaEZ4X0t1ZWVZb3hTQUJCQ0Q0VlJ5aEtLSHlPbXFaaVd3R2tOcXhNNXFkUnRpdjBiTEJzbDBGcDh0RS1sc2FLSDFOclA0UVRjQ0F6ekdxYjU0Ym8wM3lseXAya2E5d0RaSFRSeGhlcWpSeVZZWDU4Vk85Sm82V3NWTWVGWGhCZ3pHUEFaX3VyQ2ZUYw?oc=5>
 
-### 北约秘书长吕特称支持乌克兰仍是首要任务，特朗普与泽连斯基对俄乌和谈意愿看法不一
+### 美共和党议员大举倒戈 推翻特朗普对爱泼斯坦法案否决
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-17 19:01
-- 链接: <https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRTVrNUN3ZllTRjcxQ2xFSEpsVHcybzNxeFkzTDBPZjRZdm9vOG03TEo5LS10UDJMTkdsWDRpQzdyY2RLWEZNUTVQamZYa2ZKNEtBMkFqVVJkYkxfbUhuVzNqRGpya1p6SEl2SUFUeFNhY2ZMdmdLODNfaFQ4Q1RlOXAzQXRCODBieDZYYVVRaDBwd201dFBENElxckdrbE5tR3J4amxRVHdxZWFyclV6MEh3YTE1NEpkazRxRWpVelZUOEhkNDlsRU43Rm4zUEt6T3F0MjVXalFUREhwZVlqdWc0NEMzM0p6anBaOXVPUDI3eHfSAfYBQVVfeXFMTlUtUTk1eWZTcVRxSHFvUXpQYWExOVhoaU1LaHc2R19wTXVmZ05LVFdQUEJ1cG5BY0dzdi1wc2hmVjNLWFRocU9KbFhhQ3otbjFLdFNUT3kxNTduOUtjTTdMUnAwanZ0Tk5lQ3RTRFNsWkt4dTVmMlRMSE8tSmJCNG1KcFFLaEc4YVlLbFNnM29DRzhVMmNsVU1KWjZmbTlmZVh6TVg1dHlVZE1fbUN4QXBmcWpiTHl0U2RqZG1GMHN2SEVORV9tbDlHOG4tV2Q3UXE0NzVoa2Z4X0g5ZFItUlVTYjFKNThsdFFDNEpLX2RkRVYzanZB?oc=5>
+- 场馆: 联合早报
+- 时间: 2026-12-17 23:09
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE52UnpBZG42Q21RajZnOVhFbVVSNFFaWnp5eEZsVmFicG42bHd5MXFaVjFIdjRpMFd3YzFveWpiaGRoeG5LWmZzbjM4RTZXdm5HWk9FYlgyemZQVlFHMzJaazV2MWpWZVVqYVZR?oc=5>
 
-### 泽连斯基要和特朗普撕破脸？怒批美站在了俄一方，对乌克兰不公平
+### 国会推翻特朗普否决 爱泼斯坦档案透明法成为法律
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-17 15:16
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rNVZvT1luSjhiM09GYV8tSDBkRVJ5MTRIc3pDYlYxU0JZbjhTdlp4bFNYdU5KMkpVTTVDejRRRG5RZFRZYnl5bTBuMmk?oc=5>
+- 时间: 2026-12-17 23:13
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQc3hFWlhIR1lZV1ZXYXA3UDc2Y0xEczMyWHZVeThKM25UeHAtaFBFc0EtcHBkalB1SkNnOXF1Um9LRjlVd01MaEJvUWdHcnhETkE?oc=5>
 
-### 美国总统特朗普在被问及民主党控制的国会时表示，他拥有否决权。
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-17 20:03
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRVkQwTTZFLTAyZUYtTmQtdXFDQjYxdURGbkxpRnlaWmZOMXVNM2RnQ1ZCbjlpVHhhaHRwQk92bF9EM1lBWW5LanByVQ?oc=5>
-
-### 特朗普要拿核协议换沙以建交，沙特为何坚决不买账？
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-17 17:49
-- 链接: <https://news.google.com/rss/articles/CBMiggFBVV95cUxPWGZCREdPcnQ1ZHVYemphcnV4c0lQOGJLVVBSZ2lheTBLRzRMd04tbUZHR19LX3k3Vzk2Mzg5WHRUVjBBLWRtQXZBYmtJcnMzWnJPb21uaEc5YmlhQjY3cFlJVlVoZjFKeHNuMnQwSEkzTU5vaV9rLXE0WkVEc0Y3ZHVR?oc=5>
-
-### 参议院推翻了特朗普对最新爱泼斯坦法案的否决。
+### 美国总统特朗普：共和党没有站出来支持卢特尼克。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 手机新浪网
-- 时间: 2026-12-17 19:02
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CSlljTjRVRXNLQXRHQ2dQWHM2WXl1SWdNWFM5ZkRWU1ltVU1IdWxiUERmS3ZSZUJMcFVRdFAwV2NCU0lTNXdtVXNCWQ?oc=5>
+- 时间: 2026-12-17 20:10
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kdlVMYjBwVlhRNXZwRk9BcVJGbEZjZFVJT0ZSREJRLWlQb1lubDVTanNYb2R5MHByZ0had3hVRXhOd2RVS3lvczRheFdCZ28?oc=5>
 
-### Can corruption explain the success of Donald Trump?
+### 俄总统特使：泽连斯基非但没有辞职，反而加大力度攻击特朗普
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: World Economic Forum
-- 时间: 2026-12-09 08:00
-- 链接: <https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0VrWXJYa0tzRHhtTHlpbXNYaWxCSGJMSWtSM0E4bVdObU1kVnJ1Z0tkVUtNa2RzU2wtT1pnQ2V0Sno5VkwyZG5OWFFsdG0waG5NZVMwX3FnRm03TlRzR282VzRWOHlEYWtfZFllcmViTVZUVW41TFllSUFKN1BPMXE4aGVMUzhjUVFjQy02SFpYYk1UUWM3Qk9KZFZvX2xsOXhVWHd6UEdKaHlj?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-17 00:47
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE03dWVUek41XzFxdmF1RXE3cFE5SkRsZV82M1VBR0NpNGdSSGkyamNZTHhKd21OT3E0c2pNbXd6SFFPV1hqMC16ZmFoODBybVhSbUE?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-17 23:44  (7 条)
+
+- **蔡徐坤** | 蔡徐坤香港演唱会Day1开唱 <https://k.sina.com.cn/article_6363486338_m17b4b188205301zkaz.html>
+- **周杰伦** | 【新混音】周杰伦&amp;王俊凯《黄金甲+稻香+星晴live》嘉年华演唱会 <https://video.sina.com.cn/p/finance/2026-12-17/detail-inkemixp1635617.d.html>
+- **特朗普** | 特朗普的否决被美国国会推翻了 <https://news.google.com/rss/articles/CBMihwJBVV95cUxPNUc5cWU5ZjNDOGpRaG15LVF3M2RJdUt2ak53OGNyR3JRTEx0dkRXMzZyNERBVUNyMHg3eG9aUkFtbTAxcEhWQ0ZxVXRTcUV2cjJxdHRndGhvSEJ4ZW5UVFVkTmhqd3I2c3ZkTU1JQ0FmWXNkcmRxaTJTc2FBaEZ4X0t1ZWVZb3hTQUJCQ0Q0VlJ5aEtLSHlPbXFaaVd3R2tOcXhNNXFkUnRpdjBiTEJzbDBGcDh0RS1sc2FLSDFOclA0UVRjQ0F6ekdxYjU0Ym8wM3lseXAya2E5d0RaSFRSeGhlcWpSeVZZWDU4Vk85Sm82V3NWTWVGWGhCZ3pHUEFaX3VyQ2ZUYw?oc=5>
+- **特朗普** | 美共和党议员大举倒戈 推翻特朗普对爱泼斯坦法案否决 <https://news.google.com/rss/articles/CBMia0FVX3lxTE52UnpBZG42Q21RajZnOVhFbVVSNFFaWnp5eEZsVmFicG42bHd5MXFaVjFIdjRpMFd3YzFveWpiaGRoeG5LWmZzbjM4RTZXdm5HWk9FYlgyemZQVlFHMzJaazV2MWpWZVVqYVZR?oc=5>
+- **特朗普** | 国会推翻特朗普否决 爱泼斯坦档案透明法成为法律 <https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQc3hFWlhIR1lZV1ZXYXA3UDc2Y0xEczMyWHZVeThKM25UeHAtaFBFc0EtcHBkalB1SkNnOXF1Um9LRjlVd01MaEJvUWdHcnhETkE?oc=5>
+- **特朗普** | 美国总统特朗普：共和党没有站出来支持卢特尼克。 <https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kdlVMYjBwVlhRNXZwRk9BcVJGbEZjZFVJT0ZSREJRLWlQb1lubDVTanNYb2R5MHByZ0had3hVRXhOd2RVS3lvczRheFdCZ28?oc=5>
+- **特朗普** | 俄总统特使：泽连斯基非但没有辞职，反而加大力度攻击特朗普 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE03dWVUek41XzFxdmF1RXE3cFE5SkRsZV82M1VBR0NpNGdSSGkyamNZTHhKd21OT3E0c2pNbXd6SFFPV1hqMC16ZmFoODBybVhSbUE?oc=5>
 
 ### 2026-12-17 20:15  (7 条)
 
