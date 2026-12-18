@@ -1,68 +1,78 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-17 23:44**
-- 本轮扫到 17962 条, 新增 **7** 条
+- 最近更新: **2026-12-18 03:36**
+- 本轮扫到 17969 条, 新增 **7** 条
 
 ---
 
 ## 本轮新发现 (7 条)
 
-### 蔡徐坤香港演唱会Day1开唱
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6363486338_m17b4b188205301zkaz.html>
-
-### 【新混音】周杰伦&amp;王俊凯《黄金甲+稻香+星晴live》嘉年华演唱会
+### 周杰伦昆凌携俩孩子抵达三亚开启三天演唱会
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://video.sina.com.cn/p/finance/2026-12-17/detail-inkemixp1635617.d.html>
+- 链接: <https://k.sina.com.cn/article_1682898875_m644effbb03302mh39.html>
 
-### 特朗普的否决被美国国会推翻了
+### 麦麦同学聊王菲新专辑 朋友圈无人转发
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u5y5.html>
+
+### 快讯：美官员称中方发布的特朗普涉台发言“不准确”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 共同网
+- 时间: 2026-12-18 03:17
+- 链接: <https://news.google.com/rss/articles/CBMiV0FVX3lxTE52RWE4d3N0bEdGUlFBVVR4ZVRZSFRucG5IU2NpZ2RuT2N0U2loS0N0ZkhRZTVrY0FQMFJkZUdjY2FqY1FPU1JiME5SSnVEU2JQWUFmNDZFdw?oc=5>
+
+### 特朗普看好万斯与鲁比奥联手竞选2028年美国总统大选
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: RFI
-- 时间: 2026-12-17 22:30
-- 链接: <https://news.google.com/rss/articles/CBMihwJBVV95cUxPNUc5cWU5ZjNDOGpRaG15LVF3M2RJdUt2ak53OGNyR3JRTEx0dkRXMzZyNERBVUNyMHg3eG9aUkFtbTAxcEhWQ0ZxVXRTcUV2cjJxdHRndGhvSEJ4ZW5UVFVkTmhqd3I2c3ZkTU1JQ0FmWXNkcmRxaTJTc2FBaEZ4X0t1ZWVZb3hTQUJCQ0Q0VlJ5aEtLSHlPbXFaaVd3R2tOcXhNNXFkUnRpdjBiTEJzbDBGcDh0RS1sc2FLSDFOclA0UVRjQ0F6ekdxYjU0Ym8wM3lseXAya2E5d0RaSFRSeGhlcWpSeVZZWDU4Vk85Sm82V3NWTWVGWGhCZ3pHUEFaX3VyQ2ZUYw?oc=5>
+- 时间: 2026-12-17 21:45
+- 链接: <https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSE1lOWxpajBTNi1nZXdONllNWlVSd3JRUUMtRnlVWU9kTFFiaUJISngtaURVQVE4X2RkRUx1Y18yVF9DMkdZUmI5YzE0NzZ1TEhxWGdEQjJVa0ZncVpuVUlFR2lUb09NS20wNFdIVEtDVG1pLWdtVFg0TDltVzMyekdlcmxuT0tGSkVRNFVua2pYcklwenJ1ZVVwVFZsWEE0S2VmemQzTTJYWHhVMTlmUndlcXE1ZktHUlZEbzVoZVFvZjhENzlyTm5OOFVxLWdEblBJZEV5MDJDT2VyeENNZmh0R0Nab1Y3Z2VGWHZFNXE5WGYzVTB2SjN1bGo1UFNpQU5sa1BKYUMyMUZ1dDNrV2tjT3NwaWJyMUpzQXhobUpzem1QN2pfRlFBSHFHVEJWUTJXTkJEV2c2NFRKUkVlQWw1YzVYdmw4NGQzX0R0Y1I0WE1MTFpLYWxqUUxjd1hjUk1Yd2Z6NXFyRVZH?oc=5>
 
-### 美共和党议员大举倒戈 推翻特朗普对爱泼斯坦法案否决
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-17 23:09
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE52UnpBZG42Q21RajZnOVhFbVVSNFFaWnp5eEZsVmFicG42bHd5MXFaVjFIdjRpMFd3YzFveWpiaGRoeG5LWmZzbjM4RTZXdm5HWk9FYlgyemZQVlFHMzJaazV2MWpWZVVqYVZR?oc=5>
-
-### 国会推翻特朗普否决 爱泼斯坦档案透明法成为法律
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-17 23:13
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQc3hFWlhIR1lZV1ZXYXA3UDc2Y0xEczMyWHZVeThKM25UeHAtaFBFc0EtcHBkalB1SkNnOXF1Um9LRjlVd01MaEJvUWdHcnhETkE?oc=5>
-
-### 美国总统特朗普：共和党没有站出来支持卢特尼克。
+### 美国总统特朗普就芯片问题表示：我们必须加强相关法律。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 手机新浪网
-- 时间: 2026-12-17 20:10
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kdlVMYjBwVlhRNXZwRk9BcVJGbEZjZFVJT0ZSREJRLWlQb1lubDVTanNYb2R5MHByZ0had3hVRXhOd2RVS3lvczRheFdCZ28?oc=5>
+- 时间: 2026-12-17 19:49
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IM2U4cjBvSkFJQ01MQjBTbTM1OXZZQVNucXNxNmhHNzJwYXJuSU1aMDFpbXF4c0c5aFAtRVNORlNCaWN5Qnk2ektiYklKT2s?oc=5>
 
-### 俄总统特使：泽连斯基非但没有辞职，反而加大力度攻击特朗普
+### 特朗普：我一辈子都在盖楼，拼了命地干活，也就赚那么一点小钱，但这些人搞出一块破芯片，就能身价数十亿美元，简直说不通
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-17 00:47
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE03dWVUek41XzFxdmF1RXE3cFE5SkRsZV82M1VBR0NpNGdSSGkyamNZTHhKd21OT3E0c2pNbXd6SFFPV1hqMC16ZmFoODBybVhSbUE?oc=5>
+- 时间: 2026-12-18 01:33
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MbzlWd1c5c1c0U0xMUHVnS2JXQU5nUWxpYTJPUTBvay1KaHU2TTc1eHc3NEljWHJfTGdWWEppOG43NHdhcnR1OGlpOFE?oc=5>
+
+### 释疑｜“特朗普关税”下抓紧抱团，“决裂”两年的印加谈成了什么生意？
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: ThePaper.cn
+- 时间: 2026-12-17 23:15
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoLUVLYTkzUHVnQ1lRWDlfdmNvX2FURXdZeGdaQ2tYRWhCQU9XUHBCTmJFOC1XQmM1N1gtbzhjOTlOTlhSVXIzSXNoeVBvMEM4ekxha3ZSbU1EaXBycVoxRg?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-18 03:36  (7 条)
+
+- **周杰伦** | 周杰伦昆凌携俩孩子抵达三亚开启三天演唱会 <https://k.sina.com.cn/article_1682898875_m644effbb03302mh39.html>
+- **周杰伦** | 麦麦同学聊王菲新专辑 朋友圈无人转发 <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u5y5.html>
+- **特朗普** | 快讯：美官员称中方发布的特朗普涉台发言“不准确” <https://news.google.com/rss/articles/CBMiV0FVX3lxTE52RWE4d3N0bEdGUlFBVVR4ZVRZSFRucG5IU2NpZ2RuT2N0U2loS0N0ZkhRZTVrY0FQMFJkZUdjY2FqY1FPU1JiME5SSnVEU2JQWUFmNDZFdw?oc=5>
+- **特朗普** | 特朗普看好万斯与鲁比奥联手竞选2028年美国总统大选 <https://news.google.com/rss/articles/CBMi7AJBVV95cUxQSE1lOWxpajBTNi1nZXdONllNWlVSd3JRUUMtRnlVWU9kTFFiaUJISngtaURVQVE4X2RkRUx1Y18yVF9DMkdZUmI5YzE0NzZ1TEhxWGdEQjJVa0ZncVpuVUlFR2lUb09NS20wNFdIVEtDVG1pLWdtVFg0TDltVzMyekdlcmxuT0tGSkVRNFVua2pYcklwenJ1ZVVwVFZsWEE0S2VmemQzTTJYWHhVMTlmUndlcXE1ZktHUlZEbzVoZVFvZjhENzlyTm5OOFVxLWdEblBJZEV5MDJDT2VyeENNZmh0R0Nab1Y3Z2VGWHZFNXE5WGYzVTB2SjN1bGo1UFNpQU5sa1BKYUMyMUZ1dDNrV2tjT3NwaWJyMUpzQXhobUpzem1QN2pfRlFBSHFHVEJWUTJXTkJEV2c2NFRKUkVlQWw1YzVYdmw4NGQzX0R0Y1I0WE1MTFpLYWxqUUxjd1hjUk1Yd2Z6NXFyRVZH?oc=5>
+- **特朗普** | 美国总统特朗普就芯片问题表示：我们必须加强相关法律。 <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IM2U4cjBvSkFJQ01MQjBTbTM1OXZZQVNucXNxNmhHNzJwYXJuSU1aMDFpbXF4c0c5aFAtRVNORlNCaWN5Qnk2ektiYklKT2s?oc=5>
+- **特朗普** | 特朗普：我一辈子都在盖楼，拼了命地干活，也就赚那么一点小钱，但这些人搞出一块破芯片，就能身价数十亿美元，简直说不通 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MbzlWd1c5c1c0U0xMUHVnS2JXQU5nUWxpYTJPUTBvay1KaHU2TTc1eHc3NEljWHJfTGdWWEppOG43NHdhcnR1OGlpOFE?oc=5>
+- **特朗普** | 释疑｜“特朗普关税”下抓紧抱团，“决裂”两年的印加谈成了什么生意？ <https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoLUVLYTkzUHVnQ1lRWDlfdmNvX2FURXdZeGdaQ2tYRWhCQU9XUHBCTmJFOC1XQmM1N1gtbzhjOTlOTlhSVXIzSXNoeVBvMEM4ekxha3ZSbU1EaXBycVoxRg?oc=5>
 
 ### 2026-12-17 23:44  (7 条)
 
