@@ -1,125 +1,131 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-18 10:14**
-- 本轮扫到 17986 条, 新增 **17** 条
+- 最近更新: **2026-12-18 16:25**
+- 本轮扫到 18003 条, 新增 **17** 条
 
 ---
 
 ## 本轮新发现 (17 条)
 
-### 曝王一博湖南卫视跨年压轴官宣，下午官宣晚上开票
+### 王一博此前在湖南卫视跨年演唱会上表演过哪些歌曲？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5112837335_130bfb4d704001hdom.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rpyb.html>
 
-### 吴艳妮现身蔡徐坤香港演唱会登台唱歌获夸音色好
+### 为什么跨年演唱会开票前常出现嘉宾爆料？
 
-- 艺人/关键词: **蔡徐坤**
+- 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5630573769_m14f9bbcc903301wam4.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rpxx.html>
 
-### 去香港看演唱会别漏掉周边必逛商场
+### 湖南卫视跨年演唱会的阵容一般分几天公布？
 
-- 艺人/关键词: **周杰伦**
+- 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303afk1.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rpxt.html>
 
-### 美国净移民数字数十年来首次转负，离境人数首超入境人数
+### 天天兄弟王一博去湖南跨年，下午官宣晚上开票，压轴直安排上，这排面懂的都懂
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5111990479_p130b2c8cf02701nsxs.html>
+
+### 美国专栏 - G20峰会未化解美中分歧 特朗普习近平维持友好但缺乏实质成果
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: RFI
-- 时间: 2026-12-18 10:04
-- 链接: <https://news.google.com/rss/articles/CBMilwNBVV95cUxQSHZGY2hHdHBxa0JHWDRhZnYzdWZZTlRwVWdfenhBSjBfaXFOZHp2c3R3ZWJuckNHTnhYcTJLYTBLd2ZWWHV4Vzk3ajQ0XzZpN3FXQXNGYlMxTUhzb3dEVmd4RHNTS2NmTHMzOTN5VVl4NmoyanJBMlI1bWdiZWNEQ3dDUzk4R2VtY2dqQS1FU0hyeHlWVDJCNjJBX1VFZWRWcHh1dk8xdmJjWkxhVllFSFpjRTdjQmVmWG9mb1R5WUtlOVVxalhYMHFlVEdYS0xUN2hnczFpRk9TYjdwTTc0RnNVbXhvamxLQmJuMDA2bFpqTk13TFAyOEJFcUZtVF9IbUhhYkhJaWdMQmFha3FuWWUyZXZOdzU4NXFGODJNc1F2Y1N4cTk0elRVYkNLWWFCSHFxcVJRRUNsclBHWjh0eUpRX09aa3RfQUNYSklGOFNER09hSFVLUWVzMS1JTE9tN3U2YS1HYXRTbklDWlBxZFluQXdYUVc0enNIMF9fcW1SSEE0MVBsbm9RV0RMeDZYcWV4VHgyRQ?oc=5>
+- 时间: 2026-12-18 11:38
+- 链接: <https://news.google.com/rss/articles/CBMi5gNBVV95cUxOTnB4MTJuVVdFN3E5TnNJbzRrOTgwOVNtcVpNUGZ1U3JuVGdpUHBxTDV6b0NTRnpMdXU2SWRYdFBQNDNBVVFna1VDTTluYkdEeDNjSEM1akFZN2FxUmhPLTUwakRvTzRXUWd4TGRPRV9QQldyWTdRZTN2VHh3UDVMLTVuRUxQeWpieGwtN2R6Z2U4YWFiNXZ4TGJOWVNMbjhIdFJRdXdadVNrbE5JMzA2c2hQV0FzZXBEckJHTDFMVERxZzVxNko0eXIyNmZ3dlQwREp0eTRCQUdaUlZZbzlvc0IwaTNBY2NjR1o1S21Ya1M3NGp4Rkhfd0lrOTl6emw4cVF1clZ3ek9qWHNFR29oTGhiSlRmTFNJcEcwUFFjRXdZa1pDazVKcnpuQkpEV19OOWU3X1N5a1puYTZzY1JFWnRNY0kxTTBjc1BwV1BwbksyX0FtUWNpZ1ZQeHF1dTF3cmZMNkdURm1SLUxLaC14VGJ5aWhiVDZiOHNZdEl6UU9FcEVpbHo3TjF5MXJyOWxvRmVoV1VVQ2VlVE9GU1o4SmI0NVRnZXhZQWZtd2h6Z2tzUzJGbktzalJKOGZxdzN3b3JZNFBxMkhlZ2tGYW5LRkpfNnRFWFc3Si1KYlFRendmaElTNnc?oc=5>
 
-### 爱泼斯坦案否决被推翻、卢特尼克质询 特朗普将面临的严峻挑战
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: BBC
-- 时间: 2026-12-18 03:50
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yQy1jN21LWmVXUDZ5SE9KRU9zV21CRHFDeXFsZFA1b0NhbmVwZTRPRUtCODZCZzNyX1piamM3NmkxRG9nQjhzc2R0Q1dFc0xURTdnNm1XanAtbkpKaXJGU2FuTVJkU2_SAWxBVV95cUxNMV94bkJPOGNITm50X3d3NWRKTm9Wa2NkOThSNDFZdF9ObFF2TmVqTFNtSnhjMFpnTlNtTXo5RG5JQnFrZzRnd3l2anNma1V6Ul8xdVZhNTBZcUh1QkFmMkpRb0cxMk12bXU0Uzk?oc=5>
-
-### 美国会推翻特朗普对“爱泼斯坦文件”法案的否决
+### 市场消息：美国总统特朗普与以色列总理艾森科特还将讨论伊朗和加沙问题、以色列与沙特关系正常化。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪新闻
-- 时间: 2026-12-17 22:18
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE1HdEdDSGNnTE1qQnpSRllWWUU1VWZHeXhfWEgxSVh6OHZ1ejNqSUpQQnlRVzQ1WElYbkxIekNlOVFHeGtHUWRady1EQjlDQnFSYmVNbVNhbHdfSWZwMHNBcjQtMVNENDVONDFsclNyVkY?oc=5>
+- 场馆: 手机新浪网
+- 时间: 2026-12-18 15:39
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oUW8tTURIN0w1ZkpqLWtYWXB6NzMzME12MUZWYnpvY253RDg5eGtwQ0ZRTWhUNHZZWlc3bFVWR1o1aGExWERrX0ZNYw?oc=5>
 
-### 特朗普称正与中方拟议在中国提炼美国原油？外交部回应
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-18 07:45
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE90ckNMeVRwVmJwWF91OVpabzFSQnBwVHY5NjNjZ2J2TGhpOTM4UmZWTWdLZmRGOHduWFZqYjktZTB5alNQSXJxTmRzVnVoUmN2TG9fTm1IeEkxMm40N3l3Vg?oc=5>
-
-### 特朗普调侃 Anthropic：五年做到两万亿美元，自己盖了一辈子楼不如鼓捣出一块破芯片来钱快
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-18 07:33
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9hVlVZMGhvSWJrQTg5anFQcTM1ZVF4b3lRUU1yX29GSEFnUDdQWExLd0x0emVFWThPNVhxQThYLTE5Yk9MdWRNUXBvcVBhUHVuX0loREdiT2l2ejBoa3ZLb2tHRkhpX1VSSXVjUGgxRHc0dnNRNW5YTExiWDM1ZXc?oc=5>
-
-### 特朗普公开批评自己提名的美联储主席：我很失望
+### 被特朗普点名敲打，赖清德大事不好了
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-18 01:06
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBVSVJDRUg3bDFVbFdjVHpJTlRteUpMbVVlQ21HNm1mNUJZZUxseEVFbUxESk5YTUlfU3ZXTnZlOVdUN191Nm1waE1tYWs?oc=5>
+- 时间: 2026-12-18 03:27
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BUjI4YnpUakNJaUZObENhUkFET2RDOTFLbHZiR2R2WE5SYU00c0djNjduLUxiUF9mYzRMVHNXbFFuQ3BUN0pzdXF3bUs?oc=5>
 
-### 特朗普称对美联储“感到失望”，并再度要求降息
+### 特朗普罕见点名赖清德，“台独”遭当头暴击！
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪财经
+- 时间: 2026-12-16 11:34
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE1MMDBxU3ItQ2FMVXRZY0l4V09ib2FRUklGM3hoeVBfTlRfYnE1WUh1NWRkaWd4Y2xVSFdJM0p6eEdMODRVVUZIMThPdElUOFJnczJZR0xfMmUtQl96a195WGZpU1Nqbm5ETTR5dTZCLWlZQQ?oc=5>
+
+### 特朗普涉台表态为何指向台湾地区领导人？学者：“点名”大有文章
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-17 09:02
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LOE5YZmh6VDFEZUFvZmNXbVlnTW1EUGtuc3MxOEJ1a3ZmOUh4T21WRXZQXzFUbUJOS2xGN29zWmJBMUJNYXJ3MVlQVEY?oc=5>
+
+### 特朗普回顾G20中美互动 指若要打造“AI护栏”两国需要同步
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 财新
+- 时间: 2026-12-18 04:17
+- 链接: <https://news.google.com/rss/articles/CBMiakFVX3lxTFBNVUYtUkFYMnpxdkNZM1RDdmNnd2hpSWZwSHZZV2ttVmRaT01FRzZvaklXLWlKNEtRMWo4RE0wSjA3U3h2VVdZTkQ3UjhwNzNyM2MzeGJ5ZGpfdTlNazl5cHZwS3lJemJZV2c?oc=5>
+
+### 万斯鲁比奥搭档角逐白宫？特朗普：这个组合不可战胜
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: ThePaper.cn
-- 时间: 2026-12-18 03:42
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YdFIwZE82N1JYM3otYm91eEFzTzRCZTF0R2NKVmx1cC1hcW9LZmZKY2JJbFcyOXBMUWNfVXRhUlFlRU5DUEhuV0M3VlJtSC1UaGhlSGx5eDF0V1ZuRXA2cw?oc=5>
-
-### 施压升级？特朗普再次“开炮”：美联储应降息 对沃什感到失望！
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 财联社
-- 时间: 2026-12-17 15:51
-- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE40U2o0alQ2b3pHWU9IVzNkWTUzRWxTM0VwaXM0NlB1b3FUaDZsRHNzMWJPdHRZN3JNeGl6LV9zZGg3WDhXUjVDRQ?oc=5>
+- 时间: 2026-12-18 12:36
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE01UXZ3TjdmLUxtM3NFS1ktdHRSbkhTVjAtYmw2dElkcUxHVEVYc1o5dklxVVlZMmlTcXF1TXp1cURZLURnUE9ZUGIxX3JKcEpyUTJyMUNiODhyNmZkNlZzaw?oc=5>
 
 ### 美国常驻联合国副代表遭特朗普解雇
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: Sohu
-- 时间: 2026-12-18 05:51
-- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRzFveTd4bWUta1A4RkNkRXlXeUw3YmM3XzAteFNVdVJBcjhSUjZsSU83elBuWjdJLWxUb1A5NTBaRzN1S0JTY2FVTWdYaTU3bTNSMXY5RkZnRGRCNG1pcXhkU3g5aWlzajRfVlFqUXl5ZmNXZk1uOGQzU0N3US1KUmM5MWFvbnUx?oc=5>
+- 时间: 2026-12-18 05:42
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxOUjByUkQyb25uYXhPZURaRUZhQWN1OFI4bDd4b2E5R1pzamNYR3J3Q1FFLUUwMm5reWNyN3k3TExDbHUwbk50MHBqMW1leGR6bFZWSWZhMW1kd1p1TmFXVUJJNWhnSTBEcGRMdXZHQ0g1T2pRY1NMeEZxd2xQR0dYd1JycDBBQi01RzRRUg?oc=5>
 
-### 特朗普表示希望再度延长美中“贸易休战”
+### 近镜头丨习近平同美国总统特朗普举行会晤
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 共同网
-- 时间: 2026-12-18 04:11
-- 链接: <https://news.google.com/rss/articles/CBMiV0FVX3lxTE9McVUxZEQzSVlpOEVyMWViOGZETjJMUXhkVF9VZWxzUzVrY1k4ZEFLcHJMczh3dlB4endhZVpiRnNTemwzZC1Da211czV1SXd1MUVkOU0zTQ?oc=5>
+- 场馆: 中华人民共和国司法部
+- 时间: 2026-12-16 01:25
+- 链接: <https://news.google.com/rss/articles/CBMibkFVX3lxTE4tMjdxZVNTX0ZhQmh0a1MzMmtoLTBWYWVSZVZXMm5KdGdnUVpwTF9NdG82UzNsQVpObDBWVzAwbVBhZFpfLTVGSktra0hwWWh4aFFhYUZyR202dThoRUtuYkVuLTFzZjZaMVNwbW53?oc=5>
 
-### El Gobierno chino desafía a Trump dejando caer al yuan
+### 长平观察：特朗普称习近平“伟大的领导人”，79岁的黎智英仍独囚六平方米牢房
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: World Economic Forum
-- 时间: 2026-12-17 11:02
-- 链接: <https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzlRcmxTZmJHSklwYmtlWUdTUTlLcEV1RjgxckVkMXFkUkk4VlNoRTN0TWxzMVRPOURreWhkNXAwMzlYWlNVZnFYN3A0bkp5c3VMRFYzc0NfTHZtTjhUTDIwZWFPSldKczloekIzMWYwU0dNenpjNTRUYWQzejhjRHBDZkZzZlV6aWx6U3FpVW83ZFlBN3N2YVpNYVVTVXo5aWJlbWpYeDJLdw?oc=5>
+- 场馆: DW.com
+- 时间: 2026-12-18 10:52
+- 链接: <https://news.google.com/rss/articles/CBMilAJBVV95cUxNTlZ2VGttWXl3amNXSnFpRlhPWWZ4Q2hUa1M0YUlyRHNQbjRMX3Y1OGYwd1JKekVXeTk5dmpxQUROeDFhRzByUGVRUmNmT1VQUVl3THpMUGx3dXVpbW85RzROWVQyU0E1VkhmeTVqTURMakZxdXQ0cDV3QXBERjhQWWd4eFNiSkhyR2ZkWm5mSEtVaVhxWC1YdHVsdndDaFpUOUxoakstemgxeVlsbHVHM0wyUUhONGtzV2g5WkFqLUNvMHNEN1lKV2JiSlpUYjhaV1ZRLVNRcnVJQVNfYWh5VjN1OUxIRHpGMDlPM3RuTUc4RG1KQk5XQkN4eHkzdlpva2lhY1ZHLTkxcUF6SzVnejZYYjnSAZQCQVVfeXFMTWlPRWVxcTBHeUZMTG1UQzF4OVNhV0QzWFhGdVk5Vl80RFl6enc3dTBOT1FPcEx0ckxEODI5NWJwWGgxUEhqbU1pWkg3MzREWDg0R0duOFRyY1VzREFTN3c5RWNZaXBvQTBwVlJ2c3dWaEszeE5iNHlyRmVaVWVrNDk2ZlB1bFJWVmZSTVhDeWx0aDF5eTl5T2ZXQ0R2eDFPRGxpZVJNeGlyNjJ2RG10SGFuVy12bVlwd2dGd2NkSnpnaHJsenliQjFUOVJWQ1pYNVBYWEIydERYd2FMM1pBdW5LUG04TGNFZ2h6MnFNVjI1VlE4U1VOazJhV3J6OTFpeUVIMjR5OHl5UnVnMzNRWElTQlFN?oc=5>
 
-### Trump Media & Technology Group tokenized stock (xStock) 价格的历史记录和历史数据
+### Trump Media & Technology Group tokenized stock (xStock)(DJTx) 币价，图表，市值以及其他指标
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: CoinMarketCap
-- 时间: 2026-12-18 08:12
-- 链接: <https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVROZkFFcklxdmZxSWdsOFRWMVg5S0wwbXRqMVVwN3hNRHExdEdFZE0zRzIzV1lqdGJnQnhhWWhEdm1jV1M1RUdiSDNyUmJZMXA2UjJZcFNqaXNoeFlzOUFqSVZUOWFMbmdaNG5NSms3TzJOS0dfdHRaZTNMMV9qaW1QTHh3TVVvYUJkVG0xaEtSWDQ2SGtnaGdETXBEMjdJVmJxREFPemw2Q19s?oc=5>
+- 时间: 2026-12-18 09:42
+- 链接: <https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0tOWE1Pc1FOUnRvcmRoLWJlM1FjN3FEVEtOYUdtTnBOTXBqR3VfLWl5WUlLV01uR3EybTJqVnE4MWhOQ2w5b0hQX2gtT0VadWF2TUZYT21uOUVwRzM3ck1uVVpVTmRYLXpfNnFVejNJWkdxLUJuTTRCdmlEdlB1UUNTN0V3U2otdmtkLVZXT2tsUFdpTmdR?oc=5>
+
+### 以色列新政府让特朗普有机会再次推动与沙特阿拉伯的关系正常化协议。
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: Al-Monitor
+- 时间: 2026-12-18 15:19
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JS0JZRS0zTkUxWXNmS1dxdVViQzZYRU9MYjFRdDNhTmxoWktseHFHbGNNUGNFWmtFQ0FwTkJRelNjeWY2OUtKVkNKRkVtTV8ycmJQdElDUW9RRWRxM0YxNXF6Z1ZEZw?oc=5>
 
 ### TRUMP团队：已将部分解锁代币转入受监管机构托管，以满足衍生品上市审查要求
 
@@ -127,20 +133,32 @@
 - 来源: `googlenews`
 - 场馆: TradingView
 - 时间: 2026-12-18 00:49
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GSVk1TVl5VmE5cTN3U1FGa25QX2pUZ1BVcGxFbVBINXE3eVc5MFVneE5ZV29mMklTMkZCcmE2THR2M3NMU3Fudl9vZGtrOGVSbGVsbVJWWXREeF9ZTnpnQi1hRU9pUXc?oc=5>
-
-### 马斯克：SpaceX(SPCX.US)股份或最快下周二派发至Trump Accounts财经新闻Financial News
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: AAstocks
-- 时间: 2026-12-18 01:21
-- 链接: <https://news.google.com/rss/articles/CBMihgFBVV95cUxQRk04bWNWLXpjellWaFlhcDgyS2FsWHRTd3dhWGliVldmYVdsR21HV1hRdlluUTN5QkppZlJaYWlhUGhQYlcwYVFLYnpHUjZ1MXppc1lEc09xWGIzUTFRNkFaaEJtMEl6bXFoY0VsajNuLU1OUldNaE50OUNwa1lfWnRKZnZvdw?oc=5>
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9wYVFxcW9lSnkwSUZfb19PZzJ4aEFUYzhENEl2TmlhY1VpTjlGWFEwY0c2cjU5NE9XYmkyMnhLMWhvVXRlenQ1SDVQVFNfVTZGSFJvTkY5cEticG5WOThaR2lNVlFPWjRNTkFjTm1UNzlJOFVBTWZJNXQyelMtaEE?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-18 16:25  (17 条)
+
+- **王一博** | 王一博此前在湖南卫视跨年演唱会上表演过哪些歌曲？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rpyb.html>
+- **王一博** | 为什么跨年演唱会开票前常出现嘉宾爆料？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rpxx.html>
+- **王一博** | 湖南卫视跨年演唱会的阵容一般分几天公布？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rpxt.html>
+- **王一博** | 天天兄弟王一博去湖南跨年，下午官宣晚上开票，压轴直安排上，这排面懂的都懂 <https://k.sina.com.cn/article_5111990479_p130b2c8cf02701nsxs.html>
+- **特朗普** | 美国专栏 - G20峰会未化解美中分歧 特朗普习近平维持友好但缺乏实质成果 <https://news.google.com/rss/articles/CBMi5gNBVV95cUxOTnB4MTJuVVdFN3E5TnNJbzRrOTgwOVNtcVpNUGZ1U3JuVGdpUHBxTDV6b0NTRnpMdXU2SWRYdFBQNDNBVVFna1VDTTluYkdEeDNjSEM1akFZN2FxUmhPLTUwakRvTzRXUWd4TGRPRV9QQldyWTdRZTN2VHh3UDVMLTVuRUxQeWpieGwtN2R6Z2U4YWFiNXZ4TGJOWVNMbjhIdFJRdXdadVNrbE5JMzA2c2hQV0FzZXBEckJHTDFMVERxZzVxNko0eXIyNmZ3dlQwREp0eTRCQUdaUlZZbzlvc0IwaTNBY2NjR1o1S21Ya1M3NGp4Rkhfd0lrOTl6emw4cVF1clZ3ek9qWHNFR29oTGhiSlRmTFNJcEcwUFFjRXdZa1pDazVKcnpuQkpEV19OOWU3X1N5a1puYTZzY1JFWnRNY0kxTTBjc1BwV1BwbksyX0FtUWNpZ1ZQeHF1dTF3cmZMNkdURm1SLUxLaC14VGJ5aWhiVDZiOHNZdEl6UU9FcEVpbHo3TjF5MXJyOWxvRmVoV1VVQ2VlVE9GU1o4SmI0NVRnZXhZQWZtd2h6Z2tzUzJGbktzalJKOGZxdzN3b3JZNFBxMkhlZ2tGYW5LRkpfNnRFWFc3Si1KYlFRendmaElTNnc?oc=5>
+- **特朗普** | 市场消息：美国总统特朗普与以色列总理艾森科特还将讨论伊朗和加沙问题、以色列与沙特关系正常化。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oUW8tTURIN0w1ZkpqLWtYWXB6NzMzME12MUZWYnpvY253RDg5eGtwQ0ZRTWhUNHZZWlc3bFVWR1o1aGExWERrX0ZNYw?oc=5>
+- **特朗普** | 被特朗普点名敲打，赖清德大事不好了 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BUjI4YnpUakNJaUZObENhUkFET2RDOTFLbHZiR2R2WE5SYU00c0djNjduLUxiUF9mYzRMVHNXbFFuQ3BUN0pzdXF3bUs?oc=5>
+- **特朗普** | 特朗普罕见点名赖清德，“台独”遭当头暴击！ <https://news.google.com/rss/articles/CBMickFVX3lxTE1MMDBxU3ItQ2FMVXRZY0l4V09ib2FRUklGM3hoeVBfTlRfYnE1WUh1NWRkaWd4Y2xVSFdJM0p6eEdMODRVVUZIMThPdElUOFJnczJZR0xfMmUtQl96a195WGZpU1Nqbm5ETTR5dTZCLWlZQQ?oc=5>
+- **特朗普** | 特朗普涉台表态为何指向台湾地区领导人？学者：“点名”大有文章 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LOE5YZmh6VDFEZUFvZmNXbVlnTW1EUGtuc3MxOEJ1a3ZmOUh4T21WRXZQXzFUbUJOS2xGN29zWmJBMUJNYXJ3MVlQVEY?oc=5>
+- **特朗普** | 特朗普回顾G20中美互动 指若要打造“AI护栏”两国需要同步 <https://news.google.com/rss/articles/CBMiakFVX3lxTFBNVUYtUkFYMnpxdkNZM1RDdmNnd2hpSWZwSHZZV2ttVmRaT01FRzZvaklXLWlKNEtRMWo4RE0wSjA3U3h2VVdZTkQ3UjhwNzNyM2MzeGJ5ZGpfdTlNazl5cHZwS3lJemJZV2c?oc=5>
+- **特朗普** | 万斯鲁比奥搭档角逐白宫？特朗普：这个组合不可战胜 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE01UXZ3TjdmLUxtM3NFS1ktdHRSbkhTVjAtYmw2dElkcUxHVEVYc1o5dklxVVlZMmlTcXF1TXp1cURZLURnUE9ZUGIxX3JKcEpyUTJyMUNiODhyNmZkNlZzaw?oc=5>
+- **特朗普** | 美国常驻联合国副代表遭特朗普解雇 <https://news.google.com/rss/articles/CBMijAFBVV95cUxOUjByUkQyb25uYXhPZURaRUZhQWN1OFI4bDd4b2E5R1pzamNYR3J3Q1FFLUUwMm5reWNyN3k3TExDbHUwbk50MHBqMW1leGR6bFZWSWZhMW1kd1p1TmFXVUJJNWhnSTBEcGRMdXZHQ0g1T2pRY1NMeEZxd2xQR0dYd1JycDBBQi01RzRRUg?oc=5>
+- **特朗普** | 近镜头丨习近平同美国总统特朗普举行会晤 <https://news.google.com/rss/articles/CBMibkFVX3lxTE4tMjdxZVNTX0ZhQmh0a1MzMmtoLTBWYWVSZVZXMm5KdGdnUVpwTF9NdG82UzNsQVpObDBWVzAwbVBhZFpfLTVGSktra0hwWWh4aFFhYUZyR202dThoRUtuYkVuLTFzZjZaMVNwbW53?oc=5>
+- **Trump** | 长平观察：特朗普称习近平“伟大的领导人”，79岁的黎智英仍独囚六平方米牢房 <https://news.google.com/rss/articles/CBMilAJBVV95cUxNTlZ2VGttWXl3amNXSnFpRlhPWWZ4Q2hUa1M0YUlyRHNQbjRMX3Y1OGYwd1JKekVXeTk5dmpxQUROeDFhRzByUGVRUmNmT1VQUVl3THpMUGx3dXVpbW85RzROWVQyU0E1VkhmeTVqTURMakZxdXQ0cDV3QXBERjhQWWd4eFNiSkhyR2ZkWm5mSEtVaVhxWC1YdHVsdndDaFpUOUxoakstemgxeVlsbHVHM0wyUUhONGtzV2g5WkFqLUNvMHNEN1lKV2JiSlpUYjhaV1ZRLVNRcnVJQVNfYWh5VjN1OUxIRHpGMDlPM3RuTUc4RG1KQk5XQkN4eHkzdlpva2lhY1ZHLTkxcUF6SzVnejZYYjnSAZQCQVVfeXFMTWlPRWVxcTBHeUZMTG1UQzF4OVNhV0QzWFhGdVk5Vl80RFl6enc3dTBOT1FPcEx0ckxEODI5NWJwWGgxUEhqbU1pWkg3MzREWDg0R0duOFRyY1VzREFTN3c5RWNZaXBvQTBwVlJ2c3dWaEszeE5iNHlyRmVaVWVrNDk2ZlB1bFJWVmZSTVhDeWx0aDF5eTl5T2ZXQ0R2eDFPRGxpZVJNeGlyNjJ2RG10SGFuVy12bVlwd2dGd2NkSnpnaHJsenliQjFUOVJWQ1pYNVBYWEIydERYd2FMM1pBdW5LUG04TGNFZ2h6MnFNVjI1VlE4U1VOazJhV3J6OTFpeUVIMjR5OHl5UnVnMzNRWElTQlFN?oc=5>
+- **Trump** | Trump Media & Technology Group tokenized stock (xStock)(DJTx) 币价，图表，市值以及其他指标 <https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0tOWE1Pc1FOUnRvcmRoLWJlM1FjN3FEVEtOYUdtTnBOTXBqR3VfLWl5WUlLV01uR3EybTJqVnE4MWhOQ2w5b0hQX2gtT0VadWF2TUZYT21uOUVwRzM3ck1uVVpVTmRYLXpfNnFVejNJWkdxLUJuTTRCdmlEdlB1UUNTN0V3U2otdmtkLVZXT2tsUFdpTmdR?oc=5>
+- **Trump** | 以色列新政府让特朗普有机会再次推动与沙特阿拉伯的关系正常化协议。 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JS0JZRS0zTkUxWXNmS1dxdVViQzZYRU9MYjFRdDNhTmxoWktseHFHbGNNUGNFWmtFQ0FwTkJRelNjeWY2OUtKVkNKRkVtTV8ycmJQdElDUW9RRWRxM0YxNXF6Z1ZEZw?oc=5>
+- **Trump** | TRUMP团队：已将部分解锁代币转入受监管机构托管，以满足衍生品上市审查要求 <https://news.google.com/rss/articles/CBMif0FVX3lxTE9wYVFxcW9lSnkwSUZfb19PZzJ4aEFUYzhENEl2TmlhY1VpTjlGWFEwY0c2cjU5NE9XYmkyMnhLMWhvVXRlenQ1SDVQVFNfVTZGSFJvTkY5cEticG5WOThaR2lNVlFPWjRNTkFjTm1UNzlJOFVBTWZJNXQyelMtaEE?oc=5>
 
 ### 2026-12-18 10:14  (17 条)
 
