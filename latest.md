@@ -1,154 +1,122 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-19 11:21**
-- 本轮扫到 18061 条, 新增 **20** 条
+- 最近更新: **2026-12-19 15:59**
+- 本轮扫到 18074 条, 新增 **13** 条
 
 ---
 
-## 本轮新发现 (20 条)
+## 本轮新发现 (13 条)
 
-### 许佳琪回应蔡徐坤演唱会唱情人，红毯再清唱
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2756869861_ma4527ee5033016k3s.html>
-
-### 许佳琪回应蔡徐坤演唱会唱情人失误，再唱一次
+### 许佳琪“梦回”蔡徐坤演唱会～坤pd
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2720744300_ma22b436c03301l2g4.html>
+- 链接: <https://k.sina.com.cn/article_6451905939_m18090459303301aazt.html>
 
-### 许佳琪谈被蔡徐坤演唱会被cue像点名
+### 蔡徐坤新歌spotlight搭配摸头杀引关注
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5935907600_m161cec31003301r23k.html>
+- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033023397.html>
+
+### 许佳琪回应蔡徐坤演唱会唱情人 红毯再唱补考
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2839442860_a93e75ac04001k6g7.html>
+
+### 许佳琪回应蔡徐坤演唱会唱情人失误，搜狐盛典再唱
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301aqx3.html>
+
+### 许佳琪现场清唱情人，谈到演唱会被蔡徐坤cue感觉像被老师抓包
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302llii.html>
 
 ### 许佳琪回应蔡徐坤演唱会唱情人！哈哈哈哈太可爱了！“害怕蔡pd打零分”
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1880710372_m70195ce403301kp87.html>
+- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301aqyt.html>
 
-### 许佳琪唱跳蔡徐坤情人 重现演唱会舞蹈
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5601366052_m14dde102403301qr1j.html>
-
-### 许佳琪重现蔡徐坤演唱会舞蹈！
+### 许佳琪红毯重现蔡徐坤演唱会舞蹈并清唱情人
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_3946228785_meb36ac31033022b7e.html>
+- 链接: <https://k.sina.com.cn/article_5930868365_16181de8d04001ng2h.html>
 
-### 周杰伦2026年新歌《那天下雨了》播放量为何远不如老歌？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr9a.html>
-
-### 周杰伦老歌持续霸榜，是否说明华语乐坛新歌缺乏爆款？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr95.html>
-
-### 周杰伦一人霸榜近半却难掩新歌尴尬，老歌撑场播放量为何难破亿
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr93.html>
-
-### 周杰伦三亚演唱会开唱，非常开心再次回到海南开演唱会！
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2983436751_mb1d3a1cf03301gntj.html>
-
-### 周杰伦耍双截棍帅翻周末，周游记邀你来看演唱会
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1308889783_m4e0412b703301lcp4.html>
-
-### 特朗普：美国不生产芯片，芯片是中国造，来自中国台湾
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-19 10:32
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE82Q0dXUVZHWHYwME1rUmtoanhZSEZqLXVUaHhlMmNTMmduRFNpaHhoQnZGQjVYTnlUb2VEVmpubGVHQVhBbkxuSWFDN0RhTXlveFJ3T2ZWU09yUjVfbUN2QQ?oc=5>
-
-### 特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-18 20:37
-- 链接: <https://news.google.com/rss/articles/CBMirAFBVV95cUxOZmlhdVktRlUwdkhCSy1oRkRMWEZONFB0LXg5dzhZbDVQNC1WNGcwbThtUVhydHhWeFlLYjliR3ZxWERJXzlCb0FzTnZ1bVVpb0lNcTFiZFVXYjNxWlFEMHVzdFF5QWtvWmstZGhXN0l3cUdhX3A3b0ozTzRPWnkteGVTNnF6TUI3by1CeVh1RnEzaUpWTEN6Tm1zVm9oMnAxVk03ZXI2SEVINGtU0gGvAUFVX3lxTFB3bXF2c0JEaXBnMjhYbzRWT1lTRDhVUzczVS1GbzhXT3BBY2IydjdfaXNYczE2Rm9hTWZCRC1MMU1KdEd3UHo3SGRzbnJ2SWNZeGM4aExSNkRZaG9JeUk5WTMtSVVUSUVTLWJRb0pwQUhUVGNSMlhWNXZSZE40VEtwOVkxNnpOSUpIREd5eEpGM0FLSDdOVmhHMDhBTWxXMmpfOFVhQWNVTUs5WkdUaTA?oc=5>
-
-### 24小时内，特朗普的一个重大失败
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-17 23:15
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE9UZXZ0MDktck1QamF3eDlENGJWU0FTaDBOMlpYTlVWT1R2djhlbjkwMEYyNW90bjRuc3JfOUVMRnhEQS15WHJZVHFkWHZPVk5PaDFGN2wtaHltY0hRdUJIVjFZZGh3ZTJDV201bV9pRjNKSzFhU1kyRw?oc=5>
-
-### 特朗普：当前中美关系处于历史最佳水平
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-19 02:37
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFAtZzNqZ1BIczMxMnBTSEFub0dvd2tRSGxrQUlGUE1kTGRyYkxoZGpqRG9SYVhsajZnR1dTMDlyWnNvb0wwVXdHdDhtR1ZFVGNhMDVBblp6WXE1Y1V1Q0N5LTVfUk1nVjZyRURuTXV6ZnA2Q28?oc=5>
-
-### 92%的MAGA支持特朗普，但并非事事买账
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-19 09:05
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9xWVBSZkROR3QyRVh1M0tZUW9WbnN5R25yX05CU2d3eEp6a1JROEl3cEcxSExJeFdiZU1mMERhdEpEODJfbzlRUzdvQ2tYdnA4YVpjSGJCenRUR0d1dDBneXp0dEIxdmFlc3BIVVZGVEFraUk?oc=5>
-
-### 报告即将出炉 特朗普再度批评美联储理事库克
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-19 02:48
-- 链接: <https://news.google.com/rss/articles/CBMinAFBVV95cUxObEtlOFgtU2gzOXFoM2lXZFB1Y001Y25RTkNLQ2xLV2NBX2c0eUNiVExaeFQtV0ZWNFAtNlBVY2Z6MW83Q1FoZk50Z2hEcWFyWHVDb3lwZzlhWnJpb0M4S29yaWdGYVJIa1lFblZlQkowS2s5c2swWng3ejVPNHQxMWczNkdLdFg5eFRzMDFSMVhJVXMzNWtQODZ2ZV8?oc=5>
-
-### 贝森特与卢特尼克因对华芯片出口问题起争执，特朗普回应已达成一致
+### 万斯成保守派大会焦点，酝酿竞选总统
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: RFI
-- 时间: 2026-12-19 09:26
-- 链接: <https://news.google.com/rss/articles/CBMi0wNBVV95cUxOSlM2dUJxMnc5R0ZXOG56UFM4TEtZLThFb1UwN3RaWVV1TjdtMHJWRzhqSjNuenN1ZGpJay13Qlh4amdBRTJQOUlXVTlsdkNsb25LbHFsT25oZHpyTWRvc1YzS3FDODNmcXRDcGRsVTJPTE5KWmxkcmI3SU1tUmlGYVhHZkc2NmZyX1ZXWVV6U01lQlVFNUZacjRadkNVQmtGLUFJdUVCRzROYUVfcUloZ2dkSGpEUXVpc0x3MnQxYm9iZkdjaFhBd1NPNVNqQklfR2dJNHJwdWpzd0FoamxQT1V3NWFpT0pBeXd0NFhKc2lkaUVBbmxURUlpeElLNVR0ODh3Zmc0UkJWRWlyYjhIbWlhVHlLeDA0ak5CMnBaZ2ZqLU9GaHZiUUFDQnFjTnBqMFQzUGZLUEFXR1NSU1VJZlpiNHoybVF5c2IzS1J0bXZfQU1nSUdJRHM0X3VSX21EQ1ZSdzNUUWhFdGxzTkhBWjdkOHFJOUpzWGlueGh1ZGtJbUpobDRrajUxdHdZeHhveDYtaFVteXFMOEY4eTZPdkZ5S3B3NEd6YWVUdW5NVUFleXlSLXBabDg1a0NyOFJCOEl1UkRYWHU3cFQzMjVpQUt1MA?oc=5>
+- 时间: 2026-12-19 14:17
+- 链接: <https://news.google.com/rss/articles/CBMiqwJBVV95cUxQOHVEUld6YTE1UXh0ejZaNnVSd0ZfdEJQZnFXb3h1Q2FNMmtTNkJyRmczaDlUVVlrRDJMbWM4M19JYkNKSDlDX24tY3VwcnhsS0JFaU42cjRTbVlNb2d6LWdxTnlXUzFWdmMwZXpvb1Y2Ymk4MGItT0xXQ0IzSHJ6MFA1WFBLWkpmQ2tYQWtEMzFLM0VaNEZ3LTJKMWVTSXRqNjBCbnRLWmp4OHpnbkJZZEhPVk5KQlpjOU54ZTFFdDM0QV96cnAzVllxS1BhRkZGRmV0UjhCX2p5UG9TUVBDR05nbk5xaTg5M2VzeGZPakJvd2ZfbTZ3cGRZUDV4bkJaRkhadGdDbFlLOW9wTEtjYVpUaC03eEVlTGR2NEtFNWIyc3hjZHpjUklqYw?oc=5>
 
-### 特朗普满意卢特尼克国会作证表现，称“无法想象他需要什么特赦”
+### 美国参议院将调查特朗普如何将美国拖入伊朗战争
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-18 01:19
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wTkVTUVlEeVhvMUpKVWNJSkdTV0VNYkxUcUt1Y2h4Wi1adE0wRmJyNmM2eWJwNzBpV2FkazRHZ0ppcTM0UmpvS2NsZEczc1VmS2c?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-19 15:08
+- 链接: <https://news.google.com/rss/articles/CBMi5wJBVV95cUxQU0d2ejVNUFJnSktmUEg4dzFmdGRaa2QtUjZLcDJpZFBaRTRGTU1jaVhPcDhjallfN2dGRXl0MWlEQnVTRWNITVpCUmpuZnpyM3FCajlpOXBHZVplNWwweDBkbTNyOGt1ZDNmWXg2YjY5QkNSUm5DQ1lqVmFQYjBQM0dBSFFfNEQxOWtyRFMwUUtsVFprWjZWaUpzTkxKNEdiejZUV2NnMHBlWlNqYkpNc25POUlTVlBXbnB5aEZkcm1yVTFJT2lOTmRYelN6S25kZjFWaDR2MHhKaGVVY3hsUXhVQjhEbEQ3T0t5MzZSMHBWcTdvWXd2aVVCRndLcDkxZDMxcmFUMTg5LXB1MmNQbnBYQldVcjUyREJoRUlWMnplTmxFalZZYk82cm02Y0o0azd5SFVvWVZfQ3JRZFhRaXVHYlQxNTZ3QXZ6YmlfM3EzUlR5Sm95RXBpQmpPVHhPMWdUbHhNdw?oc=5>
 
-### 特朗普：若贸易逆差问题未达成协议 美国将从韩国撤军
+### 特朗普：台湾制造的芯片是“中国制造” 对台立场出现转变？
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2026-12-19 00:53
-- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxPNmJ3cjRNM05XeUszQlRrYjVnNVlaMlIyREFGQnNmMXZ4SjJORUdvMzNzOVU4bDlRS2xlTFdjQU5QZEJ1UV9iTEp2NFZKSXdzNnZBLXNXOXphWmlac3VTTVdkUEZ1U0o0OThiR3J1bUVIWTJ1SDNPUHdKVjkzZWpGV0hOTDI4eHhvTUlyNEJ3dlh6MnRaWUZNd0NfcTNLZG9kTFBV?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-19 08:04
+- 链接: <https://news.google.com/rss/articles/CBMijwNBVV95cUxPSGNnZkFjS2V0enBhNy1hczhzVVROcEhzbEF3WUNCeVF6M1FpYXpYSnJSOU13dHYzeEc5V0lSUjNJTmlKcnliQWFEZFM4aFpIQWdKdWFyNWxyNThEazlMNFg2TWZncG1QQWMtTm9XNjF2Z0hCdHRudXFUcENReG9SR2JjdktIVGxYeHlLRHhuelJyMl9iblRSOUlvZ19MYTJZT3FEVGNTSUFvZUx3YXRLNG9VZ0pjZ0VfQUhnY2l5clllZ19vMkVQdTQ1VXZvTHlMRkw5YkxkRG44RU00R2pWU1E3d28tcXBFSGZCODNaMDZXTDZqOW1FTUhTNWdvLUlxZnB4X2JBOWRWcUprajlBUWNVM3F2WG55Q2I0WlBlcWFxTG5NSEplT0lHX2pySmlIZ0NMaDlFOFlIdm9PdkdIZE94M25WM2RxUVJscUVGeXptNXAzeTNnMWpSY2t0OERPTXd6Y1FfNlNVbnF2Y3NxbGN6NjFub05fZERYTW10bjBEODBJbEZheXdwOXRIQzg?oc=5>
+
+### 特朗普称台湾芯片“中国制造”，台湾外交部：“台湾制造”就是“台湾制造”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: DW.com
+- 时间: 2026-12-19 10:21
+- 链接: <https://news.google.com/rss/articles/CBMixgJBVV95cUxNRUFZRUw5a0pKQ0xCOEtjNXRfTUUzbEZOLXFMb3RKSEdEM2s0M3ZkMlItQ2FteFl5eGtQZUt4VVFmSG13TUN4dHNja3FFNzgxMk1seV9kYTFPS2tNVVFpTnlmNUc2MFRCc0ZhM1ZaYjZERGFUVzAxZGJCUjNKR0NMWG5YRVBFSTM0Y1NBTEFIbHJuRmFteGRpSTNIa042Q1ZhZUhIUDJtbTRLMDBXZWc0OXE4Smt5dmVfODRFWS14MExuUU94ZU10TE9NNEtYcG5jaWI2dldZZkFKV0lnZ21acUFEQllkN1llbVIxNDEwdHY3WjFXMzk1eU1HVE9EYUNkMENWci1Pc25nZU1tWTI3dG01WnhvMDNZNllNdlhhTS1MTzRCRk1oSzlMM0RQUE9fQnVZaW5QT2VKYTlDMERkUXFOOElaUdIBxgJBVV95cUxOQTRWS2tFX1dueDlfaVJ6X1dMRnFaN2dYalNaUUtITHlqb1p0a3cyZFpGR1BtaHRfLWtBMTV0dmJZT2FUdHhJMlhyYnVsb3hUXzlaV3I0RVdZd3h4Q2V2T2QwUHBIdDBHclNtLUk4ellxVzJYOF9TZWExZ0FJcXhTRnA1aE80SGRodVU1UXZEcDVlTjBWQzItVGZZdDRNQ09KdDNxdHFoTjhUR1VzSzJ0blJjOUtBaVhmOXdEZDNMQ2ZfTjJ4c2NPSk5QbTYxLTRvblJDYVNVYXc4Q3B3ZlpIMkwxcjJzMmtVdWJ5YnE2NjV5bnV0U0dPX1Qtb1Bma3pHMDhGQ0J2OFNVWWFZUm5oNzVubEMweTZFMW1RTUZRdTBIcXBWNnlYOGt6Z01XMTYyRXp5RExsM3pQUmVZY3cwbi1RNXl1Zw?oc=5>
+
+### 特朗普与李在明会晤，威胁要从韩国撤军，“我们应该得到报酬”，并誓言要见金正恩
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-18 23:53
+- 链接: <https://news.google.com/rss/articles/CBMiugFBVV95cUxPWlhpVm9nTV84RGhtYUg4WkhPOFNwVldlVEt4T0xZbmZRbk5ISG5tMUdpcXZmNHRLU2NjNE9yVUtybGRzWUdoZWQ2UGs5TkhQMVNMZ2EtajZCOXRlV1dKcDhleG44QVlJV2xhNW5FQUxwMTFMaUxpWGs0VHhQNUNVdkRtaDFjbkhkSWlkUFRPckt1QWJJYXhESzA1a2F4ZHVvOWx2ZmYyam9GNnRVTEdmcjRwUnN0dmVWc2c?oc=5>
+
+### 特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-19 13:28
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UzRTcFZ2OFB2NlFmUHp0LWVtUFRBdGtNM0JVUTVYNzRVSFBFcmxYblB3Z2lZTThSU1hlTWpfcEhGVEFqQ2k3ZmVDSy1DVzFFcUFENkFMZUd5ak1TaGlwSG8zeF9CX3Etal9n?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-19 15:59  (13 条)
+
+- **蔡徐坤** | 许佳琪“梦回”蔡徐坤演唱会～坤pd <https://k.sina.com.cn/article_6451905939_m18090459303301aazt.html>
+- **蔡徐坤** | 蔡徐坤新歌spotlight搭配摸头杀引关注 <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033023397.html>
+- **蔡徐坤** | 许佳琪回应蔡徐坤演唱会唱情人 红毯再唱补考 <https://k.sina.com.cn/article_2839442860_a93e75ac04001k6g7.html>
+- **蔡徐坤** | 许佳琪回应蔡徐坤演唱会唱情人失误，搜狐盛典再唱 <https://k.sina.com.cn/article_7785517961_m1d00d938903301aqx3.html>
+- **蔡徐坤** | 许佳琪现场清唱情人，谈到演唱会被蔡徐坤cue感觉像被老师抓包 <https://k.sina.com.cn/article_7811249616_m1d19635d003302llii.html>
+- **蔡徐坤** | 许佳琪回应蔡徐坤演唱会唱情人！哈哈哈哈太可爱了！“害怕蔡pd打零分” <https://k.sina.com.cn/article_7785517961_m1d00d938903301aqyt.html>
+- **蔡徐坤** | 许佳琪红毯重现蔡徐坤演唱会舞蹈并清唱情人 <https://k.sina.com.cn/article_5930868365_16181de8d04001ng2h.html>
+- **特朗普** | 万斯成保守派大会焦点，酝酿竞选总统 <https://news.google.com/rss/articles/CBMiqwJBVV95cUxQOHVEUld6YTE1UXh0ejZaNnVSd0ZfdEJQZnFXb3h1Q2FNMmtTNkJyRmczaDlUVVlrRDJMbWM4M19JYkNKSDlDX24tY3VwcnhsS0JFaU42cjRTbVlNb2d6LWdxTnlXUzFWdmMwZXpvb1Y2Ymk4MGItT0xXQ0IzSHJ6MFA1WFBLWkpmQ2tYQWtEMzFLM0VaNEZ3LTJKMWVTSXRqNjBCbnRLWmp4OHpnbkJZZEhPVk5KQlpjOU54ZTFFdDM0QV96cnAzVllxS1BhRkZGRmV0UjhCX2p5UG9TUVBDR05nbk5xaTg5M2VzeGZPakJvd2ZfbTZ3cGRZUDV4bkJaRkhadGdDbFlLOW9wTEtjYVpUaC03eEVlTGR2NEtFNWIyc3hjZHpjUklqYw?oc=5>
+- **特朗普** | 美国参议院将调查特朗普如何将美国拖入伊朗战争 <https://news.google.com/rss/articles/CBMi5wJBVV95cUxQU0d2ejVNUFJnSktmUEg4dzFmdGRaa2QtUjZLcDJpZFBaRTRGTU1jaVhPcDhjallfN2dGRXl0MWlEQnVTRWNITVpCUmpuZnpyM3FCajlpOXBHZVplNWwweDBkbTNyOGt1ZDNmWXg2YjY5QkNSUm5DQ1lqVmFQYjBQM0dBSFFfNEQxOWtyRFMwUUtsVFprWjZWaUpzTkxKNEdiejZUV2NnMHBlWlNqYkpNc25POUlTVlBXbnB5aEZkcm1yVTFJT2lOTmRYelN6S25kZjFWaDR2MHhKaGVVY3hsUXhVQjhEbEQ3T0t5MzZSMHBWcTdvWXd2aVVCRndLcDkxZDMxcmFUMTg5LXB1MmNQbnBYQldVcjUyREJoRUlWMnplTmxFalZZYk82cm02Y0o0azd5SFVvWVZfQ3JRZFhRaXVHYlQxNTZ3QXZ6YmlfM3EzUlR5Sm95RXBpQmpPVHhPMWdUbHhNdw?oc=5>
+- **特朗普** | 特朗普：台湾制造的芯片是“中国制造” 对台立场出现转变？ <https://news.google.com/rss/articles/CBMijwNBVV95cUxPSGNnZkFjS2V0enBhNy1hczhzVVROcEhzbEF3WUNCeVF6M1FpYXpYSnJSOU13dHYzeEc5V0lSUjNJTmlKcnliQWFEZFM4aFpIQWdKdWFyNWxyNThEazlMNFg2TWZncG1QQWMtTm9XNjF2Z0hCdHRudXFUcENReG9SR2JjdktIVGxYeHlLRHhuelJyMl9iblRSOUlvZ19MYTJZT3FEVGNTSUFvZUx3YXRLNG9VZ0pjZ0VfQUhnY2l5clllZ19vMkVQdTQ1VXZvTHlMRkw5YkxkRG44RU00R2pWU1E3d28tcXBFSGZCODNaMDZXTDZqOW1FTUhTNWdvLUlxZnB4X2JBOWRWcUprajlBUWNVM3F2WG55Q2I0WlBlcWFxTG5NSEplT0lHX2pySmlIZ0NMaDlFOFlIdm9PdkdIZE94M25WM2RxUVJscUVGeXptNXAzeTNnMWpSY2t0OERPTXd6Y1FfNlNVbnF2Y3NxbGN6NjFub05fZERYTW10bjBEODBJbEZheXdwOXRIQzg?oc=5>
+- **特朗普** | 特朗普称台湾芯片“中国制造”，台湾外交部：“台湾制造”就是“台湾制造” <https://news.google.com/rss/articles/CBMixgJBVV95cUxNRUFZRUw5a0pKQ0xCOEtjNXRfTUUzbEZOLXFMb3RKSEdEM2s0M3ZkMlItQ2FteFl5eGtQZUt4VVFmSG13TUN4dHNja3FFNzgxMk1seV9kYTFPS2tNVVFpTnlmNUc2MFRCc0ZhM1ZaYjZERGFUVzAxZGJCUjNKR0NMWG5YRVBFSTM0Y1NBTEFIbHJuRmFteGRpSTNIa042Q1ZhZUhIUDJtbTRLMDBXZWc0OXE4Smt5dmVfODRFWS14MExuUU94ZU10TE9NNEtYcG5jaWI2dldZZkFKV0lnZ21acUFEQllkN1llbVIxNDEwdHY3WjFXMzk1eU1HVE9EYUNkMENWci1Pc25nZU1tWTI3dG01WnhvMDNZNllNdlhhTS1MTzRCRk1oSzlMM0RQUE9fQnVZaW5QT2VKYTlDMERkUXFOOElaUdIBxgJBVV95cUxOQTRWS2tFX1dueDlfaVJ6X1dMRnFaN2dYalNaUUtITHlqb1p0a3cyZFpGR1BtaHRfLWtBMTV0dmJZT2FUdHhJMlhyYnVsb3hUXzlaV3I0RVdZd3h4Q2V2T2QwUHBIdDBHclNtLUk4ellxVzJYOF9TZWExZ0FJcXhTRnA1aE80SGRodVU1UXZEcDVlTjBWQzItVGZZdDRNQ09KdDNxdHFoTjhUR1VzSzJ0blJjOUtBaVhmOXdEZDNMQ2ZfTjJ4c2NPSk5QbTYxLTRvblJDYVNVYXc4Q3B3ZlpIMkwxcjJzMmtVdWJ5YnE2NjV5bnV0U0dPX1Qtb1Bma3pHMDhGQ0J2OFNVWWFZUm5oNzVubEMweTZFMW1RTUZRdTBIcXBWNnlYOGt6Z01XMTYyRXp5RExsM3pQUmVZY3cwbi1RNXl1Zw?oc=5>
+- **特朗普** | 特朗普与李在明会晤，威胁要从韩国撤军，“我们应该得到报酬”，并誓言要见金正恩 <https://news.google.com/rss/articles/CBMiugFBVV95cUxPWlhpVm9nTV84RGhtYUg4WkhPOFNwVldlVEt4T0xZbmZRbk5ISG5tMUdpcXZmNHRLU2NjNE9yVUtybGRzWUdoZWQ2UGs5TkhQMVNMZ2EtajZCOXRlV1dKcDhleG44QVlJV2xhNW5FQUxwMTFMaUxpWGs0VHhQNUNVdkRtaDFjbkhkSWlkUFRPckt1QWJJYXhESzA1a2F4ZHVvOWx2ZmYyam9GNnRVTEdmcjRwUnN0dmVWc2c?oc=5>
+- **特朗普** | 特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军 <https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UzRTcFZ2OFB2NlFmUHp0LWVtUFRBdGtNM0JVUTVYNzRVSFBFcmxYblB3Z2lZTThSU1hlTWpfcEhGVEFqQ2k3ZmVDSy1DVzFFcUFENkFMZUd5ak1TaGlwSG8zeF9CX3Etal9n?oc=5>
 
 ### 2026-12-19 11:21  (20 条)
 
