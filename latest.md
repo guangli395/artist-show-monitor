@@ -1,106 +1,91 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-19 15:59**
-- 本轮扫到 18074 条, 新增 **13** 条
+- 最近更新: **2026-12-19 19:37**
+- 本轮扫到 18082 条, 新增 **8** 条
 
 ---
 
-## 本轮新发现 (13 条)
+## 本轮新发现 (8 条)
 
-### 许佳琪“梦回”蔡徐坤演唱会～坤pd
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6451905939_m18090459303301aazt.html>
-
-### 蔡徐坤新歌spotlight搭配摸头杀引关注
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033023397.html>
-
-### 许佳琪回应蔡徐坤演唱会唱情人 红毯再唱补考
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2839442860_a93e75ac04001k6g7.html>
-
-### 许佳琪回应蔡徐坤演唱会唱情人失误，搜狐盛典再唱
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301aqx3.html>
-
-### 许佳琪现场清唱情人，谈到演唱会被蔡徐坤cue感觉像被老师抓包
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302llii.html>
-
-### 许佳琪回应蔡徐坤演唱会唱情人！哈哈哈哈太可爱了！“害怕蔡pd打零分”
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785517961_m1d00d938903301aqyt.html>
-
-### 许佳琪红毯重现蔡徐坤演唱会舞蹈并清唱情人
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5930868365_16181de8d04001ng2h.html>
-
-### 万斯成保守派大会焦点，酝酿竞选总统
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-19 14:17
-- 链接: <https://news.google.com/rss/articles/CBMiqwJBVV95cUxQOHVEUld6YTE1UXh0ejZaNnVSd0ZfdEJQZnFXb3h1Q2FNMmtTNkJyRmczaDlUVVlrRDJMbWM4M19JYkNKSDlDX24tY3VwcnhsS0JFaU42cjRTbVlNb2d6LWdxTnlXUzFWdmMwZXpvb1Y2Ymk4MGItT0xXQ0IzSHJ6MFA1WFBLWkpmQ2tYQWtEMzFLM0VaNEZ3LTJKMWVTSXRqNjBCbnRLWmp4OHpnbkJZZEhPVk5KQlpjOU54ZTFFdDM0QV96cnAzVllxS1BhRkZGRmV0UjhCX2p5UG9TUVBDR05nbk5xaTg5M2VzeGZPakJvd2ZfbTZ3cGRZUDV4bkJaRkhadGdDbFlLOW9wTEtjYVpUaC03eEVlTGR2NEtFNWIyc3hjZHpjUklqYw?oc=5>
-
-### 美国参议院将调查特朗普如何将美国拖入伊朗战争
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-19 15:08
-- 链接: <https://news.google.com/rss/articles/CBMi5wJBVV95cUxQU0d2ejVNUFJnSktmUEg4dzFmdGRaa2QtUjZLcDJpZFBaRTRGTU1jaVhPcDhjallfN2dGRXl0MWlEQnVTRWNITVpCUmpuZnpyM3FCajlpOXBHZVplNWwweDBkbTNyOGt1ZDNmWXg2YjY5QkNSUm5DQ1lqVmFQYjBQM0dBSFFfNEQxOWtyRFMwUUtsVFprWjZWaUpzTkxKNEdiejZUV2NnMHBlWlNqYkpNc25POUlTVlBXbnB5aEZkcm1yVTFJT2lOTmRYelN6S25kZjFWaDR2MHhKaGVVY3hsUXhVQjhEbEQ3T0t5MzZSMHBWcTdvWXd2aVVCRndLcDkxZDMxcmFUMTg5LXB1MmNQbnBYQldVcjUyREJoRUlWMnplTmxFalZZYk82cm02Y0o0azd5SFVvWVZfQ3JRZFhRaXVHYlQxNTZ3QXZ6YmlfM3EzUlR5Sm95RXBpQmpPVHhPMWdUbHhNdw?oc=5>
-
-### 特朗普：台湾制造的芯片是“中国制造” 对台立场出现转变？
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-19 08:04
-- 链接: <https://news.google.com/rss/articles/CBMijwNBVV95cUxPSGNnZkFjS2V0enBhNy1hczhzVVROcEhzbEF3WUNCeVF6M1FpYXpYSnJSOU13dHYzeEc5V0lSUjNJTmlKcnliQWFEZFM4aFpIQWdKdWFyNWxyNThEazlMNFg2TWZncG1QQWMtTm9XNjF2Z0hCdHRudXFUcENReG9SR2JjdktIVGxYeHlLRHhuelJyMl9iblRSOUlvZ19MYTJZT3FEVGNTSUFvZUx3YXRLNG9VZ0pjZ0VfQUhnY2l5clllZ19vMkVQdTQ1VXZvTHlMRkw5YkxkRG44RU00R2pWU1E3d28tcXBFSGZCODNaMDZXTDZqOW1FTUhTNWdvLUlxZnB4X2JBOWRWcUprajlBUWNVM3F2WG55Q2I0WlBlcWFxTG5NSEplT0lHX2pySmlIZ0NMaDlFOFlIdm9PdkdIZE94M25WM2RxUVJscUVGeXptNXAzeTNnMWpSY2t0OERPTXd6Y1FfNlNVbnF2Y3NxbGN6NjFub05fZERYTW10bjBEODBJbEZheXdwOXRIQzg?oc=5>
-
-### 特朗普称台湾芯片“中国制造”，台湾外交部：“台湾制造”就是“台湾制造”
+### “美方不支持台湾地区领导人的想法和举动”？华盛顿：北京错误引述特朗普 台北：中方经常“替美国说话”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: DW.com
-- 时间: 2026-12-19 10:21
-- 链接: <https://news.google.com/rss/articles/CBMixgJBVV95cUxNRUFZRUw5a0pKQ0xCOEtjNXRfTUUzbEZOLXFMb3RKSEdEM2s0M3ZkMlItQ2FteFl5eGtQZUt4VVFmSG13TUN4dHNja3FFNzgxMk1seV9kYTFPS2tNVVFpTnlmNUc2MFRCc0ZhM1ZaYjZERGFUVzAxZGJCUjNKR0NMWG5YRVBFSTM0Y1NBTEFIbHJuRmFteGRpSTNIa042Q1ZhZUhIUDJtbTRLMDBXZWc0OXE4Smt5dmVfODRFWS14MExuUU94ZU10TE9NNEtYcG5jaWI2dldZZkFKV0lnZ21acUFEQllkN1llbVIxNDEwdHY3WjFXMzk1eU1HVE9EYUNkMENWci1Pc25nZU1tWTI3dG01WnhvMDNZNllNdlhhTS1MTzRCRk1oSzlMM0RQUE9fQnVZaW5QT2VKYTlDMERkUXFOOElaUdIBxgJBVV95cUxOQTRWS2tFX1dueDlfaVJ6X1dMRnFaN2dYalNaUUtITHlqb1p0a3cyZFpGR1BtaHRfLWtBMTV0dmJZT2FUdHhJMlhyYnVsb3hUXzlaV3I0RVdZd3h4Q2V2T2QwUHBIdDBHclNtLUk4ellxVzJYOF9TZWExZ0FJcXhTRnA1aE80SGRodVU1UXZEcDVlTjBWQzItVGZZdDRNQ09KdDNxdHFoTjhUR1VzSzJ0blJjOUtBaVhmOXdEZDNMQ2ZfTjJ4c2NPSk5QbTYxLTRvblJDYVNVYXc4Q3B3ZlpIMkwxcjJzMmtVdWJ5YnE2NjV5bnV0U0dPX1Qtb1Bma3pHMDhGQ0J2OFNVWWFZUm5oNzVubEMweTZFMW1RTUZRdTBIcXBWNnlYOGt6Z01XMTYyRXp5RExsM3pQUmVZY3cwbi1RNXl1Zw?oc=5>
+- 时间: 2026-12-19 01:32
+- 链接: <https://news.google.com/rss/articles/CBMijANBVV95cUxOWlk2eUx4RmlGMlV3c2ZCaFMxTXdReHd4SkVqTG42Q1pWOXBTS201NS1ISDVQZE53TnF2UnVzTWs0V1pZMkg2WnlleGZMNFByV3EzY2xvTWZ1U3hZcG1BUVp3V1F4cVpnamZvT2h3Y0tPVXBhYjE0LXdMMnVRdG5VUnphTXBMVnFSZ2JoVW9kSmZVVjB5ckF1c0FmTjZCNTc5RC1LNmV2cU4xVHRpY1NvUm9wNF9tb2xzNGx6TTN4VnNrbjJlelloU2tfOEtOMDYyYjFMUjY0eVU4MEVsMmJVa290WVB6TTBYSThCSzMxMGtGLXFqREtGSVcwR0ZEMGtrNGZiTEFnUDBEYnZYMHBicW10ZEhHYzNjMXp1Z1h6LVlWNVN4aFdIM3BHeXB2RnBMcGo1RmpKTHJVc1NyRHZ2YUplRG40clVhTVpxbUhZQ3dEakpYT3p1RDVpeGVZZEZWcl9KUl9La0R1dVVLVUtEc2VVdFRoU0gxeG1wOUVLSnVmaWtENVhEZzhQMVnSAYwDQVVfeXFMUFBfODVxVFdoSUZ0TXlTZmRaMmNEbzBVTUJvVGV2dllySEcxWHYzaE03cURsU2dmMjE3b2Z2MVhkUE9UNDVuRmlLc05JRHdvTUYzZFNPenBnaFhUMERBSS0xQ21wRTBuQmo5b01fc3ZVODBzYTVuMXFEeUNWMXZIZUFHSkRTSXZMdW01Z1V0SC1KUlNRQjVVRUtjbjdCV19qMjZPcjAyNmhCUC01ZUYza25WNWZqSnRlbDd1bGpIeEhtbnEwSkxQOEhiUEI5SzRIVTZXa2Jmb1dZX2EtLTJFTmN4ZHBVNUJzQ0x6dEJpOE1aSXgwczNNX3NjUzF2Tm55MTVYdWJkNTlmMEJUajh5SkdnSnpvNmluRUNuTU0zZDdmSVE1RUJ6YXJFUVVYTW9Kcm9pQnRFVUd0dEFWdkl2eE1VSWNvTlAtamJRZl95cXcwdnlOMzFxRkpDcTlLaDNiTHpDN1ZmT0wyVGNNQ042UWY2Z0NwOTlsZHUzaDRESkg0VVVxVFRYSDdnZC05?oc=5>
 
-### 特朗普与李在明会晤，威胁要从韩国撤军，“我们应该得到报酬”，并誓言要见金正恩
+### 要闻解说 - 台湾学者侍建宇看特朗普台湾芯片产地说背后的“战略退却”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-19 17:33
+- 链接: <https://news.google.com/rss/articles/CBMi1gNBVV95cUxQZXktcUxRNDVRRmVYQ2NNclJkbTVzcTAwSmlWcGczamd5eU9yMFoyYkZOaXNNZkVlejlld0tWWnJwbGFhaEJIRVlNcXcxeHJTYWFvSXZmNjdhTnY4THhrNEs3V2VLVWhyNWIta1dYV3p0SUZEN29tM2JMSUhEbXVKX0YzQWI4cHVPU2JBMkRkeldCekZyX2VwUnZsTnBJb2Fnb1BfcjVCUXhNOGRRXzBpNUN1UzV0OWp0N1picEtRSG5CcjAxV0RmSzZPMmoySDktcEU4eUpzN29RTEl2MjlOWDVqaERjdk0zX01QSGVsTmdYVVJSM3VOTEdHUDBmT1o2NHBNVG1mTzVuOExjR3NTdm1pVDhxU0ZXdXVtU1p4am51OWNQazZpUkpUWEJUNUR2LVNKSXpIOFJrNV94NFZSbTdZWHRGUkIzZEQ2V0RGRTZ0ZWE5OFhvaHl3ZnhnaWsxbWdMV3VZeDVhNUVOdnJOWlhCS3JGN1dkejZJRGd3cGhQTkZDbGdkMldIUjh6eVRqc2FiNFBoOVp4QlpnUDFjZ24yeE85VVZfNmVhZHhDYVNyMWVMc1lCUThxSEttZXk0RXYwMHNIVE53d0ZjTjc2SEJOaEtCQQ?oc=5>
+
+### 直接点名“赖清德本人”，特朗普涉台措辞为何更具体了？专家解读
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-18 23:53
-- 链接: <https://news.google.com/rss/articles/CBMiugFBVV95cUxPWlhpVm9nTV84RGhtYUg4WkhPOFNwVldlVEt4T0xZbmZRbk5ISG5tMUdpcXZmNHRLU2NjNE9yVUtybGRzWUdoZWQ2UGs5TkhQMVNMZ2EtajZCOXRlV1dKcDhleG44QVlJV2xhNW5FQUxwMTFMaUxpWGs0VHhQNUNVdkRtaDFjbkhkSWlkUFRPckt1QWJJYXhESzA1a2F4ZHVvOWx2ZmYyam9GNnRVTEdmcjRwUnN0dmVWc2c?oc=5>
+- 时间: 2026-12-19 13:40
+- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0RvdFFtbVdfUHRvWnlEdWVMNXRhcUd0ZHpudV9pekxGTlpqWTRIUV82N0h3UEJnUGVPbjZiS1FnYjNXLUFGd3NHTEh6SkdXM281dXZzSVpyS2RhTmI4UTdEc3haTmdqdGhRWEMwd2ZIY3doM2lRSjg4YTZHUFpLRF9Lbw?oc=5>
 
-### 特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军
+### 特朗普警告韩国：如不承担更多费用，并消除对美贸易顺差，美国就撤军
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-19 13:28
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UzRTcFZ2OFB2NlFmUHp0LWVtUFRBdGtNM0JVUTVYNzRVSFBFcmxYblB3Z2lZTThSU1hlTWpfcEhGVEFqQ2k3ZmVDSy1DVzFFcUFENkFMZUd5ak1TaGlwSG8zeF9CX3Etal9n?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-19 02:28
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGMWhjbjB0V0ZsblNtd0VmQW5DRzdfWVNmdUhvem5SYXJfV25uaEV5cGJyZGQ0ZXgtNG9fdHhJQXlqSWRHZ3JlUzA0SWE?oc=5>
+
+### 特朗普总统称明年将与金正恩会晤，同时敦促韩国减少贸易顺差并分担军事开支
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-19 16:07
+- 链接: <https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUtYNm5uWHNsTUNJOU51clVfbXdNbVlWZzhzUExEdHVWcHhDVGRYRUl5NHRXLTEwbGNVTHdaRnJ5RUo2Tl83bmNjNWMyY0lXSU5CZmgtbEhKZjZOLUcxZmhJMHd2a0VDNEFLNE9UWWNwemp1Yk9wR1RFQ0lGMG14bExUWHdTRUp6bms0NFhfc1RTOWtDZjZOZ19QdzZ5ZFB4aS1KNW1jcjFqaUNWVXFfVkxGdlZzYThaMXhLOTFKNEx2d3dGYWpUSmR4ZjBad2ZrLU45elJVMUh0X0thYUJOSjJrd9IB5gFBVV95cUxQZWJtYjRpV1doSC15U2drZXU1b2RRTjBSaUpUanptTW43NmdlMi1jTjlvSkVFZ2Utc1dzWV9BaGRpbW9jWVdLZk9VYTg0NS1WZkhlY0hLRlJBOUpLMzJqUjR5aFVGMzBTMDBoVGZOeU5mMC1kMVI3Yjl5andaZ3J0alJINUVscjVNOXlOUFY3dTV1TkVlMUJWdTlMeGxCdTk4d3ZCMXdsREJZSlhSZG5hU25ldmFBUjUxVXVDN213OHQwRTB5cUNMN21XRmtCa3gxdUVYNGJlbXotcDdCX1g2MTJCcmtJUQ?oc=5>
+
+### 特朗普：美中关系有史以来最好
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 财联社
+- 时间: 2026-12-19 11:40
+- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CR3hZWlZGZDNWMmY0TXlmOVV5UEtBMUtGQllPcHJPeVFtaTAzZXpBaUpsMl84N29ibFpBZTlmdTRMcGY2RG5fVQ?oc=5>
+
+### 特朗普说美中关系有史以来最好
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 手机新浪网
+- 时间: 2026-12-19 11:38
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVmptaHVJVzZhcmFYRlhjNUo0eUVqRjNyV1hLUl94cjlJS1BjQ1hBWDFZNnFMVTl3NEwxU3Y2WkpJTVRmQkRCRjRNbw?oc=5>
+
+### 美国民调：92%的MAGA支持特朗普，但不少人认为他对俄罗斯“太宽容”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-19 09:05
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYRE1VTFI3VGt2SlZPZ2lFUnNELXVBXzNPTTY1WmxlcjNLV1V5WWJrN2dvUF9GLTJ0SWNRN0FkN3JFYTFVWGRGOWZGQ2E?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-19 19:37  (8 条)
+
+- **特朗普** | “美方不支持台湾地区领导人的想法和举动”？华盛顿：北京错误引述特朗普 台北：中方经常“替美国说话” <https://news.google.com/rss/articles/CBMijANBVV95cUxOWlk2eUx4RmlGMlV3c2ZCaFMxTXdReHd4SkVqTG42Q1pWOXBTS201NS1ISDVQZE53TnF2UnVzTWs0V1pZMkg2WnlleGZMNFByV3EzY2xvTWZ1U3hZcG1BUVp3V1F4cVpnamZvT2h3Y0tPVXBhYjE0LXdMMnVRdG5VUnphTXBMVnFSZ2JoVW9kSmZVVjB5ckF1c0FmTjZCNTc5RC1LNmV2cU4xVHRpY1NvUm9wNF9tb2xzNGx6TTN4VnNrbjJlelloU2tfOEtOMDYyYjFMUjY0eVU4MEVsMmJVa290WVB6TTBYSThCSzMxMGtGLXFqREtGSVcwR0ZEMGtrNGZiTEFnUDBEYnZYMHBicW10ZEhHYzNjMXp1Z1h6LVlWNVN4aFdIM3BHeXB2RnBMcGo1RmpKTHJVc1NyRHZ2YUplRG40clVhTVpxbUhZQ3dEakpYT3p1RDVpeGVZZEZWcl9KUl9La0R1dVVLVUtEc2VVdFRoU0gxeG1wOUVLSnVmaWtENVhEZzhQMVnSAYwDQVVfeXFMUFBfODVxVFdoSUZ0TXlTZmRaMmNEbzBVTUJvVGV2dllySEcxWHYzaE03cURsU2dmMjE3b2Z2MVhkUE9UNDVuRmlLc05JRHdvTUYzZFNPenBnaFhUMERBSS0xQ21wRTBuQmo5b01fc3ZVODBzYTVuMXFEeUNWMXZIZUFHSkRTSXZMdW01Z1V0SC1KUlNRQjVVRUtjbjdCV19qMjZPcjAyNmhCUC01ZUYza25WNWZqSnRlbDd1bGpIeEhtbnEwSkxQOEhiUEI5SzRIVTZXa2Jmb1dZX2EtLTJFTmN4ZHBVNUJzQ0x6dEJpOE1aSXgwczNNX3NjUzF2Tm55MTVYdWJkNTlmMEJUajh5SkdnSnpvNmluRUNuTU0zZDdmSVE1RUJ6YXJFUVVYTW9Kcm9pQnRFVUd0dEFWdkl2eE1VSWNvTlAtamJRZl95cXcwdnlOMzFxRkpDcTlLaDNiTHpDN1ZmT0wyVGNNQ042UWY2Z0NwOTlsZHUzaDRESkg0VVVxVFRYSDdnZC05?oc=5>
+- **特朗普** | 要闻解说 - 台湾学者侍建宇看特朗普台湾芯片产地说背后的“战略退却” <https://news.google.com/rss/articles/CBMi1gNBVV95cUxQZXktcUxRNDVRRmVYQ2NNclJkbTVzcTAwSmlWcGczamd5eU9yMFoyYkZOaXNNZkVlejlld0tWWnJwbGFhaEJIRVlNcXcxeHJTYWFvSXZmNjdhTnY4THhrNEs3V2VLVWhyNWIta1dYV3p0SUZEN29tM2JMSUhEbXVKX0YzQWI4cHVPU2JBMkRkeldCekZyX2VwUnZsTnBJb2Fnb1BfcjVCUXhNOGRRXzBpNUN1UzV0OWp0N1picEtRSG5CcjAxV0RmSzZPMmoySDktcEU4eUpzN29RTEl2MjlOWDVqaERjdk0zX01QSGVsTmdYVVJSM3VOTEdHUDBmT1o2NHBNVG1mTzVuOExjR3NTdm1pVDhxU0ZXdXVtU1p4am51OWNQazZpUkpUWEJUNUR2LVNKSXpIOFJrNV94NFZSbTdZWHRGUkIzZEQ2V0RGRTZ0ZWE5OFhvaHl3ZnhnaWsxbWdMV3VZeDVhNUVOdnJOWlhCS3JGN1dkejZJRGd3cGhQTkZDbGdkMldIUjh6eVRqc2FiNFBoOVp4QlpnUDFjZ24yeE85VVZfNmVhZHhDYVNyMWVMc1lCUThxSEttZXk0RXYwMHNIVE53d0ZjTjc2SEJOaEtCQQ?oc=5>
+- **特朗普** | 直接点名“赖清德本人”，特朗普涉台措辞为何更具体了？专家解读 <https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0RvdFFtbVdfUHRvWnlEdWVMNXRhcUd0ZHpudV9pekxGTlpqWTRIUV82N0h3UEJnUGVPbjZiS1FnYjNXLUFGd3NHTEh6SkdXM281dXZzSVpyS2RhTmI4UTdEc3haTmdqdGhRWEMwd2ZIY3doM2lRSjg4YTZHUFpLRF9Lbw?oc=5>
+- **特朗普** | 特朗普警告韩国：如不承担更多费用，并消除对美贸易顺差，美国就撤军 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGMWhjbjB0V0ZsblNtd0VmQW5DRzdfWVNmdUhvem5SYXJfV25uaEV5cGJyZGQ0ZXgtNG9fdHhJQXlqSWRHZ3JlUzA0SWE?oc=5>
+- **特朗普** | 特朗普总统称明年将与金正恩会晤，同时敦促韩国减少贸易顺差并分担军事开支 <https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUtYNm5uWHNsTUNJOU51clVfbXdNbVlWZzhzUExEdHVWcHhDVGRYRUl5NHRXLTEwbGNVTHdaRnJ5RUo2Tl83bmNjNWMyY0lXSU5CZmgtbEhKZjZOLUcxZmhJMHd2a0VDNEFLNE9UWWNwemp1Yk9wR1RFQ0lGMG14bExUWHdTRUp6bms0NFhfc1RTOWtDZjZOZ19QdzZ5ZFB4aS1KNW1jcjFqaUNWVXFfVkxGdlZzYThaMXhLOTFKNEx2d3dGYWpUSmR4ZjBad2ZrLU45elJVMUh0X0thYUJOSjJrd9IB5gFBVV95cUxQZWJtYjRpV1doSC15U2drZXU1b2RRTjBSaUpUanptTW43NmdlMi1jTjlvSkVFZ2Utc1dzWV9BaGRpbW9jWVdLZk9VYTg0NS1WZkhlY0hLRlJBOUpLMzJqUjR5aFVGMzBTMDBoVGZOeU5mMC1kMVI3Yjl5andaZ3J0alJINUVscjVNOXlOUFY3dTV1TkVlMUJWdTlMeGxCdTk4d3ZCMXdsREJZSlhSZG5hU25ldmFBUjUxVXVDN213OHQwRTB5cUNMN21XRmtCa3gxdUVYNGJlbXotcDdCX1g2MTJCcmtJUQ?oc=5>
+- **特朗普** | 特朗普：美中关系有史以来最好 <https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CR3hZWlZGZDNWMmY0TXlmOVV5UEtBMUtGQllPcHJPeVFtaTAzZXpBaUpsMl84N29ibFpBZTlmdTRMcGY2RG5fVQ?oc=5>
+- **特朗普** | 特朗普说美中关系有史以来最好 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVmptaHVJVzZhcmFYRlhjNUo0eUVqRjNyV1hLUl94cjlJS1BjQ1hBWDFZNnFMVTl3NEwxU3Y2WkpJTVRmQkRCRjRNbw?oc=5>
+- **特朗普** | 美国民调：92%的MAGA支持特朗普，但不少人认为他对俄罗斯“太宽容” <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYRE1VTFI3VGt2SlZPZ2lFUnNELXVBXzNPTTY1WmxlcjNLV1V5WWJrN2dvUF9GLTJ0SWNRN0FkN3JFYTFVWGRGOWZGQ2E?oc=5>
 
 ### 2026-12-19 15:59  (13 条)
 
