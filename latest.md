@@ -1,94 +1,73 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-18 20:41**
-- 本轮扫到 18013 条, 新增 **10** 条
+- 最近更新: **2026-12-19 00:02**
+- 本轮扫到 18019 条, 新增 **6** 条
 
 ---
 
-## 本轮新发现 (10 条)
+## 本轮新发现 (6 条)
 
-### 王一博超话发布yibo moment动态
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f8033023282.html>
-
-### 习近平同美国总统特朗普举行会晤
+### 特朗普：再过两周，伊朗将没有石油。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-16 00:37
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTFBvZmlFS0RMZUZsRTdEZU1nWEVQTHZLVlJ6M083TTZyNHVEd0lPYUtremNBRFluVVBEZzFtSk9pLUtMQTIwbXctQmZyNkNud1JOSXFpb0p2bWdLQ2wzZ1BDcW1hZXhQbDNwZDZoa1paVFBZYkxHWnE3TQ?oc=5>
+- 场馆: 手机新浪网
+- 时间: 2026-12-18 21:29
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE02TnRieTNpRjF6czYtLXptTl96WWtwV1hIUmdYZUhRQW1xSGdGWUxQdlQzVDJSQnBDaDRmVzNRbW9QSU5pTkRsUGNLYw?oc=5>
 
-### 特朗普总统将接待韩国总统李在明，就安全与贸易议题展开会谈
+### “他应该向特朗普道歉”，马斯克公开批评马克龙，要求叫停对乌支援
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-18 16:51
-- 链接: <https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWZwMHUwc2Jfb1ppVGR6Z0tHdFpNUmg2aFFROTAwejlzSnZBVUYxSWpHWVB0RmFUcUdIZXBEamRyRnJnYmVLdG5GZVFPVFlpYkFGMDc1YjBBR2h3Tzd3djFQNmw3T1Vwd1Z3X0c4cEVHaDNxSy1iNC02cVJNbzNES3VoTUtmSmRvTmxNQWcwcGNFNjZCYURVNGhCa3plNlhRcUVaamNPOHZLalI0b1R1SnRlN1JBUzFfQ2fSAbwBQVVfeXFMUE9IQVljV0R1TGFLRi1SYjdtQkNHYmtaSFVZUUNCeEJhNDBvV0pkamhzN1RxeGZneVM3SGxQRFhjWGs1WHZid1BiQlE0LU5zMmVTb3A3ZEVkTVlXSHNEcHJUOUplbWdsUVpQazlCZ0N6aVZhX2FydjlvMkREUHpaR0VGbjRUVHZmVUc2LTEwNWZ3X2ViSnI3VjFnZ2Y5ZEI4ejNZemhkck91Y2x6MmVMZ2lKek80YWVmbXdzX0g?oc=5>
+- 场馆: 新浪网
+- 时间: 2026-12-18 22:34
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5BNHV6S0R5TEJNVV93SHJXTG5OLTNhUjRDcjhNblRBNU40X09QYWRZRUUzd0JBaURjOEI1ckNtN0ZSQXBUMUd1VGlIR01kdlJZM3pySXA4TmRTSzdvb3ZOOHBNTXZKbmNId1RtNWdLVlhUSG8?oc=5>
+
+### 法国世界报 - 特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-18 23:51
+- 链接: <https://news.google.com/rss/articles/CBMiqwRBVV95cUxNV1huSk1sSWltY25PNjlVbURTWmxwOUxnNHhDMThoLVNsdzJBdXdORjlBZzh5T2IzWHplMmpEbEx6WHhGTllKcmNsejExN1lmZEl1MEZySHFKaGZScHMtSVFoSnlJRnRlUnVlR3ZaMjFpT19lcndFalFRZ2VPZl9ra0F0a0JDZFhUOUZzRDRHLXFOc2xUZ2tIWTVXWGQ0eXY3WF9oajhDMkZYcTFDTm8xbnM0UmxqZ0pVajgyWEFDaGV2ejVNem56TFE5aVB4eXhuc3FWcnFoT0ZPQkhUSjZydE9TSmlLUl9nNlJGWVBjNmxFaTkwMUFmWTZfdXVHa0FXWFN2elFHVnlHSWJYa0hRaDdNSzFwNWFqRmlnZmhFd1VRalRoQS16bjhsR0RxVXZldXhhRlhPZXU1NDFDaFV4aHlxa1BYYjhMa3BwME9zd3hSUU11TDlvYVBhTWhOejBnb2YtZG5nUVptVkxuS1ZGYldPajR5ZFp0NUxJdGtJMXE0OHNfbTZCV0s3UEFHZWJIS0hTRGszZVhIZF9NTkpFUS10eGZ6THUzLWdla0w2TUpnak1VWnBnNnVGMXEzSUhrU2YzOTVxTHpqRXpTNkQwN1c4R2Q5VU54Wms0dWlaalU3dWg1dGZ6T1ZrYlJOOGVvcU8wZ0tuRmZnUUhxbUZpMU9SLUZVWnAwa29EanNZYVNVREVra1o5QmRGdUM2M0pXb2ZGeUc3WFo4UWM?oc=5>
+
+### 泽连斯基驳斥特朗普：无稽之谈
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-16 23:08
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OY0pjSUoyc3VZNEh1WU5JSFBpXzBMODJTcVBDdE9nRDBRTWNNaENUOVpuRmVLVnlFd1psMVhhUGE0QUVlaDVZREFiZk8?oc=5>
 
 ### 美媒：泽连斯基认为特朗普“无可救药”，鲁比奥拒接乌总统电话
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-18 08:34
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kYmdiQmhWWjhaVWI0TlhRQWZ1V0h3Z04zRXY0Y3l0S25kZ0hGakkwb2lub2FLYkpFWjl3RlhOTmNPR09JNE80bWlEZEVLb0tON2c?oc=5>
+- 场馆: QQ News
+- 时间: 2026-12-18 09:22
+- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcnVzV1Z1dEY4Y1JjOVJqajhDbHRtZVZqSGwyYWJBbUN1WTVuanRPWWs1WlZjN1d6Q1JjanFKRTBXaUxGSUxqTmZ4bFYwX09HRFd1eFdR?oc=5>
 
-### 听特朗普表态更要看实际行动 光说不做无用
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中华军事
-- 时间: 2026-12-18 07:23
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE50SE15RnExb0RqN3Q1RGMxbVUwanU3bGJxY2RTelF4LWpGWGthczI0VlRGS1BqU2dkOERnWFhHb2hVcExvbDZyR2pyZF9BQVZhUlNFTUFzRXNscERRTFhoYXZVOUJBcUZfWVg2YWRxYS0?oc=5>
-
-### 美国总统特朗普称，农业法案获批是“强有力的两党胜利”。
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-18 16:35
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oZGtjZnVTMTYzSHEwYlYzX3BOVEViR2xwdGJPekpLX1hlRmhYUGxTd2hFUlpBY0pSbWRNSzRUc19LeHBWcXA4cVdGbw?oc=5>
-
-### 美国官员对VOA表示：中方不准确引述特朗普总统有关台湾的言论
+### Booker称，NVIDIA对官方接触的说法未提及Trump
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-18 15:57
-- 链接: <https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmdEQ1BMS3c5SUVIVTh3a3RmTWhVaUdNX2xiUFBVbjItbXBXRV92ZDhLNnVycmZ2Q2FsT0ItcjY1SE1jMU42cUo1UjlrUVJQOXQxRUxSREl3SjIxSVl5MlRYUk5OMV9LbzJNYWxHQURkdU1Fd3JHYkdpX1RKdURpZ3V6UXlKN2c2RHRaOWtIRWtXbFZ6cDNWZTR4WVdhOVJfZGhkQ1RCNjVjUExVM0VnRWd4WWd4a1HSAboBQVVfeXFMUFNWZlJCdHFHazcwclV5WVZJN2ptSW5ROHpvT2ZVNk5fb3p4dFBRWVk5ZDNVQkFYcjAzVVRpMDR0SUhOSENDS0dkcWpEZHFoeDlESzg4WWRXWF9IRkc3cExZTW1CRVRxeE9oRjRQNFR1Y2IwcVpEdmtFbnN3THM2ZmNyUkhyMElGZ0ZLVEcyV1FNUXIzbjlZRnZDWU9QdTRIcVRuSkI2X1FqMXZ4ckhma1piN2RvcVRWM01n?oc=5>
-
-### Trump与Xi的一年外交走向尾声：平静局面能否持续？
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: The Business Times
-- 时间: 2026-12-18 07:53
-- 链接: <https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVi1FTkYzYjlmLWd4VkFMSGFyM1ktbks3OEZZQldFNTNHTXJkWTZBUVl4MWZNaHdKWHU0dHNlMXpPNC0tOE9KRG4zX2xyUjBkRGJlcjBzYTJiWVdCcGwyakl5cE84dThkSWlWanFOZ2hrMjBBWFI2c3c4a0k1RUFUdkVrNXR6ckJ0b216TmotTTNiNjN4VlZvbXg5a2FxeXdLZnNteEozakY?oc=5>
-
-### 华盛顿称中国有关特朗普涉台言论的引用不准确
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-18 11:43
-- 链接: <https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUHdINmgwTmh4cDEzR29NYUFhN2FOUDZJV3cxNnJ4aFZoeUhmU1M2N2ZxZ09tWXJHTURFbjYwVzF0RGhaYXAyY1BpX2gtSFQwdjg3amRBR1BsLUFiZWp2YVVBcWpwOVpYUi1HdlpRT0lFeU5BZG40S19tMW1aeUhrdlQtT3lJMlR0UUVwUVFxQk1md3V0QVlUQnpmcDRWbzVWNWFETnFYalFrRXlnRTVYR3JZSVlOQWxjdkFhaHpqTGN4S25nQjBucmRzSjlyQk1SN3FQUGM2NWxseVpZSVQwbnJ0MHF0RW5Fb0ZTNTZNRVBsTzlFSkRBODBlYk1acFoxeC1iQnc2V3BVVU1uTl9ENjNOTWNZb0I1Ry10RmswR1hMWlNBVWltcDJteEw3RGFNVEJaSTAyamRrVGhneTFxb1IzNzZzWVFjLXJ5SEJZcXB2NHQzSll1MUJqTQ?oc=5>
-
-### TRUMP团队邀请前18名持币者观看超级碗，但特朗普本人不会现身
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: TradingView
-- 时间: 2026-12-17 01:01
-- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MY2Z5U19QcXBPX3ktbWdadFZYS0ZzWEJ2bVJMbWcwbWZjNTljZWVpRTk4bnlPeWtSUTVTOXhFOXdacGNyYWZFSUFiclY2VkVUMlZEd1dWWGQ4cGUwTXZUMTNDdzh4QQ?oc=5>
+- 场馆: Unite.AI
+- 时间: 2026-12-18 23:33
+- 链接: <https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyMnEtU256UnpuWGdYRVV6YkY2aVZFSElLNUwxVVNQOUEzT000UDZaRXhvOEJIZmdKUkZUWUJsazJWdVZaUkVWY0FtVng3VVFPc0UzU3RTWDFFV0g3TlVBVXMtQkd1X2swTFN5QWc5WDBxbGM2WDhFM3lTYm9MTVNJc25MOTB4M3dRWVVhRlZIdw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-19 00:02  (6 条)
+
+- **特朗普** | 特朗普：再过两周，伊朗将没有石油。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE02TnRieTNpRjF6czYtLXptTl96WWtwV1hIUmdYZUhRQW1xSGdGWUxQdlQzVDJSQnBDaDRmVzNRbW9QSU5pTkRsUGNLYw?oc=5>
+- **特朗普** | “他应该向特朗普道歉”，马斯克公开批评马克龙，要求叫停对乌支援 <https://news.google.com/rss/articles/CBMic0FVX3lxTE5BNHV6S0R5TEJNVV93SHJXTG5OLTNhUjRDcjhNblRBNU40X09QYWRZRUUzd0JBaURjOEI1ckNtN0ZSQXBUMUd1VGlIR01kdlJZM3pySXA4TmRTSzdvb3ZOOHBNTXZKbmNId1RtNWdLVlhUSG8?oc=5>
+- **特朗普** | 法国世界报 - 特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号 <https://news.google.com/rss/articles/CBMiqwRBVV95cUxNV1huSk1sSWltY25PNjlVbURTWmxwOUxnNHhDMThoLVNsdzJBdXdORjlBZzh5T2IzWHplMmpEbEx6WHhGTllKcmNsejExN1lmZEl1MEZySHFKaGZScHMtSVFoSnlJRnRlUnVlR3ZaMjFpT19lcndFalFRZ2VPZl9ra0F0a0JDZFhUOUZzRDRHLXFOc2xUZ2tIWTVXWGQ0eXY3WF9oajhDMkZYcTFDTm8xbnM0UmxqZ0pVajgyWEFDaGV2ejVNem56TFE5aVB4eXhuc3FWcnFoT0ZPQkhUSjZydE9TSmlLUl9nNlJGWVBjNmxFaTkwMUFmWTZfdXVHa0FXWFN2elFHVnlHSWJYa0hRaDdNSzFwNWFqRmlnZmhFd1VRalRoQS16bjhsR0RxVXZldXhhRlhPZXU1NDFDaFV4aHlxa1BYYjhMa3BwME9zd3hSUU11TDlvYVBhTWhOejBnb2YtZG5nUVptVkxuS1ZGYldPajR5ZFp0NUxJdGtJMXE0OHNfbTZCV0s3UEFHZWJIS0hTRGszZVhIZF9NTkpFUS10eGZ6THUzLWdla0w2TUpnak1VWnBnNnVGMXEzSUhrU2YzOTVxTHpqRXpTNkQwN1c4R2Q5VU54Wms0dWlaalU3dWg1dGZ6T1ZrYlJOOGVvcU8wZ0tuRmZnUUhxbUZpMU9SLUZVWnAwa29EanNZYVNVREVra1o5QmRGdUM2M0pXb2ZGeUc3WFo4UWM?oc=5>
+- **特朗普** | 泽连斯基驳斥特朗普：无稽之谈 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OY0pjSUoyc3VZNEh1WU5JSFBpXzBMODJTcVBDdE9nRDBRTWNNaENUOVpuRmVLVnlFd1psMVhhUGE0QUVlaDVZREFiZk8?oc=5>
+- **特朗普** | 美媒：泽连斯基认为特朗普“无可救药”，鲁比奥拒接乌总统电话 <https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcnVzV1Z1dEY4Y1JjOVJqajhDbHRtZVZqSGwyYWJBbUN1WTVuanRPWWs1WlZjN1d6Q1JjanFKRTBXaUxGSUxqTmZ4bFYwX09HRFd1eFdR?oc=5>
+- **Trump** | Booker称，NVIDIA对官方接触的说法未提及Trump <https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyMnEtU256UnpuWGdYRVV6YkY2aVZFSElLNUwxVVNQOUEzT000UDZaRXhvOEJIZmdKUkZUWUJsazJWdVZaUkVWY0FtVng3VVFPc0UzU3RTWDFFV0g3TlVBVXMtQkd1X2swTFN5QWc5WDBxbGM2WDhFM3lTYm9MTVNJc25MOTB4M3dRWVVhRlZIdw?oc=5>
 
 ### 2026-12-18 20:41  (10 条)
 
