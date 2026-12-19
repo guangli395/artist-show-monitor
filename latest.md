@@ -1,164 +1,177 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-19 05:32**
-- 本轮扫到 18041 条, 新增 **22** 条
+- 最近更新: **2026-12-19 11:21**
+- 本轮扫到 18061 条, 新增 **20** 条
 
 ---
 
-## 本轮新发现 (22 条)
+## 本轮新发现 (20 条)
 
-### 王一博惊现演唱会，哇塞听这个声音～ 这太排面了
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303akkl.html>
-
-### 五粮液1218演唱会惊现王一博 赚大发了
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033020o5i.html>
-
-### 蔡徐坤在签售会上说的“不要再买自制了”具体是什么情况？
+### 许佳琪回应蔡徐坤演唱会唱情人，红毯再清唱
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr2h.html>
+- 链接: <https://k.sina.com.cn/article_2756869861_ma4527ee5033016k3s.html>
 
-### 蔡徐坤签售会现场喊话：不要再买自制周边了！
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr2f.html>
-
-### 蔡徐坤战胜99人拿下主题曲c位！
+### 许佳琪回应蔡徐坤演唱会唱情人失误，再唱一次
 
 - 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303aixx.html>
+- 链接: <https://k.sina.com.cn/article_2720744300_ma22b436c03301l2g4.html>
 
-### 周杰伦2026年新歌《那天下雨了》播放量具体是多少？
+### 许佳琪谈被蔡徐坤演唱会被cue像点名
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5935907600_m161cec31003301r23k.html>
+
+### 许佳琪回应蔡徐坤演唱会唱情人！哈哈哈哈太可爱了！“害怕蔡pd打零分”
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1880710372_m70195ce403301kp87.html>
+
+### 许佳琪唱跳蔡徐坤情人 重现演唱会舞蹈
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5601366052_m14dde102403301qr1j.html>
+
+### 许佳琪重现蔡徐坤演唱会舞蹈！
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_3946228785_meb36ac31033022b7e.html>
+
+### 周杰伦2026年新歌《那天下雨了》播放量为何远不如老歌？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr0y.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr9a.html>
 
-### 周杰伦一人霸榜近半席位，为何新歌播放量跑不出爆款？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr0j.html>
-
-### 追到天涯海角看周杰伦演唱会，二十五年终圆梦
+### 周杰伦老歌持续霸榜，是否说明华语乐坛新歌缺乏爆款？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1663563523_m6327f70303301gsry.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr95.html>
 
-### 短视频平台分流对周杰伦新歌播放量产生了什么影响？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801bk48.html>
-
-### 周杰伦霸榜年度榜单却全是老歌，新歌为何难出圈？
+### 周杰伦一人霸榜近半却难掩新歌尴尬，老歌撑场播放量为何难破亿
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801bk40.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr93.html>
 
-### 老歌占据榜单主流是否意味着华语新歌出圈难？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rqy8.html>
-
-### 周杰伦年度单曲播放量偏低，老歌霸榜新歌未破2亿
+### 周杰伦三亚演唱会开唱，非常开心再次回到海南开演唱会！
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5717515328_m154ca5c40033022b24.html>
+- 链接: <https://k.sina.com.cn/article_2983436751_mb1d3a1cf03301gntj.html>
 
-### 周杰伦透露新歌MV取景三亚 称赞场景特别美
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1682898875_m644effbb03302mhxf.html>
-
-### 你怎么知道我来三亚看周杰伦的演唱会了
+### 周杰伦耍双截棍帅翻周末，周游记邀你来看演唱会
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303al7j.html>
+- 链接: <https://k.sina.com.cn/article_1308889783_m4e0412b703301lcp4.html>
 
-### 特朗普：我们不生产，芯片是在中国台湾生产的
+### 特朗普：美国不生产芯片，芯片是中国造，来自中国台湾
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-19 03:52
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1jWGFKVC1fdlU3M2J4R0c0dEtkMWhEMmU0R2RQeXpTaWdYcWthSktYQkMySVcyTDJRaHF2TTc2YlB4ZEloUnpvUEZ2c18ydFJUVU1oUy0tVldxWHd0NF9hUWV4MlBVWkJOaXdsVjd6NXlRelE?oc=5>
+- 场馆: ThePaper.cn
+- 时间: 2026-12-19 10:32
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE82Q0dXUVZHWHYwME1rUmtoanhZSEZqLXVUaHhlMmNTMmduRFNpaHhoQnZGQjVYTnlUb2VEVmpubGVHQVhBbkxuSWFDN0RhTXlveFJ3T2ZWU09yUjVfbUN2QQ?oc=5>
 
-### 特朗普：芯片是在中国台湾生产的
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: www.hkcna.hk
-- 时间: 2026-12-19 04:38
-- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTFBGRlpyU3dpVGZ5RGY1WUY5YnpLcnZfYlMySU45SkVLd1phbHZmN0VaU25wcjMwR0owVW14aC1ndnF6RWQtWG9mazV0c0h6NThQVzc2NnVVXzEydEhVc2FMcmZaUEl0aG5QR1Y2a1pxYw?oc=5>
-
-### 特朗普：芯片是中国制造的，确切来说是中国台湾
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-19 04:01
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WUmJPdE5XTXdQRDhIc0s3NTRIZXJld0tpRkZXc1dJa2sxVTh4enNkcm5VV0R6NWlfQ3N5YUxlanR0M0tkR09Ta0tBaDk?oc=5>
-
-### 特朗普会见李在明 称与金正恩关系很好 计划明年会面
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-19 03:28
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE44bEZnMnZ1ZzYycHR0VHhsa0JmYV84Z01PcldIWGpfNXBnUkxta2YyQzZsS1JYZmdlY0Zvcl9xMWhscFZxMGk3YTl2TFJCb1BkWlE?oc=5>
-
-### 担忧可能激怒白宫，欧盟劝泽连斯基软化对特朗普态度
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-19 04:50
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE52OXAtM3hvczBqckdwLXhoTTQ2elZTS3RqZURRa3YzalBZcnZ2eVB0LVM3U01OTkc3aWNkdm1FTXdtMmtYeG15cWFSRWc?oc=5>
-
-### 美国国会投票推翻特朗普对爱泼斯坦文件法案的否决
+### 特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 美国之音
-- 时间: 2026-12-17 21:12
-- 链接: <https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVZQ25FeXRvUTQtYndhVW5IcVUtYTJZNVhyN3FGS2ZjWUNuaTRKVWZDcDY5cXlDeFFLYTdmanBkU3IwV050cXpZS0g4QmJ3bFM4WEF5R1ItZjBIc3k2cjV6aHVBR0ZIdFhQVlowejRMX1lfZm44ZF93eUhpZGluU0dqZldDTVRCcnNEMjh1Q2hGbHhUZ3VGbHJoQ2hyOUE1SVFHN3NicnFtLVdPTDZOQ244YVRSQdIBuAFBVV95cUxPUlVUcU9kODFNSy1kZ0tJZ2hMUGpQRmVCQkc0MEt4Ml9vZjk4WGdnMmNsNUNGMnRfRHRjbXg2NDMta1ZiOVpCdDA0WWpVTjh6aFlqc0h5UTcwZG1yS0laQURCX2YzeG5iM1FoSjBIVW1zbkIxTkJoQnREVEpyVG8xd1F4aE5LZ1VwVlVTa1ZRT1BXSUZJX1RFZk40Qk5CWG9Ndll0b3dwZHJFRU9YaE9RWkVxUEVlVmkx?oc=5>
+- 时间: 2026-12-18 20:37
+- 链接: <https://news.google.com/rss/articles/CBMirAFBVV95cUxOZmlhdVktRlUwdkhCSy1oRkRMWEZONFB0LXg5dzhZbDVQNC1WNGcwbThtUVhydHhWeFlLYjliR3ZxWERJXzlCb0FzTnZ1bVVpb0lNcTFiZFVXYjNxWlFEMHVzdFF5QWtvWmstZGhXN0l3cUdhX3A3b0ozTzRPWnkteGVTNnF6TUI3by1CeVh1RnEzaUpWTEN6Tm1zVm9oMnAxVk03ZXI2SEVINGtU0gGvAUFVX3lxTFB3bXF2c0JEaXBnMjhYbzRWT1lTRDhVUzczVS1GbzhXT3BBY2IydjdfaXNYczE2Rm9hTWZCRC1MMU1KdEd3UHo3SGRzbnJ2SWNZeGM4aExSNkRZaG9JeUk5WTMtSVVUSUVTLWJRb0pwQUhUVGNSMlhWNXZSZE40VEtwOVkxNnpOSUpIREd5eEpGM0FLSDdOVmhHMDhBTWxXMmpfOFVhQWNVTUs5WkdUaTA?oc=5>
 
-### États-Unis: Trump contré par le Congrès / Israël: nouvelles colonies en Cisjordanie occupée / Europe: amende record pour TikTok...
+### 24小时内，特朗普的一个重大失败
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-17 23:15
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE9UZXZ0MDktck1QamF3eDlENGJWU0FTaDBOMlpYTlVWT1R2djhlbjkwMEYyNW90bjRuc3JfOUVMRnhEQS15WHJZVHFkWHZPVk5PaDFGN2wtaHltY0hRdUJIVjFZZGh3ZTJDV201bV9pRjNKSzFhU1kyRw?oc=5>
+
+### 特朗普：当前中美关系处于历史最佳水平
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-19 02:37
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFAtZzNqZ1BIczMxMnBTSEFub0dvd2tRSGxrQUlGUE1kTGRyYkxoZGpqRG9SYVhsajZnR1dTMDlyWnNvb0wwVXdHdDhtR1ZFVGNhMDVBblp6WXE1Y1V1Q0N5LTVfUk1nVjZyRURuTXV6ZnA2Q28?oc=5>
+
+### 92%的MAGA支持特朗普，但并非事事买账
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-19 09:05
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9xWVBSZkROR3QyRVh1M0tZUW9WbnN5R25yX05CU2d3eEp6a1JROEl3cEcxSExJeFdiZU1mMERhdEpEODJfbzlRUzdvQ2tYdnA4YVpjSGJCenRUR0d1dDBneXp0dEIxdmFlc3BIVVZGVEFraUk?oc=5>
+
+### 报告即将出炉 特朗普再度批评美联储理事库克
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪财经
+- 时间: 2026-12-19 02:48
+- 链接: <https://news.google.com/rss/articles/CBMinAFBVV95cUxObEtlOFgtU2gzOXFoM2lXZFB1Y001Y25RTkNLQ2xLV2NBX2c0eUNiVExaeFQtV0ZWNFAtNlBVY2Z6MW83Q1FoZk50Z2hEcWFyWHVDb3lwZzlhWnJpb0M4S29yaWdGYVJIa1lFblZlQkowS2s5c2swWng3ejVPNHQxMWczNkdLdFg5eFRzMDFSMVhJVXMzNWtQODZ2ZV8?oc=5>
+
+### 贝森特与卢特尼克因对华芯片出口问题起争执，特朗普回应已达成一致
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-19 09:26
+- 链接: <https://news.google.com/rss/articles/CBMi0wNBVV95cUxOSlM2dUJxMnc5R0ZXOG56UFM4TEtZLThFb1UwN3RaWVV1TjdtMHJWRzhqSjNuenN1ZGpJay13Qlh4amdBRTJQOUlXVTlsdkNsb25LbHFsT25oZHpyTWRvc1YzS3FDODNmcXRDcGRsVTJPTE5KWmxkcmI3SU1tUmlGYVhHZkc2NmZyX1ZXWVV6U01lQlVFNUZacjRadkNVQmtGLUFJdUVCRzROYUVfcUloZ2dkSGpEUXVpc0x3MnQxYm9iZkdjaFhBd1NPNVNqQklfR2dJNHJwdWpzd0FoamxQT1V3NWFpT0pBeXd0NFhKc2lkaUVBbmxURUlpeElLNVR0ODh3Zmc0UkJWRWlyYjhIbWlhVHlLeDA0ak5CMnBaZ2ZqLU9GaHZiUUFDQnFjTnBqMFQzUGZLUEFXR1NSU1VJZlpiNHoybVF5c2IzS1J0bXZfQU1nSUdJRHM0X3VSX21EQ1ZSdzNUUWhFdGxzTkhBWjdkOHFJOUpzWGlueGh1ZGtJbUpobDRrajUxdHdZeHhveDYtaFVteXFMOEY4eTZPdkZ5S3B3NEd6YWVUdW5NVUFleXlSLXBabDg1a0NyOFJCOEl1UkRYWHU3cFQzMjVpQUt1MA?oc=5>
+
+### 特朗普满意卢特尼克国会作证表现，称“无法想象他需要什么特赦”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-18 01:19
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wTkVTUVlEeVhvMUpKVWNJSkdTV0VNYkxUcUt1Y2h4Wi1adE0wRmJyNmM2eWJwNzBpV2FkazRHZ0ppcTM0UmpvS2NsZEczc1VmS2c?oc=5>
+
+### 特朗普：若贸易逆差问题未达成协议 美国将从韩国撤军
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Le français facile avec RFI
-- 时间: 2026-12-18 19:23
-- 链接: <https://news.google.com/rss/articles/CBMizAJBVV95cUxObm9OemVTeHVtUzBibkdhZmJoOWxibUcxMnpoOVZBQ0RpX3ZxODdybFg1SlhfX0VqeGpJN3B5N1BSR3lCdmlBc0d6MUMwWHYzUW9jMDlDUFd2THlUSUJDTUdFSE5yZmVIOGtneGNabUdoVmdIX2VVYkNFcmNaTjN2ZHlZM3NkSU41SkNpZm5wS2RXR0phQ2Q0Z3ZZX003R09WUEE4R1M5MEpZU1ctcldIOTV4T0RmbjhHakxmWE1kNnV1NXlrVi01RU9FRmJsMmNxVXdSbjRVd1ZrRDhUVFpSOUFCZXZ3TTlQNGxBOTN6Z3M5WnFhbnplUEM3X1NpSWFqTW9XTDJtQ1Y5SVdFUDExdVo4ZVdybklfLXR4b191ZEpHMTBwejdvbGZRb3Z3dXJqczFlWG1WQjNCdExrdG1WcTFDQ09xSzhtOVVFNw?oc=5>
-
-### Trump: To meet N.Korea’s Kim Jong Un “sometime next year”
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: TVB
-- 时间: 2026-12-19 05:01
-- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxORkdURHVCQlRMeF9iNGFNdGtzVGZuSlRwcUpYcVRfNGljMUxvbEFTVnZLdkFGcEhPWmlucG9ibGN5R2ZNd1E2LXF2REdmbDljRWM1TC1zNnNpamRLbHpFQVlJc19wLUJEUWZtdTV4c0lxaVlUaXIwZ0VlMWZPam44VQ?oc=5>
+- 场馆: 8world
+- 时间: 2026-12-19 00:53
+- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxPNmJ3cjRNM05XeUszQlRrYjVnNVlaMlIyREFGQnNmMXZ4SjJORUdvMzNzOVU4bDlRS2xlTFdjQU5QZEJ1UV9iTEp2NFZKSXdzNnZBLXNXOXphWmlac3VTTVdkUEZ1U0o0OThiR3J1bUVIWTJ1SDNPUHdKVjkzZWpGV0hOTDI4eHhvTUlyNEJ3dlh6MnRaWUZNd0NfcTNLZG9kTFBV?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-19 11:21  (20 条)
+
+- **蔡徐坤** | 许佳琪回应蔡徐坤演唱会唱情人，红毯再清唱 <https://k.sina.com.cn/article_2756869861_ma4527ee5033016k3s.html>
+- **蔡徐坤** | 许佳琪回应蔡徐坤演唱会唱情人失误，再唱一次 <https://k.sina.com.cn/article_2720744300_ma22b436c03301l2g4.html>
+- **蔡徐坤** | 许佳琪谈被蔡徐坤演唱会被cue像点名 <https://k.sina.com.cn/article_5935907600_m161cec31003301r23k.html>
+- **蔡徐坤** | 许佳琪回应蔡徐坤演唱会唱情人！哈哈哈哈太可爱了！“害怕蔡pd打零分” <https://k.sina.com.cn/article_1880710372_m70195ce403301kp87.html>
+- **蔡徐坤** | 许佳琪唱跳蔡徐坤情人 重现演唱会舞蹈 <https://k.sina.com.cn/article_5601366052_m14dde102403301qr1j.html>
+- **蔡徐坤** | 许佳琪重现蔡徐坤演唱会舞蹈！ <https://k.sina.com.cn/article_3946228785_meb36ac31033022b7e.html>
+- **周杰伦** | 周杰伦2026年新歌《那天下雨了》播放量为何远不如老歌？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr9a.html>
+- **周杰伦** | 周杰伦老歌持续霸榜，是否说明华语乐坛新歌缺乏爆款？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr95.html>
+- **周杰伦** | 周杰伦一人霸榜近半却难掩新歌尴尬，老歌撑场播放量为何难破亿 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr93.html>
+- **周杰伦** | 周杰伦三亚演唱会开唱，非常开心再次回到海南开演唱会！ <https://k.sina.com.cn/article_2983436751_mb1d3a1cf03301gntj.html>
+- **周杰伦** | 周杰伦耍双截棍帅翻周末，周游记邀你来看演唱会 <https://k.sina.com.cn/article_1308889783_m4e0412b703301lcp4.html>
+- **特朗普** | 特朗普：美国不生产芯片，芯片是中国造，来自中国台湾 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE82Q0dXUVZHWHYwME1rUmtoanhZSEZqLXVUaHhlMmNTMmduRFNpaHhoQnZGQjVYTnlUb2VEVmpubGVHQVhBbkxuSWFDN0RhTXlveFJ3T2ZWU09yUjVfbUN2QQ?oc=5>
+- **特朗普** | 特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的” <https://news.google.com/rss/articles/CBMirAFBVV95cUxOZmlhdVktRlUwdkhCSy1oRkRMWEZONFB0LXg5dzhZbDVQNC1WNGcwbThtUVhydHhWeFlLYjliR3ZxWERJXzlCb0FzTnZ1bVVpb0lNcTFiZFVXYjNxWlFEMHVzdFF5QWtvWmstZGhXN0l3cUdhX3A3b0ozTzRPWnkteGVTNnF6TUI3by1CeVh1RnEzaUpWTEN6Tm1zVm9oMnAxVk03ZXI2SEVINGtU0gGvAUFVX3lxTFB3bXF2c0JEaXBnMjhYbzRWT1lTRDhVUzczVS1GbzhXT3BBY2IydjdfaXNYczE2Rm9hTWZCRC1MMU1KdEd3UHo3SGRzbnJ2SWNZeGM4aExSNkRZaG9JeUk5WTMtSVVUSUVTLWJRb0pwQUhUVGNSMlhWNXZSZE40VEtwOVkxNnpOSUpIREd5eEpGM0FLSDdOVmhHMDhBTWxXMmpfOFVhQWNVTUs5WkdUaTA?oc=5>
+- **特朗普** | 24小时内，特朗普的一个重大失败 <https://news.google.com/rss/articles/CBMieEFVX3lxTE9UZXZ0MDktck1QamF3eDlENGJWU0FTaDBOMlpYTlVWT1R2djhlbjkwMEYyNW90bjRuc3JfOUVMRnhEQS15WHJZVHFkWHZPVk5PaDFGN2wtaHltY0hRdUJIVjFZZGh3ZTJDV201bV9pRjNKSzFhU1kyRw?oc=5>
+- **特朗普** | 特朗普：当前中美关系处于历史最佳水平 <https://news.google.com/rss/articles/CBMic0FVX3lxTFAtZzNqZ1BIczMxMnBTSEFub0dvd2tRSGxrQUlGUE1kTGRyYkxoZGpqRG9SYVhsajZnR1dTMDlyWnNvb0wwVXdHdDhtR1ZFVGNhMDVBblp6WXE1Y1V1Q0N5LTVfUk1nVjZyRURuTXV6ZnA2Q28?oc=5>
+- **特朗普** | 92%的MAGA支持特朗普，但并非事事买账 <https://news.google.com/rss/articles/CBMic0FVX3lxTE9xWVBSZkROR3QyRVh1M0tZUW9WbnN5R25yX05CU2d3eEp6a1JROEl3cEcxSExJeFdiZU1mMERhdEpEODJfbzlRUzdvQ2tYdnA4YVpjSGJCenRUR0d1dDBneXp0dEIxdmFlc3BIVVZGVEFraUk?oc=5>
+- **特朗普** | 报告即将出炉 特朗普再度批评美联储理事库克 <https://news.google.com/rss/articles/CBMinAFBVV95cUxObEtlOFgtU2gzOXFoM2lXZFB1Y001Y25RTkNLQ2xLV2NBX2c0eUNiVExaeFQtV0ZWNFAtNlBVY2Z6MW83Q1FoZk50Z2hEcWFyWHVDb3lwZzlhWnJpb0M4S29yaWdGYVJIa1lFblZlQkowS2s5c2swWng3ejVPNHQxMWczNkdLdFg5eFRzMDFSMVhJVXMzNWtQODZ2ZV8?oc=5>
+- **特朗普** | 贝森特与卢特尼克因对华芯片出口问题起争执，特朗普回应已达成一致 <https://news.google.com/rss/articles/CBMi0wNBVV95cUxOSlM2dUJxMnc5R0ZXOG56UFM4TEtZLThFb1UwN3RaWVV1TjdtMHJWRzhqSjNuenN1ZGpJay13Qlh4amdBRTJQOUlXVTlsdkNsb25LbHFsT25oZHpyTWRvc1YzS3FDODNmcXRDcGRsVTJPTE5KWmxkcmI3SU1tUmlGYVhHZkc2NmZyX1ZXWVV6U01lQlVFNUZacjRadkNVQmtGLUFJdUVCRzROYUVfcUloZ2dkSGpEUXVpc0x3MnQxYm9iZkdjaFhBd1NPNVNqQklfR2dJNHJwdWpzd0FoamxQT1V3NWFpT0pBeXd0NFhKc2lkaUVBbmxURUlpeElLNVR0ODh3Zmc0UkJWRWlyYjhIbWlhVHlLeDA0ak5CMnBaZ2ZqLU9GaHZiUUFDQnFjTnBqMFQzUGZLUEFXR1NSU1VJZlpiNHoybVF5c2IzS1J0bXZfQU1nSUdJRHM0X3VSX21EQ1ZSdzNUUWhFdGxzTkhBWjdkOHFJOUpzWGlueGh1ZGtJbUpobDRrajUxdHdZeHhveDYtaFVteXFMOEY4eTZPdkZ5S3B3NEd6YWVUdW5NVUFleXlSLXBabDg1a0NyOFJCOEl1UkRYWHU3cFQzMjVpQUt1MA?oc=5>
+- **特朗普** | 特朗普满意卢特尼克国会作证表现，称“无法想象他需要什么特赦” <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wTkVTUVlEeVhvMUpKVWNJSkdTV0VNYkxUcUt1Y2h4Wi1adE0wRmJyNmM2eWJwNzBpV2FkazRHZ0ppcTM0UmpvS2NsZEczc1VmS2c?oc=5>
+- **Trump** | 特朗普：若贸易逆差问题未达成协议 美国将从韩国撤军 <https://news.google.com/rss/articles/CBMiowFBVV95cUxPNmJ3cjRNM05XeUszQlRrYjVnNVlaMlIyREFGQnNmMXZ4SjJORUdvMzNzOVU4bDlRS2xlTFdjQU5QZEJ1UV9iTEp2NFZKSXdzNnZBLXNXOXphWmlac3VTTVdkUEZ1U0o0OThiR3J1bUVIWTJ1SDNPUHdKVjkzZWpGV0hOTDI4eHhvTUlyNEJ3dlh6MnRaWUZNd0NfcTNLZG9kTFBV?oc=5>
 
 ### 2026-12-19 05:32  (22 条)
 
