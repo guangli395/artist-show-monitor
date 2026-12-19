@@ -1,80 +1,69 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-19 19:37**
-- 本轮扫到 18082 条, 新增 **8** 条
+- 最近更新: **2026-12-19 22:42**
+- 本轮扫到 18088 条, 新增 **6** 条
 
 ---
 
-## 本轮新发现 (8 条)
+## 本轮新发现 (6 条)
 
-### “美方不支持台湾地区领导人的想法和举动”？华盛顿：北京错误引述特朗普 台北：中方经常“替美国说话”
+### 周杰伦出道20年 演唱会引怀念 晴天5700万播放排第三
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1371631875_m51c1710303301cpii.html>
+
+### 有网友晒出周杰伦三亚演唱会现场视频，配文“时间慢一点”
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f80330233fk.html>
+
+### 德语媒体：特朗普和G20错过了一次机会
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: DW.com
-- 时间: 2026-12-19 01:32
-- 链接: <https://news.google.com/rss/articles/CBMijANBVV95cUxOWlk2eUx4RmlGMlV3c2ZCaFMxTXdReHd4SkVqTG42Q1pWOXBTS201NS1ISDVQZE53TnF2UnVzTWs0V1pZMkg2WnlleGZMNFByV3EzY2xvTWZ1U3hZcG1BUVp3V1F4cVpnamZvT2h3Y0tPVXBhYjE0LXdMMnVRdG5VUnphTXBMVnFSZ2JoVW9kSmZVVjB5ckF1c0FmTjZCNTc5RC1LNmV2cU4xVHRpY1NvUm9wNF9tb2xzNGx6TTN4VnNrbjJlelloU2tfOEtOMDYyYjFMUjY0eVU4MEVsMmJVa290WVB6TTBYSThCSzMxMGtGLXFqREtGSVcwR0ZEMGtrNGZiTEFnUDBEYnZYMHBicW10ZEhHYzNjMXp1Z1h6LVlWNVN4aFdIM3BHeXB2RnBMcGo1RmpKTHJVc1NyRHZ2YUplRG40clVhTVpxbUhZQ3dEakpYT3p1RDVpeGVZZEZWcl9KUl9La0R1dVVLVUtEc2VVdFRoU0gxeG1wOUVLSnVmaWtENVhEZzhQMVnSAYwDQVVfeXFMUFBfODVxVFdoSUZ0TXlTZmRaMmNEbzBVTUJvVGV2dllySEcxWHYzaE03cURsU2dmMjE3b2Z2MVhkUE9UNDVuRmlLc05JRHdvTUYzZFNPenBnaFhUMERBSS0xQ21wRTBuQmo5b01fc3ZVODBzYTVuMXFEeUNWMXZIZUFHSkRTSXZMdW01Z1V0SC1KUlNRQjVVRUtjbjdCV19qMjZPcjAyNmhCUC01ZUYza25WNWZqSnRlbDd1bGpIeEhtbnEwSkxQOEhiUEI5SzRIVTZXa2Jmb1dZX2EtLTJFTmN4ZHBVNUJzQ0x6dEJpOE1aSXgwczNNX3NjUzF2Tm55MTVYdWJkNTlmMEJUajh5SkdnSnpvNmluRUNuTU0zZDdmSVE1RUJ6YXJFUVVYTW9Kcm9pQnRFVUd0dEFWdkl2eE1VSWNvTlAtamJRZl95cXcwdnlOMzFxRkpDcTlLaDNiTHpDN1ZmT0wyVGNNQ042UWY2Z0NwOTlsZHUzaDRESkg0VVVxVFRYSDdnZC05?oc=5>
+- 时间: 2026-12-18 14:51
+- 链接: <https://news.google.com/rss/articles/CBMizAFBVV95cUxOc21ORWExSTBjMDFEb191WDRoU1pjZWp2ZHI4VXY5MkZLZTZKNzJ2aWt3WDVNSzNDcXhIdEI0SEU0WE9HbnBLa05xTFJBSnRGajNTd2pPeklCaXZZcGFCbGhGbU1Sc0pGLXVRTG95ZmFYeWh1R0daU2ZUOVpGN2xZVWN1akdUd1REaEl6cVI1N0xmRnhpN0lseFBibjl0bW84NUZjTS1PbVVNd19FZkdzUU1EcVNpNzJGM3RBRWJpNGxkMDhYRFRCQkl3N1LSAcwBQVVfeXFMT3k3djFsM3A0TjJNaGRac0xtZ3g5OXZJM0xuTUVRUHZ5Nm5vS0d0ZUxFdkRTY0JkYnliYjNFLWNZelZFRV9xNmdQQkRzeGM0X19odVdfVUpWRWNOQWNXa0FybkxaQV9NZU5kOER3bVV3RVoxNkpqMGlCbGFsY3d0WldqTkZfZFJIMlhMMDhWWFZ6Q1BFZkNncU1CLVdSbGJtMWZ3dUZrS2hQX3VvVlBvcmlTWlVTSE5RaXVjZ0lsTzJFZmZxTXcxRTl4UzFO?oc=5>
 
-### 要闻解说 - 台湾学者侍建宇看特朗普台湾芯片产地说背后的“战略退却”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-19 17:33
-- 链接: <https://news.google.com/rss/articles/CBMi1gNBVV95cUxQZXktcUxRNDVRRmVYQ2NNclJkbTVzcTAwSmlWcGczamd5eU9yMFoyYkZOaXNNZkVlejlld0tWWnJwbGFhaEJIRVlNcXcxeHJTYWFvSXZmNjdhTnY4THhrNEs3V2VLVWhyNWIta1dYV3p0SUZEN29tM2JMSUhEbXVKX0YzQWI4cHVPU2JBMkRkeldCekZyX2VwUnZsTnBJb2Fnb1BfcjVCUXhNOGRRXzBpNUN1UzV0OWp0N1picEtRSG5CcjAxV0RmSzZPMmoySDktcEU4eUpzN29RTEl2MjlOWDVqaERjdk0zX01QSGVsTmdYVVJSM3VOTEdHUDBmT1o2NHBNVG1mTzVuOExjR3NTdm1pVDhxU0ZXdXVtU1p4am51OWNQazZpUkpUWEJUNUR2LVNKSXpIOFJrNV94NFZSbTdZWHRGUkIzZEQ2V0RGRTZ0ZWE5OFhvaHl3ZnhnaWsxbWdMV3VZeDVhNUVOdnJOWlhCS3JGN1dkejZJRGd3cGhQTkZDbGdkMldIUjh6eVRqc2FiNFBoOVp4QlpnUDFjZ24yeE85VVZfNmVhZHhDYVNyMWVMc1lCUThxSEttZXk0RXYwMHNIVE53d0ZjTjc2SEJOaEtCQQ?oc=5>
-
-### 直接点名“赖清德本人”，特朗普涉台措辞为何更具体了？专家解读
+### 美国务院：北京引述特朗普涉台言论不准确
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-19 13:40
-- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0RvdFFtbVdfUHRvWnlEdWVMNXRhcUd0ZHpudV9pekxGTlpqWTRIUV82N0h3UEJnUGVPbjZiS1FnYjNXLUFGd3NHTEh6SkdXM281dXZzSVpyS2RhTmI4UTdEc3haTmdqdGhRWEMwd2ZIY3doM2lRSjg4YTZHUFpLRF9Lbw?oc=5>
+- 场馆: 联合早报
+- 时间: 2026-12-18 00:53
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5qQUx6T0NFVU12MENVN2RoTEtkeFhWVE12YVplczJpWXNxVjFlRVJwbHZRSWRfZEVkVFlHZWlJemNGb3ZsSmdxaXV3YU1VUUx2RkJTbmpvQnhBZkpkakxJVi0wdXBQU3g3ZmVZ?oc=5>
 
-### 特朗普警告韩国：如不承担更多费用，并消除对美贸易顺差，美国就撤军
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-19 02:28
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGMWhjbjB0V0ZsblNtd0VmQW5DRzdfWVNmdUhvem5SYXJfV25uaEV5cGJyZGQ0ZXgtNG9fdHhJQXlqSWRHZ3JlUzA0SWE?oc=5>
-
-### 特朗普总统称明年将与金正恩会晤，同时敦促韩国减少贸易顺差并分担军事开支
+### 特朗普威胁韩国：不掏钱，就撤军
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-19 16:07
-- 链接: <https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaUtYNm5uWHNsTUNJOU51clVfbXdNbVlWZzhzUExEdHVWcHhDVGRYRUl5NHRXLTEwbGNVTHdaRnJ5RUo2Tl83bmNjNWMyY0lXSU5CZmgtbEhKZjZOLUcxZmhJMHd2a0VDNEFLNE9UWWNwemp1Yk9wR1RFQ0lGMG14bExUWHdTRUp6bms0NFhfc1RTOWtDZjZOZ19QdzZ5ZFB4aS1KNW1jcjFqaUNWVXFfVkxGdlZzYThaMXhLOTFKNEx2d3dGYWpUSmR4ZjBad2ZrLU45elJVMUh0X0thYUJOSjJrd9IB5gFBVV95cUxQZWJtYjRpV1doSC15U2drZXU1b2RRTjBSaUpUanptTW43NmdlMi1jTjlvSkVFZ2Utc1dzWV9BaGRpbW9jWVdLZk9VYTg0NS1WZkhlY0hLRlJBOUpLMzJqUjR5aFVGMzBTMDBoVGZOeU5mMC1kMVI3Yjl5andaZ3J0alJINUVscjVNOXlOUFY3dTV1TkVlMUJWdTlMeGxCdTk4d3ZCMXdsREJZSlhSZG5hU25ldmFBUjUxVXVDN213OHQwRTB5cUNMN21XRmtCa3gxdUVYNGJlbXotcDdCX1g2MTJCcmtJUQ?oc=5>
+- 场馆: 观察者网
+- 时间: 2026-12-19 03:35
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE93SnNzdjE4X202MWtKd2wzQ2kwYktBOHdwTFFPSHZ2bDJJVXU1Q1NTSzgtMGZIeWw5bmNkTFppazk1MUhjUWp0VjBTU09iQ2tXeWV4RlpRUGRwR0JMOUVMXy1vcDcxdXVLUjVDZTVZbkg4RjQ?oc=5>
 
-### 特朗普：美中关系有史以来最好
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 财联社
-- 时间: 2026-12-19 11:40
-- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CR3hZWlZGZDNWMmY0TXlmOVV5UEtBMUtGQllPcHJPeVFtaTAzZXpBaUpsMl84N29ibFpBZTlmdTRMcGY2RG5fVQ?oc=5>
-
-### 特朗普说美中关系有史以来最好
+### 我们是太监吗？共和党集体反水，特朗普党内权威遭遇毁灭性一击！
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-19 11:38
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pVmptaHVJVzZhcmFYRlhjNUo0eUVqRjNyV1hLUl94cjlJS1BjQ1hBWDFZNnFMVTl3NEwxU3Y2WkpJTVRmQkRCRjRNbw?oc=5>
-
-### 美国民调：92%的MAGA支持特朗普，但不少人认为他对俄罗斯“太宽容”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-19 09:05
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYRE1VTFI3VGt2SlZPZ2lFUnNELXVBXzNPTTY1WmxlcjNLV1V5WWJrN2dvUF9GLTJ0SWNRN0FkN3JFYTFVWGRGOWZGQ2E?oc=5>
+- 场馆: 新浪财经
+- 时间: 2026-12-19 16:00
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE03dWJLTWhVa1JyMm1VcDlwZExWQUloSGRub0JBaGxUcVRGWElaRXdRTGZpcks4RVBrWEM4eFNOQWpRekZSUnEzUTJuTktjVERwczd2bXh6bGptd0hPNjFyYW5sN3hjYXdNVHVwUnJwS1AtQTJLcGpGSw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-19 22:42  (6 条)
+
+- **周杰伦** | 周杰伦出道20年 演唱会引怀念 晴天5700万播放排第三 <https://k.sina.com.cn/article_1371631875_m51c1710303301cpii.html>
+- **周杰伦** | 有网友晒出周杰伦三亚演唱会现场视频，配文“时间慢一点” <https://k.sina.com.cn/article_7879923704_m1d5ae17f80330233fk.html>
+- **特朗普** | 德语媒体：特朗普和G20错过了一次机会 <https://news.google.com/rss/articles/CBMizAFBVV95cUxOc21ORWExSTBjMDFEb191WDRoU1pjZWp2ZHI4VXY5MkZLZTZKNzJ2aWt3WDVNSzNDcXhIdEI0SEU0WE9HbnBLa05xTFJBSnRGajNTd2pPeklCaXZZcGFCbGhGbU1Sc0pGLXVRTG95ZmFYeWh1R0daU2ZUOVpGN2xZVWN1akdUd1REaEl6cVI1N0xmRnhpN0lseFBibjl0bW84NUZjTS1PbVVNd19FZkdzUU1EcVNpNzJGM3RBRWJpNGxkMDhYRFRCQkl3N1LSAcwBQVVfeXFMT3k3djFsM3A0TjJNaGRac0xtZ3g5OXZJM0xuTUVRUHZ5Nm5vS0d0ZUxFdkRTY0JkYnliYjNFLWNZelZFRV9xNmdQQkRzeGM0X19odVdfVUpWRWNOQWNXa0FybkxaQV9NZU5kOER3bVV3RVoxNkpqMGlCbGFsY3d0WldqTkZfZFJIMlhMMDhWWFZ6Q1BFZkNncU1CLVdSbGJtMWZ3dUZrS2hQX3VvVlBvcmlTWlVTSE5RaXVjZ0lsTzJFZmZxTXcxRTl4UzFO?oc=5>
+- **特朗普** | 美国务院：北京引述特朗普涉台言论不准确 <https://news.google.com/rss/articles/CBMia0FVX3lxTE5qQUx6T0NFVU12MENVN2RoTEtkeFhWVE12YVplczJpWXNxVjFlRVJwbHZRSWRfZEVkVFlHZWlJemNGb3ZsSmdxaXV3YU1VUUx2RkJTbmpvQnhBZkpkakxJVi0wdXBQU3g3ZmVZ?oc=5>
+- **特朗普** | 特朗普威胁韩国：不掏钱，就撤军 <https://news.google.com/rss/articles/CBMic0FVX3lxTE93SnNzdjE4X202MWtKd2wzQ2kwYktBOHdwTFFPSHZ2bDJJVXU1Q1NTSzgtMGZIeWw5bmNkTFppazk1MUhjUWp0VjBTU09iQ2tXeWV4RlpRUGRwR0JMOUVMXy1vcDcxdXVLUjVDZTVZbkg4RjQ?oc=5>
+- **特朗普** | 我们是太监吗？共和党集体反水，特朗普党内权威遭遇毁灭性一击！ <https://news.google.com/rss/articles/CBMieEFVX3lxTE03dWJLTWhVa1JyMm1VcDlwZExWQUloSGRub0JBaGxUcVRGWElaRXdRTGZpcks4RVBrWEM4eFNOQWpRekZSUnEzUTJuTktjVERwczd2bXh6bGptd0hPNjFyYW5sN3hjYXdNVHVwUnJwS1AtQTJLcGpGSw?oc=5>
 
 ### 2026-12-19 19:37  (8 条)
 
