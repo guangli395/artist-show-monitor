@@ -1,64 +1,189 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-19 00:02**
-- 本轮扫到 18019 条, 新增 **6** 条
+- 最近更新: **2026-12-19 05:32**
+- 本轮扫到 18041 条, 新增 **22** 条
 
 ---
 
-## 本轮新发现 (6 条)
+## 本轮新发现 (22 条)
 
-### 特朗普：再过两周，伊朗将没有石油。
+### 王一博惊现演唱会，哇塞听这个声音～ 这太排面了
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303akkl.html>
+
+### 五粮液1218演唱会惊现王一博 赚大发了
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033020o5i.html>
+
+### 蔡徐坤在签售会上说的“不要再买自制了”具体是什么情况？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr2h.html>
+
+### 蔡徐坤签售会现场喊话：不要再买自制周边了！
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr2f.html>
+
+### 蔡徐坤战胜99人拿下主题曲c位！
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303aixx.html>
+
+### 周杰伦2026年新歌《那天下雨了》播放量具体是多少？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr0y.html>
+
+### 周杰伦一人霸榜近半席位，为何新歌播放量跑不出爆款？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr0j.html>
+
+### 追到天涯海角看周杰伦演唱会，二十五年终圆梦
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1663563523_m6327f70303301gsry.html>
+
+### 短视频平台分流对周杰伦新歌播放量产生了什么影响？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801bk48.html>
+
+### 周杰伦霸榜年度榜单却全是老歌，新歌为何难出圈？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801bk40.html>
+
+### 老歌占据榜单主流是否意味着华语新歌出圈难？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rqy8.html>
+
+### 周杰伦年度单曲播放量偏低，老歌霸榜新歌未破2亿
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5717515328_m154ca5c40033022b24.html>
+
+### 周杰伦透露新歌MV取景三亚 称赞场景特别美
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1682898875_m644effbb03302mhxf.html>
+
+### 你怎么知道我来三亚看周杰伦的演唱会了
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303al7j.html>
+
+### 特朗普：我们不生产，芯片是在中国台湾生产的
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-18 21:29
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE02TnRieTNpRjF6czYtLXptTl96WWtwV1hIUmdYZUhRQW1xSGdGWUxQdlQzVDJSQnBDaDRmVzNRbW9QSU5pTkRsUGNLYw?oc=5>
+- 场馆: 观察者网
+- 时间: 2026-12-19 03:52
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1jWGFKVC1fdlU3M2J4R0c0dEtkMWhEMmU0R2RQeXpTaWdYcWthSktYQkMySVcyTDJRaHF2TTc2YlB4ZEloUnpvUEZ2c18ydFJUVU1oUy0tVldxWHd0NF9hUWV4MlBVWkJOaXdsVjd6NXlRelE?oc=5>
 
-### “他应该向特朗普道歉”，马斯克公开批评马克龙，要求叫停对乌支援
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-18 22:34
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5BNHV6S0R5TEJNVV93SHJXTG5OLTNhUjRDcjhNblRBNU40X09QYWRZRUUzd0JBaURjOEI1ckNtN0ZSQXBUMUd1VGlIR01kdlJZM3pySXA4TmRTSzdvb3ZOOHBNTXZKbmNId1RtNWdLVlhUSG8?oc=5>
-
-### 法国世界报 - 特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号
+### 特朗普：芯片是在中国台湾生产的
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-18 23:51
-- 链接: <https://news.google.com/rss/articles/CBMiqwRBVV95cUxNV1huSk1sSWltY25PNjlVbURTWmxwOUxnNHhDMThoLVNsdzJBdXdORjlBZzh5T2IzWHplMmpEbEx6WHhGTllKcmNsejExN1lmZEl1MEZySHFKaGZScHMtSVFoSnlJRnRlUnVlR3ZaMjFpT19lcndFalFRZ2VPZl9ra0F0a0JDZFhUOUZzRDRHLXFOc2xUZ2tIWTVXWGQ0eXY3WF9oajhDMkZYcTFDTm8xbnM0UmxqZ0pVajgyWEFDaGV2ejVNem56TFE5aVB4eXhuc3FWcnFoT0ZPQkhUSjZydE9TSmlLUl9nNlJGWVBjNmxFaTkwMUFmWTZfdXVHa0FXWFN2elFHVnlHSWJYa0hRaDdNSzFwNWFqRmlnZmhFd1VRalRoQS16bjhsR0RxVXZldXhhRlhPZXU1NDFDaFV4aHlxa1BYYjhMa3BwME9zd3hSUU11TDlvYVBhTWhOejBnb2YtZG5nUVptVkxuS1ZGYldPajR5ZFp0NUxJdGtJMXE0OHNfbTZCV0s3UEFHZWJIS0hTRGszZVhIZF9NTkpFUS10eGZ6THUzLWdla0w2TUpnak1VWnBnNnVGMXEzSUhrU2YzOTVxTHpqRXpTNkQwN1c4R2Q5VU54Wms0dWlaalU3dWg1dGZ6T1ZrYlJOOGVvcU8wZ0tuRmZnUUhxbUZpMU9SLUZVWnAwa29EanNZYVNVREVra1o5QmRGdUM2M0pXb2ZGeUc3WFo4UWM?oc=5>
+- 场馆: www.hkcna.hk
+- 时间: 2026-12-19 04:38
+- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTFBGRlpyU3dpVGZ5RGY1WUY5YnpLcnZfYlMySU45SkVLd1phbHZmN0VaU25wcjMwR0owVW14aC1ndnF6RWQtWG9mazV0c0h6NThQVzc2NnVVXzEydEhVc2FMcmZaUEl0aG5QR1Y2a1pxYw?oc=5>
 
-### 泽连斯基驳斥特朗普：无稽之谈
+### 特朗普：芯片是中国制造的，确切来说是中国台湾
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-16 23:08
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OY0pjSUoyc3VZNEh1WU5JSFBpXzBMODJTcVBDdE9nRDBRTWNNaENUOVpuRmVLVnlFd1psMVhhUGE0QUVlaDVZREFiZk8?oc=5>
+- 时间: 2026-12-19 04:01
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WUmJPdE5XTXdQRDhIc0s3NTRIZXJld0tpRkZXc1dJa2sxVTh4enNkcm5VV0R6NWlfQ3N5YUxlanR0M0tkR09Ta0tBaDk?oc=5>
 
-### 美媒：泽连斯基认为特朗普“无可救药”，鲁比奥拒接乌总统电话
+### 特朗普会见李在明 称与金正恩关系很好 计划明年会面
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: QQ News
-- 时间: 2026-12-18 09:22
-- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GcnVzV1Z1dEY4Y1JjOVJqajhDbHRtZVZqSGwyYWJBbUN1WTVuanRPWWs1WlZjN1d6Q1JjanFKRTBXaUxGSUxqTmZ4bFYwX09HRFd1eFdR?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-19 03:28
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE44bEZnMnZ1ZzYycHR0VHhsa0JmYV84Z01PcldIWGpfNXBnUkxta2YyQzZsS1JYZmdlY0Zvcl9xMWhscFZxMGk3YTl2TFJCb1BkWlE?oc=5>
 
-### Booker称，NVIDIA对官方接触的说法未提及Trump
+### 担忧可能激怒白宫，欧盟劝泽连斯基软化对特朗普态度
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-19 04:50
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE52OXAtM3hvczBqckdwLXhoTTQ2elZTS3RqZURRa3YzalBZcnZ2eVB0LVM3U01OTkc3aWNkdm1FTXdtMmtYeG15cWFSRWc?oc=5>
+
+### 美国国会投票推翻特朗普对爱泼斯坦文件法案的否决
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-17 21:12
+- 链接: <https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVZQ25FeXRvUTQtYndhVW5IcVUtYTJZNVhyN3FGS2ZjWUNuaTRKVWZDcDY5cXlDeFFLYTdmanBkU3IwV050cXpZS0g4QmJ3bFM4WEF5R1ItZjBIc3k2cjV6aHVBR0ZIdFhQVlowejRMX1lfZm44ZF93eUhpZGluU0dqZldDTVRCcnNEMjh1Q2hGbHhUZ3VGbHJoQ2hyOUE1SVFHN3NicnFtLVdPTDZOQ244YVRSQdIBuAFBVV95cUxPUlVUcU9kODFNSy1kZ0tJZ2hMUGpQRmVCQkc0MEt4Ml9vZjk4WGdnMmNsNUNGMnRfRHRjbXg2NDMta1ZiOVpCdDA0WWpVTjh6aFlqc0h5UTcwZG1yS0laQURCX2YzeG5iM1FoSjBIVW1zbkIxTkJoQnREVEpyVG8xd1F4aE5LZ1VwVlVTa1ZRT1BXSUZJX1RFZk40Qk5CWG9Ndll0b3dwZHJFRU9YaE9RWkVxUEVlVmkx?oc=5>
+
+### États-Unis: Trump contré par le Congrès / Israël: nouvelles colonies en Cisjordanie occupée / Europe: amende record pour TikTok...
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Unite.AI
-- 时间: 2026-12-18 23:33
-- 链接: <https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyMnEtU256UnpuWGdYRVV6YkY2aVZFSElLNUwxVVNQOUEzT000UDZaRXhvOEJIZmdKUkZUWUJsazJWdVZaUkVWY0FtVng3VVFPc0UzU3RTWDFFV0g3TlVBVXMtQkd1X2swTFN5QWc5WDBxbGM2WDhFM3lTYm9MTVNJc25MOTB4M3dRWVVhRlZIdw?oc=5>
+- 场馆: Le français facile avec RFI
+- 时间: 2026-12-18 19:23
+- 链接: <https://news.google.com/rss/articles/CBMizAJBVV95cUxObm9OemVTeHVtUzBibkdhZmJoOWxibUcxMnpoOVZBQ0RpX3ZxODdybFg1SlhfX0VqeGpJN3B5N1BSR3lCdmlBc0d6MUMwWHYzUW9jMDlDUFd2THlUSUJDTUdFSE5yZmVIOGtneGNabUdoVmdIX2VVYkNFcmNaTjN2ZHlZM3NkSU41SkNpZm5wS2RXR0phQ2Q0Z3ZZX003R09WUEE4R1M5MEpZU1ctcldIOTV4T0RmbjhHakxmWE1kNnV1NXlrVi01RU9FRmJsMmNxVXdSbjRVd1ZrRDhUVFpSOUFCZXZ3TTlQNGxBOTN6Z3M5WnFhbnplUEM3X1NpSWFqTW9XTDJtQ1Y5SVdFUDExdVo4ZVdybklfLXR4b191ZEpHMTBwejdvbGZRb3Z3dXJqczFlWG1WQjNCdExrdG1WcTFDQ09xSzhtOVVFNw?oc=5>
+
+### Trump: To meet N.Korea’s Kim Jong Un “sometime next year”
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: TVB
+- 时间: 2026-12-19 05:01
+- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxORkdURHVCQlRMeF9iNGFNdGtzVGZuSlRwcUpYcVRfNGljMUxvbEFTVnZLdkFGcEhPWmlucG9ibGN5R2ZNd1E2LXF2REdmbDljRWM1TC1zNnNpamRLbHpFQVlJc19wLUJEUWZtdTV4c0lxaVlUaXIwZ0VlMWZPam44VQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-19 05:32  (22 条)
+
+- **王一博** | 王一博惊现演唱会，哇塞听这个声音～ 这太排面了 <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303akkl.html>
+- **王一博** | 五粮液1218演唱会惊现王一博 赚大发了 <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033020o5i.html>
+- **蔡徐坤** | 蔡徐坤在签售会上说的“不要再买自制了”具体是什么情况？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr2h.html>
+- **蔡徐坤** | 蔡徐坤签售会现场喊话：不要再买自制周边了！ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr2f.html>
+- **蔡徐坤** | 蔡徐坤战胜99人拿下主题曲c位！ <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303aixx.html>
+- **周杰伦** | 周杰伦2026年新歌《那天下雨了》播放量具体是多少？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr0y.html>
+- **周杰伦** | 周杰伦一人霸榜近半席位，为何新歌播放量跑不出爆款？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rr0j.html>
+- **周杰伦** | 追到天涯海角看周杰伦演唱会，二十五年终圆梦 <https://k.sina.com.cn/article_1663563523_m6327f70303301gsry.html>
+- **周杰伦** | 短视频平台分流对周杰伦新歌播放量产生了什么影响？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801bk48.html>
+- **周杰伦** | 周杰伦霸榜年度榜单却全是老歌，新歌为何难出圈？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801bk40.html>
+- **周杰伦** | 老歌占据榜单主流是否意味着华语新歌出圈难？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801rqy8.html>
+- **周杰伦** | 周杰伦年度单曲播放量偏低，老歌霸榜新歌未破2亿 <https://k.sina.com.cn/article_5717515328_m154ca5c40033022b24.html>
+- **周杰伦** | 周杰伦透露新歌MV取景三亚 称赞场景特别美 <https://k.sina.com.cn/article_1682898875_m644effbb03302mhxf.html>
+- **周杰伦** | 你怎么知道我来三亚看周杰伦的演唱会了 <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303al7j.html>
+- **特朗普** | 特朗普：我们不生产，芯片是在中国台湾生产的 <https://news.google.com/rss/articles/CBMic0FVX3lxTE1jWGFKVC1fdlU3M2J4R0c0dEtkMWhEMmU0R2RQeXpTaWdYcWthSktYQkMySVcyTDJRaHF2TTc2YlB4ZEloUnpvUEZ2c18ydFJUVU1oUy0tVldxWHd0NF9hUWV4MlBVWkJOaXdsVjd6NXlRelE?oc=5>
+- **特朗普** | 特朗普：芯片是在中国台湾生产的 <https://news.google.com/rss/articles/CBMib0FVX3lxTFBGRlpyU3dpVGZ5RGY1WUY5YnpLcnZfYlMySU45SkVLd1phbHZmN0VaU25wcjMwR0owVW14aC1ndnF6RWQtWG9mazV0c0h6NThQVzc2NnVVXzEydEhVc2FMcmZaUEl0aG5QR1Y2a1pxYw?oc=5>
+- **特朗普** | 特朗普：芯片是中国制造的，确切来说是中国台湾 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WUmJPdE5XTXdQRDhIc0s3NTRIZXJld0tpRkZXc1dJa2sxVTh4enNkcm5VV0R6NWlfQ3N5YUxlanR0M0tkR09Ta0tBaDk?oc=5>
+- **特朗普** | 特朗普会见李在明 称与金正恩关系很好 计划明年会面 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE44bEZnMnZ1ZzYycHR0VHhsa0JmYV84Z01PcldIWGpfNXBnUkxta2YyQzZsS1JYZmdlY0Zvcl9xMWhscFZxMGk3YTl2TFJCb1BkWlE?oc=5>
+- **特朗普** | 担忧可能激怒白宫，欧盟劝泽连斯基软化对特朗普态度 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE52OXAtM3hvczBqckdwLXhoTTQ2elZTS3RqZURRa3YzalBZcnZ2eVB0LVM3U01OTkc3aWNkdm1FTXdtMmtYeG15cWFSRWc?oc=5>
+- **特朗普** | 美国国会投票推翻特朗普对爱泼斯坦文件法案的否决 <https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVZQ25FeXRvUTQtYndhVW5IcVUtYTJZNVhyN3FGS2ZjWUNuaTRKVWZDcDY5cXlDeFFLYTdmanBkU3IwV050cXpZS0g4QmJ3bFM4WEF5R1ItZjBIc3k2cjV6aHVBR0ZIdFhQVlowejRMX1lfZm44ZF93eUhpZGluU0dqZldDTVRCcnNEMjh1Q2hGbHhUZ3VGbHJoQ2hyOUE1SVFHN3NicnFtLVdPTDZOQ244YVRSQdIBuAFBVV95cUxPUlVUcU9kODFNSy1kZ0tJZ2hMUGpQRmVCQkc0MEt4Ml9vZjk4WGdnMmNsNUNGMnRfRHRjbXg2NDMta1ZiOVpCdDA0WWpVTjh6aFlqc0h5UTcwZG1yS0laQURCX2YzeG5iM1FoSjBIVW1zbkIxTkJoQnREVEpyVG8xd1F4aE5LZ1VwVlVTa1ZRT1BXSUZJX1RFZk40Qk5CWG9Ndll0b3dwZHJFRU9YaE9RWkVxUEVlVmkx?oc=5>
+- **Trump** | États-Unis: Trump contré par le Congrès / Israël: nouvelles colonies en Cisjordanie occupée / Europe: amende record pour TikTok... <https://news.google.com/rss/articles/CBMizAJBVV95cUxObm9OemVTeHVtUzBibkdhZmJoOWxibUcxMnpoOVZBQ0RpX3ZxODdybFg1SlhfX0VqeGpJN3B5N1BSR3lCdmlBc0d6MUMwWHYzUW9jMDlDUFd2THlUSUJDTUdFSE5yZmVIOGtneGNabUdoVmdIX2VVYkNFcmNaTjN2ZHlZM3NkSU41SkNpZm5wS2RXR0phQ2Q0Z3ZZX003R09WUEE4R1M5MEpZU1ctcldIOTV4T0RmbjhHakxmWE1kNnV1NXlrVi01RU9FRmJsMmNxVXdSbjRVd1ZrRDhUVFpSOUFCZXZ3TTlQNGxBOTN6Z3M5WnFhbnplUEM3X1NpSWFqTW9XTDJtQ1Y5SVdFUDExdVo4ZVdybklfLXR4b191ZEpHMTBwejdvbGZRb3Z3dXJqczFlWG1WQjNCdExrdG1WcTFDQ09xSzhtOVVFNw?oc=5>
+- **Trump** | Trump: To meet N.Korea’s Kim Jong Un “sometime next year” <https://news.google.com/rss/articles/CBMigAFBVV95cUxORkdURHVCQlRMeF9iNGFNdGtzVGZuSlRwcUpYcVRfNGljMUxvbEFTVnZLdkFGcEhPWmlucG9ibGN5R2ZNd1E2LXF2REdmbDljRWM1TC1zNnNpamRLbHpFQVlJc19wLUJEUWZtdTV4c0lxaVlUaXIwZ0VlMWZPam44VQ?oc=5>
 
 ### 2026-12-19 00:02  (6 条)
 
