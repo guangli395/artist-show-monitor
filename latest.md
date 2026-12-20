@@ -1,108 +1,80 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-20 13:40**
-- 本轮扫到 18129 条, 新增 **13** 条
+- 最近更新: **2026-12-20 18:06**
+- 本轮扫到 18136 条, 新增 **7** 条
 
 ---
 
-## 本轮新发现 (13 条)
+## 本轮新发现 (7 条)
 
-### 顶流归来依旧是顶流 蔡徐坤香港演唱会真是各行各业都齐全了
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u860.html>
-
-### 蔡徐坤战胜99人拿下主题曲C位！
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301y5v5.html>
-
-### 周杰伦三亚演唱会官摄片段释出
+### 娜然曾出演周杰伦《告白气球》MV女主角，后从14000人中脱颖而出演妲己
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2640993657_m9d6a5d7903301f661.html>
+- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301we5n.html>
 
-### 周杰伦三亚演唱会Day2笑问我有这首歌吗
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wmxq.html>
-
-### 周杰伦三亚演唱会分享新歌MV落地并与粉丝互动
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wmny.html>
-
-### 周杰伦三亚演唱会杰迷跨时差相聚
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wmo7.html>
-
-### 台媒评论特朗普中国台湾表态
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-20 05:44
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE1Id1pFMzlNbnd6dWZUcmFXMWlOcXktVUVrQVh0ZWJJWURoRUY0M19pbnVEN0VWVHpHZHpyTnlTaVdqQ3c2NWxNbV9vXzBsck14TXo3Tkg1X2tRV2N3RHdWWEJYN1ZyNWxrcHc2UTctcm8xZw?oc=5>
-
-### 沙特劝特朗普勿打伊朗 美军基地遭袭后调整安全策略
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-20 11:53
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTFBMSlRxZnZyVlU0akcwSW85MER3MElqbVd4RDRfbC01cGVMNUtsTjRnTmtxVVZZMTlxOGNHRGpFbTM3RmpTRmE2WThaNXVHUmN5WWM2Y0N3aG1hdXlrYkpZQkxyODNjbGRfZkV4NHV6R2F4Zw?oc=5>
-
-### 美古密谈披露：特朗普政府以军事威胁和经济封锁施压古巴交出关键产业控制权
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 虎嗅网
-- 时间: 2026-12-20 11:10
-- 链接: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tYkN0R1YxZlFwaFMxQ19HdURyYWt2OThwcFEyeU1QTWt2ay1fOWRIYWRpUzR6YkFQd1JkdDBybXVJamNzSUszTnQzNG1JakxPWUlGdQ?oc=5>
-
-### 于大勇：欧洲面对的不是“特朗普问题”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-20 11:00
-- 链接: <https://news.google.com/rss/articles/CBMibEFVX3lxTE9Tb0NCSDBwNjAxc19fTkJIdV9XS2piVnRLUXR5SnhUYnhWdmIxUnAzT2FqNXhVSWhPd0NPZDdmeFVfQllHUFlyb1VpUHU1MmNPLWppVkV4TVU3Nlo3bFp1YU9WVTlUZ1lZS1ExSg?oc=5>
-
-### 法国世界报 - 特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-18 23:51
-- 链接: <https://news.google.com/rss/articles/CBMinARBVV95cUxOb3lGSEw5MklpZ3p6STIwQ003NF83WjBTVWtfZFJCbTMzQ05JLU5LcmdGMHVNN21QTWFfMFViai1xRms4RmxBSkV1U20wazRSSmowN3lMckg4Ry1uOXZjajJOX01XX0N2Sm91bV9lSl9KSFE0bnh6WXdSOERxZUVGWmZZdi12X0J4ZV8tUVdsQ3NQTzhSSG5xOTJ6Y19rM2tjZnVEMEJ4R2pqbUxLLTFvby1zVUpUQ2ZoOXM5Qmt0UWhxMjlPV1ZNWlhUcUN3TVJGRllpNFREaVdkdWdDc0xnbHY1MG1BeXBUTU9rRGlGVmY0bnNSOGcydldqcnNBRVBWbWNJck1ROGpoVGF4MFlILTFqUGhvUXJib0p1a0lHdVpORV9ZOVlRcUZSZWcxSWttT1V2X1UxbVRvcDFTdHdtdHJTVDdpaGlSU2xPalp5d20za0FvWEMzeWtEYzBJVU1PRHdoOFd6ZkJhby1hb01NVFNKTm9wNzF3VE1rNlVlV3F6cEFrcng4QWdJdjNuTVp2SkE3MHdhdVhNenRXRHBnc1ExMURhQmJiQlZCdVo2SWJkSThTWDJVX05nc25tcWxDV0EwTjQtUWdHR0ttUFk5aC1hLW1oaURVbTA0dXNZcDNEWWtIQ3I2cWtfczMyY3IzUXBuT3dtb1EzM251dFhSVmYtTnE2Y29taE5od05MYjlHamN4Z1ZVS1FWa2Q?oc=5>
-
-### 韩国一年掏1.5万亿韩元，特朗普还抱怨：我们啥也没得到
+### 特朗普夫人发G20晚宴合影，高市早苗几乎“消失”，只露出部分头发
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-20 02:30
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6ejhveWlMODE4M1B1eDBzZERvRTJ5S3RnQmtuUFlVNVhIR0xqOU5TYUI3clZTM1ZIOE4yQ1dudFBIZDJfYWRnVUtwRlk?oc=5>
+- 时间: 2026-12-20 10:36
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fZnA5MjFSalI3THV1RXFPd25Scm55TkIwRFA4cTJtUHVucERta3M3RGNyOVBVQmdUdUlhR1Zyd0NhV3NxdENCangxN1E?oc=5>
 
-### 战略引领，2026年中美元首互动的重要时刻
+### 韩国掏了1.5万亿，特朗普还抱怨：我们啥也没得到
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 人民网
-- 时间: 2026-12-19 12:53
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE9FeG83UEZfTHZFUGlMTFE1NVFLejdZSUp1SVdYWWcwN0xXbG1hSDFfSVhLSFMzQnF2WW90YXhXTFVjcnlycmNSLVlBOFlxVTVDMktKaUtuRlVxMWRoa1A4N2hqUjMyUHB3MV85d19DbUJvZw?oc=5>
+- 场馆: 观察者网
+- 时间: 2026-12-20 02:24
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBNXzFNdGZMeEZUODhFVzZNZ0tLalhKWjRXTlk1SkRhX1R5ME83azRoejh3bElPMTdUelk0bEhwcDJTTm1lZ2FBTDE0VG9UM1F6UHgyb3dhUnF3TVp2NVRMQ0NQSl9PQ1Z6WUVDVjlKNmcwakE?oc=5>
+
+### 特朗普延长调查中国是否干预2020年大选，称发现“极其敏感”文件
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: DW.com
+- 时间: 2026-12-20 13:49
+- 链接: <https://news.google.com/rss/articles/CBMivwJBVV95cUxOT3hkRHRMdEdtQ3RtZXZjRTljSWtQWUdZemFBUWVGaTl0S2RWMWtlaDg0cFVzRFhCZEFjOV9GZ2R2amIzMk51ODVpMGdZcWpkTGRoY3hwQUhleXdoaV94cFN6TE1xYXhDWU1PZjRTU2I0ZHN3czNFTVhBVEpHQTE4bmx0QVdDQUhqVTA3MlEtUFdLQ1pvMnE4TXctckdPX0ktd0pDQzEydFA5SndrMHVNNEhCX0xObEw3aUhxMkJHZmtuamRLS3NuZFk0V3VRX2xjRWpRc1lOUHhDUzJYdDAyM0sxSlY0NDBWTVJxdGMydGhWQzJTWWVXUWdkYUZhT1puMnp1d0wteTJncjQtLXB4M2tVenJHMnpONTAtOHVudkhfcFR1M2hGMDlLT25vQnRKNlIxLXZVY0hCRjlFQTln0gG_AkFVX3lxTFB1VTkxY2VBd1ViNGppaWdjNkFyTGhJRi1RdzAtZFhJTnZWdDdUcUhzeE1Xc3JPNXVvbU10TDVkc1ZDT1NpN3hPZjU5U0k4dEZpSUtfb2xGUVJFN0NOV0VkOFl0UUx3ejQtZGVrX19JekdIdHJxYmVXaVdUWU83aXZkZ2g1RFpfVmRnNXZyVUZLYjA2a09ncEI4ckhDd3psdHRFVlhfVHRES0h1MDBzNDdqWUZzZkliSTdUM2ptSUp4TWNwdXh4Y29id2E1ZTA3ZUJpdkZVck9FaHN6SzVSVWJwMWhabGUyVUZqTVc5dVVBZmZDMVVSbnlkX3dLQ1Rob3htcHhBOHZUSDYtOFlUZTZDb2VpZTQtckVDekhVenJsVXdpcDlHQXR2bE54ZXRMaEpLUUNPWXZqQ2VWQWhZV2s?oc=5>
+
+### 特朗普：卢特尼克与贝森特已化解英伟达晶片输华分歧
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-19 02:12
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE15eWlmRnp0dEJMeTJzRzhqX0FpSFVrOWdCVEN4YllUVVpIeUVGUUtYeDVUX1pnYl9obV9PVlJGT1AyUFA2dGlaM3NyQ1BCUEZTalZsU3ZwSHZxT3dfNDlsNE1abG0xUXlvYXE0?oc=5>
+
+### 伊万卡一袭奢华礼服 为何引发争议？
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 文学城
+- 时间: 2026-12-20 16:19
+- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ENEhQLXBDU2dhb3d2Qjh2LWZfNUItV1JkYVkyWnRRRW9lMEdVakE3X3JHYjJ1RjlIWWtFd3F4SVp4bmpwX0phREU5QXlXMlN1THVaSWtaTHVuWUtYVmNaY1d1YlQzdGkz?oc=5>
+
+### Trump extends Chinese election interference probe to January
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: TVB
+- 时间: 2026-12-20 10:53
+- 链接: <https://news.google.com/rss/articles/CBMijgFBVV95cUxOczV3cVZFdUVsd3UwSHk5MHZvSjZtN2I3ckpfcF9kbklocmlaYWJOWGVSV1RKdmFwLUFMUUk5WktnbjMwaUFiXzJjdVVJVkhHM2pUeG1lWFpvMFJvaFd6UWw5WUx5WWYtSnQ5R2lMMzdvb0Z4N1RzckdzbXBjNjdyT1AzWGZjQ09mYWR6em5B?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-20 18:06  (7 条)
+
+- **周杰伦** | 娜然曾出演周杰伦《告白气球》MV女主角，后从14000人中脱颖而出演妲己 <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301we5n.html>
+- **特朗普** | 特朗普夫人发G20晚宴合影，高市早苗几乎“消失”，只露出部分头发 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fZnA5MjFSalI3THV1RXFPd25Scm55TkIwRFA4cTJtUHVucERta3M3RGNyOVBVQmdUdUlhR1Zyd0NhV3NxdENCangxN1E?oc=5>
+- **特朗普** | 韩国掏了1.5万亿，特朗普还抱怨：我们啥也没得到 <https://news.google.com/rss/articles/CBMic0FVX3lxTFBNXzFNdGZMeEZUODhFVzZNZ0tLalhKWjRXTlk1SkRhX1R5ME83azRoejh3bElPMTdUelk0bEhwcDJTTm1lZ2FBTDE0VG9UM1F6UHgyb3dhUnF3TVp2NVRMQ0NQSl9PQ1Z6WUVDVjlKNmcwakE?oc=5>
+- **特朗普** | 特朗普延长调查中国是否干预2020年大选，称发现“极其敏感”文件 <https://news.google.com/rss/articles/CBMivwJBVV95cUxOT3hkRHRMdEdtQ3RtZXZjRTljSWtQWUdZemFBUWVGaTl0S2RWMWtlaDg0cFVzRFhCZEFjOV9GZ2R2amIzMk51ODVpMGdZcWpkTGRoY3hwQUhleXdoaV94cFN6TE1xYXhDWU1PZjRTU2I0ZHN3czNFTVhBVEpHQTE4bmx0QVdDQUhqVTA3MlEtUFdLQ1pvMnE4TXctckdPX0ktd0pDQzEydFA5SndrMHVNNEhCX0xObEw3aUhxMkJHZmtuamRLS3NuZFk0V3VRX2xjRWpRc1lOUHhDUzJYdDAyM0sxSlY0NDBWTVJxdGMydGhWQzJTWWVXUWdkYUZhT1puMnp1d0wteTJncjQtLXB4M2tVenJHMnpONTAtOHVudkhfcFR1M2hGMDlLT25vQnRKNlIxLXZVY0hCRjlFQTln0gG_AkFVX3lxTFB1VTkxY2VBd1ViNGppaWdjNkFyTGhJRi1RdzAtZFhJTnZWdDdUcUhzeE1Xc3JPNXVvbU10TDVkc1ZDT1NpN3hPZjU5U0k4dEZpSUtfb2xGUVJFN0NOV0VkOFl0UUx3ejQtZGVrX19JekdIdHJxYmVXaVdUWU83aXZkZ2g1RFpfVmRnNXZyVUZLYjA2a09ncEI4ckhDd3psdHRFVlhfVHRES0h1MDBzNDdqWUZzZkliSTdUM2ptSUp4TWNwdXh4Y29id2E1ZTA3ZUJpdkZVck9FaHN6SzVSVWJwMWhabGUyVUZqTVc5dVVBZmZDMVVSbnlkX3dLQ1Rob3htcHhBOHZUSDYtOFlUZTZDb2VpZTQtckVDekhVenJsVXdpcDlHQXR2bE54ZXRMaEpLUUNPWXZqQ2VWQWhZV2s?oc=5>
+- **特朗普** | 特朗普：卢特尼克与贝森特已化解英伟达晶片输华分歧 <https://news.google.com/rss/articles/CBMia0FVX3lxTE15eWlmRnp0dEJMeTJzRzhqX0FpSFVrOWdCVEN4YllUVVpIeUVGUUtYeDVUX1pnYl9obV9PVlJGT1AyUFA2dGlaM3NyQ1BCUEZTalZsU3ZwSHZxT3dfNDlsNE1abG0xUXlvYXE0?oc=5>
+- **Trump** | 伊万卡一袭奢华礼服 为何引发争议？ <https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ENEhQLXBDU2dhb3d2Qjh2LWZfNUItV1JkYVkyWnRRRW9lMEdVakE3X3JHYjJ1RjlIWWtFd3F4SVp4bmpwX0phREU5QXlXMlN1THVaSWtaTHVuWUtYVmNaY1d1YlQzdGkz?oc=5>
+- **Trump** | Trump extends Chinese election interference probe to January <https://news.google.com/rss/articles/CBMijgFBVV95cUxOczV3cVZFdUVsd3UwSHk5MHZvSjZtN2I3ckpfcF9kbklocmlaYWJOWGVSV1RKdmFwLUFMUUk5WktnbjMwaUFiXzJjdVVJVkhHM2pUeG1lWFpvMFJvaFd6UWw5WUx5WWYtSnQ5R2lMMzdvb0Z4N1RzckdzbXBjNjdyT1AzWGZjQ09mYWR6em5B?oc=5>
 
 ### 2026-12-20 13:40  (13 条)
 
