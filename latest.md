@@ -1,94 +1,124 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-20 07:29**
-- 本轮扫到 18116 条, 新增 **11** 条
+- 最近更新: **2026-12-20 13:40**
+- 本轮扫到 18129 条, 新增 **13** 条
 
 ---
 
-## 本轮新发现 (11 条)
+## 本轮新发现 (13 条)
 
-### 董思成抽中了周翊然的礼物 我们桃花坞的欧阳周董组合又返场了
+### 顶流归来依旧是顶流 蔡徐坤香港演唱会真是各行各业都齐全了
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u860.html>
+
+### 蔡徐坤战胜99人拿下主题曲C位！
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301y5v5.html>
+
+### 周杰伦三亚演唱会官摄片段释出
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302lmwb.html>
+- 链接: <https://k.sina.com.cn/article_2640993657_m9d6a5d7903301f661.html>
 
-### 周杰伦演唱会现场万人大合唱，观众首次看演唱会直言和青春见了个面
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f80330233ne.html>
-
-### 夫妻听信好友票代购周杰伦演唱会132张花46．77万人间消失
+### 周杰伦三亚演唱会Day2笑问我有这首歌吗
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5392517485_1416b496d02001tczf.html>
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wmxq.html>
 
-### 谢霆锋巡演微信指数近60M 刘德华45M居第二
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302lmn6.html>
-
-### 周杰伦长沙演唱会现场 音乐一响观众称什么都值了
+### 周杰伦三亚演唱会分享新歌MV落地并与粉丝互动
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811247772_m1d1962e9c03301zo5b.html>
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wmny.html>
 
-### 美媒称：泽连斯基对特朗普“失去耐心”
+### 周杰伦三亚演唱会杰迷跨时差相聚
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 京报网
-- 时间: 2026-12-20 06:29
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE5FdGFwZkFpb1locTFybW03U2pJMENfeXpfRU5ZTG40d0ZJeE5qbE5VVm9DSk1EQ0JSX2lCdW1ld1Qzd2p0NWRtNms0SkZMMm1yWGpEazRVSDFGV1dkb0h2d0VYTVVjYS1YRkVaQ2dyWmhyQQ?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wmo7.html>
 
-### 美媒称：泽连斯基对特朗普“失去耐心”
+### 台媒评论特朗普中国台湾表态
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 京报网
-- 时间: 2026-12-20 06:29
-- 链接: <https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ISUNDZ0lSWUhvU1pzOVBDZGJMNUtxZWhHelI5blpYVXFXU05aeTNwUkllenlKZTd1aEJLei1DYThRUDl5a2ZhWEkzREM4WlNkOW53RG42cHRjdF9WWnc?oc=5>
+- 场馆: 新浪财经
+- 时间: 2026-12-20 05:44
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE1Id1pFMzlNbnd6dWZUcmFXMWlOcXktVUVrQVh0ZWJJWURoRUY0M19pbnVEN0VWVHpHZHpyTnlTaVdqQ3c2NWxNbV9vXzBsck14TXo3Tkg1X2tRV2N3RHdWWEJYN1ZyNWxrcHc2UTctcm8xZw?oc=5>
 
-### 【今日特朗普要闻】 ......_7x24快讯_新浪财经
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-20 06:00
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hNGFZcWVMclI0SWw2QlE2ZzFXeEtCV24tazVqOW1YSkIxVVBZLXZCdzB1RzF0eUUzOUt0Q0x4SjFzU3pjcWcySmliaw?oc=5>
-
-### 特朗普会晤埃森科特在即，美国政府推进近70亿美元对以军售，含60亿美元进攻性武器，借休会窗口期绕开国会审查
+### 沙特劝特朗普勿打伊朗 美军基地遭袭后调整安全策略
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-20 05:33
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE85cXI4UDctMWtpUnVGd2ZRRU90TFRzTmlTNGlwUFRUeTRBZUo4NnhzYlhrNV85cEhzYWZRY3F4WDRYQTdRMld0ZU5WS0duNDRfUTBjTEkweGRVWlFXMkw1bg?oc=5>
+- 场馆: 新浪网
+- 时间: 2026-12-20 11:53
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTFBMSlRxZnZyVlU0akcwSW85MER3MElqbVd4RDRfbC01cGVMNUtsTjRnTmtxVVZZMTlxOGNHRGpFbTM3RmpTRmE2WThaNXVHUmN5WWM2Y0N3aG1hdXlrYkpZQkxyODNjbGRfZkV4NHV6R2F4Zw?oc=5>
 
-### 谁怂恿特朗普打伊朗？民主党要查了
+### 美古密谈披露：特朗普政府以军事威胁和经济封锁施压古巴交出关键产业控制权
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-19 23:31
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5qbEQ2NFRhNnBfSUdpNzFweUVPSVo3c1Z1a2VoMUN6SWRtYWZ3TU5FX2lpNGVRNHdodUw4elpXbHpUeFNYTkkya1pHX1F6Q3VZV09uOW1qTGNCSGwxMm83RUktenZ6TWdrR2VlY1FwZmxRZWc?oc=5>
+- 场馆: 虎嗅网
+- 时间: 2026-12-20 11:10
+- 链接: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tYkN0R1YxZlFwaFMxQ19HdURyYWt2OThwcFEyeU1QTWt2ay1fOWRIYWRpUzR6YkFQd1JkdDBybXVJamNzSUszTnQzNG1JakxPWUlGdQ?oc=5>
 
-### 特朗普：美中关系有史以来最好
+### 于大勇：欧洲面对的不是“特朗普问题”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-20 11:00
+- 链接: <https://news.google.com/rss/articles/CBMibEFVX3lxTE9Tb0NCSDBwNjAxc19fTkJIdV9XS2piVnRLUXR5SnhUYnhWdmIxUnAzT2FqNXhVSWhPd0NPZDdmeFVfQllHUFlyb1VpUHU1MmNPLWppVkV4TVU3Nlo3bFp1YU9WVTlUZ1lZS1ExSg?oc=5>
+
+### 法国世界报 - 特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-18 23:51
+- 链接: <https://news.google.com/rss/articles/CBMinARBVV95cUxOb3lGSEw5MklpZ3p6STIwQ003NF83WjBTVWtfZFJCbTMzQ05JLU5LcmdGMHVNN21QTWFfMFViai1xRms4RmxBSkV1U20wazRSSmowN3lMckg4Ry1uOXZjajJOX01XX0N2Sm91bV9lSl9KSFE0bnh6WXdSOERxZUVGWmZZdi12X0J4ZV8tUVdsQ3NQTzhSSG5xOTJ6Y19rM2tjZnVEMEJ4R2pqbUxLLTFvby1zVUpUQ2ZoOXM5Qmt0UWhxMjlPV1ZNWlhUcUN3TVJGRllpNFREaVdkdWdDc0xnbHY1MG1BeXBUTU9rRGlGVmY0bnNSOGcydldqcnNBRVBWbWNJck1ROGpoVGF4MFlILTFqUGhvUXJib0p1a0lHdVpORV9ZOVlRcUZSZWcxSWttT1V2X1UxbVRvcDFTdHdtdHJTVDdpaGlSU2xPalp5d20za0FvWEMzeWtEYzBJVU1PRHdoOFd6ZkJhby1hb01NVFNKTm9wNzF3VE1rNlVlV3F6cEFrcng4QWdJdjNuTVp2SkE3MHdhdVhNenRXRHBnc1ExMURhQmJiQlZCdVo2SWJkSThTWDJVX05nc25tcWxDV0EwTjQtUWdHR0ttUFk5aC1hLW1oaURVbTA0dXNZcDNEWWtIQ3I2cWtfczMyY3IzUXBuT3dtb1EzM251dFhSVmYtTnE2Y29taE5od05MYjlHamN4Z1ZVS1FWa2Q?oc=5>
+
+### 韩国一年掏1.5万亿韩元，特朗普还抱怨：我们啥也没得到
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-20 03:40
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMckY4d3NaLXNnM2ktc0tJY1Z4SDIwNkVlSC1qUnBVbl9Vd1JleDdjeHB0dnhRd3c4by16WWdDYmRLalNjR1R1MWdhQjQ?oc=5>
+- 时间: 2026-12-20 02:30
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6ejhveWlMODE4M1B1eDBzZERvRTJ5S3RnQmtuUFlVNVhIR0xqOU5TYUI3clZTM1ZIOE4yQ1dudFBIZDJfYWRnVUtwRlk?oc=5>
+
+### 战略引领，2026年中美元首互动的重要时刻
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 人民网
+- 时间: 2026-12-19 12:53
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE9FeG83UEZfTHZFUGlMTFE1NVFLejdZSUp1SVdYWWcwN0xXbG1hSDFfSVhLSFMzQnF2WW90YXhXTFVjcnlycmNSLVlBOFlxVTVDMktKaUtuRlVxMWRoa1A4N2hqUjMyUHB3MV85d19DbUJvZw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-20 13:40  (13 条)
+
+- **蔡徐坤** | 顶流归来依旧是顶流 蔡徐坤香港演唱会真是各行各业都齐全了 <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u860.html>
+- **蔡徐坤** | 蔡徐坤战胜99人拿下主题曲C位！ <https://k.sina.com.cn/article_7811057114_m1d19345da03301y5v5.html>
+- **周杰伦** | 周杰伦三亚演唱会官摄片段释出 <https://k.sina.com.cn/article_2640993657_m9d6a5d7903301f661.html>
+- **周杰伦** | 周杰伦三亚演唱会Day2笑问我有这首歌吗 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wmxq.html>
+- **周杰伦** | 周杰伦三亚演唱会分享新歌MV落地并与粉丝互动 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wmny.html>
+- **周杰伦** | 周杰伦三亚演唱会杰迷跨时差相聚 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wmo7.html>
+- **特朗普** | 台媒评论特朗普中国台湾表态 <https://news.google.com/rss/articles/CBMickFVX3lxTE1Id1pFMzlNbnd6dWZUcmFXMWlOcXktVUVrQVh0ZWJJWURoRUY0M19pbnVEN0VWVHpHZHpyTnlTaVdqQ3c2NWxNbV9vXzBsck14TXo3Tkg1X2tRV2N3RHdWWEJYN1ZyNWxrcHc2UTctcm8xZw?oc=5>
+- **特朗普** | 沙特劝特朗普勿打伊朗 美军基地遭袭后调整安全策略 <https://news.google.com/rss/articles/CBMickFVX3lxTFBMSlRxZnZyVlU0akcwSW85MER3MElqbVd4RDRfbC01cGVMNUtsTjRnTmtxVVZZMTlxOGNHRGpFbTM3RmpTRmE2WThaNXVHUmN5WWM2Y0N3aG1hdXlrYkpZQkxyODNjbGRfZkV4NHV6R2F4Zw?oc=5>
+- **特朗普** | 美古密谈披露：特朗普政府以军事威胁和经济封锁施压古巴交出关键产业控制权 <https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tYkN0R1YxZlFwaFMxQ19HdURyYWt2OThwcFEyeU1QTWt2ay1fOWRIYWRpUzR6YkFQd1JkdDBybXVJamNzSUszTnQzNG1JakxPWUlGdQ?oc=5>
+- **特朗普** | 于大勇：欧洲面对的不是“特朗普问题” <https://news.google.com/rss/articles/CBMibEFVX3lxTE9Tb0NCSDBwNjAxc19fTkJIdV9XS2piVnRLUXR5SnhUYnhWdmIxUnAzT2FqNXhVSWhPd0NPZDdmeFVfQllHUFlyb1VpUHU1MmNPLWppVkV4TVU3Nlo3bFp1YU9WVTlUZ1lZS1ExSg?oc=5>
+- **特朗普** | 法国世界报 - 特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号 <https://news.google.com/rss/articles/CBMinARBVV95cUxOb3lGSEw5MklpZ3p6STIwQ003NF83WjBTVWtfZFJCbTMzQ05JLU5LcmdGMHVNN21QTWFfMFViai1xRms4RmxBSkV1U20wazRSSmowN3lMckg4Ry1uOXZjajJOX01XX0N2Sm91bV9lSl9KSFE0bnh6WXdSOERxZUVGWmZZdi12X0J4ZV8tUVdsQ3NQTzhSSG5xOTJ6Y19rM2tjZnVEMEJ4R2pqbUxLLTFvby1zVUpUQ2ZoOXM5Qmt0UWhxMjlPV1ZNWlhUcUN3TVJGRllpNFREaVdkdWdDc0xnbHY1MG1BeXBUTU9rRGlGVmY0bnNSOGcydldqcnNBRVBWbWNJck1ROGpoVGF4MFlILTFqUGhvUXJib0p1a0lHdVpORV9ZOVlRcUZSZWcxSWttT1V2X1UxbVRvcDFTdHdtdHJTVDdpaGlSU2xPalp5d20za0FvWEMzeWtEYzBJVU1PRHdoOFd6ZkJhby1hb01NVFNKTm9wNzF3VE1rNlVlV3F6cEFrcng4QWdJdjNuTVp2SkE3MHdhdVhNenRXRHBnc1ExMURhQmJiQlZCdVo2SWJkSThTWDJVX05nc25tcWxDV0EwTjQtUWdHR0ttUFk5aC1hLW1oaURVbTA0dXNZcDNEWWtIQ3I2cWtfczMyY3IzUXBuT3dtb1EzM251dFhSVmYtTnE2Y29taE5od05MYjlHamN4Z1ZVS1FWa2Q?oc=5>
+- **特朗普** | 韩国一年掏1.5万亿韩元，特朗普还抱怨：我们啥也没得到 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6ejhveWlMODE4M1B1eDBzZERvRTJ5S3RnQmtuUFlVNVhIR0xqOU5TYUI3clZTM1ZIOE4yQ1dudFBIZDJfYWRnVUtwRlk?oc=5>
+- **特朗普** | 战略引领，2026年中美元首互动的重要时刻 <https://news.google.com/rss/articles/CBMickFVX3lxTE9FeG83UEZfTHZFUGlMTFE1NVFLejdZSUp1SVdYWWcwN0xXbG1hSDFfSVhLSFMzQnF2WW90YXhXTFVjcnlycmNSLVlBOFlxVTVDMktKaUtuRlVxMWRoa1A4N2hqUjMyUHB3MV85d19DbUJvZw?oc=5>
 
 ### 2026-12-20 07:29  (11 条)
 
