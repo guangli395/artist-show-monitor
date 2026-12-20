@@ -1,70 +1,51 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-20 18:06**
-- 本轮扫到 18136 条, 新增 **7** 条
+- 最近更新: **2026-12-20 21:50**
+- 本轮扫到 18140 条, 新增 **4** 条
 
 ---
 
-## 本轮新发现 (7 条)
+## 本轮新发现 (4 条)
 
-### 娜然曾出演周杰伦《告白气球》MV女主角，后从14000人中脱颖而出演妲己
+### 周杰伦演唱会点歌环节歌迷只求他身体健康
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301we5n.html>
+- 链接: <https://k.sina.com.cn/article_7879923696_m1d5ae17f003302jart.html>
 
-### 特朗普夫人发G20晚宴合影，高市早苗几乎“消失”，只露出部分头发
+### 周杰伦三亚演唱会小伙点歌称女友场外，杰伦调侃算什么男人
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-20 10:36
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fZnA5MjFSalI3THV1RXFPd25Scm55TkIwRFA4cTJtUHVucERta3M3RGNyOVBVQmdUdUlhR1Zyd0NhV3NxdENCangxN1E?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301webk.html>
 
-### 韩国掏了1.5万亿，特朗普还抱怨：我们啥也没得到
+### 特朗普称“芯片在中国台湾制造”，震动岛内
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-20 02:24
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBNXzFNdGZMeEZUODhFVzZNZ0tLalhKWjRXTlk1SkRhX1R5ME83azRoejh3bElPMTdUelk0bEhwcDJTTm1lZ2FBTDE0VG9UM1F6UHgyb3dhUnF3TVp2NVRMQ0NQSl9PQ1Z6WUVDVjlKNmcwakE?oc=5>
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-20 10:43
+- 链接: <https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdHlJQzhhNHNpUEthOU41UGRQdmkzd3JDTWh2TmJrWDNZdjhmM1NsNmxhTzZ1UTFZUVF1SUI3M0VzeHl4WTMxWTlwb0VKMjBSTGlvUFFwRVF2cFhUZy1hdVUyUnRlaldad0FKVTdERTRNSVRLdldfZmRZYnI5cm5BMmVmYW9uaV9hMzd3S3g3bEpSWmZZc0t2UEZoV3FEV2xWTGJZSm9lQU9QVENIdlNuRnR0UXh0MmtHZ2RGbEVja2lGYzR6cTFVdkVNVExUSTZNQThV?oc=5>
 
-### 特朗普延长调查中国是否干预2020年大选，称发现“极其敏感”文件
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: DW.com
-- 时间: 2026-12-20 13:49
-- 链接: <https://news.google.com/rss/articles/CBMivwJBVV95cUxOT3hkRHRMdEdtQ3RtZXZjRTljSWtQWUdZemFBUWVGaTl0S2RWMWtlaDg0cFVzRFhCZEFjOV9GZ2R2amIzMk51ODVpMGdZcWpkTGRoY3hwQUhleXdoaV94cFN6TE1xYXhDWU1PZjRTU2I0ZHN3czNFTVhBVEpHQTE4bmx0QVdDQUhqVTA3MlEtUFdLQ1pvMnE4TXctckdPX0ktd0pDQzEydFA5SndrMHVNNEhCX0xObEw3aUhxMkJHZmtuamRLS3NuZFk0V3VRX2xjRWpRc1lOUHhDUzJYdDAyM0sxSlY0NDBWTVJxdGMydGhWQzJTWWVXUWdkYUZhT1puMnp1d0wteTJncjQtLXB4M2tVenJHMnpONTAtOHVudkhfcFR1M2hGMDlLT25vQnRKNlIxLXZVY0hCRjlFQTln0gG_AkFVX3lxTFB1VTkxY2VBd1ViNGppaWdjNkFyTGhJRi1RdzAtZFhJTnZWdDdUcUhzeE1Xc3JPNXVvbU10TDVkc1ZDT1NpN3hPZjU5U0k4dEZpSUtfb2xGUVJFN0NOV0VkOFl0UUx3ejQtZGVrX19JekdIdHJxYmVXaVdUWU83aXZkZ2g1RFpfVmRnNXZyVUZLYjA2a09ncEI4ckhDd3psdHRFVlhfVHRES0h1MDBzNDdqWUZzZkliSTdUM2ptSUp4TWNwdXh4Y29id2E1ZTA3ZUJpdkZVck9FaHN6SzVSVWJwMWhabGUyVUZqTVc5dVVBZmZDMVVSbnlkX3dLQ1Rob3htcHhBOHZUSDYtOFlUZTZDb2VpZTQtckVDekhVenJsVXdpcDlHQXR2bE54ZXRMaEpLUUNPWXZqQ2VWQWhZV2s?oc=5>
-
-### 特朗普：卢特尼克与贝森特已化解英伟达晶片输华分歧
+### 【美国参议院否决特......_7x24快讯_新浪财经
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-19 02:12
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE15eWlmRnp0dEJMeTJzRzhqX0FpSFVrOWdCVEN4YllUVVpIeUVGUUtYeDVUX1pnYl9obV9PVlJGT1AyUFA2dGlaM3NyQ1BCUEZTalZsU3ZwSHZxT3dfNDlsNE1abG0xUXlvYXE0?oc=5>
-
-### 伊万卡一袭奢华礼服 为何引发争议？
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 文学城
-- 时间: 2026-12-20 16:19
-- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ENEhQLXBDU2dhb3d2Qjh2LWZfNUItV1JkYVkyWnRRRW9lMEdVakE3X3JHYjJ1RjlIWWtFd3F4SVp4bmpwX0phREU5QXlXMlN1THVaSWtaTHVuWUtYVmNaY1d1YlQzdGkz?oc=5>
-
-### Trump extends Chinese election interference probe to January
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: TVB
-- 时间: 2026-12-20 10:53
-- 链接: <https://news.google.com/rss/articles/CBMijgFBVV95cUxOczV3cVZFdUVsd3UwSHk5MHZvSjZtN2I3ckpfcF9kbklocmlaYWJOWGVSV1RKdmFwLUFMUUk5WktnbjMwaUFiXzJjdVVJVkhHM2pUeG1lWFpvMFJvaFd6UWw5WUx5WWYtSnQ5R2lMMzdvb0Z4N1RzckdzbXBjNjdyT1AzWGZjQ09mYWR6em5B?oc=5>
+- 场馆: 手机新浪网
+- 时间: 2026-12-20 14:33
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BT2hkMExFSlotR2RuaEhIajJVQncxeVhlam14dFJsUFVQNVNHeFdXT1dDc01HT2tfTEF4UEhaSDBOMkQxZnQ4bVlvMA?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-20 21:50  (4 条)
+
+- **周杰伦** | 周杰伦演唱会点歌环节歌迷只求他身体健康 <https://k.sina.com.cn/article_7879923696_m1d5ae17f003302jart.html>
+- **周杰伦** | 周杰伦三亚演唱会小伙点歌称女友场外，杰伦调侃算什么男人 <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301webk.html>
+- **特朗普** | 特朗普称“芯片在中国台湾制造”，震动岛内 <https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdHlJQzhhNHNpUEthOU41UGRQdmkzd3JDTWh2TmJrWDNZdjhmM1NsNmxhTzZ1UTFZUVF1SUI3M0VzeHl4WTMxWTlwb0VKMjBSTGlvUFFwRVF2cFhUZy1hdVUyUnRlaldad0FKVTdERTRNSVRLdldfZmRZYnI5cm5BMmVmYW9uaV9hMzd3S3g3bEpSWmZZc0t2UEZoV3FEV2xWTGJZSm9lQU9QVENIdlNuRnR0UXh0MmtHZ2RGbEVja2lGYzR6cTFVdkVNVExUSTZNQThV?oc=5>
+- **特朗普** | 【美国参议院否决特......_7x24快讯_新浪财经 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BT2hkMExFSlotR2RuaEhIajJVQncxeVhlam14dFJsUFVQNVNHeFdXT1dDc01HT2tfTEF4UEhaSDBOMkQxZnQ4bVlvMA?oc=5>
 
 ### 2026-12-20 18:06  (7 条)
 
