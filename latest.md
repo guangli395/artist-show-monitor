@@ -1,134 +1,108 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-20 01:37**
-- 本轮扫到 18105 条, 新增 **17** 条
+- 最近更新: **2026-12-20 07:29**
+- 本轮扫到 18116 条, 新增 **11** 条
 
 ---
 
-## 本轮新发现 (17 条)
+## 本轮新发现 (11 条)
 
-### 周杰伦嘉年华巡演三亚收官，三晚超20首冷门歌，那天下雨了MV三亚拍好
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7857263936_1d454554006801vs0f.html>
-
-### 周杰伦三亚演唱会第二场点歌《你好吗》，这首歌是不是好多人都快忘了
+### 董思成抽中了周翊然的礼物 我们桃花坞的欧阳周董组合又返场了
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2640993657_m9d6a5d7903301f60k.html>
+- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302lmwb.html>
 
-### 广州夫妻俩得知朋友有“周杰伦演唱会内部票”，花46.7万元为家人同事等代购132张，演出临近对方却“人间消失”了...
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5953190035_162d6789301901dv4j.html>
-
-### 周杰伦三亚演唱会直拍 全场大合唱氛围拉满
+### 周杰伦演唱会现场万人大合唱，观众首次看演唱会直言和青春见了个面
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1502793162_m5992cdca05301ar73.html>
+- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f80330233ne.html>
 
-### 周杰伦三亚演唱会直拍 全场大合唱氛围感拉满
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1502793162_m5992cdca03301ar6z.html>
-
-### 周杰伦三亚演唱会第二天，《告白气球》被现场观众称作最浪漫的一首
+### 夫妻听信好友票代购周杰伦演唱会132张花46．77万人间消失
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u7qh.html>
+- 链接: <https://k.sina.com.cn/article_5392517485_1416b496d02001tczf.html>
 
-### 网友晒周杰伦演唱会现场随拍，新发型亮相人潮涌动
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u7jg.html>
-
-### 周杰伦演唱会近距离开唱，粉丝点中可爱女人与开不了口
+### 谢霆锋巡演微信指数近60M 刘德华45M居第二
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301ge6x.html>
+- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302lmn6.html>
 
-### 甄子丹现身影之刃零颁奖礼，妹妹曾出镜周杰伦双刀MV
+### 周杰伦长沙演唱会现场 音乐一响观众称什么都值了
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811247772_m1d1962e9c03301zno4.html>
+- 链接: <https://k.sina.com.cn/article_7811247772_m1d1962e9c03301zo5b.html>
 
-### 特朗普：我们不把芯片卖给那个生产芯片的地方，相当荒唐
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-19 23:23
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoU2xnc1RCbFQ5UVJsYXRjYWpiSnFsaHZoU3FLQ3ltUXNfNVFnb2IzTVdKUWtFUUpHZU1UNkg4azM2WG81c0NFY1JOV20?oc=5>
-
-### 青年早新闻｜特朗普：美中关系有史以来最好
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中国青年网
-- 时间: 2026-12-20 00:14
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CQ3JxX3l5dl8zQTNQNk5BS3ZtVHFBc0RDLWpWVVctVWtFZmZQT3NHMVYwZnMxcEhVMmJqTEY5Y3ozeVRBLUlwTmh3RXRsM21YZ0wwN0RJeW9KcjV5T2pDT0xYSFRFSDg?oc=5>
-
-### 直接点名“赖清德本人”，特朗普涉台措辞为何更具体了？专家解读
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-19 15:08
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTFBjMXpBVVVtMnFnMTNydVRaSzFja2N2TUZ5d00zMThYQnhsNGN3V3Vzc2Z5SGwwN2tMd2o1NVFoZkQzUnJwTHNIOFRBZmgxdTVmb24yRV9ZNGQ5VXJ6aEZmQ2FhV29iM3kyVXhzeUc1V2lJeFNPMFRSaQ?oc=5>
-
-### 这一次，特朗普明确表示台湾是中国的一部分
+### 美媒称：泽连斯基对特朗普“失去耐心”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 京报网
-- 时间: 2026-12-20 00:20
-- 链接: <https://news.google.com/rss/articles/CBMiXkFVX3lxTE53a3p3UEdReERlc2s0emw4T0o2Ty1iWEVBWlhOUlM3eUZZMU9lQ0VnTVc4WHBpMFRsbUM4azVScE5oQ0lYalZtLVlXelFsZ3pqRG40ckZYbnRwMkFrNXc?oc=5>
+- 时间: 2026-12-20 06:29
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE5FdGFwZkFpb1locTFybW03U2pJMENfeXpfRU5ZTG40d0ZJeE5qbE5VVm9DSk1EQ0JSX2lCdW1ld1Qzd2p0NWRtNms0SkZMMm1yWGpEazRVSDFGV1dkb0h2d0VYTVVjYS1YRkVaQ2dyWmhyQQ?oc=5>
 
-### 美以伊局势：特朗普政府批准60亿美元对以军售；伊朗海军发出明确警告；以军发动袭击
+### 美媒称：泽连斯基对特朗普“失去耐心”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 京报网
+- 时间: 2026-12-20 06:29
+- 链接: <https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ISUNDZ0lSWUhvU1pzOVBDZGJMNUtxZWhHelI5blpYVXFXU05aeTNwUkllenlKZTd1aEJLei1DYThRUDl5a2ZhWEkzREM4WlNkOW53RG42cHRjdF9WWnc?oc=5>
+
+### 【今日特朗普要闻】 ......_7x24快讯_新浪财经
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 手机新浪网
+- 时间: 2026-12-20 06:00
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hNGFZcWVMclI0SWw2QlE2ZzFXeEtCV24tazVqOW1YSkIxVVBZLXZCdzB1RzF0eUUzOUt0Q0x4SjFzU3pjcWcySmliaw?oc=5>
+
+### 特朗普会晤埃森科特在即，美国政府推进近70亿美元对以军售，含60亿美元进攻性武器，借休会窗口期绕开国会审查
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: ThePaper.cn
-- 时间: 2026-12-19 22:50
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKakItLUU0SVNOa3VlbkJ0c292ZDZBeGRHT3h3SHdIQnRYY2tYQWFsTW9VOTZEbUJtcWZIN2NuNkU5UTlkdW5XTUNDNWJkNGplS3duQWxwTUo0azdlZlFGTw?oc=5>
+- 时间: 2026-12-20 05:33
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE85cXI4UDctMWtpUnVGd2ZRRU90TFRzTmlTNGlwUFRUeTRBZUo4NnhzYlhrNV85cEhzYWZRY3F4WDRYQTdRMld0ZU5WS0duNDRfUTBjTEkweGRVWlFXMkw1bg?oc=5>
 
-### 古巴领导人回应特朗普威胁 若遭袭击将奉上“人间地狱”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-20 01:05
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE1mekFEZzV5V2lRUmctV2dDMXdHZ0ZkMzNybjJlaXFQUUNSN2YtQkVHMkU0aWNSSGlzaE9Yc1NPaVNURWRaN21zdm52WmRXZFJWV1JBanlObkEzdjdnZWtNcThFQVBUSExNTnVB?oc=5>
-
-### 特朗普从身后拥抱爱泼斯坦雕像，重现《泰坦尼克号》名场面
+### 谁怂恿特朗普打伊朗？民主党要查了
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-20 01:17
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE5qdHJFQ2NpcEQwR3RxZi05UC1NTFcxdWdsUlVwb0xlRE02UE1vVXVkNFJ3dk02bUlsWng0eDZfbGV2S3FfQ0JkWmhQVmdlaGN0R05UUWlpX1VqQjNDY19qOVpMREhHSDZEZlh0UmE0UTZGZw?oc=5>
+- 场馆: 观察者网
+- 时间: 2026-12-19 23:31
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5qbEQ2NFRhNnBfSUdpNzFweUVPSVo3c1Z1a2VoMUN6SWRtYWZ3TU5FX2lpNGVRNHdodUw4elpXbHpUeFNYTkkya1pHX1F6Q3VZV09uOW1qTGNCSGwxMm83RUktenZ6TWdrR2VlY1FwZmxRZWc?oc=5>
 
-### Trump Media & Technology Group xStock价格、DJTX价格、实时图表和市值
+### 特朗普：美中关系有史以来最好
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: Coinbase
-- 时间: 2026-12-20 00:12
-- 链接: <https://news.google.com/rss/articles/CBMikwFBVV95cUxNMHJMOHlHcU1rV3R5RVhJU3ZGQV90dXBzeThpVzJmbVF2YjlqYmdhbmZnREN6MFNUdl9YdU1IRG1vdEZKcnQ4cDBZM1ctejlnci1NbFBjd0xoY0xvUkxaRVcxeWx2X2tyZTNwS01rLVlJSEpiNlZFMzh4UmFZU3BmTkpvMkQyLTl3ZHFTSXZjbDFQMXM?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-20 03:40
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMckY4d3NaLXNnM2ktc0tJY1Z4SDIwNkVlSC1qUnBVbl9Vd1JleDdjeHB0dnhRd3c4by16WWdDYmRLalNjR1R1MWdhQjQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-20 07:29  (11 条)
+
+- **周杰伦** | 董思成抽中了周翊然的礼物 我们桃花坞的欧阳周董组合又返场了 <https://k.sina.com.cn/article_7811249616_m1d19635d003302lmwb.html>
+- **周杰伦** | 周杰伦演唱会现场万人大合唱，观众首次看演唱会直言和青春见了个面 <https://k.sina.com.cn/article_7879923704_m1d5ae17f80330233ne.html>
+- **周杰伦** | 夫妻听信好友票代购周杰伦演唱会132张花46．77万人间消失 <https://k.sina.com.cn/article_5392517485_1416b496d02001tczf.html>
+- **周杰伦** | 谢霆锋巡演微信指数近60M 刘德华45M居第二 <https://k.sina.com.cn/article_7811249616_m1d19635d003302lmn6.html>
+- **周杰伦** | 周杰伦长沙演唱会现场 音乐一响观众称什么都值了 <https://k.sina.com.cn/article_7811247772_m1d1962e9c03301zo5b.html>
+- **特朗普** | 美媒称：泽连斯基对特朗普“失去耐心” <https://news.google.com/rss/articles/CBMickFVX3lxTE5FdGFwZkFpb1locTFybW03U2pJMENfeXpfRU5ZTG40d0ZJeE5qbE5VVm9DSk1EQ0JSX2lCdW1ld1Qzd2p0NWRtNms0SkZMMm1yWGpEazRVSDFGV1dkb0h2d0VYTVVjYS1YRkVaQ2dyWmhyQQ?oc=5>
+- **特朗普** | 美媒称：泽连斯基对特朗普“失去耐心” <https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ISUNDZ0lSWUhvU1pzOVBDZGJMNUtxZWhHelI5blpYVXFXU05aeTNwUkllenlKZTd1aEJLei1DYThRUDl5a2ZhWEkzREM4WlNkOW53RG42cHRjdF9WWnc?oc=5>
+- **特朗普** | 【今日特朗普要闻】 ......_7x24快讯_新浪财经 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hNGFZcWVMclI0SWw2QlE2ZzFXeEtCV24tazVqOW1YSkIxVVBZLXZCdzB1RzF0eUUzOUt0Q0x4SjFzU3pjcWcySmliaw?oc=5>
+- **特朗普** | 特朗普会晤埃森科特在即，美国政府推进近70亿美元对以军售，含60亿美元进攻性武器，借休会窗口期绕开国会审查 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE85cXI4UDctMWtpUnVGd2ZRRU90TFRzTmlTNGlwUFRUeTRBZUo4NnhzYlhrNV85cEhzYWZRY3F4WDRYQTdRMld0ZU5WS0duNDRfUTBjTEkweGRVWlFXMkw1bg?oc=5>
+- **特朗普** | 谁怂恿特朗普打伊朗？民主党要查了 <https://news.google.com/rss/articles/CBMic0FVX3lxTE5qbEQ2NFRhNnBfSUdpNzFweUVPSVo3c1Z1a2VoMUN6SWRtYWZ3TU5FX2lpNGVRNHdodUw4elpXbHpUeFNYTkkya1pHX1F6Q3VZV09uOW1qTGNCSGwxMm83RUktenZ6TWdrR2VlY1FwZmxRZWc?oc=5>
+- **特朗普** | 特朗普：美中关系有史以来最好 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMckY4d3NaLXNnM2ktc0tJY1Z4SDIwNkVlSC1qUnBVbl9Vd1JleDdjeHB0dnhRd3c4by16WWdDYmRLalNjR1R1MWdhQjQ?oc=5>
 
 ### 2026-12-20 01:37  (17 条)
 
