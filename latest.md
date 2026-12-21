@@ -1,134 +1,144 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-21 06:44**
-- 本轮扫到 18165 条, 新增 **17** 条
+- 最近更新: **2026-12-21 16:30**
+- 本轮扫到 18180 条, 新增 **15** 条
 
 ---
 
-## 本轮新发现 (17 条)
+## 本轮新发现 (15 条)
 
-### 王一博雪山探险大片发布，高山双板速降滑雪视觉震撼
+### 王一博亮相岚图香港发布会，顶流旗舰携手叩开国际右舵市场
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u8pe.html>
+- 链接: <https://k.sina.com.cn/article_7879924060_m1d5ae195c03302jg4g.html>
 
-### 网友24小时极限往返看周杰伦三亚演唱会
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301wexw.html>
-
-### 周杰伦演唱会点歌环节男子转身录像嘲讽博主
+### 郝熠然新歌《想你就写信》由方文山和周杰伦联手打造，背后有什么故事？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7319642154_m1b448e02a03301f1y3.html>
+- 链接: <https://k.sina.com.cn/article_7880068200_1d5b04c6806801tfak.html>
 
-### 网红周杰伦演唱会劝阻站立遭辱骂落泪
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7319642154_m1b448e02a03301f1y1.html>
-
-### 男子看周杰伦演唱会，散场找不到自己的电动车了，一按钥匙整片车都响了
+### 带9岁女儿圆梦周杰伦演唱会 嘟姐从小在车上听周董的歌长大
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923538_m1d5ae1752033023lqz.html>
+- 链接: <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301uq2u.html>
 
-### 到底是谁抢到了周杰伦演唱会的票？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811243211_m1d1961ccb03301fjd3.html>
-
-### 周杰伦三亚演唱会Day3连唱I Do等18首
+### 周杰伦今年最后一场演唱会安可连唱16首
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301y6gd.html>
+- 链接: <https://k.sina.com.cn/article_1840274303_p6db05b7f02703e5ny.html>
 
-### 携蓝厂大炮增距镜拍周杰伦演唱会
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2030935042_790d9c0204001xxdk.html>
-
-### 降温下雪时躲进三亚海风，周杰伦演唱会三亚举办
+### 一时的语言压力胜利了 它或许并不代表做的对(视频来源:@杨仙女的凡间日记)歌迷 周杰伦演唱会 互动 素质 幸福
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1212404030_p4843d13e02701i99o.html>
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002woxl.html>
 
-### 特朗普称降息3个百分点能让美国赚20万亿美元，美媒测算省息远不及此
+### 特朗普以撤军威胁和朝美会晤信号施压李在明
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-21 04:07
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xTVVZX2JaR0xRaGVDUU84UEswNWZUQU9NRzRMMERUTW84S2pJNnVhMUtiRU9ZUUxUQW9kMV9RMmFnOHF2MEk5dW5yQUluWjQyZVE?oc=5>
+- 时间: 2026-12-21 14:59
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zRWRHajFIUVRRdDBXcE05bkdiNTU3VjNMeTZlMUZwa09sSFcyb0pQV1hjeG9SUlp0UWtnMlZOYVFfaFFIakFESlctV0xDNjFDaEE?oc=5>
+
+### 特朗普：已把共和党内的反对者打入“特朗普坟场”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-21 03:12
+- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxNWDV6VWVxQlpGeFRoZ29PUWFHNWhUNUtWVThvMmNDQmxhcmdYZnA5VE85clFqNHJJZ25pMVJ1TlBnT2NIbXFrMGhzWWVjTF9vQzJsSTMxOHYtVGNqR1lxV1hIT2hzWjNDSkxqSHV0RlB3VGdpTlh5c1Fud2o3VWI4M09Jcw?oc=5>
+
+### 中期选举大败后特朗普深陷多重政治麻烦，白宫人事动荡加剧
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-21 06:55
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyOXk5Ym8xZ00yeEQwQndJYXZpdDNRcmhzaWtjaGh3T05ic3lMTnNla3ZtUk1EN0NDMEJndzJBeW12Z1BkLWF3UktDZlplUEF6TFE?oc=5>
+
+### 美国会65年来首次未通过国防预算，特朗普提前成了“跛脚鸭”？
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: ThePaper.cn
+- 时间: 2026-12-21 12:25
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YcnVoWkVocHp0S3RJay05LXBKV0RJM3VlM3NrX0staFRFZEg2QVlOMWNMMk1EdkJsRDZpNDZOelI1UjlVeUFHUzRuWmdYRUtNMkFpVzZQYlk1bEJDUzV1NQ?oc=5>
+
+### 美媒：艾森科特将告诉特朗普，防止伊朗获得核武器能力是以方首要目标，希望与美方制定共同战略，明确行动目标及实施路径
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-21 05:32
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1ajVHNEY0aHlWV3NSQXhNVFFhN3BmeWQtQVR0Vm0tdHR1TmkySnFmM2ZFcklOUWRxOGNHQ1I0czNEQTJJWV84UWcxVXk?oc=5>
+
+### 埃森科特向特朗普传递明确信号：我不会糊弄你！以色列新政府寻求重建美以互信-市场参考
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 金十数据
+- 时间: 2026-12-21 10:20
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xdEtOVWVKNElaOUgzTHpQdUc5OXRQUnZqQ1FUc1BJMEtNa1RpakV3SGVHRzk3ZjRzVl9uQWVheEpsaHJyaF9fMGNSYVpQOFE?oc=5>
+
+### 特朗普佛州避风难逃华盛顿风暴！英伟达风波引爆白宫内斗，共和党裂痕扩大-市场参考
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 金十数据
+- 时间: 2026-12-21 10:22
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BQnFHM1BfSm00SmxwTE40U2FoMmF2a24zZUwxeUF3aUZHbWtkTWp1WFc1Y0t1RjNhcHhia3UzT3BjbnhOQ1pEV1oxMWp5TkU?oc=5>
+
+### 特朗普再催美联储：降息3个百分点 十年可带来20万亿美元收益
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 东方财富
+- 时间: 2026-12-21 00:22
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0VzBad1FVa2ZmQl95eHNpSXZ1YlgyTmR4TGMzeFZ1S2dKNlRFdDIxTHEzd2E3MzY2WjZKSnpkWnhlUHI4QlVYN2laeFh2Q2dfMzFwRkdWWUVPUVFLMExMcg?oc=5>
 
 ### 降息3个百分点十年收益20万亿美元？特朗普晒图施压美联储
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 21财经
-- 时间: 2026-12-21 05:10
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxOLU8tazlFT2Y1eTZhRndIUlRlV3lvSDVOWFRHbUlZQlRMT1BncXpJRVJFSHZKVUt6ZHVaaXNSU3NQcmRfLUYtNXpQMVowZTBVYTFPdDVDdnBoeDRybUtOQ1ptWXhBVHBnOTdZNUQyWUs2dE9BZXk1QlJhcUM5eWV2OUZLZGFjdG5LcGl6VA?oc=5>
+- 场馆: ThePaper.cn
+- 时间: 2026-12-21 04:54
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6cG1OY2djVnYtWVZGS0hfVEJLeXZVQzhkbzdRZ2FINjNLaHg4Q053SFdEaXpHcUlFZjZKSzN0OHczUVRwOU1ZY1VJd0JIenZBX0M2RkVkelFrdkt2Ykxrag?oc=5>
 
-### 特朗普施压美联储：将利率降低3个百分点，未来十年内带来20万亿美元收益
+### 2 NY local gov' sues Trump administration for Lake Ontario lake change
 
-- 艺人/关键词: **特朗普**
+- 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-21 05:10
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxQazRmaG15THp2VzJBWGM1NEFNLTN4YnhEY0xzX3dIRnc2YXlkMHBoZ000QjF3RVRMZnUzQTlnYlY3Ump6R050ZmsyR0lCcURDWHBSZ29WdDVnaHdTWTBGOUZjcERoUEotalRyU3V0Nmx1YkhzWHJYb2dvOTEtV2txRXl1YlNWSmRSWjFZbg?oc=5>
-
-### 特朗普政府拟提法律挑战 爱泼斯坦档案公开恐再推迟
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-21 05:59
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE1iMHF3UjRYalBlNXd6VG44ZFJTOE1vM3IxWG5ya3JOLWVWWHpKVENMYW9PWWNESmJhODRrd2RweER1ZjBNTm5BWGUxSjVvZlVXTHRmdXV1MWctUGpRckExXzJlZ1ZLYkh5MGNj?oc=5>
-
-### 特朗普否决爱泼斯坦法案，美众议长：认同总统的担忧，但依然选择推翻否决
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-20 22:33
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDX1VaVmFsUGs4VDBHaGlPQXBaMkpueGRBWXlJS3JReG1uMDFNNWt2elhNRWE2WDF2cHZoSmFGU0JlOEJVT3VJX3U2SUw?oc=5>
-
-### 特朗普点名17人，宣称要打入“特朗普坟场”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-21 03:38
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5pbU56blFxcTk0N0JmZHg2ZUdYOGhKMFM3Y0hYSTRFSEdVanljUVVDalZ1Q2FVQmU0clV2bU9kUFp5cFl5MW94T1YtU1NfbEtLd2hhWHI4THRNY0ktWkpjU09YY3JzakdLUGVhUDRHckJ3YU0?oc=5>
-
-### 特朗普称“芯片在中国台湾制造”，震动岛内
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-20 10:43
-- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHozWll5M29FUWhOajlRaHNSa0lkM3d5ekR2cHRfR2laRUhVVUZhRnNJX294VVduTjd3blZaTEZnMG8wc08wRGFCcmg1Z0NqXy02WndLRDFub25IOWRuRkJheUl5WHNBbjc1aFZsT05mUjlEaEoxa0FDNWxodDhrT1l3VUhGREtqVlYwaUppSE9KeW55eFpfZEFubXB5ZTlHY0V2SGhpSQ?oc=5>
-
-### 埃森科特据称拟与特朗普讨论制定共同应对伊朗的战略
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中国日报网
-- 时间: 2026-12-21 02:54
-- 链接: <https://news.google.com/rss/articles/CBMifEFVX3lxTE0wUVhUWWZLbTZsRXZMLVYwOGFIWHN6ODEzTzN0S3BlbnVfSktXWVgwX1c2Nms3aEZfS2YyYl9takZBS01oRk5BTFBhTlIwMndzaEVUcXBPejJSeWJDQTlmSkhQeHFrbDc1T1JhOUNNUmg3NGNPOFBmZTlsVzA?oc=5>
+- 场馆: TVB
+- 时间: 2026-12-21 13:08
+- 链接: <https://news.google.com/rss/articles/CBMilAFBVV95cUxQem50TXhDeFJZcUI0Wk83OEdyV3o2SENqWDZXSU9jV205TEZXeEF4NXIxblFHVXFoWDFqS05EM0NGSk9ZWDZ2bVdSYjJuUG15TC1YcTRJRjRwcWF5c2RUSGFCNk1QaXJrdTIxcVllWTNnYVNfakdSTUl4UFNmZWlhVFlVdlMtMHMtOEJKQ19IUG5tN0ll?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-21 16:30  (15 条)
+
+- **王一博** | 王一博亮相岚图香港发布会，顶流旗舰携手叩开国际右舵市场 <https://k.sina.com.cn/article_7879924060_m1d5ae195c03302jg4g.html>
+- **周杰伦** | 郝熠然新歌《想你就写信》由方文山和周杰伦联手打造，背后有什么故事？ <https://k.sina.com.cn/article_7880068200_1d5b04c6806801tfak.html>
+- **周杰伦** | 带9岁女儿圆梦周杰伦演唱会 嘟姐从小在车上听周董的歌长大 <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301uq2u.html>
+- **周杰伦** | 周杰伦今年最后一场演唱会安可连唱16首 <https://k.sina.com.cn/article_1840274303_p6db05b7f02703e5ny.html>
+- **周杰伦** | 一时的语言压力胜利了 它或许并不代表做的对(视频来源:@杨仙女的凡间日记)歌迷 周杰伦演唱会 互动 素质 幸福 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002woxl.html>
+- **特朗普** | 特朗普以撤军威胁和朝美会晤信号施压李在明 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zRWRHajFIUVRRdDBXcE05bkdiNTU3VjNMeTZlMUZwa09sSFcyb0pQV1hjeG9SUlp0UWtnMlZOYVFfaFFIakFESlctV0xDNjFDaEE?oc=5>
+- **特朗普** | 特朗普：已把共和党内的反对者打入“特朗普坟场” <https://news.google.com/rss/articles/CBMigwFBVV95cUxNWDV6VWVxQlpGeFRoZ29PUWFHNWhUNUtWVThvMmNDQmxhcmdYZnA5VE85clFqNHJJZ25pMVJ1TlBnT2NIbXFrMGhzWWVjTF9vQzJsSTMxOHYtVGNqR1lxV1hIT2hzWjNDSkxqSHV0RlB3VGdpTlh5c1Fud2o3VWI4M09Jcw?oc=5>
+- **特朗普** | 中期选举大败后特朗普深陷多重政治麻烦，白宫人事动荡加剧 <https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyOXk5Ym8xZ00yeEQwQndJYXZpdDNRcmhzaWtjaGh3T05ic3lMTnNla3ZtUk1EN0NDMEJndzJBeW12Z1BkLWF3UktDZlplUEF6TFE?oc=5>
+- **特朗普** | 美国会65年来首次未通过国防预算，特朗普提前成了“跛脚鸭”？ <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YcnVoWkVocHp0S3RJay05LXBKV0RJM3VlM3NrX0staFRFZEg2QVlOMWNMMk1EdkJsRDZpNDZOelI1UjlVeUFHUzRuWmdYRUtNMkFpVzZQYlk1bEJDUzV1NQ?oc=5>
+- **特朗普** | 美媒：艾森科特将告诉特朗普，防止伊朗获得核武器能力是以方首要目标，希望与美方制定共同战略，明确行动目标及实施路径 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1ajVHNEY0aHlWV3NSQXhNVFFhN3BmeWQtQVR0Vm0tdHR1TmkySnFmM2ZFcklOUWRxOGNHQ1I0czNEQTJJWV84UWcxVXk?oc=5>
+- **特朗普** | 埃森科特向特朗普传递明确信号：我不会糊弄你！以色列新政府寻求重建美以互信-市场参考 <https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xdEtOVWVKNElaOUgzTHpQdUc5OXRQUnZqQ1FUc1BJMEtNa1RpakV3SGVHRzk3ZjRzVl9uQWVheEpsaHJyaF9fMGNSYVpQOFE?oc=5>
+- **特朗普** | 特朗普佛州避风难逃华盛顿风暴！英伟达风波引爆白宫内斗，共和党裂痕扩大-市场参考 <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BQnFHM1BfSm00SmxwTE40U2FoMmF2a24zZUwxeUF3aUZHbWtkTWp1WFc1Y0t1RjNhcHhia3UzT3BjbnhOQ1pEV1oxMWp5TkU?oc=5>
+- **特朗普** | 特朗普再催美联储：降息3个百分点 十年可带来20万亿美元收益 <https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0VzBad1FVa2ZmQl95eHNpSXZ1YlgyTmR4TGMzeFZ1S2dKNlRFdDIxTHEzd2E3MzY2WjZKSnpkWnhlUHI4QlVYN2laeFh2Q2dfMzFwRkdWWUVPUVFLMExMcg?oc=5>
+- **特朗普** | 降息3个百分点十年收益20万亿美元？特朗普晒图施压美联储 <https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6cG1OY2djVnYtWVZGS0hfVEJLeXZVQzhkbzdRZ2FINjNLaHg4Q053SFdEaXpHcUlFZjZKSzN0OHczUVRwOU1ZY1VJd0JIenZBX0M2RkVkelFrdkt2Ykxrag?oc=5>
+- **Trump** | 2 NY local gov' sues Trump administration for Lake Ontario lake change <https://news.google.com/rss/articles/CBMilAFBVV95cUxQem50TXhDeFJZcUI0Wk83OEdyV3o2SENqWDZXSU9jV205TEZXeEF4NXIxblFHVXFoWDFqS05EM0NGSk9ZWDZ2bVdSYjJuUG15TC1YcTRJRjRwcWF5c2RUSGFCNk1QaXJrdTIxcVllWTNnYVNfakdSTUl4UFNmZWlhVFlVdlMtMHMtOEJKQ19IUG5tN0ll?oc=5>
 
 ### 2026-12-21 06:44  (17 条)
 
