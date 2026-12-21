@@ -1,126 +1,91 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-21 16:30**
-- 本轮扫到 18180 条, 新增 **15** 条
+- 最近更新: **2026-12-21 23:12**
+- 本轮扫到 18188 条, 新增 **8** 条
 
 ---
 
-## 本轮新发现 (15 条)
+## 本轮新发现 (8 条)
 
-### 王一博亮相岚图香港发布会，顶流旗舰携手叩开国际右舵市场
+### 美国总统特朗普：房利美和房地美将匹配员工对特朗普账户的缴款。
 
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924060_m1d5ae195c03302jg4g.html>
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 手机新浪网
+- 时间: 2026-12-21 19:44
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpSW15eDRsdUtuREVteDJxNkVXQjk4T1ZjVVE4U1kxLTNWM0NaUlNmYmVaTEQ4aUxPYmxfLVVOX2VLdHkzbHVxalo4OA?oc=5>
 
-### 郝熠然新歌《想你就写信》由方文山和周杰伦联手打造，背后有什么故事？
+### 特朗普要求延长对中国干预美国大选调查 更多细节披露
 
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7880068200_1d5b04c6806801tfak.html>
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-21 17:12
+- 链接: <https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa0xKWVp4eEk1anpHUE5obGRjWFNlaE9wb2pNb092TDY3Y3ZsZ0VGbmFZdXgxb3d1TTA5akVlVjR3RzZrQTcxOEtEc21kRnJoUzV3THR5R0gtSE1VNHQ2QWdyWDQwb1JBR3doQndNSldibUdKZnNjWVlVVFhUTk1ELTg3X1hzTzhEeXdHWV9EVUNGN1BsZUxBRVIxOG9Kb3ZpZTdQdV9uVlQ4cHVieHVBWklQYlJrMFNzNjZDdjhDbmU3TUxJVUZBb1F4NVBHaFFfcGEzRUlDONIB2gFBVV95cUxPa0hBajRieDR0VEFJOTJHQlNiNWhKSTYwaTBiYk1DMnQ4aTNzaUxJVHVsbXpIMUw4dE1ZNmtycklyTS12NTh5c25RU1V1MVd6ek5QTUJ2eWJoNks0cDNIbUtCV3pzYmExQlZmeWtRb3JJYlM0SVlINk1mengxYjBiXzNkNGVaRmtta0lQcGowaHNHaXBUeEM4SFFUaTh6YUQxZTgzbnMzTGZHN2xyU1FtRU1OZ0d6dmRENWtBcXJVQzRBOHVlbGRmMHFpaTkyaHM3eVZfN19SSHlsQQ?oc=5>
 
-### 带9岁女儿圆梦周杰伦演唱会 嘟姐从小在车上听周董的歌长大
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811157903_m1d194cf8f03301uq2u.html>
-
-### 周杰伦今年最后一场演唱会安可连唱16首
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1840274303_p6db05b7f02703e5ny.html>
-
-### 一时的语言压力胜利了 它或许并不代表做的对(视频来源:@杨仙女的凡间日记)歌迷 周杰伦演唱会 互动 素质 幸福
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002woxl.html>
-
-### 特朗普以撤军威胁和朝美会晤信号施压李在明
+### 特朗普：已提交选举舞弊报告，发现“令人震惊的证据”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-21 14:59
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zRWRHajFIUVRRdDBXcE05bkdiNTU3VjNMeTZlMUZwa09sSFcyb0pQV1hjeG9SUlp0UWtnMlZOYVFfaFFIakFESlctV0xDNjFDaEE?oc=5>
+- 时间: 2026-12-20 23:01
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pcUtxVHBVN0FBcTF4VGlxY0FIcFRuUXZjVGU4U2lUMXZObmhQT0kwQ3NyZGVNR3B2ejJMN1Z2WmtKUGoya1A0RmZMYnA?oc=5>
 
-### 特朗普：已把共和党内的反对者打入“特朗普坟场”
+### VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-21 22:23
+- 链接: <https://news.google.com/rss/articles/CBMibEFVX3lxTFA1SF9EUGpRb25jMVNxQmVnTUtlQlA0M0dHSlZvVVkxX2FoUXY1SURCUl96Qm9BZDlvZTJsQTEybHhydWNKVEk3VFFqS0RjbGs1bXpLbzh3c3dQVmRKajJZdWFUcXRQS0dIVzMycw?oc=5>
+
+### 特朗普将与以色列新领导人艾森科特举行会谈
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-21 19:35
+- 链接: <https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXFEaG1USGdxcl9mU19JMVVnc1R2OXJRaVlvQUdOSnVzTVJpNWNWMkkwZzg0X28wbnRtN1l2QVQxdEZHaWtnTFZXUFZmV2k4SWhyTzdtQlh2SDY3VzFLcnp2cWtzaF80YndDWXotSFZGMXJJM2tDWXl6cS1fd3pnWVAzekVNZGdXcWlLM25uNWJkYTRsTW5vYlFTY3E5cG1ZOURta1l30gGoAUFVX3lxTE1DNUgzSjBfUktrUjA4UFBqQk1HMk1ycDlEd2x6aktzMEVpaVN1UHZFNGs0eWtzOTdEdnM1WlpFSHNLY1lUY0hqNXAwVlBERGpjUmpCWVZrZlJnYkk3dnAzTmFLQ3NKMm0wVjlWOFMxX0JzWThXTTB5YkZ5MVBmNDNTclZ4RmNmMVhabzlnbkZRbFZWd2Z5LTdfWnVxdThJdS1pZWVVY3RqTg?oc=5>
+
+### 总台记者观察丨以总理访美寻求调整美以关系 恢复沟通
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2026-12-21 20:14
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE12WmMyYnZ4ODlwM2NkMV95b3Z6VHFHYTZRcFphd1Vob0t4Y0xtRzQxdW9UalZnaUZ0NEtsTEN4dFJNaVNTWHZQcllKRmNrVGg3Ymc?oc=5>
+
+### 美国第一夫人梅拉尼娅怒斥：请你自重，为把我当成幼稚政治把戏里的棋子而道歉
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-21 03:12
-- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxNWDV6VWVxQlpGeFRoZ29PUWFHNWhUNUtWVThvMmNDQmxhcmdYZnA5VE85clFqNHJJZ25pMVJ1TlBnT2NIbXFrMGhzWWVjTF9vQzJsSTMxOHYtVGNqR1lxV1hIT2hzWjNDSkxqSHV0RlB3VGdpTlh5c1Fud2o3VWI4M09Jcw?oc=5>
+- 时间: 2026-12-21 06:19
+- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkZIbjZOMndhSmEyQ3hRdHpiVXJuSGFScEp3OFZtOVlFaUhFTHRHM24tcElGT0lXT0RzR0R1VE1mczRGdURSUUhDcFFGNlpwa3ZQVDJlUGhLRWh0UjJRb2JjV05CenRCcW91YkFEdGt5NTFoSDVSNlZNbTVHMzFtR0tDMA?oc=5>
 
-### 中期选举大败后特朗普深陷多重政治麻烦，白宫人事动荡加剧
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-21 06:55
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyOXk5Ym8xZ00yeEQwQndJYXZpdDNRcmhzaWtjaGh3T05ic3lMTnNla3ZtUk1EN0NDMEJndzJBeW12Z1BkLWF3UktDZlplUEF6TFE?oc=5>
-
-### 美国会65年来首次未通过国防预算，特朗普提前成了“跛脚鸭”？
+### 美参议院通过修订版网联汽车安全法案，中国汽车或面临15年美国市场禁令
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-21 12:25
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YcnVoWkVocHp0S3RJay05LXBKV0RJM3VlM3NrX0staFRFZEg2QVlOMWNMMk1EdkJsRDZpNDZOelI1UjlVeUFHUzRuWmdYRUtNMkFpVzZQYlk1bEJDUzV1NQ?oc=5>
-
-### 美媒：艾森科特将告诉特朗普，防止伊朗获得核武器能力是以方首要目标，希望与美方制定共同战略，明确行动目标及实施路径
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-21 05:32
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1ajVHNEY0aHlWV3NSQXhNVFFhN3BmeWQtQVR0Vm0tdHR1TmkySnFmM2ZFcklOUWRxOGNHQ1I0czNEQTJJWV84UWcxVXk?oc=5>
-
-### 埃森科特向特朗普传递明确信号：我不会糊弄你！以色列新政府寻求重建美以互信-市场参考
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 金十数据
-- 时间: 2026-12-21 10:20
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xdEtOVWVKNElaOUgzTHpQdUc5OXRQUnZqQ1FUc1BJMEtNa1RpakV3SGVHRzk3ZjRzVl9uQWVheEpsaHJyaF9fMGNSYVpQOFE?oc=5>
-
-### 特朗普佛州避风难逃华盛顿风暴！英伟达风波引爆白宫内斗，共和党裂痕扩大-市场参考
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 金十数据
-- 时间: 2026-12-21 10:22
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BQnFHM1BfSm00SmxwTE40U2FoMmF2a24zZUwxeUF3aUZHbWtkTWp1WFc1Y0t1RjNhcHhia3UzT3BjbnhOQ1pEV1oxMWp5TkU?oc=5>
-
-### 特朗普再催美联储：降息3个百分点 十年可带来20万亿美元收益
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 东方财富
-- 时间: 2026-12-21 00:22
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0VzBad1FVa2ZmQl95eHNpSXZ1YlgyTmR4TGMzeFZ1S2dKNlRFdDIxTHEzd2E3MzY2WjZKSnpkWnhlUHI4QlVYN2laeFh2Q2dfMzFwRkdWWUVPUVFLMExMcg?oc=5>
-
-### 降息3个百分点十年收益20万亿美元？特朗普晒图施压美联储
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-21 04:54
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6cG1OY2djVnYtWVZGS0hfVEJLeXZVQzhkbzdRZ2FINjNLaHg4Q053SFdEaXpHcUlFZjZKSzN0OHczUVRwOU1ZY1VJd0JIenZBX0M2RkVkelFrdkt2Ykxrag?oc=5>
-
-### 2 NY local gov' sues Trump administration for Lake Ontario lake change
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: TVB
-- 时间: 2026-12-21 13:08
-- 链接: <https://news.google.com/rss/articles/CBMilAFBVV95cUxQem50TXhDeFJZcUI0Wk83OEdyV3o2SENqWDZXSU9jV205TEZXeEF4NXIxblFHVXFoWDFqS05EM0NGSk9ZWDZ2bVdSYjJuUG15TC1YcTRJRjRwcWF5c2RUSGFCNk1QaXJrdTIxcVllWTNnYVNfakdSTUl4UFNmZWlhVFlVdlMtMHMtOEJKQ19IUG5tN0ll?oc=5>
+- 场馆: 虎嗅网
+- 时间: 2026-12-21 11:01
+- 链接: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE55Q0pfZDZBYWlPSVI5NDJJQzQ2eUhUeHJoRXdPWHZqU0hnSkFUZ3hBcFJDYlEyZlp5Q1R4RzNXdk55R3dLWlR1M0lqN01NREZ5bDNEZw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-21 23:12  (8 条)
+
+- **特朗普** | 美国总统特朗普：房利美和房地美将匹配员工对特朗普账户的缴款。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpSW15eDRsdUtuREVteDJxNkVXQjk4T1ZjVVE4U1kxLTNWM0NaUlNmYmVaTEQ4aUxPYmxfLVVOX2VLdHkzbHVxalo4OA?oc=5>
+- **特朗普** | 特朗普要求延长对中国干预美国大选调查 更多细节披露 <https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa0xKWVp4eEk1anpHUE5obGRjWFNlaE9wb2pNb092TDY3Y3ZsZ0VGbmFZdXgxb3d1TTA5akVlVjR3RzZrQTcxOEtEc21kRnJoUzV3THR5R0gtSE1VNHQ2QWdyWDQwb1JBR3doQndNSldibUdKZnNjWVlVVFhUTk1ELTg3X1hzTzhEeXdHWV9EVUNGN1BsZUxBRVIxOG9Kb3ZpZTdQdV9uVlQ4cHVieHVBWklQYlJrMFNzNjZDdjhDbmU3TUxJVUZBb1F4NVBHaFFfcGEzRUlDONIB2gFBVV95cUxPa0hBajRieDR0VEFJOTJHQlNiNWhKSTYwaTBiYk1DMnQ4aTNzaUxJVHVsbXpIMUw4dE1ZNmtycklyTS12NTh5c25RU1V1MVd6ek5QTUJ2eWJoNks0cDNIbUtCV3pzYmExQlZmeWtRb3JJYlM0SVlINk1mengxYjBiXzNkNGVaRmtta0lQcGowaHNHaXBUeEM4SFFUaTh6YUQxZTgzbnMzTGZHN2xyU1FtRU1OZ0d6dmRENWtBcXJVQzRBOHVlbGRmMHFpaTkyaHM3eVZfN19SSHlsQQ?oc=5>
+- **特朗普** | 特朗普：已提交选举舞弊报告，发现“令人震惊的证据” <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pcUtxVHBVN0FBcTF4VGlxY0FIcFRuUXZjVGU4U2lUMXZObmhQT0kwQ3NyZGVNR3B2ejJMN1Z2WmtKUGoya1A0RmZMYnA?oc=5>
+- **特朗普** | VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查 <https://news.google.com/rss/articles/CBMibEFVX3lxTFA1SF9EUGpRb25jMVNxQmVnTUtlQlA0M0dHSlZvVVkxX2FoUXY1SURCUl96Qm9BZDlvZTJsQTEybHhydWNKVEk3VFFqS0RjbGs1bXpLbzh3c3dQVmRKajJZdWFUcXRQS0dIVzMycw?oc=5>
+- **特朗普** | 特朗普将与以色列新领导人艾森科特举行会谈 <https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXFEaG1USGdxcl9mU19JMVVnc1R2OXJRaVlvQUdOSnVzTVJpNWNWMkkwZzg0X28wbnRtN1l2QVQxdEZHaWtnTFZXUFZmV2k4SWhyTzdtQlh2SDY3VzFLcnp2cWtzaF80YndDWXotSFZGMXJJM2tDWXl6cS1fd3pnWVAzekVNZGdXcWlLM25uNWJkYTRsTW5vYlFTY3E5cG1ZOURta1l30gGoAUFVX3lxTE1DNUgzSjBfUktrUjA4UFBqQk1HMk1ycDlEd2x6aktzMEVpaVN1UHZFNGs0eWtzOTdEdnM1WlpFSHNLY1lUY0hqNXAwVlBERGpjUmpCWVZrZlJnYkk3dnAzTmFLQ3NKMm0wVjlWOFMxX0JzWThXTTB5YkZ5MVBmNDNTclZ4RmNmMVhabzlnbkZRbFZWd2Z5LTdfWnVxdThJdS1pZWVVY3RqTg?oc=5>
+- **特朗普** | 总台记者观察丨以总理访美寻求调整美以关系 恢复沟通 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE12WmMyYnZ4ODlwM2NkMV95b3Z6VHFHYTZRcFphd1Vob0t4Y0xtRzQxdW9UalZnaUZ0NEtsTEN4dFJNaVNTWHZQcllKRmNrVGg3Ymc?oc=5>
+- **特朗普** | 美国第一夫人梅拉尼娅怒斥：请你自重，为把我当成幼稚政治把戏里的棋子而道歉 <https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkZIbjZOMndhSmEyQ3hRdHpiVXJuSGFScEp3OFZtOVlFaUhFTHRHM24tcElGT0lXT0RzR0R1VE1mczRGdURSUUhDcFFGNlpwa3ZQVDJlUGhLRWh0UjJRb2JjV05CenRCcW91YkFEdGt5NTFoSDVSNlZNbTVHMzFtR0tDMA?oc=5>
+- **特朗普** | 美参议院通过修订版网联汽车安全法案，中国汽车或面临15年美国市场禁令 <https://news.google.com/rss/articles/CBMiVEFVX3lxTE55Q0pfZDZBYWlPSVI5NDJJQzQ2eUhUeHJoRXdPWHZqU0hnSkFUZ3hBcFJDYlEyZlp5Q1R4RzNXdk55R3dLWlR1M0lqN01NREZ5bDNEZw?oc=5>
 
 ### 2026-12-21 16:30  (15 条)
 
