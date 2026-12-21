@@ -1,23 +1,47 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-20 21:50**
-- 本轮扫到 18140 条, 新增 **4** 条
+- 最近更新: **2026-12-21 00:52**
+- 本轮扫到 18148 条, 新增 **8** 条
 
 ---
 
-## 本轮新发现 (4 条)
+## 本轮新发现 (8 条)
 
-### 周杰伦演唱会点歌环节歌迷只求他身体健康
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923696_m1d5ae17f003302jart.html>
-
-### 周杰伦三亚演唱会小伙点歌称女友场外，杰伦调侃算什么男人
+### 周杰伦嘉年华巡演收官站三亚连开三晚，首场连唱37首歌、点歌环节13首
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301webk.html>
+- 链接: <https://k.sina.com.cn/article_7857201851_1d45362bb06801m520.html>
+
+### 周杰伦三亚演唱会收官，粉丝用vivo X300 Ultra拍高清图
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2030935042_790d9c0204001xxgt.html>
+
+### 特朗普：发现“令人震惊的证据”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-20 23:01
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9kcHRfM0lzWE9yZkZmRThEdjNxa0pKM0VPU3A2QjBMaUw0eDZzZ01lZnlUM0RPQWFWa1h0MGYwemRqUEQzMEQ0M3pEcTl6WlV3Q2VrOW5KM1BxVWZua0lGV1dLX24td3BMZDlQd3VURnlwT2M?oc=5>
+
+### 宣战！民主党三记重拳砸向特朗普
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-20 23:00
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yT282RWliZGUxTWd4LWJ3dFZQTFh2MXVuMUJ3M0ZKSHFfOXF4QzllU2hnbXQtMkVBcHNyTkJ2WjdTaG0yMnpNaWFNWGk?oc=5>
+
+### 特朗普迈入“跛脚鸭”任期 共和党人渐露反叛之势
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-20 23:39
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE16SzdQN2RMSUZkWXQ2V1VqT1pvcllGbEhIWEo0RlN1WlNncmduOFFfMEtLMHFpMWgwY2syb3VSZGthd0Y0Z3ZzOF8xVzR6QXBNSVNhYUxnMXlFei1XUWtacXNzcGNzTE93VGJv?oc=5>
 
 ### 特朗普称“芯片在中国台湾制造”，震动岛内
 
@@ -25,20 +49,39 @@
 - 来源: `googlenews`
 - 场馆: 新浪新闻_手机新浪网
 - 时间: 2026-12-20 10:43
-- 链接: <https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdHlJQzhhNHNpUEthOU41UGRQdmkzd3JDTWh2TmJrWDNZdjhmM1NsNmxhTzZ1UTFZUVF1SUI3M0VzeHl4WTMxWTlwb0VKMjBSTGlvUFFwRVF2cFhUZy1hdVUyUnRlaldad0FKVTdERTRNSVRLdldfZmRZYnI5cm5BMmVmYW9uaV9hMzd3S3g3bEpSWmZZc0t2UEZoV3FEV2xWTGJZSm9lQU9QVENIdlNuRnR0UXh0MmtHZ2RGbEVja2lGYzR6cTFVdkVNVExUSTZNQThV?oc=5>
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZExTMWV3Y2lvd1ByNzVyZ25kX2VRS3FURExRdFFqUGdmallibjQySk95S2lYOW44amYzRERqZi02eVdBNzRHTDJLaFNkSGdrM2phYWwxS1RYbGpTSnBrRXVXNEY5NjZiWWltVm1xaFpGT1FXYS13WFd4MG4wVk0?oc=5>
 
-### 【美国参议院否决特......_7x24快讯_新浪财经
+### [正午国防军事]特朗普暗示韩国应承担更多驻韩美军费用
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-20 14:33
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BT2hkMExFSlotR2RuaEhIajJVQncxeVhlam14dFJsUFVQNVNHeFdXT1dDc01HT2tfTEF4UEhaSDBOMkQxZnQ4bVlvMA?oc=5>
+- 场馆: CCTV节目官网
+- 时间: 2026-12-20 04:46
+- 链接: <https://news.google.com/rss/articles/CBMidkFVX3lxTE5kTU5EeFZsUVBBMDdPWUpYc0Q2ZlBoeXVRRFBfR285QnhKcGo4NTd6Wk1FbmlBZEhLOHhxVjBNRlhMNVE1bGYxM3pHTXFZZXhPZmg3eHJvVWV5ZHVOT0pJazhzeENuNFFsbUxXem5FeVlyeDluaEE?oc=5>
+
+### 特朗普：希望解雇美联储理事库克
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2026-12-21 00:39
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXpvTllKZzgyQi16bWdmVGQ1QzVTRmR1dFZya01KTlRfVVFwbk02NW01N0JXT3N4N3k3RHRwaWd0VVpoQVN1SnIwcU5uQWxsYzctSG9oWGhaRjQ3WG8yRGFObDNqVm9zdmtNc29zd0J4YnVXcUd5WmdFX0hIbnNyNF9tZ2J4cUJYbjhKTA?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-21 00:52  (8 条)
+
+- **周杰伦** | 周杰伦嘉年华巡演收官站三亚连开三晚，首场连唱37首歌、点歌环节13首 <https://k.sina.com.cn/article_7857201851_1d45362bb06801m520.html>
+- **周杰伦** | 周杰伦三亚演唱会收官，粉丝用vivo X300 Ultra拍高清图 <https://k.sina.com.cn/article_2030935042_790d9c0204001xxgt.html>
+- **特朗普** | 特朗普：发现“令人震惊的证据” <https://news.google.com/rss/articles/CBMic0FVX3lxTE9kcHRfM0lzWE9yZkZmRThEdjNxa0pKM0VPU3A2QjBMaUw0eDZzZ01lZnlUM0RPQWFWa1h0MGYwemRqUEQzMEQ0M3pEcTl6WlV3Q2VrOW5KM1BxVWZua0lGV1dLX24td3BMZDlQd3VURnlwT2M?oc=5>
+- **特朗普** | 宣战！民主党三记重拳砸向特朗普 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yT282RWliZGUxTWd4LWJ3dFZQTFh2MXVuMUJ3M0ZKSHFfOXF4QzllU2hnbXQtMkVBcHNyTkJ2WjdTaG0yMnpNaWFNWGk?oc=5>
+- **特朗普** | 特朗普迈入“跛脚鸭”任期 共和党人渐露反叛之势 <https://news.google.com/rss/articles/CBMia0FVX3lxTE16SzdQN2RMSUZkWXQ2V1VqT1pvcllGbEhIWEo0RlN1WlNncmduOFFfMEtLMHFpMWgwY2syb3VSZGthd0Y0Z3ZzOF8xVzR6QXBNSVNhYUxnMXlFei1XUWtacXNzcGNzTE93VGJv?oc=5>
+- **特朗普** | 特朗普称“芯片在中国台湾制造”，震动岛内 <https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZExTMWV3Y2lvd1ByNzVyZ25kX2VRS3FURExRdFFqUGdmallibjQySk95S2lYOW44amYzRERqZi02eVdBNzRHTDJLaFNkSGdrM2phYWwxS1RYbGpTSnBrRXVXNEY5NjZiWWltVm1xaFpGT1FXYS13WFd4MG4wVk0?oc=5>
+- **特朗普** | [正午国防军事]特朗普暗示韩国应承担更多驻韩美军费用 <https://news.google.com/rss/articles/CBMidkFVX3lxTE5kTU5EeFZsUVBBMDdPWUpYc0Q2ZlBoeXVRRFBfR285QnhKcGo4NTd6Wk1FbmlBZEhLOHhxVjBNRlhMNVE1bGYxM3pHTXFZZXhPZmg3eHJvVWV5ZHVOT0pJazhzeENuNFFsbUxXem5FeVlyeDluaEE?oc=5>
+- **特朗普** | 特朗普：希望解雇美联储理事库克 <https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXpvTllKZzgyQi16bWdmVGQ1QzVTRmR1dFZya01KTlRfVVFwbk02NW01N0JXT3N4N3k3RHRwaWd0VVpoQVN1SnIwcU5uQWxsYzctSG9oWGhaRjQ3WG8yRGFObDNqVm9zdmtNc29zd0J4YnVXcUd5WmdFX0hIbnNyNF9tZ2J4cUJYbjhKTA?oc=5>
 
 ### 2026-12-20 21:50  (4 条)
 
