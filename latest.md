@@ -1,47 +1,113 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-21 00:52**
-- 本轮扫到 18148 条, 新增 **8** 条
+- 最近更新: **2026-12-21 06:44**
+- 本轮扫到 18165 条, 新增 **17** 条
 
 ---
 
-## 本轮新发现 (8 条)
+## 本轮新发现 (17 条)
 
-### 周杰伦嘉年华巡演收官站三亚连开三晚，首场连唱37首歌、点歌环节13首
+### 王一博雪山探险大片发布，高山双板速降滑雪视觉震撼
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u8pe.html>
+
+### 网友24小时极限往返看周杰伦三亚演唱会
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7857201851_1d45362bb06801m520.html>
+- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301wexw.html>
 
-### 周杰伦三亚演唱会收官，粉丝用vivo X300 Ultra拍高清图
+### 周杰伦演唱会点歌环节男子转身录像嘲讽博主
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2030935042_790d9c0204001xxgt.html>
+- 链接: <https://k.sina.com.cn/article_7319642154_m1b448e02a03301f1y3.html>
 
-### 特朗普：发现“令人震惊的证据”
+### 网红周杰伦演唱会劝阻站立遭辱骂落泪
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-20 23:01
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9kcHRfM0lzWE9yZkZmRThEdjNxa0pKM0VPU3A2QjBMaUw0eDZzZ01lZnlUM0RPQWFWa1h0MGYwemRqUEQzMEQ0M3pEcTl6WlV3Q2VrOW5KM1BxVWZua0lGV1dLX24td3BMZDlQd3VURnlwT2M?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7319642154_m1b448e02a03301f1y1.html>
 
-### 宣战！民主党三记重拳砸向特朗普
+### 男子看周杰伦演唱会，散场找不到自己的电动车了，一按钥匙整片车都响了
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923538_m1d5ae1752033023lqz.html>
+
+### 到底是谁抢到了周杰伦演唱会的票？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811243211_m1d1961ccb03301fjd3.html>
+
+### 周杰伦三亚演唱会Day3连唱I Do等18首
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301y6gd.html>
+
+### 携蓝厂大炮增距镜拍周杰伦演唱会
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2030935042_790d9c0204001xxdk.html>
+
+### 降温下雪时躲进三亚海风，周杰伦演唱会三亚举办
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1212404030_p4843d13e02701i99o.html>
+
+### 特朗普称降息3个百分点能让美国赚20万亿美元，美媒测算省息远不及此
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-20 23:00
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yT282RWliZGUxTWd4LWJ3dFZQTFh2MXVuMUJ3M0ZKSHFfOXF4QzllU2hnbXQtMkVBcHNyTkJ2WjdTaG0yMnpNaWFNWGk?oc=5>
+- 时间: 2026-12-21 04:07
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xTVVZX2JaR0xRaGVDUU84UEswNWZUQU9NRzRMMERUTW84S2pJNnVhMUtiRU9ZUUxUQW9kMV9RMmFnOHF2MEk5dW5yQUluWjQyZVE?oc=5>
 
-### 特朗普迈入“跛脚鸭”任期 共和党人渐露反叛之势
+### 降息3个百分点十年收益20万亿美元？特朗普晒图施压美联储
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 21财经
+- 时间: 2026-12-21 05:10
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxOLU8tazlFT2Y1eTZhRndIUlRlV3lvSDVOWFRHbUlZQlRMT1BncXpJRVJFSHZKVUt6ZHVaaXNSU3NQcmRfLUYtNXpQMVowZTBVYTFPdDVDdnBoeDRybUtOQ1ptWXhBVHBnOTdZNUQyWUs2dE9BZXk1QlJhcUM5eWV2OUZLZGFjdG5LcGl6VA?oc=5>
+
+### 特朗普施压美联储：将利率降低3个百分点，未来十年内带来20万亿美元收益
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2026-12-21 05:10
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxQazRmaG15THp2VzJBWGM1NEFNLTN4YnhEY0xzX3dIRnc2YXlkMHBoZ000QjF3RVRMZnUzQTlnYlY3Ump6R050ZmsyR0lCcURDWHBSZ29WdDVnaHdTWTBGOUZjcERoUEotalRyU3V0Nmx1YkhzWHJYb2dvOTEtV2txRXl1YlNWSmRSWjFZbg?oc=5>
+
+### 特朗普政府拟提法律挑战 爱泼斯坦档案公开恐再推迟
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 联合早报
-- 时间: 2026-12-20 23:39
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE16SzdQN2RMSUZkWXQ2V1VqT1pvcllGbEhIWEo0RlN1WlNncmduOFFfMEtLMHFpMWgwY2syb3VSZGthd0Y0Z3ZzOF8xVzR6QXBNSVNhYUxnMXlFei1XUWtacXNzcGNzTE93VGJv?oc=5>
+- 时间: 2026-12-21 05:59
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE1iMHF3UjRYalBlNXd6VG44ZFJTOE1vM3IxWG5ya3JOLWVWWHpKVENMYW9PWWNESmJhODRrd2RweER1ZjBNTm5BWGUxSjVvZlVXTHRmdXV1MWctUGpRckExXzJlZ1ZLYkh5MGNj?oc=5>
+
+### 特朗普否决爱泼斯坦法案，美众议长：认同总统的担忧，但依然选择推翻否决
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-20 22:33
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDX1VaVmFsUGs4VDBHaGlPQXBaMkpueGRBWXlJS3JReG1uMDFNNWt2elhNRWE2WDF2cHZoSmFGU0JlOEJVT3VJX3U2SUw?oc=5>
+
+### 特朗普点名17人，宣称要打入“特朗普坟场”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-21 03:38
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5pbU56blFxcTk0N0JmZHg2ZUdYOGhKMFM3Y0hYSTRFSEdVanljUVVDalZ1Q2FVQmU0clV2bU9kUFp5cFl5MW94T1YtU1NfbEtLd2hhWHI4THRNY0ktWkpjU09YY3JzakdLUGVhUDRHckJ3YU0?oc=5>
 
 ### 特朗普称“芯片在中国台湾制造”，震动岛内
 
@@ -49,28 +115,40 @@
 - 来源: `googlenews`
 - 场馆: 新浪新闻_手机新浪网
 - 时间: 2026-12-20 10:43
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZExTMWV3Y2lvd1ByNzVyZ25kX2VRS3FURExRdFFqUGdmallibjQySk95S2lYOW44amYzRERqZi02eVdBNzRHTDJLaFNkSGdrM2phYWwxS1RYbGpTSnBrRXVXNEY5NjZiWWltVm1xaFpGT1FXYS13WFd4MG4wVk0?oc=5>
+- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHozWll5M29FUWhOajlRaHNSa0lkM3d5ekR2cHRfR2laRUhVVUZhRnNJX294VVduTjd3blZaTEZnMG8wc08wRGFCcmg1Z0NqXy02WndLRDFub25IOWRuRkJheUl5WHNBbjc1aFZsT05mUjlEaEoxa0FDNWxodDhrT1l3VUhGREtqVlYwaUppSE9KeW55eFpfZEFubXB5ZTlHY0V2SGhpSQ?oc=5>
 
-### [正午国防军事]特朗普暗示韩国应承担更多驻韩美军费用
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: CCTV节目官网
-- 时间: 2026-12-20 04:46
-- 链接: <https://news.google.com/rss/articles/CBMidkFVX3lxTE5kTU5EeFZsUVBBMDdPWUpYc0Q2ZlBoeXVRRFBfR285QnhKcGo4NTd6Wk1FbmlBZEhLOHhxVjBNRlhMNVE1bGYxM3pHTXFZZXhPZmg3eHJvVWV5ZHVOT0pJazhzeENuNFFsbUxXem5FeVlyeDluaEE?oc=5>
-
-### 特朗普：希望解雇美联储理事库克
+### 埃森科特据称拟与特朗普讨论制定共同应对伊朗的战略
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-21 00:39
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXpvTllKZzgyQi16bWdmVGQ1QzVTRmR1dFZya01KTlRfVVFwbk02NW01N0JXT3N4N3k3RHRwaWd0VVpoQVN1SnIwcU5uQWxsYzctSG9oWGhaRjQ3WG8yRGFObDNqVm9zdmtNc29zd0J4YnVXcUd5WmdFX0hIbnNyNF9tZ2J4cUJYbjhKTA?oc=5>
+- 场馆: 中国日报网
+- 时间: 2026-12-21 02:54
+- 链接: <https://news.google.com/rss/articles/CBMifEFVX3lxTE0wUVhUWWZLbTZsRXZMLVYwOGFIWHN6ODEzTzN0S3BlbnVfSktXWVgwX1c2Nms3aEZfS2YyYl9takZBS01oRk5BTFBhTlIwMndzaEVUcXBPejJSeWJDQTlmSkhQeHFrbDc1T1JhOUNNUmg3NGNPOFBmZTlsVzA?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-21 06:44  (17 条)
+
+- **王一博** | 王一博雪山探险大片发布，高山双板速降滑雪视觉震撼 <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u8pe.html>
+- **周杰伦** | 网友24小时极限往返看周杰伦三亚演唱会 <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301wexw.html>
+- **周杰伦** | 周杰伦演唱会点歌环节男子转身录像嘲讽博主 <https://k.sina.com.cn/article_7319642154_m1b448e02a03301f1y3.html>
+- **周杰伦** | 网红周杰伦演唱会劝阻站立遭辱骂落泪 <https://k.sina.com.cn/article_7319642154_m1b448e02a03301f1y1.html>
+- **周杰伦** | 男子看周杰伦演唱会，散场找不到自己的电动车了，一按钥匙整片车都响了 <https://k.sina.com.cn/article_7879923538_m1d5ae1752033023lqz.html>
+- **周杰伦** | 到底是谁抢到了周杰伦演唱会的票？ <https://k.sina.com.cn/article_7811243211_m1d1961ccb03301fjd3.html>
+- **周杰伦** | 周杰伦三亚演唱会Day3连唱I Do等18首 <https://k.sina.com.cn/article_7811057114_m1d19345da03301y6gd.html>
+- **周杰伦** | 携蓝厂大炮增距镜拍周杰伦演唱会 <https://k.sina.com.cn/article_2030935042_790d9c0204001xxdk.html>
+- **周杰伦** | 降温下雪时躲进三亚海风，周杰伦演唱会三亚举办 <https://k.sina.com.cn/article_1212404030_p4843d13e02701i99o.html>
+- **特朗普** | 特朗普称降息3个百分点能让美国赚20万亿美元，美媒测算省息远不及此 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xTVVZX2JaR0xRaGVDUU84UEswNWZUQU9NRzRMMERUTW84S2pJNnVhMUtiRU9ZUUxUQW9kMV9RMmFnOHF2MEk5dW5yQUluWjQyZVE?oc=5>
+- **特朗普** | 降息3个百分点十年收益20万亿美元？特朗普晒图施压美联储 <https://news.google.com/rss/articles/CBMijAFBVV95cUxOLU8tazlFT2Y1eTZhRndIUlRlV3lvSDVOWFRHbUlZQlRMT1BncXpJRVJFSHZKVUt6ZHVaaXNSU3NQcmRfLUYtNXpQMVowZTBVYTFPdDVDdnBoeDRybUtOQ1ptWXhBVHBnOTdZNUQyWUs2dE9BZXk1QlJhcUM5eWV2OUZLZGFjdG5LcGl6VA?oc=5>
+- **特朗普** | 特朗普施压美联储：将利率降低3个百分点，未来十年内带来20万亿美元收益 <https://news.google.com/rss/articles/CBMijAFBVV95cUxQazRmaG15THp2VzJBWGM1NEFNLTN4YnhEY0xzX3dIRnc2YXlkMHBoZ000QjF3RVRMZnUzQTlnYlY3Ump6R050ZmsyR0lCcURDWHBSZ29WdDVnaHdTWTBGOUZjcERoUEotalRyU3V0Nmx1YkhzWHJYb2dvOTEtV2txRXl1YlNWSmRSWjFZbg?oc=5>
+- **特朗普** | 特朗普政府拟提法律挑战 爱泼斯坦档案公开恐再推迟 <https://news.google.com/rss/articles/CBMia0FVX3lxTE1iMHF3UjRYalBlNXd6VG44ZFJTOE1vM3IxWG5ya3JOLWVWWHpKVENMYW9PWWNESmJhODRrd2RweER1ZjBNTm5BWGUxSjVvZlVXTHRmdXV1MWctUGpRckExXzJlZ1ZLYkh5MGNj?oc=5>
+- **特朗普** | 特朗普否决爱泼斯坦法案，美众议长：认同总统的担忧，但依然选择推翻否决 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDX1VaVmFsUGs4VDBHaGlPQXBaMkpueGRBWXlJS3JReG1uMDFNNWt2elhNRWE2WDF2cHZoSmFGU0JlOEJVT3VJX3U2SUw?oc=5>
+- **特朗普** | 特朗普点名17人，宣称要打入“特朗普坟场” <https://news.google.com/rss/articles/CBMic0FVX3lxTE5pbU56blFxcTk0N0JmZHg2ZUdYOGhKMFM3Y0hYSTRFSEdVanljUVVDalZ1Q2FVQmU0clV2bU9kUFp5cFl5MW94T1YtU1NfbEtLd2hhWHI4THRNY0ktWkpjU09YY3JzakdLUGVhUDRHckJ3YU0?oc=5>
+- **特朗普** | 特朗普称“芯片在中国台湾制造”，震动岛内 <https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHozWll5M29FUWhOajlRaHNSa0lkM3d5ekR2cHRfR2laRUhVVUZhRnNJX294VVduTjd3blZaTEZnMG8wc08wRGFCcmg1Z0NqXy02WndLRDFub25IOWRuRkJheUl5WHNBbjc1aFZsT05mUjlEaEoxa0FDNWxodDhrT1l3VUhGREtqVlYwaUppSE9KeW55eFpfZEFubXB5ZTlHY0V2SGhpSQ?oc=5>
+- **特朗普** | 埃森科特据称拟与特朗普讨论制定共同应对伊朗的战略 <https://news.google.com/rss/articles/CBMifEFVX3lxTE0wUVhUWWZLbTZsRXZMLVYwOGFIWHN6ODEzTzN0S3BlbnVfSktXWVgwX1c2Nms3aEZfS2YyYl9takZBS01oRk5BTFBhTlIwMndzaEVUcXBPejJSeWJDQTlmSkhQeHFrbDc1T1JhOUNNUmg3NGNPOFBmZTlsVzA?oc=5>
 
 ### 2026-12-21 00:52  (8 条)
 
