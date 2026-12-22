@@ -1,80 +1,124 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-21 23:12**
-- 本轮扫到 18188 条, 新增 **8** 条
+- 最近更新: **2026-12-22 04:01**
+- 本轮扫到 18201 条, 新增 **13** 条
 
 ---
 
-## 本轮新发现 (8 条)
+## 本轮新发现 (13 条)
 
-### 美国总统特朗普：房利美和房地美将匹配员工对特朗普账户的缴款。
+### 郝熠然新歌《想你就写信》由方文山周杰伦联手打造，成绩如何？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776406_1d5abd89606802zei6.html>
+
+### 周杰伦演唱会造型被指像黑啄木鸟
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2194868354_82d30882040026566.html>
+
+### 男子看周杰伦演唱会，散场找不到本人的电动车了，一按钥匙整片车都响了
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923507_m1d5ae173303303oj19.html>
+
+### 周杰伦三亚演唱会收官，尾场安可连唱16首歌
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7857201851_1d45362bb06801m5os.html>
+
+### 郝熠然新歌《想你就写信》由方文山周杰伦联手打造是真的吗？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7880068200_1d5b04c6806801tfrw.html>
+
+### 15号落地海口转场三亚，拜南山观音听周董演唱会
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811151966_m1d194b85e03301zzd8.html>
+
+### 特朗普图书馆基金会拟低价购入红十字会总部
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-21 19:44
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpSW15eDRsdUtuREVteDJxNkVXQjk4T1ZjVVE4U1kxLTNWM0NaUlNmYmVaTEQ4aUxPYmxfLVVOX2VLdHkzbHVxalo4OA?oc=5>
+- 场馆: 联合早报
+- 时间: 2026-12-22 03:06
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5mNTNYY3pNU3lMT3pMZTNJTkZ4LVpCTG1qOGF6a2REbG5xd2NYM3RfTVdZQmlSWFBHdlVJaEU5RE92MHZXZnVqXzl2Z25vMllWS0FETjNGV0U0OWtVeEFfdm5UazJHXzJKN2tB?oc=5>
 
-### 特朗普要求延长对中国干预美国大选调查 更多细节披露
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-21 17:12
-- 链接: <https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa0xKWVp4eEk1anpHUE5obGRjWFNlaE9wb2pNb092TDY3Y3ZsZ0VGbmFZdXgxb3d1TTA5akVlVjR3RzZrQTcxOEtEc21kRnJoUzV3THR5R0gtSE1VNHQ2QWdyWDQwb1JBR3doQndNSldibUdKZnNjWVlVVFhUTk1ELTg3X1hzTzhEeXdHWV9EVUNGN1BsZUxBRVIxOG9Kb3ZpZTdQdV9uVlQ4cHVieHVBWklQYlJrMFNzNjZDdjhDbmU3TUxJVUZBb1F4NVBHaFFfcGEzRUlDONIB2gFBVV95cUxPa0hBajRieDR0VEFJOTJHQlNiNWhKSTYwaTBiYk1DMnQ4aTNzaUxJVHVsbXpIMUw4dE1ZNmtycklyTS12NTh5c25RU1V1MVd6ek5QTUJ2eWJoNks0cDNIbUtCV3pzYmExQlZmeWtRb3JJYlM0SVlINk1mengxYjBiXzNkNGVaRmtta0lQcGowaHNHaXBUeEM4SFFUaTh6YUQxZTgzbnMzTGZHN2xyU1FtRU1OZ0d6dmRENWtBcXJVQzRBOHVlbGRmMHFpaTkyaHM3eVZfN19SSHlsQQ?oc=5>
-
-### 特朗普：已提交选举舞弊报告，发现“令人震惊的证据”
+### 印有特朗普肖像，47枚美国建国250周年纪念金币全数成交
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-20 23:01
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pcUtxVHBVN0FBcTF4VGlxY0FIcFRuUXZjVGU4U2lUMXZObmhQT0kwQ3NyZGVNR3B2ejJMN1Z2WmtKUGoya1A0RmZMYnA?oc=5>
+- 时间: 2026-12-21 14:44
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE43VGhpUVdNQm9uYTdqUm1kNU1ST0tEUnFTWVE3TzlVYXFTT0taYm14cUZvN1VpRXB3aG9CalkyNWw5cWYtSUNDWkNKRk8?oc=5>
 
-### VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-21 22:23
-- 链接: <https://news.google.com/rss/articles/CBMibEFVX3lxTFA1SF9EUGpRb25jMVNxQmVnTUtlQlA0M0dHSlZvVVkxX2FoUXY1SURCUl96Qm9BZDlvZTJsQTEybHhydWNKVEk3VFFqS0RjbGs1bXpLbzh3c3dQVmRKajJZdWFUcXRQS0dIVzMycw?oc=5>
-
-### 特朗普将与以色列新领导人艾森科特举行会谈
+### “我爱特朗普就像爱我爸，但他也干蠢事…这句，别引用”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-21 19:35
-- 链接: <https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXFEaG1USGdxcl9mU19JMVVnc1R2OXJRaVlvQUdOSnVzTVJpNWNWMkkwZzg0X28wbnRtN1l2QVQxdEZHaWtnTFZXUFZmV2k4SWhyTzdtQlh2SDY3VzFLcnp2cWtzaF80YndDWXotSFZGMXJJM2tDWXl6cS1fd3pnWVAzekVNZGdXcWlLM25uNWJkYTRsTW5vYlFTY3E5cG1ZOURta1l30gGoAUFVX3lxTE1DNUgzSjBfUktrUjA4UFBqQk1HMk1ycDlEd2x6aktzMEVpaVN1UHZFNGs0eWtzOTdEdnM1WlpFSHNLY1lUY0hqNXAwVlBERGpjUmpCWVZrZlJnYkk3dnAzTmFLQ3NKMm0wVjlWOFMxX0JzWThXTTB5YkZ5MVBmNDNTclZ4RmNmMVhabzlnbkZRbFZWd2Z5LTdfWnVxdThJdS1pZWVVY3RqTg?oc=5>
+- 场馆: 观察者网
+- 时间: 2026-12-22 00:24
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1ENnNreEpaVTBJLUZxMmNyQlhNYVV0MkNuYkhGNklxeGF1WnpvZkdNZnF6TTk0aHpBaE93NnpqSnhYMnFrQm1QVkU5aTJzaFI2M0tNYXVNTmFZOWlWVDJLdWtOR19ReWNjQktOWjEtY2NUUTA?oc=5>
 
-### 总台记者观察丨以总理访美寻求调整美以关系 恢复沟通
+### 特朗普芯片“这堂课”上得好！台当局面如死灰！
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-21 20:14
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE12WmMyYnZ4ODlwM2NkMV95b3Z6VHFHYTZRcFphd1Vob0t4Y0xtRzQxdW9UalZnaUZ0NEtsTEN4dFJNaVNTWHZQcllKRmNrVGg3Ymc?oc=5>
+- 场馆: 风闻
+- 时间: 2026-12-21 00:41
+- 链接: <https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tQkVvNkFDdzh0RTl2dHpFc1gwaWFmLUlaZUFFcVpKUUVaUGZtOHEzdHlrUEMyd2JrNnVtZGg4dFpSalBzb3lmQV9zcDVJeW50OEZrVlNIMkNuM00?oc=5>
 
-### 美国第一夫人梅拉尼娅怒斥：请你自重，为把我当成幼稚政治把戏里的棋子而道歉
+### 50%关税大限临近，加拿大等待“靴子落地”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪军事
+- 时间: 2026-12-22 00:58
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE82UGFYcDEwbkRnV2ttblJkYV8yRzkxdlBUWlZobTZ5bXVxbEZSOUZpLXhlTVNFLXdFdTFjcEVzcENLbUo2d25TRVBfVjc3MDdxQTF2ZWhua3FIQVd6ZkQ5T2htaWtwcF8yX2pNanNXWU10SzA?oc=5>
+
+### 抓住最后时间窗口，共和党一口气通过100多名特朗普的人选
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-21 01:35
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHSzRvQm5kcjVtZ3ZCSXRrUFZrOEp1ck5xVER6Wkg4bmFIVV8xUnNjWEo0blZPUXEyY2FHOG42dzJ4MFBUaTZRS2EteC1fVF9CdlE?oc=5>
+
+### 特朗普：已把共和党内的反对者打入“特朗普坟场”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-21 06:19
-- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkZIbjZOMndhSmEyQ3hRdHpiVXJuSGFScEp3OFZtOVlFaUhFTHRHM24tcElGT0lXT0RzR0R1VE1mczRGdURSUUhDcFFGNlpwa3ZQVDJlUGhLRWh0UjJRb2JjV05CenRCcW91YkFEdGt5NTFoSDVSNlZNbTVHMzFtR0tDMA?oc=5>
-
-### 美参议院通过修订版网联汽车安全法案，中国汽车或面临15年美国市场禁令
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 虎嗅网
-- 时间: 2026-12-21 11:01
-- 链接: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE55Q0pfZDZBYWlPSVI5NDJJQzQ2eUhUeHJoRXdPWHZqU0hnSkFUZ3hBcFJDYlEyZlp5Q1R4RzNXdk55R3dLWlR1M0lqN01NREZ5bDNEZw?oc=5>
+- 时间: 2026-12-21 01:52
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE5Ocjg0Z3dXZ2t1MHV1blJSaGFhcmxySHhfTFVoMUs4b1JsQWVrbWlUbkJRYzZjc1hzZXNyVDczNGJNTl9BeXBiRjJtdnhZYk1LVnJRLUhyMDl4OGs0U2kteWF3LUtveW1hWFZVNGN6aDk2UzNvTGF4SA?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-22 04:01  (13 条)
+
+- **周杰伦** | 郝熠然新歌《想你就写信》由方文山周杰伦联手打造，成绩如何？ <https://k.sina.com.cn/article_7879776406_1d5abd89606802zei6.html>
+- **周杰伦** | 周杰伦演唱会造型被指像黑啄木鸟 <https://k.sina.com.cn/article_2194868354_82d30882040026566.html>
+- **周杰伦** | 男子看周杰伦演唱会，散场找不到本人的电动车了，一按钥匙整片车都响了 <https://k.sina.com.cn/article_7879923507_m1d5ae173303303oj19.html>
+- **周杰伦** | 周杰伦三亚演唱会收官，尾场安可连唱16首歌 <https://k.sina.com.cn/article_7857201851_1d45362bb06801m5os.html>
+- **周杰伦** | 郝熠然新歌《想你就写信》由方文山周杰伦联手打造是真的吗？ <https://k.sina.com.cn/article_7880068200_1d5b04c6806801tfrw.html>
+- **周杰伦** | 15号落地海口转场三亚，拜南山观音听周董演唱会 <https://k.sina.com.cn/article_7811151966_m1d194b85e03301zzd8.html>
+- **特朗普** | 特朗普图书馆基金会拟低价购入红十字会总部 <https://news.google.com/rss/articles/CBMia0FVX3lxTE5mNTNYY3pNU3lMT3pMZTNJTkZ4LVpCTG1qOGF6a2REbG5xd2NYM3RfTVdZQmlSWFBHdlVJaEU5RE92MHZXZnVqXzl2Z25vMllWS0FETjNGV0U0OWtVeEFfdm5UazJHXzJKN2tB?oc=5>
+- **特朗普** | 印有特朗普肖像，47枚美国建国250周年纪念金币全数成交 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE43VGhpUVdNQm9uYTdqUm1kNU1ST0tEUnFTWVE3TzlVYXFTT0taYm14cUZvN1VpRXB3aG9CalkyNWw5cWYtSUNDWkNKRk8?oc=5>
+- **特朗普** | “我爱特朗普就像爱我爸，但他也干蠢事…这句，别引用” <https://news.google.com/rss/articles/CBMic0FVX3lxTE1ENnNreEpaVTBJLUZxMmNyQlhNYVV0MkNuYkhGNklxeGF1WnpvZkdNZnF6TTk0aHpBaE93NnpqSnhYMnFrQm1QVkU5aTJzaFI2M0tNYXVNTmFZOWlWVDJLdWtOR19ReWNjQktOWjEtY2NUUTA?oc=5>
+- **特朗普** | 特朗普芯片“这堂课”上得好！台当局面如死灰！ <https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tQkVvNkFDdzh0RTl2dHpFc1gwaWFmLUlaZUFFcVpKUUVaUGZtOHEzdHlrUEMyd2JrNnVtZGg4dFpSalBzb3lmQV9zcDVJeW50OEZrVlNIMkNuM00?oc=5>
+- **特朗普** | 50%关税大限临近，加拿大等待“靴子落地” <https://news.google.com/rss/articles/CBMic0FVX3lxTE82UGFYcDEwbkRnV2ttblJkYV8yRzkxdlBUWlZobTZ5bXVxbEZSOUZpLXhlTVNFLXdFdTFjcEVzcENLbUo2d25TRVBfVjc3MDdxQTF2ZWhua3FIQVd6ZkQ5T2htaWtwcF8yX2pNanNXWU10SzA?oc=5>
+- **特朗普** | 抓住最后时间窗口，共和党一口气通过100多名特朗普的人选 <https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHSzRvQm5kcjVtZ3ZCSXRrUFZrOEp1ck5xVER6Wkg4bmFIVV8xUnNjWEo0blZPUXEyY2FHOG42dzJ4MFBUaTZRS2EteC1fVF9CdlE?oc=5>
+- **特朗普** | 特朗普：已把共和党内的反对者打入“特朗普坟场” <https://news.google.com/rss/articles/CBMieEFVX3lxTE5Ocjg0Z3dXZ2t1MHV1blJSaGFhcmxySHhfTFVoMUs4b1JsQWVrbWlUbkJRYzZjc1hzZXNyVDczNGJNTl9BeXBiRjJtdnhZYk1LVnJRLUhyMDl4OGs0U2kteWF3LUtveW1hWFZVNGN6aDk2UzNvTGF4SA?oc=5>
 
 ### 2026-12-21 23:12  (8 条)
 
