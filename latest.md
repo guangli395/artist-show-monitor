@@ -1,136 +1,160 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-22 11:54**
-- 本轮扫到 18217 条, 新增 **16** 条
+- 最近更新: **2026-12-22 18:37**
+- 本轮扫到 18234 条, 新增 **17** 条
 
 ---
 
-## 本轮新发现 (16 条)
+## 本轮新发现 (17 条)
 
-### 祝贺肖战、王一博拿下EMV全球媒体曝光价值第一和第二名的好成绩！
+### 王一博雪邦12小时耐力赛 VSR车队发布花絮
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301y7et.html>
+- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301whl2.html>
 
-### 郝熠然的新歌《想你就写信》由方文山和周杰伦联手打造，市场反响如何？
+### 蔡徐坤新歌Hugme奔跑吧舞台首秀
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879924009_m1d5ae192903301iohv.html>
+
+### 2026年飞15万公里穿越北极与科切拉，蔡徐坤华晨宇演唱会定格
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033020ten.html>
+
+### 又有逃犯去看周杰伦演唱会时被抓
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776406_1d5abd89606802zf3s.html>
+- 链接: <https://k.sina.com.cn/article_5822812020_m15b110f7405301o1ii.html>
 
-### 郝熠然新歌《想你就写信》由方文山周杰伦联手创作是真的吗？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776406_1d5abd89606802zex6.html>
-
-### 周杰伦演唱会戒断中 补发几条点歌环节的视频 四舍五入等于我和他合唱过了
+### 逃犯去看周杰伦演唱会路上被抓
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301y7y2.html>
+- 链接: <https://k.sina.com.cn/article_1887790981_m7085678505301ey3x.html>
 
-### 纽约时报评论：中期选举否定特朗普，但他仍无视民意
+### 回应关于三亚演唱会
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-21 13:12
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zWWdVS0RXRUZFdzhCSF9WdGs3ZlB5OXR6ZGFfMEhuUXpyWDBNLXBBbE9BVFhtenpXRGo3YmNpWkN5SllGcEx0SHEwRFNJQVJQS1E?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wri9.html>
 
-### 特朗普，开了“爱告状的她”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-21 22:57
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jR25aSDRBdTZqdDFzXzhzYnV2dVBaSlVJRGdtbTNpMnBGMzBjeWczTWprLXRXRU9mZmNCUks3aHJjWGZmc2VwTWt4eU4?oc=5>
-
-### 特朗普政府斥资100亿美元入股42家企业，规模二战后罕见
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-22 07:59
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iUnBhMndjbFk1WU0wTkd3azA2UTlsWm1TU3JBbklYalBlZzZNUDN4TlZmNUt6a3hlRmFhVVZlMUh3SUJNZDM4QlZUaGQzeV9qN2RlSzgtZlNzMmhQdmV4Sg?oc=5>
-
-### 据华盛顿邮报，特朗普......_7x24快讯_新浪财经
+### 美国总统特朗普表示，特朗普图书馆及博物馆刚刚签署合同，购买紧邻白宫的美国红十字会大楼。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 手机新浪网
-- 时间: 2026-12-21 23:57
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BeEdrYnV5eW5oWE5XWkxSWGlVN0RQS2pLd1p0ZE05eFgzNUxJcUh4TmhtV1pGZThNY1MxbkwxU0hnYTdkWDJvaGlTSQ?oc=5>
+- 时间: 2026-12-22 16:45
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE5meWVWSkFjSVdSMk5SdW50S3ZEdDQ5ZFJfTVBTd1NNUWttcVBtbzlCeVlaUjNPT1NQcG5jMV9ad0RReXNhOVJLMXg3OA?oc=5>
 
-### 伊朗僵局、盟友不满、中国难题：美国外交“灾难之年”？
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 纽约时报中文网
-- 时间: 2026-12-22 03:44
-- 链接: <https://news.google.com/rss/articles/CBMidkFVX3lxTE1XbXh0ZGw4Z1BzVktqMGZKQWNYVzZDT1lSNy1uSUxYVlVEbUQ4NElWSmlUR1l6Nl81RFZfR2JpWXQwQW8tVE9nb3ozV3M5enlzdG90RXlILWExSlBZWjRoMm1kb1VDZ2ZaRndXVHlCT3JWX1IyUGc?oc=5>
-
-### 特朗普首次会见以色列新总理 中东议题成焦点
+### 未来的特朗普博物馆正收购红十字会总部大楼 民主党震惊
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: RFI
-- 时间: 2026-12-22 10:03
-- 链接: <https://news.google.com/rss/articles/CBMi0AJBVV95cUxQbkpjNGJCdDc2ZklLRHNPUE5rSXI4RDNHMi1UR2h1UWlDd2g1ZWhHSmE3Zm0wUDktRmFMS2FaR0ZPQnI4TkRkejU5WE9pNUtIeEhpUDNCT3BqemNkTkxWSUd1Z3dQc3JJU1N3MDNSblBnaWRza2lTNzdobEQwZUhsc3kzQ3BQRzUxMGR5aVhEcV95SUZjZVVVODNOWmFKSVc5Zm1EZ0YxWGo2aW5ab2x1ZjJHYllCWnNNU2xEN25ZV29LSnlELWxiQXoxazJaUTJ0UTJTTzdxdEZIYUFSVXpzMXhkakpSeXVvLUZvMWx3NWtqQ1JlLW9iTWVicjl2czR5bnZ6UVBrdUZDVzdjajJWdDdGV01naTM3NlFad1lKa2FhMG5mYV9qVmtCSlVKc2JuaXdtLXU1OWpQa21IUDhxd1NwU0ZwcVBzeGhxb19obUU?oc=5>
+- 时间: 2026-12-22 17:41
+- 链接: <https://news.google.com/rss/articles/CBMijANBVV95cUxNZVcxMmlUTFpEeVczS251UTJDTkpGTnNXSUh5ZTg5REhXTEJNNzEzLWVTU3N6blpPOW5ZSzNOWDl1dkNwQVh1Q3B5eWxXV0psQkQ1eGpyRFlhM3dWNjg2ZFJkSEc1UGFkR080V1g4RTVJUXRNaGhJckF6cGlpYlZyWjg0SWRZQ3lVaWNodnBJSjdjQ0xiYURRZ181cTdQWEhFSWQycHhBVGo3eG1KYmdGV0tUMWNTeDZuTXRFV0lleFU2T3owN0RWNmpqcjhHY0xES0Zzd3lrTkZWUDVaZ2lTbTVJcURrd19pMlIwQXIxNHlYbTAzWGI1aVpkZUxvTFVyQUVfVjJCdUdVZExlWmliand1RnNvanJJTzVkLWZUUVhxb1JSQmZNZ2pPSnItVDJzckZOaVlNWkNkc2FwTlpDU2JYVWgxSlVEYTdUSnRFMlNienVaTE9BcV81ckRKNWVNWnJxZDJGRXR0a1h1MVV0b3FhalJsNDB2OTYxaTB6MHNqZF9iRDRWZGNRQjA?oc=5>
 
-### 以色列新总理首次访美见特朗普：推动加沙和平计划 否认叫停对伊打击
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-22 01:25
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KUzNNb1ZRbnNoTG4weWllNXVBSktLaTdiUUNiajAweW1ZWXFIbFZ3RlMwV25FYmtkWU8xMHM2WHhiY1c4M3JYSWtKbksybHpDQ0E?oc=5>
-
-### 特朗普宣布对进口无烟煤征收100%关税
+### 习特会晤六天后美方仍未发通报 美前官员批外交失职
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 联合早报
-- 时间: 2026-12-22 01:03
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5TYllyUjItMy1JckQ2S2ZmUHhKVFhiRWgzeHczVUpCMzBmekdYejFfMXZPMHNKZFl4U2dEaU8td3ZJV3dHcDdSTWZiRHBYZHI2dFpZbG1VbzZzYVpJMVN1a3FsNmItSU0xa2lZ?oc=5>
+- 时间: 2026-12-22 13:41
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE40aFN3VUlBRDlDbW9kOGpzSUZQa0Zsc1Uzc09WakhlcC11V3hmVTJ2bXpVQUFtSnM5M0R6aHlXMkduVFpyZFV1YkZHUVFMNlpDeTRQcVY3dzAxNXlvemxfazVRNUs2TGF0dEkw?oc=5>
 
-### 芯片出口法案送交Trump总统，“视同出口”罚款提高- 移民分析
+### 特朗普笑称“用优步代替特勤局专车” 优步CEO幽默回应
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2026-12-22 05:39
+- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUJQMnBJRmgzV1FtRGVKTDFYdWVQeWFIYjlVeHNGTjh5OEFyQ2h0cGFKOWJDcFVwRnFnTnZ2NGtFaXdPT3VKcTk0bDRhMUxqamJZTEtwNWZXakZlSjQ3THpaZTRBTXNMN0kzTzlaLS15eXlDSVZpT1RjeXc1dFBidEdncDNwVWg2?oc=5>
+
+### 特朗普女婿被曝发最后通牒要求欧与俄谈妥，否则美国就不考虑在俄乌冲突结束后向乌克兰提供安全保障
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 每日经济新闻
+- 时间: 2026-12-22 15:09
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TRy1tV3BVVnltXzlhNHNqdElraDVPcWJYNTV3eHNPU20zQXBjTGZwbXdhYnp5cGlqTEJjN1ZqMXpjcXRxd1k5U0pSWmIxUERhdXgyQzh1LVBjV1UyUGxaeFQxNVZNZw?oc=5>
+
+### 特朗普女婿：欧洲若谈不拢俄欧框架 美国就不给乌安全保障
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-22 02:54
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Z2FJMTBWcVBXbmQzd1RMR2xzMmcxQnNjdXhucF9SQWlDTW9TVWhYUXVDV0NpS3htNE95RkxpbFNUSU5IWExUZFJlQkw?oc=5>
+
+### 普京乐见特朗普最新和平方案，欧洲却深感不安
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 华尔街日报中文网
+- 时间: 2026-12-21 02:35
+- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2dYN045MXF1VXliU0loRjJsYzdtbURMOGEzdXR6WjQ3VEJWVFdROTRXUXlsSF9IYnFUa0tYMU9nZTFTTDBOSEd5T1V2N2NxbWtOb3l1TXBJZTJGQ3JMc2lOLXlmbWhEVFI5RENsOVl4Q05NMTU2bUZtYmNWZjBGRQ?oc=5>
+
+### 从伊朗到叙利亚，艾森科特在与特朗普的首次会晤中寻求重启美以关系。
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: immigration-analytics.com
-- 时间: 2026-12-22 07:06
-- 链接: <https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFZLWXRNRWNOQUphdndRcVhHajM2a2lWV1RNeUtKa2NrVEoyRGkwOXRVaUNNbXR1eDRsdjJqU0NDM0VzcE5PYzF2dG5ZeTQ4ZTBtbXFKWjhhSkxXQWcwY0k2dHdIaWlWeXIzMVBfeXFVRGJPbzdmTE5fRmtFTFp5VmlFbjRBOEdnQnpBTnVHdXZkdjJt?oc=5>
+- 场馆: Al-Monitor
+- 时间: 2026-12-22 15:05
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE11MWtLeEJ2Z3FiOG5TM3FiVEdHVk1lcGp6OEFpcUtsaWkxd0hTOFhqeGl3RDVXQ2YwbnN4aF9qX3J3M25kX2dQRERpWjdaOUZvSVRscEFmT3I2SlNRV1FWMnlFck50Zw?oc=5>
 
-### SpaceX股份周一进入Trump Accounts 较预期提早
+### 美国祭出“史上最严”对华芯片出口法规，台湾厂商为合规切割“灰色订单”
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: AASTOCKS.com
+- 场馆: 美国之音
+- 时间: 2026-12-22 16:16
+- 链接: <https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU2tXQ0YtaFRFZEdXYmV1bC1RcFhMOE5sMy1PTnZVdHZnb2hHUlN6YUx0blJtNXVtY3B0R29tZUZ5UW8wRFZFNVRIdmR0cTJsdFlxcE9oc2Q0aF82eGxXc3dhY3U4dWtaRjdPei1QVEJ2RHhwN3NvUE9JUUFFeEJqVXRIcmNxU2VrMmJaaExsdTNibjNCNjE2QmxuWlpVTl90aUk0WjNENmdONDBJekRrNC1fSmZVTDZFc01wSy11R1BROTdRa2ZqbnJpYzZidHFKWV9aUjF6OWJyUjNlelJkRWhkcXNtdU9TUFdnNHFtX2ZOaFXSAfYBQVVfeXFMTzRibXVFY1dxYUZ4M0V0RzRZcmNCMGhlY1BjV0xMNGJJdWNvMU82dFJ0dUVBeE1TMG1pNC1PM1REb210YmV4NGNVSTBXZTlNdUpSOEg1cW01V25TNDk0d0ZKM1F1b1B3anU4aGJ0elAtNWlUZTFMV0YyMnlmdWdyLWdUTF9CRWMxM0NJX0pjYUxfdVBGRm9NaVFjTk5pdmtMZmluVjZJRGpGUlczUmxTNUtYazdlYVBQUzZUdDdRaTAyU0hfUGlrQllaWkZxcGpXME9rcEllV1BGT0l6cEZDYTBUcTlodDBVQmpLRmMxSnB6TTMtZ3p3?oc=5>
+
+### Bank of Trump价格、TRUMPBANK价格、实时图表和市值
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: Coinbase
+- 时间: 2026-12-21 22:32
+- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTFB2OHN4RmxOVDl1cV9vcVdmVTcwM19kNEk4bkVvRUxhRm92N2xHLUNUZ2R5LUZ0N0RsMzFiZVVYNTJUNWtUd2Q5d05qaWd0RUVYc3VZM1Z6UWR1VFhfZUdmZ01DaGxUQ1pHUHpCQk9KQQ?oc=5>
+
+### SpaceX股份周一进入Trump Accounts 较预期提早美股US Stocks Quote - 外围新闻内容Golbal News Content
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: AAstocks
 - 时间: 2026-12-22 02:19
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTFA2UndWX2hFcnk3bDVCZkxHbF9rN1NubXBBMng5SlB2dnpmbnY5M3AzbGt6N3U3U1AzcGVhN2xrOE1aaFRLY1Z1YldXZHF4Wk9YZWV0X3FvelFmYWN2Q3l5c2JrQ2cwTlluUFFXdEdZbEM?oc=5>
-
-### America Business Forum 在迈阿密闭幕：Trump 谈投资，Milei 谈自由，Bessent 谈增长，Shakira 宣布哥伦比亚33 所学校重建计划
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 美通社
-- 时间: 2026-12-22 11:17
-- 链接: <https://news.google.com/rss/articles/CBMibkFVX3lxTFBOeG5BNHBFdmNNRVdTbXJoY3lnM09vSDUxb1FRWnM0Um1WXzZhQkZNMkk5ZE5odm1TTFBzclYwWGlXd29VQVVZRm5iOHZURGZqcnYzQkx1UDVRYk1uMXBHZFd5NlRXRHZDTEMtNE53?oc=5>
-
-### 马斯克赠股到账！920万儿童账户获SpaceX股票 特朗普致谢
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 东方财富
-- 时间: 2026-12-22 00:52
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE50c2MxQl9rNVlnOXZsdk04TjVIQ2ptWDZPeVVSck1rNkpQTjNhUTBuR1lrcjdhYnNJeG53MGZsa0tTTzhTb19CSkJRNDNobG9BTDZvSnd1bG9sLW1SblNlVQ?oc=5>
+- 链接: <https://news.google.com/rss/articles/CBMiiwFBVV95cUxQazg0S3lHTHM4Q2R0Z1hINnkzZElEUnphYzlZd0YyUHF5SHFrQmdKUC1ZUlFtbWx5TElqTUJLTERBdV9tMFN3Mmo3ZDVfZ0YwYkZuVmgtdGsxVzNzbEZGbnV2SHBkUGhzX1FhQmRpOWhUX09WVW1KOEFFS09hMUFkNU9JLVVGcmhYbnhz?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-22 18:37  (17 条)
+
+- **王一博** | 王一博雪邦12小时耐力赛 VSR车队发布花絮 <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301whl2.html>
+- **蔡徐坤** | 蔡徐坤新歌Hugme奔跑吧舞台首秀 <https://k.sina.com.cn/article_7879924009_m1d5ae192903301iohv.html>
+- **蔡徐坤** | 2026年飞15万公里穿越北极与科切拉，蔡徐坤华晨宇演唱会定格 <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033020ten.html>
+- **周杰伦** | 又有逃犯去看周杰伦演唱会时被抓 <https://k.sina.com.cn/article_5822812020_m15b110f7405301o1ii.html>
+- **周杰伦** | 逃犯去看周杰伦演唱会路上被抓 <https://k.sina.com.cn/article_1887790981_m7085678505301ey3x.html>
+- **周杰伦** | 回应关于三亚演唱会 <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002wri9.html>
+- **特朗普** | 美国总统特朗普表示，特朗普图书馆及博物馆刚刚签署合同，购买紧邻白宫的美国红十字会大楼。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE5meWVWSkFjSVdSMk5SdW50S3ZEdDQ5ZFJfTVBTd1NNUWttcVBtbzlCeVlaUjNPT1NQcG5jMV9ad0RReXNhOVJLMXg3OA?oc=5>
+- **特朗普** | 未来的特朗普博物馆正收购红十字会总部大楼 民主党震惊 <https://news.google.com/rss/articles/CBMijANBVV95cUxNZVcxMmlUTFpEeVczS251UTJDTkpGTnNXSUh5ZTg5REhXTEJNNzEzLWVTU3N6blpPOW5ZSzNOWDl1dkNwQVh1Q3B5eWxXV0psQkQ1eGpyRFlhM3dWNjg2ZFJkSEc1UGFkR080V1g4RTVJUXRNaGhJckF6cGlpYlZyWjg0SWRZQ3lVaWNodnBJSjdjQ0xiYURRZ181cTdQWEhFSWQycHhBVGo3eG1KYmdGV0tUMWNTeDZuTXRFV0lleFU2T3owN0RWNmpqcjhHY0xES0Zzd3lrTkZWUDVaZ2lTbTVJcURrd19pMlIwQXIxNHlYbTAzWGI1aVpkZUxvTFVyQUVfVjJCdUdVZExlWmliand1RnNvanJJTzVkLWZUUVhxb1JSQmZNZ2pPSnItVDJzckZOaVlNWkNkc2FwTlpDU2JYVWgxSlVEYTdUSnRFMlNienVaTE9BcV81ckRKNWVNWnJxZDJGRXR0a1h1MVV0b3FhalJsNDB2OTYxaTB6MHNqZF9iRDRWZGNRQjA?oc=5>
+- **特朗普** | 习特会晤六天后美方仍未发通报 美前官员批外交失职 <https://news.google.com/rss/articles/CBMia0FVX3lxTE40aFN3VUlBRDlDbW9kOGpzSUZQa0Zsc1Uzc09WakhlcC11V3hmVTJ2bXpVQUFtSnM5M0R6aHlXMkduVFpyZFV1YkZHUVFMNlpDeTRQcVY3dzAxNXlvemxfazVRNUs2TGF0dEkw?oc=5>
+- **特朗普** | 特朗普笑称“用优步代替特勤局专车” 优步CEO幽默回应 <https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUJQMnBJRmgzV1FtRGVKTDFYdWVQeWFIYjlVeHNGTjh5OEFyQ2h0cGFKOWJDcFVwRnFnTnZ2NGtFaXdPT3VKcTk0bDRhMUxqamJZTEtwNWZXakZlSjQ3THpaZTRBTXNMN0kzTzlaLS15eXlDSVZpT1RjeXc1dFBidEdncDNwVWg2?oc=5>
+- **特朗普** | 特朗普女婿被曝发最后通牒要求欧与俄谈妥，否则美国就不考虑在俄乌冲突结束后向乌克兰提供安全保障 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TRy1tV3BVVnltXzlhNHNqdElraDVPcWJYNTV3eHNPU20zQXBjTGZwbXdhYnp5cGlqTEJjN1ZqMXpjcXRxd1k5U0pSWmIxUERhdXgyQzh1LVBjV1UyUGxaeFQxNVZNZw?oc=5>
+- **特朗普** | 特朗普女婿：欧洲若谈不拢俄欧框架 美国就不给乌安全保障 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Z2FJMTBWcVBXbmQzd1RMR2xzMmcxQnNjdXhucF9SQWlDTW9TVWhYUXVDV0NpS3htNE95RkxpbFNUSU5IWExUZFJlQkw?oc=5>
+- **特朗普** | 普京乐见特朗普最新和平方案，欧洲却深感不安 <https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2dYN045MXF1VXliU0loRjJsYzdtbURMOGEzdXR6WjQ3VEJWVFdROTRXUXlsSF9IYnFUa0tYMU9nZTFTTDBOSEd5T1V2N2NxbWtOb3l1TXBJZTJGQ3JMc2lOLXlmbWhEVFI5RENsOVl4Q05NMTU2bUZtYmNWZjBGRQ?oc=5>
+- **Trump** | 从伊朗到叙利亚，艾森科特在与特朗普的首次会晤中寻求重启美以关系。 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE11MWtLeEJ2Z3FiOG5TM3FiVEdHVk1lcGp6OEFpcUtsaWkxd0hTOFhqeGl3RDVXQ2YwbnN4aF9qX3J3M25kX2dQRERpWjdaOUZvSVRscEFmT3I2SlNRV1FWMnlFck50Zw?oc=5>
+- **Trump** | 美国祭出“史上最严”对华芯片出口法规，台湾厂商为合规切割“灰色订单” <https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU2tXQ0YtaFRFZEdXYmV1bC1RcFhMOE5sMy1PTnZVdHZnb2hHUlN6YUx0blJtNXVtY3B0R29tZUZ5UW8wRFZFNVRIdmR0cTJsdFlxcE9oc2Q0aF82eGxXc3dhY3U4dWtaRjdPei1QVEJ2RHhwN3NvUE9JUUFFeEJqVXRIcmNxU2VrMmJaaExsdTNibjNCNjE2QmxuWlpVTl90aUk0WjNENmdONDBJekRrNC1fSmZVTDZFc01wSy11R1BROTdRa2ZqbnJpYzZidHFKWV9aUjF6OWJyUjNlelJkRWhkcXNtdU9TUFdnNHFtX2ZOaFXSAfYBQVVfeXFMTzRibXVFY1dxYUZ4M0V0RzRZcmNCMGhlY1BjV0xMNGJJdWNvMU82dFJ0dUVBeE1TMG1pNC1PM1REb210YmV4NGNVSTBXZTlNdUpSOEg1cW01V25TNDk0d0ZKM1F1b1B3anU4aGJ0elAtNWlUZTFMV0YyMnlmdWdyLWdUTF9CRWMxM0NJX0pjYUxfdVBGRm9NaVFjTk5pdmtMZmluVjZJRGpGUlczUmxTNUtYazdlYVBQUzZUdDdRaTAyU0hfUGlrQllaWkZxcGpXME9rcEllV1BGT0l6cEZDYTBUcTlodDBVQmpLRmMxSnB6TTMtZ3p3?oc=5>
+- **Trump** | Bank of Trump价格、TRUMPBANK价格、实时图表和市值 <https://news.google.com/rss/articles/CBMib0FVX3lxTFB2OHN4RmxOVDl1cV9vcVdmVTcwM19kNEk4bkVvRUxhRm92N2xHLUNUZ2R5LUZ0N0RsMzFiZVVYNTJUNWtUd2Q5d05qaWd0RUVYc3VZM1Z6UWR1VFhfZUdmZ01DaGxUQ1pHUHpCQk9KQQ?oc=5>
+- **Trump** | SpaceX股份周一进入Trump Accounts 较预期提早美股US Stocks Quote - 外围新闻内容Golbal News Content <https://news.google.com/rss/articles/CBMiiwFBVV95cUxQazg0S3lHTHM4Q2R0Z1hINnkzZElEUnphYzlZd0YyUHF5SHFrQmdKUC1ZUlFtbWx5TElqTUJLTERBdV9tMFN3Mmo3ZDVfZ0YwYkZuVmgtdGsxVzNzbEZGbnV2SHBkUGhzX1FhQmRpOWhUX09WVW1KOEFFS09hMUFkNU9JLVVGcmhYbnhz?oc=5>
 
 ### 2026-12-22 11:54  (16 条)
 
