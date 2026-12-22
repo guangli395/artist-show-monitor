@@ -1,108 +1,155 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-22 04:01**
-- 本轮扫到 18201 条, 新增 **13** 条
+- 最近更新: **2026-12-22 11:54**
+- 本轮扫到 18217 条, 新增 **16** 条
 
 ---
 
-## 本轮新发现 (13 条)
+## 本轮新发现 (16 条)
 
-### 郝熠然新歌《想你就写信》由方文山周杰伦联手打造，成绩如何？
+### 祝贺肖战、王一博拿下EMV全球媒体曝光价值第一和第二名的好成绩！
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301y7et.html>
+
+### 郝熠然的新歌《想你就写信》由方文山和周杰伦联手打造，市场反响如何？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776406_1d5abd89606802zei6.html>
+- 链接: <https://k.sina.com.cn/article_7879776406_1d5abd89606802zf3s.html>
 
-### 周杰伦演唱会造型被指像黑啄木鸟
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2194868354_82d30882040026566.html>
-
-### 男子看周杰伦演唱会，散场找不到本人的电动车了，一按钥匙整片车都响了
+### 郝熠然新歌《想你就写信》由方文山周杰伦联手创作是真的吗？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923507_m1d5ae173303303oj19.html>
+- 链接: <https://k.sina.com.cn/article_7879776406_1d5abd89606802zex6.html>
 
-### 周杰伦三亚演唱会收官，尾场安可连唱16首歌
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7857201851_1d45362bb06801m5os.html>
-
-### 郝熠然新歌《想你就写信》由方文山周杰伦联手打造是真的吗？
+### 周杰伦演唱会戒断中 补发几条点歌环节的视频 四舍五入等于我和他合唱过了
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7880068200_1d5b04c6806801tfrw.html>
+- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301y7y2.html>
 
-### 15号落地海口转场三亚，拜南山观音听周董演唱会
+### 纽约时报评论：中期选举否定特朗普，但他仍无视民意
 
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811151966_m1d194b85e03301zzd8.html>
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-21 13:12
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zWWdVS0RXRUZFdzhCSF9WdGs3ZlB5OXR6ZGFfMEhuUXpyWDBNLXBBbE9BVFhtenpXRGo3YmNpWkN5SllGcEx0SHEwRFNJQVJQS1E?oc=5>
 
-### 特朗普图书馆基金会拟低价购入红十字会总部
+### 特朗普，开了“爱告状的她”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-21 22:57
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jR25aSDRBdTZqdDFzXzhzYnV2dVBaSlVJRGdtbTNpMnBGMzBjeWczTWprLXRXRU9mZmNCUks3aHJjWGZmc2VwTWt4eU4?oc=5>
+
+### 特朗普政府斥资100亿美元入股42家企业，规模二战后罕见
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: ThePaper.cn
+- 时间: 2026-12-22 07:59
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iUnBhMndjbFk1WU0wTkd3azA2UTlsWm1TU3JBbklYalBlZzZNUDN4TlZmNUt6a3hlRmFhVVZlMUh3SUJNZDM4QlZUaGQzeV9qN2RlSzgtZlNzMmhQdmV4Sg?oc=5>
+
+### 据华盛顿邮报，特朗普......_7x24快讯_新浪财经
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 手机新浪网
+- 时间: 2026-12-21 23:57
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BeEdrYnV5eW5oWE5XWkxSWGlVN0RQS2pLd1p0ZE05eFgzNUxJcUh4TmhtV1pGZThNY1MxbkwxU0hnYTdkWDJvaGlTSQ?oc=5>
+
+### 伊朗僵局、盟友不满、中国难题：美国外交“灾难之年”？
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 纽约时报中文网
+- 时间: 2026-12-22 03:44
+- 链接: <https://news.google.com/rss/articles/CBMidkFVX3lxTE1XbXh0ZGw4Z1BzVktqMGZKQWNYVzZDT1lSNy1uSUxYVlVEbUQ4NElWSmlUR1l6Nl81RFZfR2JpWXQwQW8tVE9nb3ozV3M5enlzdG90RXlILWExSlBZWjRoMm1kb1VDZ2ZaRndXVHlCT3JWX1IyUGc?oc=5>
+
+### 特朗普首次会见以色列新总理 中东议题成焦点
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-22 10:03
+- 链接: <https://news.google.com/rss/articles/CBMi0AJBVV95cUxQbkpjNGJCdDc2ZklLRHNPUE5rSXI4RDNHMi1UR2h1UWlDd2g1ZWhHSmE3Zm0wUDktRmFMS2FaR0ZPQnI4TkRkejU5WE9pNUtIeEhpUDNCT3BqemNkTkxWSUd1Z3dQc3JJU1N3MDNSblBnaWRza2lTNzdobEQwZUhsc3kzQ3BQRzUxMGR5aVhEcV95SUZjZVVVODNOWmFKSVc5Zm1EZ0YxWGo2aW5ab2x1ZjJHYllCWnNNU2xEN25ZV29LSnlELWxiQXoxazJaUTJ0UTJTTzdxdEZIYUFSVXpzMXhkakpSeXVvLUZvMWx3NWtqQ1JlLW9iTWVicjl2czR5bnZ6UVBrdUZDVzdjajJWdDdGV01naTM3NlFad1lKa2FhMG5mYV9qVmtCSlVKc2JuaXdtLXU1OWpQa21IUDhxd1NwU0ZwcVBzeGhxb19obUU?oc=5>
+
+### 以色列新总理首次访美见特朗普：推动加沙和平计划 否认叫停对伊打击
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-22 01:25
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KUzNNb1ZRbnNoTG4weWllNXVBSktLaTdiUUNiajAweW1ZWXFIbFZ3RlMwV25FYmtkWU8xMHM2WHhiY1c4M3JYSWtKbksybHpDQ0E?oc=5>
+
+### 特朗普宣布对进口无烟煤征收100%关税
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 联合早报
-- 时间: 2026-12-22 03:06
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5mNTNYY3pNU3lMT3pMZTNJTkZ4LVpCTG1qOGF6a2REbG5xd2NYM3RfTVdZQmlSWFBHdlVJaEU5RE92MHZXZnVqXzl2Z25vMllWS0FETjNGV0U0OWtVeEFfdm5UazJHXzJKN2tB?oc=5>
+- 时间: 2026-12-22 01:03
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5TYllyUjItMy1JckQ2S2ZmUHhKVFhiRWgzeHczVUpCMzBmekdYejFfMXZPMHNKZFl4U2dEaU8td3ZJV3dHcDdSTWZiRHBYZHI2dFpZbG1VbzZzYVpJMVN1a3FsNmItSU0xa2lZ?oc=5>
 
-### 印有特朗普肖像，47枚美国建国250周年纪念金币全数成交
+### 芯片出口法案送交Trump总统，“视同出口”罚款提高- 移民分析
 
-- 艺人/关键词: **特朗普**
+- 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-21 14:44
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE43VGhpUVdNQm9uYTdqUm1kNU1ST0tEUnFTWVE3TzlVYXFTT0taYm14cUZvN1VpRXB3aG9CalkyNWw5cWYtSUNDWkNKRk8?oc=5>
+- 场馆: immigration-analytics.com
+- 时间: 2026-12-22 07:06
+- 链接: <https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFZLWXRNRWNOQUphdndRcVhHajM2a2lWV1RNeUtKa2NrVEoyRGkwOXRVaUNNbXR1eDRsdjJqU0NDM0VzcE5PYzF2dG5ZeTQ4ZTBtbXFKWjhhSkxXQWcwY0k2dHdIaWlWeXIzMVBfeXFVRGJPbzdmTE5fRmtFTFp5VmlFbjRBOEdnQnpBTnVHdXZkdjJt?oc=5>
 
-### “我爱特朗普就像爱我爸，但他也干蠢事…这句，别引用”
+### SpaceX股份周一进入Trump Accounts 较预期提早
 
-- 艺人/关键词: **特朗普**
+- 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-22 00:24
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1ENnNreEpaVTBJLUZxMmNyQlhNYVV0MkNuYkhGNklxeGF1WnpvZkdNZnF6TTk0aHpBaE93NnpqSnhYMnFrQm1QVkU5aTJzaFI2M0tNYXVNTmFZOWlWVDJLdWtOR19ReWNjQktOWjEtY2NUUTA?oc=5>
+- 场馆: AASTOCKS.com
+- 时间: 2026-12-22 02:19
+- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTFA2UndWX2hFcnk3bDVCZkxHbF9rN1NubXBBMng5SlB2dnpmbnY5M3AzbGt6N3U3U1AzcGVhN2xrOE1aaFRLY1Z1YldXZHF4Wk9YZWV0X3FvelFmYWN2Q3l5c2JrQ2cwTlluUFFXdEdZbEM?oc=5>
 
-### 特朗普芯片“这堂课”上得好！台当局面如死灰！
+### America Business Forum 在迈阿密闭幕：Trump 谈投资，Milei 谈自由，Bessent 谈增长，Shakira 宣布哥伦比亚33 所学校重建计划
 
-- 艺人/关键词: **特朗普**
+- 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 风闻
-- 时间: 2026-12-21 00:41
-- 链接: <https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tQkVvNkFDdzh0RTl2dHpFc1gwaWFmLUlaZUFFcVpKUUVaUGZtOHEzdHlrUEMyd2JrNnVtZGg4dFpSalBzb3lmQV9zcDVJeW50OEZrVlNIMkNuM00?oc=5>
+- 场馆: 美通社
+- 时间: 2026-12-22 11:17
+- 链接: <https://news.google.com/rss/articles/CBMibkFVX3lxTFBOeG5BNHBFdmNNRVdTbXJoY3lnM09vSDUxb1FRWnM0Um1WXzZhQkZNMkk5ZE5odm1TTFBzclYwWGlXd29VQVVZRm5iOHZURGZqcnYzQkx1UDVRYk1uMXBHZFd5NlRXRHZDTEMtNE53?oc=5>
 
-### 50%关税大限临近，加拿大等待“靴子落地”
+### 马斯克赠股到账！920万儿童账户获SpaceX股票 特朗普致谢
 
-- 艺人/关键词: **特朗普**
+- 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 新浪军事
-- 时间: 2026-12-22 00:58
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE82UGFYcDEwbkRnV2ttblJkYV8yRzkxdlBUWlZobTZ5bXVxbEZSOUZpLXhlTVNFLXdFdTFjcEVzcENLbUo2d25TRVBfVjc3MDdxQTF2ZWhua3FIQVd6ZkQ5T2htaWtwcF8yX2pNanNXWU10SzA?oc=5>
-
-### 抓住最后时间窗口，共和党一口气通过100多名特朗普的人选
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-21 01:35
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHSzRvQm5kcjVtZ3ZCSXRrUFZrOEp1ck5xVER6Wkg4bmFIVV8xUnNjWEo0blZPUXEyY2FHOG42dzJ4MFBUaTZRS2EteC1fVF9CdlE?oc=5>
-
-### 特朗普：已把共和党内的反对者打入“特朗普坟场”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-21 01:52
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE5Ocjg0Z3dXZ2t1MHV1blJSaGFhcmxySHhfTFVoMUs4b1JsQWVrbWlUbkJRYzZjc1hzZXNyVDczNGJNTl9BeXBiRjJtdnhZYk1LVnJRLUhyMDl4OGs0U2kteWF3LUtveW1hWFZVNGN6aDk2UzNvTGF4SA?oc=5>
+- 场馆: 东方财富
+- 时间: 2026-12-22 00:52
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE50c2MxQl9rNVlnOXZsdk04TjVIQ2ptWDZPeVVSck1rNkpQTjNhUTBuR1lrcjdhYnNJeG53MGZsa0tTTzhTb19CSkJRNDNobG9BTDZvSnd1bG9sLW1SblNlVQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-22 11:54  (16 条)
+
+- **王一博** | 祝贺肖战、王一博拿下EMV全球媒体曝光价值第一和第二名的好成绩！ <https://k.sina.com.cn/article_7811057114_m1d19345da03301y7et.html>
+- **周杰伦** | 郝熠然的新歌《想你就写信》由方文山和周杰伦联手打造，市场反响如何？ <https://k.sina.com.cn/article_7879776406_1d5abd89606802zf3s.html>
+- **周杰伦** | 郝熠然新歌《想你就写信》由方文山周杰伦联手创作是真的吗？ <https://k.sina.com.cn/article_7879776406_1d5abd89606802zex6.html>
+- **周杰伦** | 周杰伦演唱会戒断中 补发几条点歌环节的视频 四舍五入等于我和他合唱过了 <https://k.sina.com.cn/article_7811057114_m1d19345da03301y7y2.html>
+- **特朗普** | 纽约时报评论：中期选举否定特朗普，但他仍无视民意 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zWWdVS0RXRUZFdzhCSF9WdGs3ZlB5OXR6ZGFfMEhuUXpyWDBNLXBBbE9BVFhtenpXRGo3YmNpWkN5SllGcEx0SHEwRFNJQVJQS1E?oc=5>
+- **特朗普** | 特朗普，开了“爱告状的她” <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jR25aSDRBdTZqdDFzXzhzYnV2dVBaSlVJRGdtbTNpMnBGMzBjeWczTWprLXRXRU9mZmNCUks3aHJjWGZmc2VwTWt4eU4?oc=5>
+- **特朗普** | 特朗普政府斥资100亿美元入股42家企业，规模二战后罕见 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iUnBhMndjbFk1WU0wTkd3azA2UTlsWm1TU3JBbklYalBlZzZNUDN4TlZmNUt6a3hlRmFhVVZlMUh3SUJNZDM4QlZUaGQzeV9qN2RlSzgtZlNzMmhQdmV4Sg?oc=5>
+- **特朗普** | 据华盛顿邮报，特朗普......_7x24快讯_新浪财经 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BeEdrYnV5eW5oWE5XWkxSWGlVN0RQS2pLd1p0ZE05eFgzNUxJcUh4TmhtV1pGZThNY1MxbkwxU0hnYTdkWDJvaGlTSQ?oc=5>
+- **特朗普** | 伊朗僵局、盟友不满、中国难题：美国外交“灾难之年”？ <https://news.google.com/rss/articles/CBMidkFVX3lxTE1XbXh0ZGw4Z1BzVktqMGZKQWNYVzZDT1lSNy1uSUxYVlVEbUQ4NElWSmlUR1l6Nl81RFZfR2JpWXQwQW8tVE9nb3ozV3M5enlzdG90RXlILWExSlBZWjRoMm1kb1VDZ2ZaRndXVHlCT3JWX1IyUGc?oc=5>
+- **特朗普** | 特朗普首次会见以色列新总理 中东议题成焦点 <https://news.google.com/rss/articles/CBMi0AJBVV95cUxQbkpjNGJCdDc2ZklLRHNPUE5rSXI4RDNHMi1UR2h1UWlDd2g1ZWhHSmE3Zm0wUDktRmFMS2FaR0ZPQnI4TkRkejU5WE9pNUtIeEhpUDNCT3BqemNkTkxWSUd1Z3dQc3JJU1N3MDNSblBnaWRza2lTNzdobEQwZUhsc3kzQ3BQRzUxMGR5aVhEcV95SUZjZVVVODNOWmFKSVc5Zm1EZ0YxWGo2aW5ab2x1ZjJHYllCWnNNU2xEN25ZV29LSnlELWxiQXoxazJaUTJ0UTJTTzdxdEZIYUFSVXpzMXhkakpSeXVvLUZvMWx3NWtqQ1JlLW9iTWVicjl2czR5bnZ6UVBrdUZDVzdjajJWdDdGV01naTM3NlFad1lKa2FhMG5mYV9qVmtCSlVKc2JuaXdtLXU1OWpQa21IUDhxd1NwU0ZwcVBzeGhxb19obUU?oc=5>
+- **特朗普** | 以色列新总理首次访美见特朗普：推动加沙和平计划 否认叫停对伊打击 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KUzNNb1ZRbnNoTG4weWllNXVBSktLaTdiUUNiajAweW1ZWXFIbFZ3RlMwV25FYmtkWU8xMHM2WHhiY1c4M3JYSWtKbksybHpDQ0E?oc=5>
+- **特朗普** | 特朗普宣布对进口无烟煤征收100%关税 <https://news.google.com/rss/articles/CBMia0FVX3lxTE5TYllyUjItMy1JckQ2S2ZmUHhKVFhiRWgzeHczVUpCMzBmekdYejFfMXZPMHNKZFl4U2dEaU8td3ZJV3dHcDdSTWZiRHBYZHI2dFpZbG1VbzZzYVpJMVN1a3FsNmItSU0xa2lZ?oc=5>
+- **Trump** | 芯片出口法案送交Trump总统，“视同出口”罚款提高- 移民分析 <https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFZLWXRNRWNOQUphdndRcVhHajM2a2lWV1RNeUtKa2NrVEoyRGkwOXRVaUNNbXR1eDRsdjJqU0NDM0VzcE5PYzF2dG5ZeTQ4ZTBtbXFKWjhhSkxXQWcwY0k2dHdIaWlWeXIzMVBfeXFVRGJPbzdmTE5fRmtFTFp5VmlFbjRBOEdnQnpBTnVHdXZkdjJt?oc=5>
+- **Trump** | SpaceX股份周一进入Trump Accounts 较预期提早 <https://news.google.com/rss/articles/CBMicEFVX3lxTFA2UndWX2hFcnk3bDVCZkxHbF9rN1NubXBBMng5SlB2dnpmbnY5M3AzbGt6N3U3U1AzcGVhN2xrOE1aaFRLY1Z1YldXZHF4Wk9YZWV0X3FvelFmYWN2Q3l5c2JrQ2cwTlluUFFXdEdZbEM?oc=5>
+- **Trump** | America Business Forum 在迈阿密闭幕：Trump 谈投资，Milei 谈自由，Bessent 谈增长，Shakira 宣布哥伦比亚33 所学校重建计划 <https://news.google.com/rss/articles/CBMibkFVX3lxTFBOeG5BNHBFdmNNRVdTbXJoY3lnM09vSDUxb1FRWnM0Um1WXzZhQkZNMkk5ZE5odm1TTFBzclYwWGlXd29VQVVZRm5iOHZURGZqcnYzQkx1UDVRYk1uMXBHZFd5NlRXRHZDTEMtNE53?oc=5>
+- **Trump** | 马斯克赠股到账！920万儿童账户获SpaceX股票 特朗普致谢 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE50c2MxQl9rNVlnOXZsdk04TjVIQ2ptWDZPeVVSck1rNkpQTjNhUTBuR1lrcjdhYnNJeG53MGZsa0tTTzhTb19CSkJRNDNobG9BTDZvSnd1bG9sLW1SblNlVQ?oc=5>
 
 ### 2026-12-22 04:01  (13 条)
 
