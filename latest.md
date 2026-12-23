@@ -1,118 +1,193 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-22 23:38**
-- 本轮扫到 18247 条, 新增 **13** 条
+- 最近更新: **2026-12-23 04:25**
+- 本轮扫到 18267 条, 新增 **20** 条
 
 ---
 
-## 本轮新发现 (13 条)
+## 本轮新发现 (20 条)
 
-### 2026.12.05周六 周杰伦时光机.广州嘉年华演唱会
+### 王一博官宣12月18日五粮液演唱会 360度播放震撼
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811247772_m1d1962e9c03301zu2u.html>
+
+### 在逃人员看周杰伦演唱会途中被抓
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033020u39.html>
+- 链接: <https://k.sina.com.cn/article_5617030362_m14ecd14da05301mtup.html>
 
-### 马斯克与SpaceX向美国儿童的投资账户捐赠28亿美元的股票
+### 33岁在逃人员三亚看周杰伦演唱会未进场被抓
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1451977335_m568b6a7703302nmww.html>
+
+### 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 美国之音
-- 时间: 2026-12-22 21:26
-- 链接: <https://news.google.com/rss/articles/CBMixwFBVV95cUxNRl9kdUUyMllDTDRNbnUzSHBZQzZkTHh3Q0lfVVhManFBX3NZUW0wUHFqSWpPNjZFQVZzT2xnTzBvNE1lSVZqSy1zc3FRZHNxOXRjY0pucGIwUC0zaWhmdGJLMHJmblJQV1VuZWVpaWpkTmxsVy12UVRXMmlsakxsdWhqd21oZnMyd0dyUnVZZGJ2MVpvdVJhYXVIVWdRU3FxU3N4Y3piQkdRcHRoZTE2MW8wVlFrei1jYVRyd05vZkdoSjNIZzUw0gHKAUFVX3lxTFBFV2JZUGlZejZwMVZqbHl1V1FtaTBVSGxVbmdUR3RCLXBsVW5PX0szTlVhY2ZWM1JSR2g4bzR5a0hnNjV3cE9GYTVlYkxvLWUxV19GdFQwSDVsMmxXelZSbFZKS3kycW1lZnhsel9hM2t0aUx4NFEwQlJuQm9La0lkMWlnaUVwQlZvZjhySC0tcXl5cUJBeXItLTJoSm0zbkI5NlVDMXBJbDFNWFNSR2pGRzFPTjJFR2ZlOE9wNlRyNl9KYmtRVXhnSmc?oc=5>
+- 时间: 2026-12-23 03:52
+- 链接: <https://news.google.com/rss/articles/CBMiiwJBVV95cUxOaVh0OWlTeEdzenZhX2ZHZDBUS1FEVVBkcE8wNGUzWEhpVFh0T1pqeXo1b0NMblJoc0dsLXVmd0ViQldKai1xUkVrWWtTV0kyT2psLURCRk9tUFJxRG4ycXoyQnk5eTItWHlUVi1DSkk1QkUybEtiSnVYX2xkSFRVczlmdVVrZUFTVnhGS19OQXVWMjBSa1dHR1BIYnpieTJodnJVQlpDM1VvTElZNGlqTjRsMk56eTduMFYwbGZMNElXaUxLUWF0WmJDcUx6ZV9EN1RLQlZOcUtVT0hrb0tpeXFTOUk2aF80OTduY2tWLTF0U1luaW9SNWEtc05ORVNWVF9OX3RTUUk4cXPSAY4CQVVfeXFMTXJlZzBmQlh3dS1kb3V4LUJ6cWMxcFdyNlBrR1NacTY2QUxhNW1EZWVHZ2tpWUlvbGVMYm5XRXJNUnBfUnk5MjZ6NW43RGhLVlpCTUhaVW02ZXE5UTF6VGN0NTlSTTBGY3hwZTB2RHBQVkZpd2ZHUGxOc1RHQXVjRDlwWkw5MXlGVW85MG1sUkNYUmsxNnJXSGpPaEMtd3JiYVMyY0E0LVU0TExtN1RVQXduMnpQWXR2MVpnQUloZ1BNT2FDamxyTGw1cHFPUmUzeUVSSkZHR3VyTWl6OXRHV09aZ1IzOEc1bV9mM3FsQXN2WjJOWHo2RFlDTmlicjdBUWM4Rm42eU9zTDhNYXJn?oc=5>
 
-### 马斯克与SpaceX向儿童“特朗普账户”捐赠价值数十亿美元股票
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-22 20:37
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE9mcHRtMXdPVk80eVVKQllnenRmV0xDOFd0SEZNcnoxb09NVEFsdk8zV2NVc1pJREdlSFY3cWw4dDE3MzJHNUsteGNEMkJZYU0yTnQzeGVwREVEWVkxYjhkeDU2a3VEdHBoZ21HbFRDN21wZw?oc=5>
-
-### SpaceX股票到账了！美国每名儿童300美元，特朗普喊家长快去领，马斯克今后还会追加捐赠
+### 特朗普在G20峰会上催场调侃欧洲领导人
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-22 23:10
-- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxPazl0SWFjYTZVSTN5d1FwMFVvWXQ5NGRFanlLUUpFMmpCSVZvSExzcTUyR2ZmSkZ5emgyMkZBQVAwU1FFSjJmWVhFQ2VHb1BLTUJDRlc1blY3cVdmNFNCVFljLUhKemp0SlBFSGtLR1p3OG1rcVB2dVVKUWtaLU1ieXYyQQ?oc=5>
+- 时间: 2026-12-23 04:17
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTFB5RlRKSFBoeC0tLXRWUXBBMWFmOFlHOTRIZi1ZeGVuR3lKZi1YYWpQZGJ1UWtnSGtSMkpHTG15ZVRFR1hKRUNNeTFzSGNLamVQVXNoZF82eGJWc3NQVFM5OHd5a1FPOGFYMFJQbkdOMTc2UQ?oc=5>
 
-### 特朗普与以色列新任总理埃森科特举行首次面对面会谈
+### 特朗普任命新的白宫通讯主任
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-22 22:25
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZcWJWZDctM3VWbm0ySE9YQ09aYUkteU1JN0UyVW1Pb3FkMjlhT2RUWkItSlFIWW1GeWFJQkd3WXVodXRkOXcwYU5rMzE?oc=5>
+- 场馆: 新华网
+- 时间: 2026-12-23 03:29
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE1qT2V5VWVyM2lNU1pEeTkxSzc1SjRHR1M1MnBrdjVJMGh6Uzk0ekNOSTdfV3hQT1hSM0xQc0tGUW5DTnhWWTFuZTFNTFpfeGhRU1JlZktFM3plSVRZaXpVTm9WS0JVQlhaVDhPZW9wdzNaZDBKRlJNMWhSbHlsNEE?oc=5>
 
-### 以色列新总理首访美国，特朗普能给多少“安全感”？
+### 特朗普发罕见长文：打伊朗是一次“完美攻击”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 光明网
+- 时间: 2026-12-23 01:40
+- 链接: <https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rbkxOdFZpMHBDX2ZXUjJkV0I5VnV4S2xlT0JsVENvYUMtQTQtTVZ5S2FyOV9xQTVkQUlyREx6ellyV2prZV9tMGUtNDRoWERLZXh3emJKaS1naDFvdWhyWENn?oc=5>
+
+### 特朗普：格陵兰岛“零元购”，委内瑞拉行动收回20倍成本
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: ThePaper.cn
-- 时间: 2026-12-22 13:04
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XaE1Ed2hwRE1LVHJUYzFjSldZekFiN1lEalBYUGFSQkdZZFBONWxmajFIYUtVaFhySjY4TTJiQU54NWo3UHp5cS1PRWJsdTlYd1pyclBXR0xLdFJDWGxaOQ?oc=5>
+- 时间: 2026-12-23 03:08
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wRlc0WGhPMkktakRGYkhUUDVQRmdwOXlHTzdvMWtIcE0wWUc5b3NXY0pnMzlNWVlEekhmVS02T3VpXzVWX0xJUkhJNlluZEtTcm1HeVZmME5BbmJkZlo2Rg?oc=5>
 
-### 艾森科特将送给特朗普一件特殊礼物
+### 特朗普一周内两次表态，民进党当局操弄的“美对台政策不变”骗不下去了
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-22 22:51
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Dd1hLRmhMb0ctMXZsd19UTlB0QVpZOWpKZnJLMm5wYVk5MzAtNmZyTzQ2SzVuUWxaWC1wZml0OUFTZkJKNnVscktOcTU?oc=5>
+- 时间: 2026-12-23 01:47
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EbjFueVRRV01udS1oUDhkc0VVMW5OXzlESG5jaUlJdk1pZ2cxZm5uX0duVE80RnVxcGhIa0NvV0Q2RGhHM01JQXo2X0I?oc=5>
 
-### 特朗普称“芯片在中国台湾制造”，震动岛内
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-20 10:43
-- 链接: <https://news.google.com/rss/articles/CBMidEFVX3lxTE1FODRseFRaRjFaaFoycGVpQml5bUZkRVJfTkh4UThlTWFheUI1NTZFWjN4RWE4c01xWE5ERklxR3lobjhXMGxXZVBmdDR5WVhlc01WMFV3UlM5NE1tdHo2OXlRQ3l0anpIVjV1ZTVydElqYXpa?oc=5>
-
-### 美国总统特朗普对芯片出口管制法案持怀疑态度，称出口管制法案可能损害美国芯片产业。
+### 特朗普称芯片在中国制造，民进党当局称是“错误言论”，国台办回应
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-22 22:37
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE12NzQ0UUVkbjNGTDJOaFZkb0VxZmlCTFRPRDVxY0xGQkFpS0tzbDhUSm5QT3BlNEk0c1NTVGQwNkxVR0doM3RlMnM1OA?oc=5>
+- 场馆: 财联社
+- 时间: 2026-12-22 07:37
+- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qYlVtOG9DWTFqaGxELVFFLUdPUXJ3ZzZGREx3MmZWZGkyZmk4a1hDWWFlaUd6cmVIdGlWVmhkZ2hJUkkxd0I1OQ?oc=5>
 
-### 新浪网·
+### 美国晶片出口管制法案引发市场忧虑 特朗普签署与否仍未明朗
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-23 00:04
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTFBwRWRmWU9ocEk2TDJxakE4dndUZTRaUGRrRVVZWW5wQzhhdU9lUEYwcUZlQnI4YXAwbWNacWJ3ajVwRTBIa3RFVlJyNWV3TUlDVDNia3pJclkzVldFT1h2Tnh3cExnMzlJeVZr?oc=5>
+
+### 特朗普对芯片出口管制法案持怀疑态度 称出口管制法案可能损害美国芯片产业
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 东方财富
+- 时间: 2026-12-22 23:08
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kUXJldWFuRjk5OV9nU3BVU000dVRiZmVoZjJPd2h3dURIV242RE5saFlwaHNKaGVUZXNWaEh3UDVxVXBpNTg5VTdpUFVsYndWUlQ5aWstLXZEX3VCZGRiNQ?oc=5>
+
+### 特朗普迟疑签芯片管制法 阿斯麦在华维护收入承压
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 同花顺财经
+- 时间: 2026-12-23 01:47
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SXZUdDFYbVI0SzNDM1ZNRGE2blJueVJ5WWd5Y2JBZmdxOUlQU2NnYUY0VmlqX3NqWUt3bGpHU2ZheTRsb0FwWDNERnkyMVJ0UkdtSDdET0l2amJkSDBtdw?oc=5>
+
+### 油价企稳 市场聚焦特朗普与艾森科特会晤、船舶遇袭事件
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪财经
+- 时间: 2026-12-23 01:41
+- 链接: <https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDZhSTdsY2l2M1l5NHlWWVZsV1huTXJITVQxeHdXbWJ5b0pKRVc3MjZtU3VneFN0MzdmRUVTV25BY1lyUFVWTWF4LTNjdzRFRzByOXREODZnN0ZxY2NQUUhIRmNXVHRCMGhEdVVWMzIxVTNaUWVvUVhnQ2p6MTZyZURwU2w1aGNoWjE2V2ltMjZ6dFRWdlZTbWEyVmE?oc=5>
+
+### Trump Media再向Bybit转入500枚BTC，18天累计转移2773.8枚
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-22 03:53
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTE13UnJ6NFZmXzdWLWszQWpSV2xJTkFRWmdaZ3l4MnI3TmNwazVjdTV4R3JOLVI3NVpoUG05ZkFUdmtvRXZtRFh2SjdPVnRzOUpfZDhOcHJfQ2p2ZlpnSG9rWDl6MA?oc=5>
+- 场馆: TradingView
+- 时间: 2026-12-23 01:18
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JWTBtVi1GOTZFNVNvYXd5Z1NOVXhXa0Rxc0ZvQ1hzSFFncnozT2wzbVlTTXVxclNSX3l1dFl4QU1EZVlKbEVxcGF3eE5oUExWcmxNcTNGc3NqNV9LVGJlemc3TU1ZQQ?oc=5>
 
-### 德媒揭川普2亲戚曾是纳粹党员 舅公更是"老战士"
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 文学城
-- 时间: 2026-12-22 16:28
-- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyTXRwdmVtTkF5NnVOVzJIbU9OVk81X3pvUktFSW51Z0dyTmw3NjQ3dkF5NkRwbzVram1VOWtCSjBFQk15VF9zZ0VSeUdNeHljQ1NaODBUS0pWcGhYUkxCcERIMTJXZ3E4?oc=5>
-
-### 圣诞树亮着，国会山静了：特朗普的250 美元法案没戏了|Trump|民主党|国会|众议院_新浪新闻
+### 特朗普表示正在考虑一项限制芯片出口的法案
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 手机新浪网
-- 时间: 2026-12-22 04:02
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tRXdOR2NiVkZMQTRzelUyY2RybnNtRTV4Y3ROQjAydW1ya19KZ2s2a3RSZ011MGY1cEdaYmRNRUMyTHhJeGlXV0RqMDBGVkEzeURzTEd1SFVMb1ZRbXdOcEdOZw?oc=5>
+- 场馆: Moomoo
+- 时间: 2026-12-23 02:58
+- 链接: <https://news.google.com/rss/articles/CBMipAFBVV95cUxObHE5M2RacmdZVkZsR0tJOVRQS25QWDZDMUgtTEFfblBqSzctTEdwM0h6X1FiNlphRDdKaE96bGQ5UDJiSjlNN1M2OVJGb04zbjQ0SmV2cm5MRGJFLTN5MjYxcGN6TTgyUmN4RENfYTQ5R1hHNldpUWxiTm9BTTJLUm5xOVNmdGRUNVNIY1FFUzNfZ3ViSHI0d3kwc09pc2V4Zjhhbg?oc=5>
 
-### Israël: Gadi Eisenkot face à Donald Trump / Cyberattaques: les institutions bancaires tirent la sonnette d’alarme / France: Amine Kessaci rejoint la campagne de Raphaël Glucksmann...
+### 特朗普会晤以色列新总理 称暂无计划对伊朗采取进一步行动
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Le français facile avec RFI
-- 时间: 2026-12-22 17:59
-- 链接: <https://news.google.com/rss/articles/CBMihANBVV95cUxNUXRtYXhRODJqdTFqQ3A4S3AyOEVnUUh1RUlUMC01Z3psUEYtQ1Z2T0t3RFdVYWQ5OTVfYlppX3FObWFSQUNUYnpZSTc0S3ZmdEhfS1NxV3hTWlhHanI1c2lwTm8xdWoyMmM5Z3ZNeXlNRjItaXQ5dWMtb1BNaU1PRUJZNzhLbXQzR3hteE1HWmc2c21paWNJUEhpWTNqLVItR2tnMndPNUN0dURwM2JEVGFkY2d3a25QM3JPaDB3Q3JtRUFzSGlhVjNEVWhxamFpdTVqSlh3Y2dGcFRMcWplMVJRRm1WZmg1V2w5WXRHOXotY1QxUkpmd09NNWRXS2ZyV0otaUdHcmRNck1CY1BnNGRpVW1oaUpBc2IyUHE2OUNUS1hNSzc3RGZUNVdHbkRoSV96dWRtZ24wVGQxc0dCYkxNeDQ5TEhlNHFpSmN4TFk1dGVaRXl6M21KWjRFM3dRM2MwYkc3aDE4aXJ1bnZBcV9hNzRMZUxYQjRPV3paSkVZTGVv?oc=5>
+- 场馆: 8world
+- 时间: 2026-12-23 01:12
+- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDBTQjlJUVlpa004QVBuaGRBQTFlQmpvOGxvNGRQTFJTVFhwVWtSVEZkUjRFelRzcFVib1ZmaTZESExfVjRQYktXZ19mRU5ZREJ5LTJzcVQzVDYtTWRrc0piR0loV19TYjZTekNYTmNReGtzNGk4ZDlzMEtLZFltS2xZVzB1V3ZsUHhUTVJwamV5QmVUOEZLNUwzWE9FVkd2MkFn?oc=5>
+
+### 特朗普在佛州海湖庄园迎接以色列新总理艾森科特，伊朗政权的命运列入会谈议程
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-22 23:57
+- 链接: <https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDZiVVN4UGNuNVNkdGY0YlJFWklSbV94al9nNTYxNU1scE4zUmlQQV8xMHZyOEN1aU1ORmtaLTVVZkVuT1dldktrX0prUmpqa3Z0ZkJWY2g5ZDMyTTFHaTNJMkREdFV3ZjZHR0ZmTXNLc1QyMU5sMGxPOWVJMHcwSTNiQU9jUkFTOUxYeERBZEctdmEyVU9lQkVYLVR2b1hPa0FEQi00ZUtPbGFpQ3loOG5rOVhxMTZQelNoVVFHWDlJQ09Tdi1iZkRYdHJueDJlMjN6bXc2OHhOS0t6N0JXdzh5ZGRYUjhCVkZYetIB7wFBVV95cUxOZFprNlBTb1F2d1lib2tzQlp0dWIwV3c3UzR3cTNYeFpwQXhJS2RPbzY1ZWg5cU1kVW5PNlM3c2U3ekVoTkFiRWlBR2ZEa3J5SURxSHdjcndWTzlDREE2Sms4V0pzbjJwdFRVMGtCTnFDS0NHRTg2U1ZYVWYxQXF4QmdNTklEUjRoTElUa3hxV1lSTzEzNVJnSGE0SFk3cWxPVHdtbWh1WXRVck5CNElkcngtb09FcVBkbFF4V3llb00zbjJsSHczRjdjZU1sVGpHWkpNNXBySk56ZVl0SnktMzgyc3Jyc3g1SXdHWDdOVQ?oc=5>
+
+### 特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 8world
+- 时间: 2026-12-22 23:30
+- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxNRTQyN1BSSlFYdVc5Q1pYVjFadEpHWkhFdGVaYWpTQmFkcjhPeXc4dEVLRWNKM3BVaFZ3QUFHRkdwNHJHWVVZLWpOblgwYng3TkhYN0JSVTJZM2JfZ0E3U3ppblA5WHFCWTNqWi02akZPd0E3NVBDR2dJT1k3UjR2dzU5LV9nb0FpV2VTcVY5YkNJS01YQlFYNHJfRXdoVUd6MG00?oc=5>
+
+### 特朗普拟将红十字会总部大楼售予旗下基金会 引发争议
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 8world
+- 时间: 2026-12-22 22:50
+- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxPNkloY3pIaXYtb2Q3dS1Odm5sQlVaUmxYaGNNMmlmYktqdDduTkJ3Mk11VHA4THRmTlBILVVDZ0lPajZFdlp0VEZ3MEM0SExmeXU1ZE1UNjJjZzRmR24taU11ZDRmQTdIT3ZxNlBwOUp2TEpmUURVQlp0R2loNFJva3hQYXVuUTczWGs5bENPdC1qMUxCN0VKU25VeVBIZncyWEx0SjhoUQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-23 04:25  (20 条)
+
+- **王一博** | 王一博官宣12月18日五粮液演唱会 360度播放震撼 <https://k.sina.com.cn/article_7811247772_m1d1962e9c03301zu2u.html>
+- **周杰伦** | 在逃人员看周杰伦演唱会途中被抓 <https://k.sina.com.cn/article_5617030362_m14ecd14da05301mtup.html>
+- **周杰伦** | 33岁在逃人员三亚看周杰伦演唱会未进场被抓 <https://k.sina.com.cn/article_1451977335_m568b6a7703302nmww.html>
+- **特朗普** | 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定 <https://news.google.com/rss/articles/CBMiiwJBVV95cUxOaVh0OWlTeEdzenZhX2ZHZDBUS1FEVVBkcE8wNGUzWEhpVFh0T1pqeXo1b0NMblJoc0dsLXVmd0ViQldKai1xUkVrWWtTV0kyT2psLURCRk9tUFJxRG4ycXoyQnk5eTItWHlUVi1DSkk1QkUybEtiSnVYX2xkSFRVczlmdVVrZUFTVnhGS19OQXVWMjBSa1dHR1BIYnpieTJodnJVQlpDM1VvTElZNGlqTjRsMk56eTduMFYwbGZMNElXaUxLUWF0WmJDcUx6ZV9EN1RLQlZOcUtVT0hrb0tpeXFTOUk2aF80OTduY2tWLTF0U1luaW9SNWEtc05ORVNWVF9OX3RTUUk4cXPSAY4CQVVfeXFMTXJlZzBmQlh3dS1kb3V4LUJ6cWMxcFdyNlBrR1NacTY2QUxhNW1EZWVHZ2tpWUlvbGVMYm5XRXJNUnBfUnk5MjZ6NW43RGhLVlpCTUhaVW02ZXE5UTF6VGN0NTlSTTBGY3hwZTB2RHBQVkZpd2ZHUGxOc1RHQXVjRDlwWkw5MXlGVW85MG1sUkNYUmsxNnJXSGpPaEMtd3JiYVMyY0E0LVU0TExtN1RVQXduMnpQWXR2MVpnQUloZ1BNT2FDamxyTGw1cHFPUmUzeUVSSkZHR3VyTWl6OXRHV09aZ1IzOEc1bV9mM3FsQXN2WjJOWHo2RFlDTmlicjdBUWM4Rm42eU9zTDhNYXJn?oc=5>
+- **特朗普** | 特朗普在G20峰会上催场调侃欧洲领导人 <https://news.google.com/rss/articles/CBMickFVX3lxTFB5RlRKSFBoeC0tLXRWUXBBMWFmOFlHOTRIZi1ZeGVuR3lKZi1YYWpQZGJ1UWtnSGtSMkpHTG15ZVRFR1hKRUNNeTFzSGNLamVQVXNoZF82eGJWc3NQVFM5OHd5a1FPOGFYMFJQbkdOMTc2UQ?oc=5>
+- **特朗普** | 特朗普任命新的白宫通讯主任 <https://news.google.com/rss/articles/CBMif0FVX3lxTE1qT2V5VWVyM2lNU1pEeTkxSzc1SjRHR1M1MnBrdjVJMGh6Uzk0ekNOSTdfV3hQT1hSM0xQc0tGUW5DTnhWWTFuZTFNTFpfeGhRU1JlZktFM3plSVRZaXpVTm9WS0JVQlhaVDhPZW9wdzNaZDBKRlJNMWhSbHlsNEE?oc=5>
+- **特朗普** | 特朗普发罕见长文：打伊朗是一次“完美攻击” <https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rbkxOdFZpMHBDX2ZXUjJkV0I5VnV4S2xlT0JsVENvYUMtQTQtTVZ5S2FyOV9xQTVkQUlyREx6ellyV2prZV9tMGUtNDRoWERLZXh3emJKaS1naDFvdWhyWENn?oc=5>
+- **特朗普** | 特朗普：格陵兰岛“零元购”，委内瑞拉行动收回20倍成本 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wRlc0WGhPMkktakRGYkhUUDVQRmdwOXlHTzdvMWtIcE0wWUc5b3NXY0pnMzlNWVlEekhmVS02T3VpXzVWX0xJUkhJNlluZEtTcm1HeVZmME5BbmJkZlo2Rg?oc=5>
+- **特朗普** | 特朗普一周内两次表态，民进党当局操弄的“美对台政策不变”骗不下去了 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EbjFueVRRV01udS1oUDhkc0VVMW5OXzlESG5jaUlJdk1pZ2cxZm5uX0duVE80RnVxcGhIa0NvV0Q2RGhHM01JQXo2X0I?oc=5>
+- **特朗普** | 特朗普称芯片在中国制造，民进党当局称是“错误言论”，国台办回应 <https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qYlVtOG9DWTFqaGxELVFFLUdPUXJ3ZzZGREx3MmZWZGkyZmk4a1hDWWFlaUd6cmVIdGlWVmhkZ2hJUkkxd0I1OQ?oc=5>
+- **特朗普** | 美国晶片出口管制法案引发市场忧虑 特朗普签署与否仍未明朗 <https://news.google.com/rss/articles/CBMia0FVX3lxTFBwRWRmWU9ocEk2TDJxakE4dndUZTRaUGRrRVVZWW5wQzhhdU9lUEYwcUZlQnI4YXAwbWNacWJ3ajVwRTBIa3RFVlJyNWV3TUlDVDNia3pJclkzVldFT1h2Tnh3cExnMzlJeVZr?oc=5>
+- **特朗普** | 特朗普对芯片出口管制法案持怀疑态度 称出口管制法案可能损害美国芯片产业 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kUXJldWFuRjk5OV9nU3BVU000dVRiZmVoZjJPd2h3dURIV242RE5saFlwaHNKaGVUZXNWaEh3UDVxVXBpNTg5VTdpUFVsYndWUlQ5aWstLXZEX3VCZGRiNQ?oc=5>
+- **特朗普** | 特朗普迟疑签芯片管制法 阿斯麦在华维护收入承压 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SXZUdDFYbVI0SzNDM1ZNRGE2blJueVJ5WWd5Y2JBZmdxOUlQU2NnYUY0VmlqX3NqWUt3bGpHU2ZheTRsb0FwWDNERnkyMVJ0UkdtSDdET0l2amJkSDBtdw?oc=5>
+- **特朗普** | 油价企稳 市场聚焦特朗普与艾森科特会晤、船舶遇袭事件 <https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDZhSTdsY2l2M1l5NHlWWVZsV1huTXJITVQxeHdXbWJ5b0pKRVc3MjZtU3VneFN0MzdmRUVTV25BY1lyUFVWTWF4LTNjdzRFRzByOXREODZnN0ZxY2NQUUhIRmNXVHRCMGhEdVVWMzIxVTNaUWVvUVhnQ2p6MTZyZURwU2w1aGNoWjE2V2ltMjZ6dFRWdlZTbWEyVmE?oc=5>
+- **Trump** | Trump Media再向Bybit转入500枚BTC，18天累计转移2773.8枚 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JWTBtVi1GOTZFNVNvYXd5Z1NOVXhXa0Rxc0ZvQ1hzSFFncnozT2wzbVlTTXVxclNSX3l1dFl4QU1EZVlKbEVxcGF3eE5oUExWcmxNcTNGc3NqNV9LVGJlemc3TU1ZQQ?oc=5>
+- **Trump** | 特朗普表示正在考虑一项限制芯片出口的法案 <https://news.google.com/rss/articles/CBMipAFBVV95cUxObHE5M2RacmdZVkZsR0tJOVRQS25QWDZDMUgtTEFfblBqSzctTEdwM0h6X1FiNlphRDdKaE96bGQ5UDJiSjlNN1M2OVJGb04zbjQ0SmV2cm5MRGJFLTN5MjYxcGN6TTgyUmN4RENfYTQ5R1hHNldpUWxiTm9BTTJLUm5xOVNmdGRUNVNIY1FFUzNfZ3ViSHI0d3kwc09pc2V4Zjhhbg?oc=5>
+- **Trump** | 特朗普会晤以色列新总理 称暂无计划对伊朗采取进一步行动 <https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDBTQjlJUVlpa004QVBuaGRBQTFlQmpvOGxvNGRQTFJTVFhwVWtSVEZkUjRFelRzcFVib1ZmaTZESExfVjRQYktXZ19mRU5ZREJ5LTJzcVQzVDYtTWRrc0piR0loV19TYjZTekNYTmNReGtzNGk4ZDlzMEtLZFltS2xZVzB1V3ZsUHhUTVJwamV5QmVUOEZLNUwzWE9FVkd2MkFn?oc=5>
+- **Trump** | 特朗普在佛州海湖庄园迎接以色列新总理艾森科特，伊朗政权的命运列入会谈议程 <https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDZiVVN4UGNuNVNkdGY0YlJFWklSbV94al9nNTYxNU1scE4zUmlQQV8xMHZyOEN1aU1ORmtaLTVVZkVuT1dldktrX0prUmpqa3Z0ZkJWY2g5ZDMyTTFHaTNJMkREdFV3ZjZHR0ZmTXNLc1QyMU5sMGxPOWVJMHcwSTNiQU9jUkFTOUxYeERBZEctdmEyVU9lQkVYLVR2b1hPa0FEQi00ZUtPbGFpQ3loOG5rOVhxMTZQelNoVVFHWDlJQ09Tdi1iZkRYdHJueDJlMjN6bXc2OHhOS0t6N0JXdzh5ZGRYUjhCVkZYetIB7wFBVV95cUxOZFprNlBTb1F2d1lib2tzQlp0dWIwV3c3UzR3cTNYeFpwQXhJS2RPbzY1ZWg5cU1kVW5PNlM3c2U3ekVoTkFiRWlBR2ZEa3J5SURxSHdjcndWTzlDREE2Sms4V0pzbjJwdFRVMGtCTnFDS0NHRTg2U1ZYVWYxQXF4QmdNTklEUjRoTElUa3hxV1lSTzEzNVJnSGE0SFk3cWxPVHdtbWh1WXRVck5CNElkcngtb09FcVBkbFF4V3llb00zbjJsSHczRjdjZU1sVGpHWkpNNXBySk56ZVl0SnktMzgyc3Jyc3g1SXdHWDdOVQ?oc=5>
+- **Trump** | 特朗普首次会晤以色列新总理艾森科特 军事援助成焦点 <https://news.google.com/rss/articles/CBMiowFBVV95cUxNRTQyN1BSSlFYdVc5Q1pYVjFadEpHWkhFdGVaYWpTQmFkcjhPeXc4dEVLRWNKM3BVaFZ3QUFHRkdwNHJHWVVZLWpOblgwYng3TkhYN0JSVTJZM2JfZ0E3U3ppblA5WHFCWTNqWi02akZPd0E3NVBDR2dJT1k3UjR2dzU5LV9nb0FpV2VTcVY5YkNJS01YQlFYNHJfRXdoVUd6MG00?oc=5>
+- **Trump** | 特朗普拟将红十字会总部大楼售予旗下基金会 引发争议 <https://news.google.com/rss/articles/CBMipwFBVV95cUxPNkloY3pIaXYtb2Q3dS1Odm5sQlVaUmxYaGNNMmlmYktqdDduTkJ3Mk11VHA4THRmTlBILVVDZ0lPajZFdlp0VEZ3MEM0SExmeXU1ZE1UNjJjZzRmR24taU11ZDRmQTdIT3ZxNlBwOUp2TEpmUURVQlp0R2loNFJva3hQYXVuUTczWGs5bENPdC1qMUxCN0VKU25VeVBIZncyWEx0SjhoUQ?oc=5>
 
 ### 2026-12-22 23:38  (13 条)
 
