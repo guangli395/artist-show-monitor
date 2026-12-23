@@ -1,117 +1,133 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-23 04:25**
-- 本轮扫到 18267 条, 新增 **20** 条
+- 最近更新: **2026-12-23 11:43**
+- 本轮扫到 18287 条, 新增 **20** 条
 
 ---
 
 ## 本轮新发现 (20 条)
 
-### 王一博官宣12月18日五粮液演唱会 360度播放震撼
+### 王一博珠海雨中撑伞，新歌let go赛车街舞
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811247772_m1d1962e9c03301zu2u.html>
+- 链接: <https://k.sina.com.cn/article_7857020684_1d4509f0c040021q2n.html>
+
+### 奚梦瑶和四太之前还一起看过哪些明星演唱会？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801brbw.html>
+
+### 周杰伦三亚演唱会 舞台分工
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2034400690_m79427db203301uav1.html>
+
+### 双J再联动合体！周杰伦社媒发布和林俊杰合照，掀起青春回忆杀
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7480726120_m1bde2d26800101rbeo.html>
+
+### 双向奔赴！周杰伦青岛演唱会被粉丝表白，粉丝真情流露泪目了
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5367715486_m13ff0d69e00101awgn.html>
+
+### 周杰伦演唱会点歌环节唱了陈奕迅的《淘汰》，现场直拍里能听到他开口唱这首
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f803302388v.html>
+
+### 周杰伦演唱会舞台现场感如何而来
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2042019413_m79b6be5503301ntw2.html>
+
+### 周杰伦三亚演唱会唱兰亭序全场大合唱
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5239863155_m13851f77303301d16b.html>
+
+### 盘点演唱会震撼大合唱，经典旋律贯穿一代人的青春记忆
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5367731106_m13ff113a200102mh5k.html>
+
+### 周杰伦演唱会现场对歌迷说尽量拍
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1301495027_m4d933cf303301v5go.html>
 
 ### 在逃人员看周杰伦演唱会途中被抓
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5617030362_m14ecd14da05301mtup.html>
+- 链接: <https://video.sina.com.cn/p/finance/2026-12-23/detail-inkfawqy1565383.d.html>
 
-### 33岁在逃人员三亚看周杰伦演唱会未进场被抓
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1451977335_m568b6a7703302nmww.html>
-
-### 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
+### 美国政府帮助特朗普家族，去委内瑞拉挖金矿，却被鲁比奥拦住了？
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-23 03:52
-- 链接: <https://news.google.com/rss/articles/CBMiiwJBVV95cUxOaVh0OWlTeEdzenZhX2ZHZDBUS1FEVVBkcE8wNGUzWEhpVFh0T1pqeXo1b0NMblJoc0dsLXVmd0ViQldKai1xUkVrWWtTV0kyT2psLURCRk9tUFJxRG4ycXoyQnk5eTItWHlUVi1DSkk1QkUybEtiSnVYX2xkSFRVczlmdVVrZUFTVnhGS19OQXVWMjBSa1dHR1BIYnpieTJodnJVQlpDM1VvTElZNGlqTjRsMk56eTduMFYwbGZMNElXaUxLUWF0WmJDcUx6ZV9EN1RLQlZOcUtVT0hrb0tpeXFTOUk2aF80OTduY2tWLTF0U1luaW9SNWEtc05ORVNWVF9OX3RTUUk4cXPSAY4CQVVfeXFMTXJlZzBmQlh3dS1kb3V4LUJ6cWMxcFdyNlBrR1NacTY2QUxhNW1EZWVHZ2tpWUlvbGVMYm5XRXJNUnBfUnk5MjZ6NW43RGhLVlpCTUhaVW02ZXE5UTF6VGN0NTlSTTBGY3hwZTB2RHBQVkZpd2ZHUGxOc1RHQXVjRDlwWkw5MXlGVW85MG1sUkNYUmsxNnJXSGpPaEMtd3JiYVMyY0E0LVU0TExtN1RVQXduMnpQWXR2MVpnQUloZ1BNT2FDamxyTGw1cHFPUmUzeUVSSkZHR3VyTWl6OXRHV09aZ1IzOEc1bV9mM3FsQXN2WjJOWHo2RFlDTmlicjdBUWM4Rm42eU9zTDhNYXJn?oc=5>
+- 场馆: 新浪财经
+- 时间: 2026-12-23 04:45
+- 链接: <https://news.google.com/rss/articles/CBMifEFVX3lxTFBnTll3MkRRTWdPNnpXS2RGTjVCWXgxdUZnem1sWVl0Y2hHN3JxMGRpY1hLb1BzUHJHS1Nza0tPY3ZUR18wZ3VnRkhPYWpmcVNELTRlYVYxRlZlbWtJUnNqOXo4d3RhX2F5bUpwaUVHbEpQZENTWlVHaXFEZHU?oc=5>
 
-### 特朗普在G20峰会上催场调侃欧洲领导人
+### 众议院司法委员会候任主席要求特朗普盟友保留记录 为反腐调查做准备
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-23 04:17
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTFB5RlRKSFBoeC0tLXRWUXBBMWFmOFlHOTRIZi1ZeGVuR3lKZi1YYWpQZGJ1UWtnSGtSMkpHTG15ZVRFR1hKRUNNeTFzSGNLamVQVXNoZF82eGJWc3NQVFM5OHd5a1FPOGFYMFJQbkdOMTc2UQ?oc=5>
+- 场馆: 手机新浪网
+- 时间: 2026-12-23 10:23
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE92VkpSanpZY0RCelBkbklFaEduU3BfZ2RXSm4tRjZFcjdDV3NMemptRmc5a1JQT0syUGlZcXpUT0piU3Zpa0NQY0NFNA?oc=5>
+
+### 国台办谈特朗普涉台表态：民进党当局应认清形势，否则只会遭到历史的严惩
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-23 02:08
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zay1jZEJOS2ZtS1MwY2dELUxPUkdYLXRtOHN3OXZyOHpwS0V3VkZCRWw1SUpBb1B5azg5VzUyZXRqUVlhTTVZdUNXM0U?oc=5>
+
+### 特朗普称美很快能生产全球50%芯片 台民众怒斥当局“卖台”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: www.hkcna.hk
+- 时间: 2026-12-23 11:05
+- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTE1xM29fVkNTeXVoNnI3a1FDaVUzVmVWdW9pTDJ3cEQ2TFZxMHRUeDd0YTMyNWx3SW13Sm5iNVhSMGk2ZFZHMWpsU1BuaXdqTWFLbWdEUGxzVko2RjNCWGZ3OENZVUVDYW0ydmR4LXgtWQ?oc=5>
 
 ### 特朗普任命新的白宫通讯主任
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新华网
-- 时间: 2026-12-23 03:29
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE1qT2V5VWVyM2lNU1pEeTkxSzc1SjRHR1M1MnBrdjVJMGh6Uzk0ekNOSTdfV3hQT1hSM0xQc0tGUW5DTnhWWTFuZTFNTFpfeGhRU1JlZktFM3plSVRZaXpVTm9WS0JVQlhaVDhPZW9wdzNaZDBKRlJNMWhSbHlsNEE?oc=5>
-
-### 特朗普发罕见长文：打伊朗是一次“完美攻击”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 光明网
-- 时间: 2026-12-23 01:40
-- 链接: <https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rbkxOdFZpMHBDX2ZXUjJkV0I5VnV4S2xlT0JsVENvYUMtQTQtTVZ5S2FyOV9xQTVkQUlyREx6ellyV2prZV9tMGUtNDRoWERLZXh3emJKaS1naDFvdWhyWENn?oc=5>
-
-### 特朗普：格陵兰岛“零元购”，委内瑞拉行动收回20倍成本
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-23 03:08
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wRlc0WGhPMkktakRGYkhUUDVQRmdwOXlHTzdvMWtIcE0wWUc5b3NXY0pnMzlNWVlEekhmVS02T3VpXzVWX0xJUkhJNlluZEtTcm1HeVZmME5BbmJkZlo2Rg?oc=5>
-
-### 特朗普一周内两次表态，民进党当局操弄的“美对台政策不变”骗不下去了
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-23 01:47
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EbjFueVRRV01udS1oUDhkc0VVMW5OXzlESG5jaUlJdk1pZ2cxZm5uX0duVE80RnVxcGhIa0NvV0Q2RGhHM01JQXo2X0I?oc=5>
+- 时间: 2026-12-23 02:06
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GaEQ2N09pTGg4NldOZkVOTU1BV1d1dUhweER6YnhFZ3Z3ZFYwbHZoRWxWQ084QzVIR3BhTmhPa0N3alJWNGpFYWZfZUk?oc=5>
 
-### 特朗普称芯片在中国制造，民进党当局称是“错误言论”，国台办回应
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 财联社
-- 时间: 2026-12-22 07:37
-- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qYlVtOG9DWTFqaGxELVFFLUdPUXJ3ZzZGREx3MmZWZGkyZmk4a1hDWWFlaUd6cmVIdGlWVmhkZ2hJUkkxd0I1OQ?oc=5>
-
-### 美国晶片出口管制法案引发市场忧虑 特朗普签署与否仍未明朗
+### 万斯有望接棒特朗普入主白宫，一旦成真美国比现在更难对付，铁锈带出身的他路线更硬，讨价还价空间更小，各国都得提前做好准备
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-23 00:04
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTFBwRWRmWU9ocEk2TDJxakE4dndUZTRaUGRrRVVZWW5wQzhhdU9lUEYwcUZlQnI4YXAwbWNacWJ3ajVwRTBIa3RFVlJyNWV3TUlDVDNia3pJclkzVldFT1h2Tnh3cExnMzlJeVZr?oc=5>
+- 场馆: 搜狐网
+- 时间: 2026-12-23 09:40
+- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfaFhDSlNLcy1pWUxnWmcwMGdnYzVqWExSN3diWDFmZXF4NE1vRlBLM01UVEdoWm1YNjY3OW92bS1GYWtISHZ3TEFhYkNYZ21SaWMxQ1dR?oc=5>
 
-### 特朗普对芯片出口管制法案持怀疑态度 称出口管制法案可能损害美国芯片产业
+### Trump Says He's 'Looking At' Bill Curbing Chip Exports
 
-- 艺人/关键词: **特朗普**
+- 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 东方财富
-- 时间: 2026-12-22 23:08
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kUXJldWFuRjk5OV9nU3BVU000dVRiZmVoZjJPd2h3dURIV242RE5saFlwaHNKaGVUZXNWaEh3UDVxVXBpNTg5VTdpUFVsYndWUlQ5aWstLXZEX3VCZGRiNQ?oc=5>
-
-### 特朗普迟疑签芯片管制法 阿斯麦在华维护收入承压
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 同花顺财经
-- 时间: 2026-12-23 01:47
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SXZUdDFYbVI0SzNDM1ZNRGE2blJueVJ5WWd5Y2JBZmdxOUlQU2NnYUY0VmlqX3NqWUt3bGpHU2ZheTRsb0FwWDNERnkyMVJ0UkdtSDdET0l2amJkSDBtdw?oc=5>
-
-### 油价企稳 市场聚焦特朗普与艾森科特会晤、船舶遇袭事件
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-23 01:41
-- 链接: <https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDZhSTdsY2l2M1l5NHlWWVZsV1huTXJITVQxeHdXbWJ5b0pKRVc3MjZtU3VneFN0MzdmRUVTV25BY1lyUFVWTWF4LTNjdzRFRzByOXREODZnN0ZxY2NQUUhIRmNXVHRCMGhEdVVWMzIxVTNaUWVvUVhnQ2p6MTZyZURwU2w1aGNoWjE2V2ltMjZ6dFRWdlZTbWEyVmE?oc=5>
+- 场馆: Moomoo
+- 时间: 2026-12-23 03:04
+- 链接: <https://news.google.com/rss/articles/CBMingFBVV95cUxQeURKTmVhT2JDODd6UDF5VGc0Zm1xQk5JSWRLelU0RmoyRXBzUmRSOXE1NVJ1aG1fcGdtSThnUEI0LWRLdFh0eDJvaThzUkk0S3ZwU0E2U2N0REUzOW9tWmY3TFdZNU8xSms5V0lrRWJCRnVHN3NyZldDUWIxLXNsOWR2X09DbmpVcmprRHpVQkdlcGZubUpjRVkxSHBHUQ?oc=5>
 
 ### Trump Media再向Bybit转入500枚BTC，18天累计转移2773.8枚
 
@@ -119,52 +135,43 @@
 - 来源: `googlenews`
 - 场馆: TradingView
 - 时间: 2026-12-23 01:18
-- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JWTBtVi1GOTZFNVNvYXd5Z1NOVXhXa0Rxc0ZvQ1hzSFFncnozT2wzbVlTTXVxclNSX3l1dFl4QU1EZVlKbEVxcGF3eE5oUExWcmxNcTNGc3NqNV9LVGJlemc3TU1ZQQ?oc=5>
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE12a1MwaWltTTFwY1FMckRURVlkVEowSkdrQUFfZDNMa3d2Y21zNUJYZFJJUDlrZkl4UHI0bjhMQmM4MHdhWDdVRGppU1lRcEtaZm05Nk5POW9DZjBmU2Q5U0JyRkIwZw?oc=5>
 
-### 特朗普表示正在考虑一项限制芯片出口的法案
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Moomoo
-- 时间: 2026-12-23 02:58
-- 链接: <https://news.google.com/rss/articles/CBMipAFBVV95cUxObHE5M2RacmdZVkZsR0tJOVRQS25QWDZDMUgtTEFfblBqSzctTEdwM0h6X1FiNlphRDdKaE96bGQ5UDJiSjlNN1M2OVJGb04zbjQ0SmV2cm5MRGJFLTN5MjYxcGN6TTgyUmN4RENfYTQ5R1hHNldpUWxiTm9BTTJLUm5xOVNmdGRUNVNIY1FFUzNfZ3ViSHI0d3kwc09pc2V4Zjhhbg?oc=5>
-
-### 特朗普会晤以色列新总理 称暂无计划对伊朗采取进一步行动
+### 特朗普称近期无意袭击伊朗 油价下跌带动盾币走强
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2026-12-23 01:12
-- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDBTQjlJUVlpa004QVBuaGRBQTFlQmpvOGxvNGRQTFJTVFhwVWtSVEZkUjRFelRzcFVib1ZmaTZESExfVjRQYktXZ19mRU5ZREJ5LTJzcVQzVDYtTWRrc0piR0loV19TYjZTekNYTmNReGtzNGk4ZDlzMEtLZFltS2xZVzB1V3ZsUHhUTVJwamV5QmVUOEZLNUwzWE9FVkd2MkFn?oc=5>
-
-### 特朗普在佛州海湖庄园迎接以色列新总理艾森科特，伊朗政权的命运列入会谈议程
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-22 23:57
-- 链接: <https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDZiVVN4UGNuNVNkdGY0YlJFWklSbV94al9nNTYxNU1scE4zUmlQQV8xMHZyOEN1aU1ORmtaLTVVZkVuT1dldktrX0prUmpqa3Z0ZkJWY2g5ZDMyTTFHaTNJMkREdFV3ZjZHR0ZmTXNLc1QyMU5sMGxPOWVJMHcwSTNiQU9jUkFTOUxYeERBZEctdmEyVU9lQkVYLVR2b1hPa0FEQi00ZUtPbGFpQ3loOG5rOVhxMTZQelNoVVFHWDlJQ09Tdi1iZkRYdHJueDJlMjN6bXc2OHhOS0t6N0JXdzh5ZGRYUjhCVkZYetIB7wFBVV95cUxOZFprNlBTb1F2d1lib2tzQlp0dWIwV3c3UzR3cTNYeFpwQXhJS2RPbzY1ZWg5cU1kVW5PNlM3c2U3ekVoTkFiRWlBR2ZEa3J5SURxSHdjcndWTzlDREE2Sms4V0pzbjJwdFRVMGtCTnFDS0NHRTg2U1ZYVWYxQXF4QmdNTklEUjRoTElUa3hxV1lSTzEzNVJnSGE0SFk3cWxPVHdtbWh1WXRVck5CNElkcngtb09FcVBkbFF4V3llb00zbjJsSHczRjdjZU1sVGpHWkpNNXBySk56ZVl0SnktMzgyc3Jyc3g1SXdHWDdOVQ?oc=5>
-
-### 特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2026-12-22 23:30
-- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxNRTQyN1BSSlFYdVc5Q1pYVjFadEpHWkhFdGVaYWpTQmFkcjhPeXc4dEVLRWNKM3BVaFZ3QUFHRkdwNHJHWVVZLWpOblgwYng3TkhYN0JSVTJZM2JfZ0E3U3ppblA5WHFCWTNqWi02akZPd0E3NVBDR2dJT1k3UjR2dzU5LV9nb0FpV2VTcVY5YkNJS01YQlFYNHJfRXdoVUd6MG00?oc=5>
-
-### 特朗普拟将红十字会总部大楼售予旗下基金会 引发争议
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2026-12-22 22:50
-- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxPNkloY3pIaXYtb2Q3dS1Odm5sQlVaUmxYaGNNMmlmYktqdDduTkJ3Mk11VHA4THRmTlBILVVDZ0lPajZFdlp0VEZ3MEM0SExmeXU1ZE1UNjJjZzRmR24taU11ZDRmQTdIT3ZxNlBwOUp2TEpmUURVQlp0R2loNFJva3hQYXVuUTczWGs5bENPdC1qMUxCN0VKU25VeVBIZncyWEx0SjhoUQ?oc=5>
+- 场馆: Shangbao Indonesia
+- 时间: 2026-12-23 09:55
+- 链接: <https://news.google.com/rss/articles/CBMiekFVX3lxTE5HNkpkLVREVTM3RV95d0tMX1B2ZDRLM1JPdENhOEF6T0dxczAwMU43U3pSWG9DZHlVekZZeFY3VlcwZ01USXloX0hTWk9rMWNqU0NzcW9tNGhPMERPdEpYcHg1ZGdLUkpuNkd6V3hNWjlqWGdZZC1CV2pn?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-23 11:43  (20 条)
+
+- **王一博** | 王一博珠海雨中撑伞，新歌let go赛车街舞 <https://k.sina.com.cn/article_7857020684_1d4509f0c040021q2n.html>
+- **周杰伦** | 奚梦瑶和四太之前还一起看过哪些明星演唱会？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801brbw.html>
+- **周杰伦** | 周杰伦三亚演唱会 舞台分工 <https://k.sina.com.cn/article_2034400690_m79427db203301uav1.html>
+- **周杰伦** | 双J再联动合体！周杰伦社媒发布和林俊杰合照，掀起青春回忆杀 <https://k.sina.com.cn/article_7480726120_m1bde2d26800101rbeo.html>
+- **周杰伦** | 双向奔赴！周杰伦青岛演唱会被粉丝表白，粉丝真情流露泪目了 <https://k.sina.com.cn/article_5367715486_m13ff0d69e00101awgn.html>
+- **周杰伦** | 周杰伦演唱会点歌环节唱了陈奕迅的《淘汰》，现场直拍里能听到他开口唱这首 <https://k.sina.com.cn/article_7879923704_m1d5ae17f803302388v.html>
+- **周杰伦** | 周杰伦演唱会舞台现场感如何而来 <https://k.sina.com.cn/article_2042019413_m79b6be5503301ntw2.html>
+- **周杰伦** | 周杰伦三亚演唱会唱兰亭序全场大合唱 <https://k.sina.com.cn/article_5239863155_m13851f77303301d16b.html>
+- **周杰伦** | 盘点演唱会震撼大合唱，经典旋律贯穿一代人的青春记忆 <https://k.sina.com.cn/article_5367731106_m13ff113a200102mh5k.html>
+- **周杰伦** | 周杰伦演唱会现场对歌迷说尽量拍 <https://k.sina.com.cn/article_1301495027_m4d933cf303301v5go.html>
+- **周杰伦** | 在逃人员看周杰伦演唱会途中被抓 <https://video.sina.com.cn/p/finance/2026-12-23/detail-inkfawqy1565383.d.html>
+- **特朗普** | 美国政府帮助特朗普家族，去委内瑞拉挖金矿，却被鲁比奥拦住了？ <https://news.google.com/rss/articles/CBMifEFVX3lxTFBnTll3MkRRTWdPNnpXS2RGTjVCWXgxdUZnem1sWVl0Y2hHN3JxMGRpY1hLb1BzUHJHS1Nza0tPY3ZUR18wZ3VnRkhPYWpmcVNELTRlYVYxRlZlbWtJUnNqOXo4d3RhX2F5bUpwaUVHbEpQZENTWlVHaXFEZHU?oc=5>
+- **特朗普** | 众议院司法委员会候任主席要求特朗普盟友保留记录 为反腐调查做准备 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE92VkpSanpZY0RCelBkbklFaEduU3BfZ2RXSm4tRjZFcjdDV3NMemptRmc5a1JQT0syUGlZcXpUT0piU3Zpa0NQY0NFNA?oc=5>
+- **特朗普** | 国台办谈特朗普涉台表态：民进党当局应认清形势，否则只会遭到历史的严惩 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zay1jZEJOS2ZtS1MwY2dELUxPUkdYLXRtOHN3OXZyOHpwS0V3VkZCRWw1SUpBb1B5azg5VzUyZXRqUVlhTTVZdUNXM0U?oc=5>
+- **特朗普** | 特朗普称美很快能生产全球50%芯片 台民众怒斥当局“卖台” <https://news.google.com/rss/articles/CBMib0FVX3lxTE1xM29fVkNTeXVoNnI3a1FDaVUzVmVWdW9pTDJ3cEQ2TFZxMHRUeDd0YTMyNWx3SW13Sm5iNVhSMGk2ZFZHMWpsU1BuaXdqTWFLbWdEUGxzVko2RjNCWGZ3OENZVUVDYW0ydmR4LXgtWQ?oc=5>
+- **特朗普** | 特朗普任命新的白宫通讯主任 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GaEQ2N09pTGg4NldOZkVOTU1BV1d1dUhweER6YnhFZ3Z3ZFYwbHZoRWxWQ084QzVIR3BhTmhPa0N3alJWNGpFYWZfZUk?oc=5>
+- **特朗普** | 万斯有望接棒特朗普入主白宫，一旦成真美国比现在更难对付，铁锈带出身的他路线更硬，讨价还价空间更小，各国都得提前做好准备 <https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfaFhDSlNLcy1pWUxnWmcwMGdnYzVqWExSN3diWDFmZXF4NE1vRlBLM01UVEdoWm1YNjY3OW92bS1GYWtISHZ3TEFhYkNYZ21SaWMxQ1dR?oc=5>
+- **Trump** | Trump Says He's 'Looking At' Bill Curbing Chip Exports <https://news.google.com/rss/articles/CBMingFBVV95cUxQeURKTmVhT2JDODd6UDF5VGc0Zm1xQk5JSWRLelU0RmoyRXBzUmRSOXE1NVJ1aG1fcGdtSThnUEI0LWRLdFh0eDJvaThzUkk0S3ZwU0E2U2N0REUzOW9tWmY3TFdZNU8xSms5V0lrRWJCRnVHN3NyZldDUWIxLXNsOWR2X09DbmpVcmprRHpVQkdlcGZubUpjRVkxSHBHUQ?oc=5>
+- **Trump** | Trump Media再向Bybit转入500枚BTC，18天累计转移2773.8枚 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE12a1MwaWltTTFwY1FMckRURVlkVEowSkdrQUFfZDNMa3d2Y21zNUJYZFJJUDlrZkl4UHI0bjhMQmM4MHdhWDdVRGppU1lRcEtaZm05Nk5POW9DZjBmU2Q5U0JyRkIwZw?oc=5>
+- **Trump** | 特朗普称近期无意袭击伊朗 油价下跌带动盾币走强 <https://news.google.com/rss/articles/CBMiekFVX3lxTE5HNkpkLVREVTM3RV95d0tMX1B2ZDRLM1JPdENhOEF6T0dxczAwMU43U3pSWG9DZHlVekZZeFY3VlcwZ01USXloX0hTWk9rMWNqU0NzcW9tNGhPMERPdEpYcHg1ZGdLUkpuNkd6V3hNWjlqWGdZZC1CV2pn?oc=5>
 
 ### 2026-12-23 04:25  (20 条)
 
