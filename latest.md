@@ -1,154 +1,114 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-23 11:43**
-- 本轮扫到 18287 条, 新增 **20** 条
+- 最近更新: **2026-12-23 18:32**
+- 本轮扫到 18298 条, 新增 **11** 条
 
 ---
 
-## 本轮新发现 (20 条)
+## 本轮新发现 (11 条)
 
-### 王一博珠海雨中撑伞，新歌let go赛车街舞
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7857020684_1d4509f0c040021q2n.html>
-
-### 奚梦瑶和四太之前还一起看过哪些明星演唱会？
+### 奚梦瑶和四太梁安琪此前还一起看过哪些演唱会？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801brbw.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801brpf.html>
 
-### 周杰伦三亚演唱会 舞台分工
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2034400690_m79427db203301uav1.html>
-
-### 双J再联动合体！周杰伦社媒发布和林俊杰合照，掀起青春回忆杀
+### 曹杨携周杰伦作曲新歌亮相海口跨年音乐节
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7480726120_m1bde2d26800101rbeo.html>
+- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301y9rf.html>
 
-### 双向奔赴！周杰伦青岛演唱会被粉丝表白，粉丝真情流露泪目了
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5367715486_m13ff0d69e00101awgn.html>
-
-### 周杰伦演唱会点歌环节唱了陈奕迅的《淘汰》，现场直拍里能听到他开口唱这首
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923704_m1d5ae17f803302388v.html>
-
-### 周杰伦演唱会舞台现场感如何而来
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2042019413_m79b6be5503301ntw2.html>
-
-### 周杰伦三亚演唱会唱兰亭序全场大合唱
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5239863155_m13851f77303301d16b.html>
-
-### 盘点演唱会震撼大合唱，经典旋律贯穿一代人的青春记忆
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5367731106_m13ff113a200102mh5k.html>
-
-### 周杰伦演唱会现场对歌迷说尽量拍
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1301495027_m4d933cf303301v5go.html>
-
-### 在逃人员看周杰伦演唱会途中被抓
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://video.sina.com.cn/p/finance/2026-12-23/detail-inkfawqy1565383.d.html>
-
-### 美国政府帮助特朗普家族，去委内瑞拉挖金矿，却被鲁比奥拦住了？
+### “走着瞧”：特朗普暗示否决限制芯片出口的法案，避免激化北京的话术？
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-23 04:45
-- 链接: <https://news.google.com/rss/articles/CBMifEFVX3lxTFBnTll3MkRRTWdPNnpXS2RGTjVCWXgxdUZnem1sWVl0Y2hHN3JxMGRpY1hLb1BzUHJHS1Nza0tPY3ZUR18wZ3VnRkhPYWpmcVNELTRlYVYxRlZlbWtJUnNqOXo4d3RhX2F5bUpwaUVHbEpQZENTWlVHaXFEZHU?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-23 10:53
+- 链接: <https://news.google.com/rss/articles/CBMikgRBVV95cUxNZ1JJYTBPRC1VclBKOUFmeGthWVU4RFlVNGlRVlhNYjYwNnFzTXM2MmktYzJvLU5VSnUyT0lmeWFGVTV2emJGOXl2VWtpSjRUdVZaRExnOTMyOU4wVFZZc0FLTU9LRkVRQzN5SE5Mdk5xV3ZtMzNOeHZKUmR0QmlITFdEM3NpYUtjaEdGZkY1bVdab2h0WlJLVEhZUFhVcGZfMnUwc0RXVWtuc3N6SXYzU1FPWVZXTnFzdlFkSERXQlYzNUtMcEpWRmxLVGZkUVBUbHZYYnd4UGRhbHRyUERhNDlWeDJvMk5NYnRqQkI5bEZmbnNpcDdvaGdNSVM3SG1ZeGdaTDJQclB0bTR6d2c2dmlfX2NXeVdSZHJvRU9JTno2X1pCb09ES0k3MjNmU0RfVFRqSF9BV3JFUVNSRnNrNU9YOXJYOHpSaWNoNjhKLWpiZ2pMdEszbGFFNHdoVmp4bGRmY0V5dTk1MVVBdFl1REhVdDBka2k5Nnh5cHZHcWRoZmQyZWdxX3kzNkZqV3pudGlzMndRMWN3cUtQcFZNQXlHM0xGNy1xeE90b1BVX0NsTVltQ3NfbXo4ZXFzdGo4Zi1UZnpsLWs2ZWx6NmFHdWNDR3A2d3VkQUY5T0hVb2ZkR1FZekhwUmFmUkMySGFKSDQxQ0tOaHFPbDNfWDRkWGM4d1JZMEJ1cDVZajQzOVhDZw?oc=5>
 
-### 众议院司法委员会候任主席要求特朗普盟友保留记录 为反腐调查做准备
+### 在特朗普总统表示目前没有打击伊朗计划后，国际油价应声下跌约3%
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-23 17:33
+- 链接: <https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVVBWkNZWE9WUjJ2bEd6QmtCaldEdlhzcDFnZ0h5UTZBMVBTSmlXS1ltMGJRLUFzdFhTaEpsc2dTMTBieTN6Y2F3ekdKZ05yN2FPbHB5U2p6eEFSYTJiTTdwVkphVWhiLVBnQkNTUHdfTXg4ZHJ4eEFVTDJsX3c0RjFZN25scmNDb3AwS1VoWWNib2FuQWE0WDNneENKZjVPTnVldmdiWkxCNEhCX3ZoaEtZNU53RkNCLTctZWxIU0pxaG10Yk1wRnJkVXNmNXFnUHfSAdQBQVVfeXFMTmtHaEQxb0ZRVVhVaDlYeUx5WlR1dVp0Wjl3bm1tN0ZqRjN2elUwWGVWUHZFUlZNM0tsQnlvVnlWWjZPX2VFOUZsa25POXZfWngzT2F1ekFFSENfRkJPanNXdkdMZnN6NFI0YVNMYjN3dWxEMGZiNExtUm15d2VvQ25Db3hrRGRka1g4eF83bDl1cXpqZWpLaGtWWjl4WEJQWkxvbVI3amZlRU9idzVjeU1CX1JrcS1aVjJCVkpCcTl2YURvb3k2Z0FpYWVnU1A5VkJ3MjU?oc=5>
+
+### 阿联酋王室成员谢赫·塔赫努恩从特朗普的加密货币公司撤回了49%的股份
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: Al-Monitor
+- 时间: 2026-12-23 17:09
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2LUhMOVNKekhOMzM4S3ZTdVZDRXUwWTRiUXlHZndoUXRGSkZOYjVIZXp5QjBDaTFEWHFvZVdFRFBwSmxXTVhMcFhWSllvQ0NxZG1CMGE2ODNXMFdCaVFWRXlzd1BUdw?oc=5>
+
+### 白宫：特朗普重返白宫以来，约350万非法移民已离开美国
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 手机新浪网
-- 时间: 2026-12-23 10:23
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE92VkpSanpZY0RCelBkbklFaEduU3BfZ2RXSm4tRjZFcjdDV3NMemptRmc5a1JQT0syUGlZcXpUT0piU3Zpa0NQY0NFNA?oc=5>
+- 时间: 2026-12-23 13:51
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE81MmJtYkpMYmtERUlLS3h4QkdhcFVrN3B1VzVZNTUyTnI0dEphQmRtQkQ3OWw3cnlQLUd5LXVYNVlYUFJFRmU1VjdGVQ?oc=5>
 
-### 国台办谈特朗普涉台表态：民进党当局应认清形势，否则只会遭到历史的严惩
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-23 02:08
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zay1jZEJOS2ZtS1MwY2dELUxPUkdYLXRtOHN3OXZyOHpwS0V3VkZCRWw1SUpBb1B5azg5VzUyZXRqUVlhTTVZdUNXM0U?oc=5>
-
-### 特朗普称美很快能生产全球50%芯片 台民众怒斥当局“卖台”
+### 特朗普政府加紧评估对古巴军事行动！美军拟增派数百人，突袭演练进入筹备-市场参考
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: www.hkcna.hk
-- 时间: 2026-12-23 11:05
-- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTE1xM29fVkNTeXVoNnI3a1FDaVUzVmVWdW9pTDJ3cEQ2TFZxMHRUeDd0YTMyNWx3SW13Sm5iNVhSMGk2ZFZHMWpsU1BuaXdqTWFLbWdEUGxzVko2RjNCWGZ3OENZVUVDYW0ydmR4LXgtWQ?oc=5>
+- 场馆: 金十数据
+- 时间: 2026-12-23 06:10
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRnFkWmtvbmJBQWVMeWJKTFd5QUtkblAyVXJIdUpNQWdMUDV2Sk9DVHRBQ3d2MTBzd3d0ZDd1RVgwaUhsQ0pWaXBOVDVnb3c?oc=5>
 
-### 特朗普任命新的白宫通讯主任
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-23 02:06
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GaEQ2N09pTGg4NldOZkVOTU1BV1d1dUhweER6YnhFZ3Z3ZFYwbHZoRWxWQ084QzVIR3BhTmhPa0N3alJWNGpFYWZfZUk?oc=5>
-
-### 万斯有望接棒特朗普入主白宫，一旦成真美国比现在更难对付，铁锈带出身的他路线更硬，讨价还价空间更小，各国都得提前做好准备
+### 调查显示，共和党人对特朗普治下经济失去信心
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 搜狐网
-- 时间: 2026-12-23 09:40
-- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfaFhDSlNLcy1pWUxnWmcwMGdnYzVqWExSN3diWDFmZXF4NE1vRlBLM01UVEdoWm1YNjY3OW92bS1GYWtISHZ3TEFhYkNYZ21SaWMxQ1dR?oc=5>
+- 时间: 2026-12-23 14:15
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxQczdLSnhNTmM2S1Y2ZDVDV3c4MXhrdGs5TXpndHBRV2RaaVpHZ19fQktHZk53RDV4bzBzSy1KQVlCNHg5Um5maGZxOXF3ckhaeXZoN0w5QmJzZjYwTWJVa2tZeFFXRDY0cTI0QjZReDJlbFM2SzdRQURablp5X2hteGpFaFJDRVF1dW9Qaw?oc=5>
 
-### Trump Says He's 'Looking At' Bill Curbing Chip Exports
+### 特朗普发出最后通牒
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 每日经济新闻
+- 时间: 2026-12-23 16:27
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cHJ6enFMTjlpZG5lNzVST1dmQVBSaGNXSGd4NU5Fc2tIZ2VSblhQc0JkVFhITlIyb1puZUdaeUJwUDNSeHJtTGhTazhCeHNjUWQwSFlpV2prSGdGbVZVd0hzeE5rQQ?oc=5>
+
+### 是否签署对中出口管制新法案？特朗普：我们再看看
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: DW.com
+- 时间: 2026-12-23 06:46
+- 链接: <https://news.google.com/rss/articles/CBMi6AJBVV95cUxPTDcyYThaTk90UURaclJCaFhRZDMxaWlmRmI3MFlDS3BhdzdhbXVhakxLV1hjSjZtb2EzenBzaEVuam9MYTAxTDUxT0ZOVUtyX0taVklaeW0yMWVuX0FpMWp5YXluRDFFT08tdXRiSC1iRkNHMWlGTHRjTEhSTFVxcG5CMmVkNkRtbUl0NnRYaFNYMWVjSm9LRmUyMXpRN0JhZm9JUUtiaTY3dzhOX0ZTVU83Z2kyWXB3dDlMclEzTkZ5STFHZWt0YzdfV291enRCM2JmUVRUcWxoVFI0a1BkOXZlaWVJR0IzY2NRcHdXRTRhZ1cxd3Zya0kzYWg0VThzd0VPZ2NaZjVPd2UwNHNJT0FXcDkteF82TXc0aHRIWlBEc3lIb2dTanZWYk5FVXJNUkNzSThFam9YZmdtSGZpNlBtRHlnUmt0bXVqRXFiaEcxRFVyaXItb3pDdTVTS2NMRkNzMGtnckfSAegCQVVfeXFMT180ZnJxUDV2d0dYd0k0MU9sa1VkVHFFaV9RQWFWX3hBMTZIbE9peEt1bHkyVWEyd1NFMjZnOExpd1ZqU3VUdmVrTUFZRUFNbVBNcWY4eTBiUzZHcHdSemNzT2EteHgzNXp0Nk16OUtYUUlzZFljNG5vT1pyNlNFNXFSdHA0QmtLTUZzbENLU0pwS0gweGptSVlONWRtV1JqYXJHY2oxcVRnUzZCeHhXQ0NJb1l5ZmMxbVRsdjJFRFRpVVBJaDl1OHlrR25HYnMtV2htNmdrX05UNWJSenFrQ2c5SEtGc0c0Y2VZN200NTdXQ0h0dDR1TDJ3U29lR3VNbVd4ZGxRQ2prMWtxSFlpZ19CUFB4dHFJT0ZrenVpM1JkMFhlX3pLUlFNSDQ4UWhRblQtd2ZNb1NlSzVOeHhLc0RjbThJdHZCUTRvVldaZ3BGTS1USGFzNlpVcXloYTBjd0FGdTNUVUtY?oc=5>
+
+### 特朗普总统警告：芯片出口法案可能引发大规模贸易战
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Moomoo
-- 时间: 2026-12-23 03:04
-- 链接: <https://news.google.com/rss/articles/CBMingFBVV95cUxQeURKTmVhT2JDODd6UDF5VGc0Zm1xQk5JSWRLelU0RmoyRXBzUmRSOXE1NVJ1aG1fcGdtSThnUEI0LWRLdFh0eDJvaThzUkk0S3ZwU0E2U2N0REUzOW9tWmY3TFdZNU8xSms5V0lrRWJCRnVHN3NyZldDUWIxLXNsOWR2X09DbmpVcmprRHpVQkdlcGZubUpjRVkxSHBHUQ?oc=5>
-
-### Trump Media再向Bybit转入500枚BTC，18天累计转移2773.8枚
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: TradingView
-- 时间: 2026-12-23 01:18
-- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE12a1MwaWltTTFwY1FMckRURVlkVEowSkdrQUFfZDNMa3d2Y21zNUJYZFJJUDlrZkl4UHI0bjhMQmM4MHdhWDdVRGppU1lRcEtaZm05Nk5POW9DZjBmU2Q5U0JyRkIwZw?oc=5>
-
-### 特朗普称近期无意袭击伊朗 油价下跌带动盾币走强
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Shangbao Indonesia
-- 时间: 2026-12-23 09:55
-- 链接: <https://news.google.com/rss/articles/CBMiekFVX3lxTE5HNkpkLVREVTM3RV95d0tMX1B2ZDRLM1JPdENhOEF6T0dxczAwMU43U3pSWG9DZHlVekZZeFY3VlcwZ01USXloX0hTWk9rMWNqU0NzcW9tNGhPMERPdEpYcHg1ZGdLUkpuNkd6V3hNWjlqWGdZZC1CV2pn?oc=5>
+- 场馆: 美国之音
+- 时间: 2026-12-23 14:46
+- 链接: <https://news.google.com/rss/articles/CBMixAFBVV95cUxNajFNeTBDY3BZYnRjZURzaE9aMUtncEVvbUt2blVuU3NQZWJyRjBiRUVCV0M0UXZpYXV0dWR4eUkyckl5aC00clU2VU9maW01eVhPdnFXRUNWNnNMMV9hdDluVi1XeEFfLW52UXVTRzF5ZnhsWE1EUHVpR2Vla2Jva2Ewd3ZxUW5MTzhNTGFNT1hDdDdPVUlyeFpGc2ZBQnRnTFdfbjFHRU9vYk5rcm5HY1lCUGQ2NmJGU0NDckN0UjZnSHZz0gHHAUFVX3lxTE9ienY4YTFVdF93WGVHZWJvakVCU1lxN1RWY25JeVhrNDNjSEtQREtEQUNJUWVyUG5aMzhwMkg0ZFBXZkdvazlUWUNYc081ZTlFTThhZ0J1SjUtZUw5Sm5uRFlFZzFac09fejV6NzhfbWoxMm5VSGZuOUxiTThjQ1Rpb2o4YVYxdzVza2w5Y0J2alhGcnNTNURKb25FcmVWV2dmU2FyTmFSRnBTeHB1NG85QUJzdWllWFNGQ3dqcUlNckM1aHZid0k?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-23 18:32  (11 条)
+
+- **周杰伦** | 奚梦瑶和四太梁安琪此前还一起看过哪些演唱会？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801brpf.html>
+- **周杰伦** | 曹杨携周杰伦作曲新歌亮相海口跨年音乐节 <https://k.sina.com.cn/article_7811057114_m1d19345da03301y9rf.html>
+- **特朗普** | “走着瞧”：特朗普暗示否决限制芯片出口的法案，避免激化北京的话术？ <https://news.google.com/rss/articles/CBMikgRBVV95cUxNZ1JJYTBPRC1VclBKOUFmeGthWVU4RFlVNGlRVlhNYjYwNnFzTXM2MmktYzJvLU5VSnUyT0lmeWFGVTV2emJGOXl2VWtpSjRUdVZaRExnOTMyOU4wVFZZc0FLTU9LRkVRQzN5SE5Mdk5xV3ZtMzNOeHZKUmR0QmlITFdEM3NpYUtjaEdGZkY1bVdab2h0WlJLVEhZUFhVcGZfMnUwc0RXVWtuc3N6SXYzU1FPWVZXTnFzdlFkSERXQlYzNUtMcEpWRmxLVGZkUVBUbHZYYnd4UGRhbHRyUERhNDlWeDJvMk5NYnRqQkI5bEZmbnNpcDdvaGdNSVM3SG1ZeGdaTDJQclB0bTR6d2c2dmlfX2NXeVdSZHJvRU9JTno2X1pCb09ES0k3MjNmU0RfVFRqSF9BV3JFUVNSRnNrNU9YOXJYOHpSaWNoNjhKLWpiZ2pMdEszbGFFNHdoVmp4bGRmY0V5dTk1MVVBdFl1REhVdDBka2k5Nnh5cHZHcWRoZmQyZWdxX3kzNkZqV3pudGlzMndRMWN3cUtQcFZNQXlHM0xGNy1xeE90b1BVX0NsTVltQ3NfbXo4ZXFzdGo4Zi1UZnpsLWs2ZWx6NmFHdWNDR3A2d3VkQUY5T0hVb2ZkR1FZekhwUmFmUkMySGFKSDQxQ0tOaHFPbDNfWDRkWGM4d1JZMEJ1cDVZajQzOVhDZw?oc=5>
+- **特朗普** | 在特朗普总统表示目前没有打击伊朗计划后，国际油价应声下跌约3% <https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSVVBWkNZWE9WUjJ2bEd6QmtCaldEdlhzcDFnZ0h5UTZBMVBTSmlXS1ltMGJRLUFzdFhTaEpsc2dTMTBieTN6Y2F3ekdKZ05yN2FPbHB5U2p6eEFSYTJiTTdwVkphVWhiLVBnQkNTUHdfTXg4ZHJ4eEFVTDJsX3c0RjFZN25scmNDb3AwS1VoWWNib2FuQWE0WDNneENKZjVPTnVldmdiWkxCNEhCX3ZoaEtZNU53RkNCLTctZWxIU0pxaG10Yk1wRnJkVXNmNXFnUHfSAdQBQVVfeXFMTmtHaEQxb0ZRVVhVaDlYeUx5WlR1dVp0Wjl3bm1tN0ZqRjN2elUwWGVWUHZFUlZNM0tsQnlvVnlWWjZPX2VFOUZsa25POXZfWngzT2F1ekFFSENfRkJPanNXdkdMZnN6NFI0YVNMYjN3dWxEMGZiNExtUm15d2VvQ25Db3hrRGRka1g4eF83bDl1cXpqZWpLaGtWWjl4WEJQWkxvbVI3amZlRU9idzVjeU1CX1JrcS1aVjJCVkpCcTl2YURvb3k2Z0FpYWVnU1A5VkJ3MjU?oc=5>
+- **特朗普** | 阿联酋王室成员谢赫·塔赫努恩从特朗普的加密货币公司撤回了49%的股份 <https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2LUhMOVNKekhOMzM4S3ZTdVZDRXUwWTRiUXlHZndoUXRGSkZOYjVIZXp5QjBDaTFEWHFvZVdFRFBwSmxXTVhMcFhWSllvQ0NxZG1CMGE2ODNXMFdCaVFWRXlzd1BUdw?oc=5>
+- **特朗普** | 白宫：特朗普重返白宫以来，约350万非法移民已离开美国 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE81MmJtYkpMYmtERUlLS3h4QkdhcFVrN3B1VzVZNTUyTnI0dEphQmRtQkQ3OWw3cnlQLUd5LXVYNVlYUFJFRmU1VjdGVQ?oc=5>
+- **特朗普** | 特朗普政府加紧评估对古巴军事行动！美军拟增派数百人，突袭演练进入筹备-市场参考 <https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vRnFkWmtvbmJBQWVMeWJKTFd5QUtkblAyVXJIdUpNQWdMUDV2Sk9DVHRBQ3d2MTBzd3d0ZDd1RVgwaUhsQ0pWaXBOVDVnb3c?oc=5>
+- **特朗普** | 调查显示，共和党人对特朗普治下经济失去信心 <https://news.google.com/rss/articles/CBMijAFBVV95cUxQczdLSnhNTmM2S1Y2ZDVDV3c4MXhrdGs5TXpndHBRV2RaaVpHZ19fQktHZk53RDV4bzBzSy1KQVlCNHg5Um5maGZxOXF3ckhaeXZoN0w5QmJzZjYwTWJVa2tZeFFXRDY0cTI0QjZReDJlbFM2SzdRQURablp5X2hteGpFaFJDRVF1dW9Qaw?oc=5>
+- **特朗普** | 特朗普发出最后通牒 <https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cHJ6enFMTjlpZG5lNzVST1dmQVBSaGNXSGd4NU5Fc2tIZ2VSblhQc0JkVFhITlIyb1puZUdaeUJwUDNSeHJtTGhTazhCeHNjUWQwSFlpV2prSGdGbVZVd0hzeE5rQQ?oc=5>
+- **特朗普** | 是否签署对中出口管制新法案？特朗普：我们再看看 <https://news.google.com/rss/articles/CBMi6AJBVV95cUxPTDcyYThaTk90UURaclJCaFhRZDMxaWlmRmI3MFlDS3BhdzdhbXVhakxLV1hjSjZtb2EzenBzaEVuam9MYTAxTDUxT0ZOVUtyX0taVklaeW0yMWVuX0FpMWp5YXluRDFFT08tdXRiSC1iRkNHMWlGTHRjTEhSTFVxcG5CMmVkNkRtbUl0NnRYaFNYMWVjSm9LRmUyMXpRN0JhZm9JUUtiaTY3dzhOX0ZTVU83Z2kyWXB3dDlMclEzTkZ5STFHZWt0YzdfV291enRCM2JmUVRUcWxoVFI0a1BkOXZlaWVJR0IzY2NRcHdXRTRhZ1cxd3Zya0kzYWg0VThzd0VPZ2NaZjVPd2UwNHNJT0FXcDkteF82TXc0aHRIWlBEc3lIb2dTanZWYk5FVXJNUkNzSThFam9YZmdtSGZpNlBtRHlnUmt0bXVqRXFiaEcxRFVyaXItb3pDdTVTS2NMRkNzMGtnckfSAegCQVVfeXFMT180ZnJxUDV2d0dYd0k0MU9sa1VkVHFFaV9RQWFWX3hBMTZIbE9peEt1bHkyVWEyd1NFMjZnOExpd1ZqU3VUdmVrTUFZRUFNbVBNcWY4eTBiUzZHcHdSemNzT2EteHgzNXp0Nk16OUtYUUlzZFljNG5vT1pyNlNFNXFSdHA0QmtLTUZzbENLU0pwS0gweGptSVlONWRtV1JqYXJHY2oxcVRnUzZCeHhXQ0NJb1l5ZmMxbVRsdjJFRFRpVVBJaDl1OHlrR25HYnMtV2htNmdrX05UNWJSenFrQ2c5SEtGc0c0Y2VZN200NTdXQ0h0dDR1TDJ3U29lR3VNbVd4ZGxRQ2prMWtxSFlpZ19CUFB4dHFJT0ZrenVpM1JkMFhlX3pLUlFNSDQ4UWhRblQtd2ZNb1NlSzVOeHhLc0RjbThJdHZCUTRvVldaZ3BGTS1USGFzNlpVcXloYTBjd0FGdTNUVUtY?oc=5>
+- **Trump** | 特朗普总统警告：芯片出口法案可能引发大规模贸易战 <https://news.google.com/rss/articles/CBMixAFBVV95cUxNajFNeTBDY3BZYnRjZURzaE9aMUtncEVvbUt2blVuU3NQZWJyRjBiRUVCV0M0UXZpYXV0dWR4eUkyckl5aC00clU2VU9maW01eVhPdnFXRUNWNnNMMV9hdDluVi1XeEFfLW52UXVTRzF5ZnhsWE1EUHVpR2Vla2Jva2Ewd3ZxUW5MTzhNTGFNT1hDdDdPVUlyeFpGc2ZBQnRnTFdfbjFHRU9vYk5rcm5HY1lCUGQ2NmJGU0NDckN0UjZnSHZz0gHHAUFVX3lxTE9ienY4YTFVdF93WGVHZWJvakVCU1lxN1RWY25JeVhrNDNjSEtQREtEQUNJUWVyUG5aMzhwMkg0ZFBXZkdvazlUWUNYc081ZTlFTThhZ0J1SjUtZUw5Sm5uRFlFZzFac09fejV6NzhfbWoxMm5VSGZuOUxiTThjQ1Rpb2o4YVYxdzVza2w5Y0J2alhGcnNTNURKb25FcmVWV2dmU2FyTmFSRnBTeHB1NG85QUJzdWllWFNGQ3dqcUlNckM1aHZid0k?oc=5>
 
 ### 2026-12-23 11:43  (20 条)
 
