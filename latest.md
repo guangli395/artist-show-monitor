@@ -1,80 +1,107 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-24 19:03**
-- 本轮扫到 18356 条, 新增 **8** 条
+- 最近更新: **2026-12-24 23:39**
+- 本轮扫到 18366 条, 新增 **10** 条
 
 ---
 
-## 本轮新发现 (8 条)
+## 本轮新发现 (10 条)
 
-### 白宫：美国总统特朗普签署总统备忘录，指示其政府确定可用于保护美国白领岗位免受外包影响的总统权限。
+### 周杰伦11月19日线上演唱会歌迷期待枫
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_9001180274_m218831c7203301tktl.html>
+
+### 特朗普称将在几周内决定是否对古巴采取军事行动
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 央视网
+- 时间: 2026-12-24 21:54
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE1SQ2paRVRKWE9qb2tEM01WQUdSTGsyLWIyQWJGa0ZZYVk3SUhjQ3BudU90U3YxX0kzbW1CQXlKcndPS0pVZjNaLWl6akxqQU9jTVBoT0oyWmF0TXlHZnhocTlPYjhZNlBteXpWZ0l0a2VpZ2NyZkI2aw?oc=5>
+
+### 美国总统特朗普谈古巴：美国国务卿鲁比奥一直在与他们沟通。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-24 17:31
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBreFBjZ2tCeWxKUHhQeE1KeWxBdy1uQzQ1Y2IzNkFGbm11cVRwZGdNV3dFc3d6bjJCbGhYa1lXMDZUMm5fWEN0Rm9nYw?oc=5>
+- 时间: 2026-12-24 22:22
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWmF0SGdFc1B0NE43V2NodEhwZUI5czdIODR5ZEFGb28zejJrNFp4WVZuN0pfZThNc1dzWEJXYWl0cExXaDFENGQybw?oc=5>
 
-### 特朗普给以色列开绿灯：哈马斯不缴枪就继续打，还称以方将归还叙利亚领土
+### 特朗普：古巴将会发生“非常壮观的事情”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-24 21:11
+- 链接: <https://news.google.com/rss/articles/CBMiogJBVV95cUxQZmRPV056dncyc2steF9JUWR6NkNuZ2VsaXRXTllOMjRyeGNMQWFydVdqeE0wc2oxT3ozQjJhcDh0SG9YanQ4bXpSeGxIUVZhU1RwNE1kTThaclFaNnI2dkpNRW1ldEN2blpCQjVld21IdUd0NWdRWHRxeFVuOUJvLUlLSGtLaDFfRlRNQzE4a1JfUHF6NHJfRS16QTVGZ0VCR216cnNrdGxyTURzRFdjaGZ5Mk53UmJyYXVHVVgxSW9wWHRVNDNwV0F0eEZYSDFNM3NkNUxSZE5qMTV4WHh1Q2I3eWtsTVZNOGdZY1pZcmZqYVNNdmRFRVlmSWdYbG92djZubnhrSWJlbE1uV2NEaXJCSXdtU1lSYl9nQ0lfVXNmUQ?oc=5>
+
+### 美国总统特朗普：我们订购的首批破冰船将很快抵达。
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2026-12-24 22:45
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xUkZLNmFsU3habmM3QTgzdldvQUlENTJORmh1N2dHZzZNWnk4ZFA4Z0FST1NMbElaWGs4blZrMzdoRVVPLWkyVGMwSQ?oc=5>
+
+### 特朗普：美国最大的问题不是中国，而是美联储
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-24 07:12
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FOWlzckZhTFlSTzhqYzBKRndsYno2MEJfZXBVX1JmYVFsYng2MFI4U1NqczZDdHp1eFRwd2dzTmh2Y1J5MHUtenhSeDJZaUdLQkE?oc=5>
+- 时间: 2026-12-24 00:39
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3RFNJVWluWHp3OHhMQzF3VE5vbHRPX2hNMzdwbzhoWUQtOEozYU01ckRndzh3SUxoTlY4U3MwZzBoZGNmYlRiWDJpMG8?oc=5>
 
-### 俄乌启动48小时圣诞停火 吕宁思称其为“政治休止符”
+### 万斯保守派活动遭嘘 特朗普未松口背书
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-24 14:45
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE44TGRzUlNHandVT0FGVHZ0VVA2WWl3MXJHT0F1MFB2bF9pdWZTNzJxN2U4Z1RMbVRXQ1lkbThiOTlQcGVZMzBBMnFiaEd6TWV2ZUE?oc=5>
+- 时间: 2026-12-24 12:32
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE82bmRPYTlnWHhQbkZVbTl0aHZ2WVJuVnpSVU1uTFlaNVdZQlZzVDBMX3R4REVYb19RU05UdmhzUnhodFZha3piMnoxbUxvY2VCZVE?oc=5>
 
-### 美国出台法律，永久设立“海鲜办公室”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪军事
-- 时间: 2026-12-24 05:41
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFAwZXZJUHFWV0VSTWpFNmZoRWY4MUdBUkJuMFRzSU9ndlZCamZaR01CSEpDZl82YW8zaXh6d1IzTkVkVkhFMVV6OEdLcHF3emxJalJ3cGNRR0JacFZ2djQ3TFBLNHh3WGhVcEo1ODQ5bnRGa00?oc=5>
-
-### [正点财经]美国总统特朗普签署约1.4万亿美元农业法案
+### 特朗普说俄乌圣诞节停火已生效
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: CCTV节目官网
-- 时间: 2026-12-24 06:51
-- 链接: <https://news.google.com/rss/articles/CBMidkFVX3lxTFBPNDZ5M2toNzJGaGFsSVpZOTQtVTdIR1BveXdTYlIzUkswTDd3a0xaT3hfNmdSU2pNek5rMDBrb3pWdXU1SVdqX1Z3bFV5RFo4cG9DdWNNd1lnZjJVdDU3ejgyYXlmOWNkY09PZVVfRzZQMXhQakE?oc=5>
+- 场馆: 新浪财经
+- 时间: 2026-12-24 13:18
+- 链接: <https://news.google.com/rss/articles/CBMihwFBVV95cUxOazY1VmJFYmtDQW94YkhVclVqME5qWW5VNUwyMS1KT2xaOVpIYWpaemY0VTh3Y0xfakVUZHpZZFN3UDdxTkt2SnpTTkpDOGpvY3Z4RjZPbmFPTDR2M2w3cklhVjJhcHVSQjJUZm1PMFAxRVJUcEJYNzU5ZDVvbUdEZ3FXamJZV2c?oc=5>
 
-### 特朗普宣布“海鲜办公室”正式成立：当天签署的农业法案长达1370页，确立了未来五年的农业与营养政策，未来十年内耗资约1.4万亿美元
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-24 12:40
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xRlV2X2FFTl9MV2Z6M05KN193OFprT01OVXV4dmplRG9rSTB4QkczMy1OR2xyV1l2R3BDNzF2MExCME1MbFdwMFpWOE9zcWQtQjMxRnlvZkxaaWVwcHNoZA?oc=5>
-
-### 特朗普“金卡”移民计划遇冷：收到88份申请，仅3份获批
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-24 13:44
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE5McFdSVmpTN0FFZ3RwZlduejlUelhxXzBEa1dWVHhUUnozT3AtZnEtZ3NrSTl3SHVPeGwySS14ejhlUUIydXRGa1JnUU1McG9WOFE?oc=5>
-
-### 特朗普表示将签署芯片出口管制法案，美中贸易休战延后的“稳定性”恐添变数
+### 芯片管制新法案：“不会动用总统否决权”
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-24 18:51
-- 链接: <https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlBnUVNUOUNVOS1QRTlQYlBzVFNCalhPbHRGUXRJcE5NcVE1bjNaZnFlVUs2dXFLZnpKY3IzNDBwbk4wWmU0TVlTdTFPT2pCSjc5T2pidlZZbjkyNm4tZGhYWXQ4OVc2YjJrRWVYRlNGX3EtelFZaGRYakNpaUJoMF9rakFKYm95T1FIMXVJSEhDZkQ3UFBhTzY1ekVHSTcwYzRKWWVHZUQwSnd2Tlh6VTU2aTJkZXdrZDY3aTlhNWltaXJKaWVoN1lxdFZFazk5VHV30gHWAUFVX3lxTFB0UTljMlhHLWFYdTgwMXF0LUtHTTNXWlc0aXZkSTBfNERDbFdKRTRFMnZmUTdCSm5ZLXVCbmZCZExlWWxYY2JTT2FXNGdaWnVKSWYydURKT25RbmRKa1FPZmhmTzlkREkxLVU4RGxWSDFTWnpRakY3QzJ2S3laempEdnVMZFFRWVc5YS1WS2Y2TGxaeWREcVBIem91c2hqbG1hT2pqVDZ1WldqMmh4OEJ4RTljeFNOc1VyOXFrTkJ6MHFjWV9WT3YwQ04xTUtZc0VvV2x2Vmc?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-24 21:20
+- 链接: <https://news.google.com/rss/articles/CBMioAJBVV95cUxQMmRkRzRPNTduSFMxYkJEYzhPUF9temhVU0JQbEZlUW51X2lRQVhQdFh2UW9vVDVsbTVqWHJoVEVidEdRaWRvbjhYX05MNHotanpQZzJCdk5FY19TRWRndDFyR1NfclVTRVg3ZjBkSWJsejlyME9YRTFPbWVEZC1zenlMZmJrUGJ5S3hoREJYUEFHM0pOQjI1dG84YU5lYk5ubTQtMk5Zd2RrQzdwY1lPaThXRjh6SXlNTER6Y3N3Q19aSm1HRm5mT0paNDQ1NkdXTUpzMU95Rml3elRING5iX0RFbGpXRExMY1dTVlZxZmRXaVFDNzFJQl91Nm9nZnFqUTVORW5Bb1ZNdkJYejRkZHV2aWRpN2FtNlNLVkhtU1A?oc=5>
+
+### 特朗普将签法案限制中国获取AI晶片 中方警告反制
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 8world
+- 时间: 2026-12-24 22:46
+- 链接: <https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0Q3RlN6ejJwb3NQRkhkWDcySTA4eXpqQkVpOEN5TzhUOUNFMGJmT043UVdrZzYySUFSQm90ek5rZDg4TWhuQXp5NlpPck52bFkwVDVabmlaVUxNVU80bEc4a0dSb2QyR2xteUhJQVRmWF9tVjFDc3o0S25Tal84STlvdmsxZWIxMWtrQk56anRYUk94T0lQXw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-24 23:39  (10 条)
+
+- **周杰伦** | 周杰伦11月19日线上演唱会歌迷期待枫 <https://k.sina.com.cn/article_9001180274_m218831c7203301tktl.html>
+- **特朗普** | 特朗普称将在几周内决定是否对古巴采取军事行动 <https://news.google.com/rss/articles/CBMieEFVX3lxTE1SQ2paRVRKWE9qb2tEM01WQUdSTGsyLWIyQWJGa0ZZYVk3SUhjQ3BudU90U3YxX0kzbW1CQXlKcndPS0pVZjNaLWl6akxqQU9jTVBoT0oyWmF0TXlHZnhocTlPYjhZNlBteXpWZ0l0a2VpZ2NyZkI2aw?oc=5>
+- **特朗普** | 美国总统特朗普谈古巴：美国国务卿鲁比奥一直在与他们沟通。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWmF0SGdFc1B0NE43V2NodEhwZUI5czdIODR5ZEFGb28zejJrNFp4WVZuN0pfZThNc1dzWEJXYWl0cExXaDFENGQybw?oc=5>
+- **特朗普** | 特朗普：古巴将会发生“非常壮观的事情” <https://news.google.com/rss/articles/CBMiogJBVV95cUxQZmRPV056dncyc2steF9JUWR6NkNuZ2VsaXRXTllOMjRyeGNMQWFydVdqeE0wc2oxT3ozQjJhcDh0SG9YanQ4bXpSeGxIUVZhU1RwNE1kTThaclFaNnI2dkpNRW1ldEN2blpCQjVld21IdUd0NWdRWHRxeFVuOUJvLUlLSGtLaDFfRlRNQzE4a1JfUHF6NHJfRS16QTVGZ0VCR216cnNrdGxyTURzRFdjaGZ5Mk53UmJyYXVHVVgxSW9wWHRVNDNwV0F0eEZYSDFNM3NkNUxSZE5qMTV4WHh1Q2I3eWtsTVZNOGdZY1pZcmZqYVNNdmRFRVlmSWdYbG92djZubnhrSWJlbE1uV2NEaXJCSXdtU1lSYl9nQ0lfVXNmUQ?oc=5>
+- **特朗普** | 美国总统特朗普：我们订购的首批破冰船将很快抵达。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xUkZLNmFsU3habmM3QTgzdldvQUlENTJORmh1N2dHZzZNWnk4ZFA4Z0FST1NMbElaWGs4blZrMzdoRVVPLWkyVGMwSQ?oc=5>
+- **特朗普** | 特朗普：美国最大的问题不是中国，而是美联储 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3RFNJVWluWHp3OHhMQzF3VE5vbHRPX2hNMzdwbzhoWUQtOEozYU01ckRndzh3SUxoTlY4U3MwZzBoZGNmYlRiWDJpMG8?oc=5>
+- **特朗普** | 万斯保守派活动遭嘘 特朗普未松口背书 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE82bmRPYTlnWHhQbkZVbTl0aHZ2WVJuVnpSVU1uTFlaNVdZQlZzVDBMX3R4REVYb19RU05UdmhzUnhodFZha3piMnoxbUxvY2VCZVE?oc=5>
+- **特朗普** | 特朗普说俄乌圣诞节停火已生效 <https://news.google.com/rss/articles/CBMihwFBVV95cUxOazY1VmJFYmtDQW94YkhVclVqME5qWW5VNUwyMS1KT2xaOVpIYWpaemY0VTh3Y0xfakVUZHpZZFN3UDdxTkt2SnpTTkpDOGpvY3Z4RjZPbmFPTDR2M2w3cklhVjJhcHVSQjJUZm1PMFAxRVJUcEJYNzU5ZDVvbUdEZ3FXamJZV2c?oc=5>
+- **Trump** | 芯片管制新法案：“不会动用总统否决权” <https://news.google.com/rss/articles/CBMioAJBVV95cUxQMmRkRzRPNTduSFMxYkJEYzhPUF9temhVU0JQbEZlUW51X2lRQVhQdFh2UW9vVDVsbTVqWHJoVEVidEdRaWRvbjhYX05MNHotanpQZzJCdk5FY19TRWRndDFyR1NfclVTRVg3ZjBkSWJsejlyME9YRTFPbWVEZC1zenlMZmJrUGJ5S3hoREJYUEFHM0pOQjI1dG84YU5lYk5ubTQtMk5Zd2RrQzdwY1lPaThXRjh6SXlNTER6Y3N3Q19aSm1HRm5mT0paNDQ1NkdXTUpzMU95Rml3elRING5iX0RFbGpXRExMY1dTVlZxZmRXaVFDNzFJQl91Nm9nZnFqUTVORW5Bb1ZNdkJYejRkZHV2aWRpN2FtNlNLVkhtU1A?oc=5>
+- **Trump** | 特朗普将签法案限制中国获取AI晶片 中方警告反制 <https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0Q3RlN6ejJwb3NQRkhkWDcySTA4eXpqQkVpOEN5TzhUOUNFMGJmT043UVdrZzYySUFSQm90ek5rZDg4TWhuQXp5NlpPck52bFkwVDVabmlaVUxNVU80bEc4a0dSb2QyR2xteUhJQVRmWF9tVjFDc3o0S25Tal84STlvdmsxZWIxMWtrQk56anRYUk94T0lQXw?oc=5>
 
 ### 2026-12-24 19:03  (8 条)
 
