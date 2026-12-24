@@ -1,162 +1,91 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-24 12:02**
-- 本轮扫到 18348 条, 新增 **19** 条
+- 最近更新: **2026-12-24 19:03**
+- 本轮扫到 18356 条, 新增 **8** 条
 
 ---
 
-## 本轮新发现 (19 条)
+## 本轮新发现 (8 条)
 
-### 带娃跨越1900公里追星周杰伦，两场演唱会见证偶像力量
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811157920_m1d194cfa003301dwpn.html>
-
-### 奚梦瑶何猷君携四太看刘德华演唱会
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303bkov.html>
-
-### 周杰伦演唱会女生主动求婚男生 男生：惊呆了
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://video.sina.com.cn/p/finance/2026-12-24/detail-inkfffwp7610487.d.html>
-
-### 特朗普表示委屈：为啥别人败选要怪我，我参选可都是稳操胜券
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-24 11:21
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yV2hreTB3OUc2X1JqYTM3eHJfangtZEc3eEZ2a0FmVGxtYW1HcTQ5VXBvVFpmOGItSklSQzczYWNOb3RKNGlDQXNQNTBQMHJLWjlFZFBBYXhnTDdJemZiYw?oc=5>
-
-### 特朗普拒绝军援以色列，中东战火能消停吗？还有三处隐患未能平息
+### 白宫：美国总统特朗普签署总统备忘录，指示其政府确定可用于保护美国白领岗位免受外包影响的总统权限。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-24 11:03
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE1CTlhmU0s5TGRKWE1pMVJSZGs5cnczanNwcFNCYUNuY3J2M2UxMTFpU2pET0FlRll2MnUzem53NnRmVU82VGc4MG1rNlJGblc3aUtsLXpJQlNTTjNtbERBVlczbkRRTGtzOGEyYXJVeXp0UQ?oc=5>
+- 时间: 2026-12-24 17:31
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBreFBjZ2tCeWxKUHhQeE1KeWxBdy1uQzQ1Y2IzNkFGbm11cVRwZGdNV3dFc3d6bjJCbGhYa1lXMDZUMm5fWEN0Rm9nYw?oc=5>
 
-### 特朗普“金卡”快速移民计划遇冷，共收到88份申请，仅3份获批
+### 特朗普给以色列开绿灯：哈马斯不缴枪就继续打，还称以方将归还叙利亚领土
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-24 11:48
-- 链接: <https://news.google.com/rss/articles/CBMiUEFVX3lxTE83ckNGcExGSmU1NGRROHk5aTl5VHdMLThraEVMSFZWQjB3WWJNWUJxWEFXTTNnRW9WZnl2TEZsMEtFLXBQeXk0UXotLVVEWFc0?oc=5>
+- 时间: 2026-12-24 07:12
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FOWlzckZhTFlSTzhqYzBKRndsYno2MEJfZXBVX1JmYVFsYng2MFI4U1NqczZDdHp1eFRwd2dzTmh2Y1J5MHUtenhSeDJZaUdLQkE?oc=5>
 
-### 这种场面，就算在美国也相当罕见
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-23 00:59
-- 链接: <https://news.google.com/rss/articles/CBMidEFVX3lxTE1BWW1SNFZMVjlMaDFwbzlwSFhJVkdnOWt5TmdkSGVhY2ZDUThFbjZmS3hiT05oSXdrLUJQTnRZWDYwSTNKVlZwY2ZsY3NSbTVyeFM2cXg0N1VFTFJhLTN1UW1Ob1A4aTA4TUt5bXVkTlI1cjlp?oc=5>
-
-### 民主党批评特朗普基金会收购美国红十字会总部
+### 俄乌启动48小时圣诞停火 吕宁思称其为“政治休止符”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-22 19:59
-- 链接: <https://news.google.com/rss/articles/CBMi2wJBVV95cUxPMUNJNUkxaGpXQ2ZjckJ2a3l6WFItUV9tR0FmaUloYVR4cVY5aWhTQmFqRUZma0hNdVoyc1pEc2hHQldGeEZzcXJQRUp2UHpabG9sRmVHRnBPck9STng5SW1NSEFpU0hmakQ1SDczVjNUaFZKRlEzTmNNY3lHcHJoVDg5VVN4MzI3aWpIaHBBd0E1aW1LZTZTYnRTZFM3NWFPYUwycU91V3RxU3hEQy1pYkVxNVRVVG92UXh6NG9ZdDcyVHZ1bFNMR2NvT05WOHgzOXdrel9jdjNnVWsza2t4VDlMWmNNa3RFRmNhUFZEZlQteWpHVkNjQlpJN3Z1WkxTYTNmZzZVb3VMN21aY1RScnNfV3RGcnlmT1ZpSGFiUzRGNEp6MFNEbVA4M1hZT2lGQXhKYnU2ak1FcmpETlJjbVRsam1pRVFRQlhMU1ROcE0xWjdLdXJ5RVBFSQ?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-24 14:45
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE44TGRzUlNHandVT0FGVHZ0VVA2WWl3MXJHT0F1MFB2bF9pdWZTNzJxN2U4Z1RMbVRXQ1lkbThiOTlQcGVZMzBBMnFiaEd6TWV2ZUE?oc=5>
 
-### 美媒爆泽连斯基与特朗普通话细节：曾就俄可能发动大规模袭击发出预警，敦促特朗普干预
+### 美国出台法律，永久设立“海鲜办公室”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪军事
-- 时间: 2026-12-24 02:51
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5CVDFiSWJFVjRRaWlZczEwODRLWllod25SbGpSbktKQW5KQ2x3eDZ6UnNmZFZYSXprSHJ2ZFk1Ukd6Wk5KeU5WWTk4eTQ0X2JRak1DXzc3SHNxQTNieGlTNFpONVVwU212aE1pdmZnM05xUHM?oc=5>
+- 时间: 2026-12-24 05:41
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFAwZXZJUHFWV0VSTWpFNmZoRWY4MUdBUkJuMFRzSU9ndlZCamZaR01CSEpDZl82YW8zaXh6d1IzTkVkVkhFMVV6OEdLcHF3emxJalJ3cGNRR0JacFZ2djQ3TFBLNHh3WGhVcEo1ODQ5bnRGa00?oc=5>
 
-### 特朗普说俄乌圣诞节停火已生效
+### [正点财经]美国总统特朗普签署约1.4万亿美元农业法案
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新华网
-- 时间: 2026-12-24 03:23
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE5tZHpXUDF5aDd0eFZIdjZPenRFZWNpWlZOcldZcUREdTZKVmJDem5iSlRJX1dFSGxmaUtJb1BlQXVrVGI5cFFzUmpUV0FDMUJlUktiUGFGS2wwQUZpN2NKTzhJcXVCQmF0Q0ZFTndJTklfR1FlSEM4cE52YVl4bFk?oc=5>
+- 场馆: CCTV节目官网
+- 时间: 2026-12-24 06:51
+- 链接: <https://news.google.com/rss/articles/CBMidkFVX3lxTFBPNDZ5M2toNzJGaGFsSVpZOTQtVTdIR1BveXdTYlIzUkswTDd3a0xaT3hfNmdSU2pNek5rMDBrb3pWdXU1SVdqX1Z3bFV5RFo4cG9DdWNNd1lnZjJVdDU3ejgyYXlmOWNkY09PZVVfRzZQMXhQakE?oc=5>
 
-### 特朗普称俄乌圣诞节停火已生效 俄乌互相警告
+### 特朗普宣布“海鲜办公室”正式成立：当天签署的农业法案长达1370页，确立了未来五年的农业与营养政策，未来十年内耗资约1.4万亿美元
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: ThePaper.cn
+- 时间: 2026-12-24 12:40
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xRlV2X2FFTl9MV2Z6M05KN193OFprT01OVXV4dmplRG9rSTB4QkczMy1OR2xyV1l2R3BDNzF2MExCME1MbFdwMFpWOE9zcWQtQjMxRnlvZkxaaWVwcHNoZA?oc=5>
+
+### 特朗普“金卡”移民计划遇冷：收到88份申请，仅3份获批
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 搜狐网
-- 时间: 2026-12-24 09:14
-- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTlQ0aUFKRWlfQWRYdW11N052d0lfV3g2MnE4MzRZUW8zUDhsNFl1QzRGTjBSUUlpTHk0VHFrNjBXOHROakpQMXd5Vy1WVWY5cVZrMGx5SkNRVDE1a0t6U2dtdThNRDFGWkN2THRvZkVFMGJCQTlZR3NJNG9YXzBsZkV3WnRkczhF?oc=5>
+- 时间: 2026-12-24 13:44
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE5McFdSVmpTN0FFZ3RwZlduejlUelhxXzBEa1dWVHhUUnozT3AtZnEtZ3NrSTl3SHVPeGwySS14ejhlUUIydXRGa1JnUU1McG9WOFE?oc=5>
 
-### 特朗普任命新的白宫通讯主任
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 上海热线
-- 时间: 2026-12-24 03:01
-- 链接: <https://news.google.com/rss/articles/CBMifkFVX3lxTE1CTW9xOHVMeEVTY3RvMXc5VG9Uby1oOENsNXhMdmVKVjllVTVQWUY4WjJiRVhkMnl3U282ZjdLS19XLW9QajBmX1FpWW5HaVQ4SDhUbjE1UUdzSGxoNFVwX0F5UVlWdVNHNFdWR2tnQTNKRV9FTV80WGllWEs5Zw?oc=5>
-
-### 以色列新总理上任12天即访美 特朗普称暂无打击伊朗计划
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 财新
-- 时间: 2026-12-23 10:30
-- 链接: <https://news.google.com/rss/articles/CBMiakFVX3lxTFBQNXV3RVpuajN3aGd1QUkyNnVJVEstYzdjV0VWNThNV1Z3V1NoVVd6Sm50QXF5UEVqd3hXeExaRVBfV3lvR1N2Nmhmcl9IeUVGX3Zia3BaaXRoTHV4SkRmc2NaUHU3d3JwMmc?oc=5>
-
-### 特朗普：以色列是“一个非常成功的国家”，今后不再需要美国提供资金
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-23 00:40
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VYmhQeVpHQ0NMcmRzTkE2LW5XN2g2bEtoeHZFWkQ2M0hWWHRIVHVfNm5DUF91RzN3c3VHRUpuZnY5enZQTjA5cUM5TWE?oc=5>
-
-### 艾森科特面见特朗普，内塔尼亚胡隔空“开火”，以色列内斗外溢至华盛顿
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪军事
-- 时间: 2026-12-24 00:08
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE8wcFBUR0JjZlBmUHRjdDJ4aGhoZk5CMHlIMDJDanM1Q21jVlAxbkxjQ0FlWDh6WVFPSDlrQVRWVHNZcTlyNUFJRHpVbnA3bExUWVpaSjBSdEFya0x6OG1pTkZZVFRUcW5RdHdYelB0X2dLaXc?oc=5>
-
-### 美国接管委内瑞拉：“准殖民”、交易和被遗忘的民主
+### 特朗普表示将签署芯片出口管制法案，美中贸易休战延后的“稳定性”恐添变数
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 纽约时报中文网
-- 时间: 2026-12-23 17:55
-- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxPYi1XSUdSVEhuUVp5RmxiaUtjTkFHTFoxSmNzWkc4TUt5RER2SDBsYVMtMEVVUi1NV3VidnBhZUNvaTlVMEpJcG1SWFY4bEZGMXFrdXRyRlVuUkpOanFGTGtTY0xDa2Uyckt5UmMyVXpkSFFiNUpGTGVFb3JOajVDWA?oc=5>
-
-### 特朗普家族加密货币年终盘点：总市值缩水85亿美元$TRUMP大跌71% 特朗普媒体与科技集团跌67%
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-24 08:51
-- 链接: <https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHlRbXJqWDJrOWo0TEFZMmIzTWJOelJFdGk0WlRsTmRyb2Q5YW5UTzZFTVpjM3V6NGU1VjlmNWdac0JTYTNiNGtzRnVGUkhmTHpqajhPNGV3Y05hSTg3MHdGQnMxaVVUOUlLZ2ZBS2gyVF9JVl9tUjVLcDlja1kwQmxKYlA5djQ?oc=5>
-
-### Trump admin: China and US to extend trade truce
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: TVB
-- 时间: 2026-12-24 04:00
-- 链接: <https://news.google.com/rss/articles/CBMiekFVX3lxTE5FUmxFT2xYZTBraU02dXpqeGN3NVowX043cnF0RVBOUUU5bHN3WFV6Tkt0TGEtcFNVYUcwTGlndERrUll0bDhHenNmTE5LWUlGZW9STk1wNllnRzlwNi1aTG1fTFNzVmh6SmNJelg2eGR2UTlOc1hpME1n?oc=5>
-
-### 美中同意贸易休战期再延六个月
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: BBC
-- 时间: 2026-12-24 10:12
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wRnh2dGdjdThmWHV0UnptM0NEa2VRZVcycWE5NERrenJ2MHBHSGlRUHh2aGJKcU0wcGtOanRrRlliVlY4MF90MF9paUpzTzVGd1lkTVVIVl9DV3pPZ0s1RjVuUlpvc2fSAWxBVV95cUxQUElEaEpvYWlCNjJPTEJfMVItR0dTUlZGUVJpeElqOGhFb2x5Z1AwUmQ3RDhfV0x6cjJORXN4VWpLTmdESGJkX2MyQnluZ1NFRHl6cFNoZFp5QXBfNTVmWnZ0cjhrd0V1Q3R2Wjk?oc=5>
+- 场馆: 美国之音
+- 时间: 2026-12-24 18:51
+- 链接: <https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlBnUVNUOUNVOS1QRTlQYlBzVFNCalhPbHRGUXRJcE5NcVE1bjNaZnFlVUs2dXFLZnpKY3IzNDBwbk4wWmU0TVlTdTFPT2pCSjc5T2pidlZZbjkyNm4tZGhYWXQ4OVc2YjJrRWVYRlNGX3EtelFZaGRYakNpaUJoMF9rakFKYm95T1FIMXVJSEhDZkQ3UFBhTzY1ekVHSTcwYzRKWWVHZUQwSnd2Tlh6VTU2aTJkZXdrZDY3aTlhNWltaXJKaWVoN1lxdFZFazk5VHV30gHWAUFVX3lxTFB0UTljMlhHLWFYdTgwMXF0LUtHTTNXWlc0aXZkSTBfNERDbFdKRTRFMnZmUTdCSm5ZLXVCbmZCZExlWWxYY2JTT2FXNGdaWnVKSWYydURKT25RbmRKa1FPZmhmTzlkREkxLVU4RGxWSDFTWnpRakY3QzJ2S3laempEdnVMZFFRWVc5YS1WS2Y2TGxaeWREcVBIem91c2hqbG1hT2pqVDZ1WldqMmh4OEJ4RTljeFNOc1VyOXFrTkJ6MHFjWV9WT3YwQ04xTUtZc0VvV2x2Vmc?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-24 19:03  (8 条)
+
+- **特朗普** | 白宫：美国总统特朗普签署总统备忘录，指示其政府确定可用于保护美国白领岗位免受外包影响的总统权限。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBreFBjZ2tCeWxKUHhQeE1KeWxBdy1uQzQ1Y2IzNkFGbm11cVRwZGdNV3dFc3d6bjJCbGhYa1lXMDZUMm5fWEN0Rm9nYw?oc=5>
+- **特朗普** | 特朗普给以色列开绿灯：哈马斯不缴枪就继续打，还称以方将归还叙利亚领土 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FOWlzckZhTFlSTzhqYzBKRndsYno2MEJfZXBVX1JmYVFsYng2MFI4U1NqczZDdHp1eFRwd2dzTmh2Y1J5MHUtenhSeDJZaUdLQkE?oc=5>
+- **特朗普** | 俄乌启动48小时圣诞停火 吕宁思称其为“政治休止符” <https://news.google.com/rss/articles/CBMiUkFVX3lxTE44TGRzUlNHandVT0FGVHZ0VVA2WWl3MXJHT0F1MFB2bF9pdWZTNzJxN2U4Z1RMbVRXQ1lkbThiOTlQcGVZMzBBMnFiaEd6TWV2ZUE?oc=5>
+- **特朗普** | 美国出台法律，永久设立“海鲜办公室” <https://news.google.com/rss/articles/CBMic0FVX3lxTFAwZXZJUHFWV0VSTWpFNmZoRWY4MUdBUkJuMFRzSU9ndlZCamZaR01CSEpDZl82YW8zaXh6d1IzTkVkVkhFMVV6OEdLcHF3emxJalJ3cGNRR0JacFZ2djQ3TFBLNHh3WGhVcEo1ODQ5bnRGa00?oc=5>
+- **特朗普** | [正点财经]美国总统特朗普签署约1.4万亿美元农业法案 <https://news.google.com/rss/articles/CBMidkFVX3lxTFBPNDZ5M2toNzJGaGFsSVpZOTQtVTdIR1BveXdTYlIzUkswTDd3a0xaT3hfNmdSU2pNek5rMDBrb3pWdXU1SVdqX1Z3bFV5RFo4cG9DdWNNd1lnZjJVdDU3ejgyYXlmOWNkY09PZVVfRzZQMXhQakE?oc=5>
+- **特朗普** | 特朗普宣布“海鲜办公室”正式成立：当天签署的农业法案长达1370页，确立了未来五年的农业与营养政策，未来十年内耗资约1.4万亿美元 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xRlV2X2FFTl9MV2Z6M05KN193OFprT01OVXV4dmplRG9rSTB4QkczMy1OR2xyV1l2R3BDNzF2MExCME1MbFdwMFpWOE9zcWQtQjMxRnlvZkxaaWVwcHNoZA?oc=5>
+- **特朗普** | 特朗普“金卡”移民计划遇冷：收到88份申请，仅3份获批 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE5McFdSVmpTN0FFZ3RwZlduejlUelhxXzBEa1dWVHhUUnozT3AtZnEtZ3NrSTl3SHVPeGwySS14ejhlUUIydXRGa1JnUU1McG9WOFE?oc=5>
+- **Trump** | 特朗普表示将签署芯片出口管制法案，美中贸易休战延后的“稳定性”恐添变数 <https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlBnUVNUOUNVOS1QRTlQYlBzVFNCalhPbHRGUXRJcE5NcVE1bjNaZnFlVUs2dXFLZnpKY3IzNDBwbk4wWmU0TVlTdTFPT2pCSjc5T2pidlZZbjkyNm4tZGhYWXQ4OVc2YjJrRWVYRlNGX3EtelFZaGRYakNpaUJoMF9rakFKYm95T1FIMXVJSEhDZkQ3UFBhTzY1ekVHSTcwYzRKWWVHZUQwSnd2Tlh6VTU2aTJkZXdrZDY3aTlhNWltaXJKaWVoN1lxdFZFazk5VHV30gHWAUFVX3lxTFB0UTljMlhHLWFYdTgwMXF0LUtHTTNXWlc0aXZkSTBfNERDbFdKRTRFMnZmUTdCSm5ZLXVCbmZCZExlWWxYY2JTT2FXNGdaWnVKSWYydURKT25RbmRKa1FPZmhmTzlkREkxLVU4RGxWSDFTWnpRakY3QzJ2S3laempEdnVMZFFRWVc5YS1WS2Y2TGxaeWREcVBIem91c2hqbG1hT2pqVDZ1WldqMmh4OEJ4RTljeFNOc1VyOXFrTkJ6MHFjWV9WT3YwQ04xTUtZc0VvV2x2Vmc?oc=5>
 
 ### 2026-12-24 12:02  (19 条)
 
