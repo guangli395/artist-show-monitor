@@ -1,116 +1,132 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-25 04:11**
-- 本轮扫到 18379 条, 新增 **13** 条
+- 最近更新: **2026-12-25 11:42**
+- 本轮扫到 18392 条, 新增 **13** 条
 
 ---
 
 ## 本轮新发现 (13 条)
 
-### 网传王一博3月16日出席武汉岚图汽车发布会
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303bprm.html>
-
-### 天杀的假票贩子！我跟你拼了！周杰伦假粉卖演唱会假票赚百万周杰伦
+### 宿命感拉满！周杰伦演唱会和女粉丝合唱《不该》，现场氛围感爆棚
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924060_m1d5ae195c03302jqtd.html>
+- 链接: <https://k.sina.com.cn/article_5367743073_m13ff1426100101tl1f.html>
 
-### 特朗普：正在伊朗取得巨大胜利
+### 王菲新专辑是名王菲上线，6首新歌被指旋律偏平
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5893057439_m15f40eb9f03301qqr4.html>
+
+### AI读唇解析爱泼斯坦视频特朗普对话
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2026-12-25 11:37
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE96cmg0NVl3MlRLN3dpS19CcEViQWZGcHJ5S2tPbFNMUC1lbzRyR1hUeldmbkJPblhnZW13V3FmR1g1UG1BbjA4T1Ywa3N1NDg1cmdDd2ZCSTRoR25ncVRicml1TVRMX1NoQlVCa2R6eG5sT0E?oc=5>
+
+### 特朗普：将在几周内决定是否对古巴动武
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-25 03:20
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sNGZLTnlJY3JSRVVNX0d0eGRuaTc0RDZ6Y1ZnNGQ3S0xNU0RkQk9xMDNNQTRXSkVjMUxRZlp0YmM0R25OX2lYUzVwTWw?oc=5>
+- 时间: 2026-12-24 21:35
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XUHhHTTZCdjZhSmU0WDhORWNUSmxTalNlQWNsT3pXSnFSQTlySlVGM3ZMMlVua0FmNzJhbHR5b3FBVUdzSDEyWEtZUU4?oc=5>
 
-### 特朗普称将在几周内决定是否对古巴采取军事行动
+### “人间炼狱”：特朗普威胁动武，古巴加紧备战
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-25 05:02
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1CQmptalNKSGdxYUx4SXEtbXRKdDZtQUNVU05XaXJUcVVwZGx1V1BOc1hXLTgwTHhJNm1GckJKZ1UwbHRUSjJMZnpxSFU5Z1FrZUNLYW8tZzhUUm5DcnNhZmdXOE1pOHI2NWdPTFRKTWRsYTg?oc=5>
+
+### 特朗普说将通过北约向乌克兰提供“爱国者”拦截弹
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新华网
-- 时间: 2026-12-24 21:28
-- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUndhNVpPeGY4eWtVZEllOUVZZjh4TmRWMXR6ZmVZVERJRHJZQjFSN0NQVlpZUkFvRVk3dkxqeXdMLXdZcHdxUHhlc3pQRnJxRU1wc0p1QjAtTkk3bmh4WkR0QWM0Tmg3dzNDUkM0VVVMa29lZ3RfUzRfRzJ3bXc?oc=5>
+- 时间: 2026-12-25 03:14
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZeEdxOTRfYXhucnU3aTZtS2xZUjFOV2U5SzlIZWw5VWJWeUtNSDBsc3lkc0hJeWtpZ3VpbjNCOG9DMWdKSmhVMFU4WXhZZUN3V3lLd0l2WFZ6U0s4YVRxb0VBZHA3bEN5cHp1anF2c3A3cElrU3IwaWo4aTY0RXM?oc=5>
 
-### 特朗普称将评估是否对古巴采取军事行动
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-25 01:10
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBib0VQc0lNWkE4RFExMHBFdThBZ1FJSWlJTlBqVmJDU2sxajZUaDFuRDRMMUtWWHJtbm02aXRKM2ZNaHFmVXAzUmlrem4?oc=5>
-
-### 美国总统特朗普：如果伊朗不守规矩，它存在不了多久。
+### 特朗普喊话民主党合作：我像一艘船，独自漂在茫茫大海中
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-24 22:27
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GUmQtWEhuNXVfLWdNMmh3SkFrVUxMUkVRdlN3cDAyV3VqVGk1YlJzVWxpVVBFdy04NHV5WkdKdndPWXFtbWs1RDZHVQ?oc=5>
+- 场馆: ThePaper.cn
+- 时间: 2026-12-25 06:06
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HNnBiV0xIenRRWWl3WWJ0Sm01aVU4bjNxbklsbG4zRXpNNGZzRDd4U0NlSFlaSEJ6UEJsV2xiVlRIT0prQTdnTnpQZDZqUzdiMkJnUk42Qm93c2xCLTdheQ?oc=5>
 
-### 马斯克捐赠SpaceX股票引爆“特朗普账户”注册热潮，单日新增账户100万
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-24 19:03
-- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzB3cHVQZ1lUUmtyS2pGQVNuREh4TnJrbGViQTFVLTZIRW5mVFprcVViZGdQTVo4YnNfeTZjVXczdnBuclc1bXJIcGVWRndGd2VNR2VMMU0zby1IVFJTYjdKZTRKY2FnWlVYVHlJZGU1V1JKbVVSS2tYUUhTNjJZRkhUUQ?oc=5>
-
-### 特朗普称将通过北约向乌克兰提供“爱国者”拦截弹
+### 特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-25 03:11
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9US2xpaFR5aFRkNmZKdmY4VVB3c2tIOVdlMnN6RG80QmVtYjJ3T1pBbUpJdHAxZVFPNmp2Tnhnc01YUWxLTWVLSnYzX2s?oc=5>
+- 场馆: 中国网新闻中心
+- 时间: 2026-12-25 08:24
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE1OSW5XcXBaZ2g5RE1pLXVUMTdmQTRqZXJKOEFTVVY4VVl6V3ZpTWdibUxleF9iY3J4OGtuUzB5VGZEb0F4ckNFd0tlX3EtaGNHNFlUQ2t5Q2g3eG5OME1vQ3VBd2tPRExXeDhr?oc=5>
 
-### 特朗普称乌克兰将通过北约获得部分“爱国者”导弹
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-24 23:51
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE43NUU0aTZFejRiSDJDLU42U3JfY1U5ZXRuTkJhbjB5V0w4R3lOZndLeGdoTGpQN2ZYNU9tNDloNHFndjN3YlAyc1I0OA?oc=5>
-
-### 特朗普：乌克兰将很快获得美“爱国者”导弹
+### 特朗普发文称打伊朗是一次完美攻击 罕见长文捍卫胜利成果
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-25 01:37
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE9uQ3YyVmJ4QS1xOHR0MEpmSEM1MGw0QU1xbk03NGw3RlFnZTBRMWJTcmFkS1hfblZzNS1jN1N3WEVnZjJ5Q180alFJcFZ0X2JlUl9sV1A0T3J3WDNRanQ4UEwwdWVhSENJbU5r?oc=5>
+- 场馆: 中华网
+- 时间: 2026-12-25 07:44
+- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE14QXBCM2lDajl0clVoV1hmaldIa2JEWWV6MmRSczRvUHU3bnlkU3JXcXE2NWpsbUdaVGVKa0daUHVJM0tSdGJDSHRRZ2FfZUNDQXRJOGsxZzN1NjJSYU5jUFByYnBSZy16RFcycmVIMVo?oc=5>
 
-### 特朗普：埃森科特和内塔尼亚胡在伊朗问题上“像双胞胎”
+### SpaceX已完成对特朗普账户的捐赠，总价高达28亿美元
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-25 01:08
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxPejRGMFV6YUxRbmFUQkdpa1k2T1d4YWpNSE95NkxJNnFUQ0RYRWtHSWU5QllCSndSTzdCbzV6U3BDeUFhcm9KMVZCZW1ZSUR5bzk0V3kyb0k1ZHYtTXpZVGlwX3BBSm1NMDE4N1hLRWMtZlBUcjVGX2tBRUh2TkE5NjZyeTA5RUFjRFhTcQ?oc=5>
+- 场馆: 36Kr
+- 时间: 2026-12-25 07:56
+- 链接: <https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DQVVmV2dWalk0M0xoZExKQ1FlZGM1eXVhMEpndEp5TlpxSElvT3hyNE1TU2VibzEtZGRnSWNjbG9OM2pnT1hlbWFBenkyd3RaS3hnVXFhT3Y?oc=5>
 
-### 中国证实中美贸易休战延至明年7月
+### Trump称将签署芯片出口法案，提高“视同出口”罚款
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-24 21:09
-- 链接: <https://news.google.com/rss/articles/CBMilAJBVV95cUxPMzZ5ZmMteENyeXBYZFpDYXlOTjZGczdBbTE2XzZIbEZRTkNITlgzTXNiQVdlLXFhZkpOZGJkZVVXaGRIUTl4Um5nb0FZQlpVd2xsczh3WWN3ZWw2X2NYQXdFb0lZLUhHdUhROHU5STlfRERXRFoxOEx2QVpMV3U5MjcwU3BsQmU3cXpibWxSeGkya2s0Um5LTmFBQ1BMSF96UlJfenIwYnNWUTBDNmF4ZnVDU2lxTUhFN0RZeUZSeHJ4S3lMN0luY0FITnFoVnVKZTVYNTZZV0ExQnpXVDNMUXpxcnExQzk5cTZkbFRrc0I2ZFdmUzNERDNEcmR2eERMNGRfLUlvdXpKcFNHaTFrOVJ2M0w?oc=5>
+- 场馆: immigration-analytics.com
+- 时间: 2026-12-25 07:01
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE50MmRJbWZFaEo5RlktdVNQM09uSDZvLXlvUUQzTVZDUFlIZGN4YTBHR2phMVlxanVDYWI0aU40VXFoRGhOZGpqbnVZTHBNbWdhcUV6VEFVMWtZLWs2dlNxVGRWd1E2ellsZUtWZWRHRDdOSUN0cXBpcVhXRTZveDA?oc=5>
 
-### 特朗普：未来数周将决定是否有必要对古巴动武
+### 特朗普将签署限制中国获取人工智能芯片的法案
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2026-12-24 23:55
-- 链接: <https://news.google.com/rss/articles/CBMimwFBVV95cUxOc190d3luOEt4YzhsODg5ZXllZC00b3pvbGZRSllOV0swbjBKX2hyQTdjSllNc3NWZUNoZ0VaMzRVdHJ4bkdYT0l1MFR2ejdfRmROZGVZMGNhWk45MTcxOUtMSUQtVjlXREFhcUZNdkhlcTZXai1ybGI1MHptaG8ycFRYVmc2MzJ1VEN3TDBhb1RQb3BuaXB2Y1BRMA?oc=5>
+- 场馆: Moomoo
+- 时间: 2026-12-25 02:53
+- 链接: <https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDlnX0hLLUZuWXlady1MbGRCbTVldGVraWpKdmZVS3RpNTA5YUFwR3dHbWlqZF9ER19CZDZFUVF1UUUwQXNnbVg4aVpUSVRVbWtlOFppa1FoZllIZGQtUGZwWS1uTnJPX0E4VGhtbFJNcFc3c3FBVjNKalFuSFU4Z01QRDhyNFVneDRRMDZWSFVYcTJNbVhKOXV2NmpydnpwS3Zn?oc=5>
+
+### SNAP移民身份核查：Trump行政令将州援助与SAVE挂钩
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: immigration-analytics.com
+- 时间: 2026-12-25 07:03
+- 链接: <https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmJGb2pUYnVXdEhNRm9Sc1RzeVh4Q2JUV1kzZVB2R0VVSUxfZ0pMTkNGNTR4UW4zMm1VMFl1N29pR2xma1JSQ2syclVRbWxNbmhmUG9lQVJqdm9rXzNjQ050ajNfQmNfVFluLVJEOVA2NElXbVhaUXN3MzF6RTJzRDBZZjVIVHIxVlZXZnRFLWNVZw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-25 11:42  (13 条)
+
+- **周杰伦** | 宿命感拉满！周杰伦演唱会和女粉丝合唱《不该》，现场氛围感爆棚 <https://k.sina.com.cn/article_5367743073_m13ff1426100101tl1f.html>
+- **周杰伦** | 王菲新专辑是名王菲上线，6首新歌被指旋律偏平 <https://k.sina.com.cn/article_5893057439_m15f40eb9f03301qqr4.html>
+- **特朗普** | AI读唇解析爱泼斯坦视频特朗普对话 <https://news.google.com/rss/articles/CBMic0FVX3lxTE96cmg0NVl3MlRLN3dpS19CcEViQWZGcHJ5S2tPbFNMUC1lbzRyR1hUeldmbkJPblhnZW13V3FmR1g1UG1BbjA4T1Ywa3N1NDg1cmdDd2ZCSTRoR25ncVRicml1TVRMX1NoQlVCa2R6eG5sT0E?oc=5>
+- **特朗普** | 特朗普：将在几周内决定是否对古巴动武 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XUHhHTTZCdjZhSmU0WDhORWNUSmxTalNlQWNsT3pXSnFSQTlySlVGM3ZMMlVua0FmNzJhbHR5b3FBVUdzSDEyWEtZUU4?oc=5>
+- **特朗普** | “人间炼狱”：特朗普威胁动武，古巴加紧备战 <https://news.google.com/rss/articles/CBMic0FVX3lxTE1CQmptalNKSGdxYUx4SXEtbXRKdDZtQUNVU05XaXJUcVVwZGx1V1BOc1hXLTgwTHhJNm1GckJKZ1UwbHRUSjJMZnpxSFU5Z1FrZUNLYW8tZzhUUm5DcnNhZmdXOE1pOHI2NWdPTFRKTWRsYTg?oc=5>
+- **特朗普** | 特朗普说将通过北约向乌克兰提供“爱国者”拦截弹 <https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZeEdxOTRfYXhucnU3aTZtS2xZUjFOV2U5SzlIZWw5VWJWeUtNSDBsc3lkc0hJeWtpZ3VpbjNCOG9DMWdKSmhVMFU4WXhZZUN3V3lLd0l2WFZ6U0s4YVRxb0VBZHA3bEN5cHp1anF2c3A3cElrU3IwaWo4aTY0RXM?oc=5>
+- **特朗普** | 特朗普喊话民主党合作：我像一艘船，独自漂在茫茫大海中 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HNnBiV0xIenRRWWl3WWJ0Sm01aVU4bjNxbklsbG4zRXpNNGZzRDd4U0NlSFlaSEJ6UEJsV2xiVlRIT0prQTdnTnpQZDZqUzdiMkJnUk42Qm93c2xCLTdheQ?oc=5>
+- **特朗普** | 特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利 <https://news.google.com/rss/articles/CBMia0FVX3lxTE1OSW5XcXBaZ2g5RE1pLXVUMTdmQTRqZXJKOEFTVVY4VVl6V3ZpTWdibUxleF9iY3J4OGtuUzB5VGZEb0F4ckNFd0tlX3EtaGNHNFlUQ2t5Q2g3eG5OME1vQ3VBd2tPRExXeDhr?oc=5>
+- **特朗普** | 特朗普发文称打伊朗是一次完美攻击 罕见长文捍卫胜利成果 <https://news.google.com/rss/articles/CBMicEFVX3lxTE14QXBCM2lDajl0clVoV1hmaldIa2JEWWV6MmRSczRvUHU3bnlkU3JXcXE2NWpsbUdaVGVKa0daUHVJM0tSdGJDSHRRZ2FfZUNDQXRJOGsxZzN1NjJSYU5jUFByYnBSZy16RFcycmVIMVo?oc=5>
+- **特朗普** | SpaceX已完成对特朗普账户的捐赠，总价高达28亿美元 <https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DQVVmV2dWalk0M0xoZExKQ1FlZGM1eXVhMEpndEp5TlpxSElvT3hyNE1TU2VibzEtZGRnSWNjbG9OM2pnT1hlbWFBenkyd3RaS3hnVXFhT3Y?oc=5>
+- **Trump** | Trump称将签署芯片出口法案，提高“视同出口”罚款 <https://news.google.com/rss/articles/CBMif0FVX3lxTE50MmRJbWZFaEo5RlktdVNQM09uSDZvLXlvUUQzTVZDUFlIZGN4YTBHR2phMVlxanVDYWI0aU40VXFoRGhOZGpqbnVZTHBNbWdhcUV6VEFVMWtZLWs2dlNxVGRWd1E2ellsZUtWZWRHRDdOSUN0cXBpcVhXRTZveDA?oc=5>
+- **Trump** | 特朗普将签署限制中国获取人工智能芯片的法案 <https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDlnX0hLLUZuWXlady1MbGRCbTVldGVraWpKdmZVS3RpNTA5YUFwR3dHbWlqZF9ER19CZDZFUVF1UUUwQXNnbVg4aVpUSVRVbWtlOFppa1FoZllIZGQtUGZwWS1uTnJPX0E4VGhtbFJNcFc3c3FBVjNKalFuSFU4Z01QRDhyNFVneDRRMDZWSFVYcTJNbVhKOXV2NmpydnpwS3Zn?oc=5>
+- **Trump** | SNAP移民身份核查：Trump行政令将州援助与SAVE挂钩 <https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmJGb2pUYnVXdEhNRm9Sc1RzeVh4Q2JUV1kzZVB2R0VVSUxfZ0pMTkNGNTR4UW4zMm1VMFl1N29pR2xma1JSQ2syclVRbWxNbmhmUG9lQVJqdm9rXzNjQ050ajNfQmNfVFluLVJEOVA2NElXbVhaUXN3MzF6RTJzRDBZZjVIVHIxVlZXZnRFLWNVZw?oc=5>
 
 ### 2026-12-25 04:11  (13 条)
 
