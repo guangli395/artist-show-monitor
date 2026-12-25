@@ -1,94 +1,132 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-24 23:39**
-- 本轮扫到 18366 条, 新增 **10** 条
+- 最近更新: **2026-12-25 04:11**
+- 本轮扫到 18379 条, 新增 **13** 条
 
 ---
 
-## 本轮新发现 (10 条)
+## 本轮新发现 (13 条)
 
-### 周杰伦11月19日线上演唱会歌迷期待枫
+### 网传王一博3月16日出席武汉岚图汽车发布会
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303bprm.html>
+
+### 天杀的假票贩子！我跟你拼了！周杰伦假粉卖演唱会假票赚百万周杰伦
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_9001180274_m218831c7203301tktl.html>
+- 链接: <https://k.sina.com.cn/article_7879924060_m1d5ae195c03302jqtd.html>
+
+### 特朗普：正在伊朗取得巨大胜利
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-25 03:20
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sNGZLTnlJY3JSRVVNX0d0eGRuaTc0RDZ6Y1ZnNGQ3S0xNU0RkQk9xMDNNQTRXSkVjMUxRZlp0YmM0R25OX2lYUzVwTWw?oc=5>
 
 ### 特朗普称将在几周内决定是否对古巴采取军事行动
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 央视网
-- 时间: 2026-12-24 21:54
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE1SQ2paRVRKWE9qb2tEM01WQUdSTGsyLWIyQWJGa0ZZYVk3SUhjQ3BudU90U3YxX0kzbW1CQXlKcndPS0pVZjNaLWl6akxqQU9jTVBoT0oyWmF0TXlHZnhocTlPYjhZNlBteXpWZ0l0a2VpZ2NyZkI2aw?oc=5>
+- 场馆: 新华网
+- 时间: 2026-12-24 21:28
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUndhNVpPeGY4eWtVZEllOUVZZjh4TmRWMXR6ZmVZVERJRHJZQjFSN0NQVlpZUkFvRVk3dkxqeXdMLXdZcHdxUHhlc3pQRnJxRU1wc0p1QjAtTkk3bmh4WkR0QWM0Tmg3dzNDUkM0VVVMa29lZ3RfUzRfRzJ3bXc?oc=5>
 
-### 美国总统特朗普谈古巴：美国国务卿鲁比奥一直在与他们沟通。
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-24 22:22
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWmF0SGdFc1B0NE43V2NodEhwZUI5czdIODR5ZEFGb28zejJrNFp4WVZuN0pfZThNc1dzWEJXYWl0cExXaDFENGQybw?oc=5>
-
-### 特朗普：古巴将会发生“非常壮观的事情”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-24 21:11
-- 链接: <https://news.google.com/rss/articles/CBMiogJBVV95cUxQZmRPV056dncyc2steF9JUWR6NkNuZ2VsaXRXTllOMjRyeGNMQWFydVdqeE0wc2oxT3ozQjJhcDh0SG9YanQ4bXpSeGxIUVZhU1RwNE1kTThaclFaNnI2dkpNRW1ldEN2blpCQjVld21IdUd0NWdRWHRxeFVuOUJvLUlLSGtLaDFfRlRNQzE4a1JfUHF6NHJfRS16QTVGZ0VCR216cnNrdGxyTURzRFdjaGZ5Mk53UmJyYXVHVVgxSW9wWHRVNDNwV0F0eEZYSDFNM3NkNUxSZE5qMTV4WHh1Q2I3eWtsTVZNOGdZY1pZcmZqYVNNdmRFRVlmSWdYbG92djZubnhrSWJlbE1uV2NEaXJCSXdtU1lSYl9nQ0lfVXNmUQ?oc=5>
-
-### 美国总统特朗普：我们订购的首批破冰船将很快抵达。
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-24 22:45
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xUkZLNmFsU3habmM3QTgzdldvQUlENTJORmh1N2dHZzZNWnk4ZFA4Z0FST1NMbElaWGs4blZrMzdoRVVPLWkyVGMwSQ?oc=5>
-
-### 特朗普：美国最大的问题不是中国，而是美联储
+### 特朗普称将评估是否对古巴采取军事行动
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-24 00:39
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3RFNJVWluWHp3OHhMQzF3VE5vbHRPX2hNMzdwbzhoWUQtOEozYU01ckRndzh3SUxoTlY4U3MwZzBoZGNmYlRiWDJpMG8?oc=5>
+- 时间: 2026-12-25 01:10
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBib0VQc0lNWkE4RFExMHBFdThBZ1FJSWlJTlBqVmJDU2sxajZUaDFuRDRMMUtWWHJtbm02aXRKM2ZNaHFmVXAzUmlrem4?oc=5>
 
-### 万斯保守派活动遭嘘 特朗普未松口背书
+### 美国总统特朗普：如果伊朗不守规矩，它存在不了多久。
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2026-12-24 22:27
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GUmQtWEhuNXVfLWdNMmh3SkFrVUxMUkVRdlN3cDAyV3VqVGk1YlJzVWxpVVBFdy04NHV5WkdKdndPWXFtbWs1RDZHVQ?oc=5>
+
+### 马斯克捐赠SpaceX股票引爆“特朗普账户”注册热潮，单日新增账户100万
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2026-12-24 19:03
+- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzB3cHVQZ1lUUmtyS2pGQVNuREh4TnJrbGViQTFVLTZIRW5mVFprcVViZGdQTVo4YnNfeTZjVXczdnBuclc1bXJIcGVWRndGd2VNR2VMMU0zby1IVFJTYjdKZTRKY2FnWlVYVHlJZGU1V1JKbVVSS2tYUUhTNjJZRkhUUQ?oc=5>
+
+### 特朗普称将通过北约向乌克兰提供“爱国者”拦截弹
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-24 12:32
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE82bmRPYTlnWHhQbkZVbTl0aHZ2WVJuVnpSVU1uTFlaNVdZQlZzVDBMX3R4REVYb19RU05UdmhzUnhodFZha3piMnoxbUxvY2VCZVE?oc=5>
+- 时间: 2026-12-25 03:11
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9US2xpaFR5aFRkNmZKdmY4VVB3c2tIOVdlMnN6RG80QmVtYjJ3T1pBbUpJdHAxZVFPNmp2Tnhnc01YUWxLTWVLSnYzX2s?oc=5>
 
-### 特朗普说俄乌圣诞节停火已生效
+### 特朗普称乌克兰将通过北约获得部分“爱国者”导弹
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-24 13:18
-- 链接: <https://news.google.com/rss/articles/CBMihwFBVV95cUxOazY1VmJFYmtDQW94YkhVclVqME5qWW5VNUwyMS1KT2xaOVpIYWpaemY0VTh3Y0xfakVUZHpZZFN3UDdxTkt2SnpTTkpDOGpvY3Z4RjZPbmFPTDR2M2w3cklhVjJhcHVSQjJUZm1PMFAxRVJUcEJYNzU5ZDVvbUdEZ3FXamJZV2c?oc=5>
+- 场馆: 新浪网
+- 时间: 2026-12-24 23:51
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE43NUU0aTZFejRiSDJDLU42U3JfY1U5ZXRuTkJhbjB5V0w4R3lOZndLeGdoTGpQN2ZYNU9tNDloNHFndjN3YlAyc1I0OA?oc=5>
 
-### 芯片管制新法案：“不会动用总统否决权”
+### 特朗普：乌克兰将很快获得美“爱国者”导弹
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-25 01:37
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE9uQ3YyVmJ4QS1xOHR0MEpmSEM1MGw0QU1xbk03NGw3RlFnZTBRMWJTcmFkS1hfblZzNS1jN1N3WEVnZjJ5Q180alFJcFZ0X2JlUl9sV1A0T3J3WDNRanQ4UEwwdWVhSENJbU5r?oc=5>
+
+### 特朗普：埃森科特和内塔尼亚胡在伊朗问题上“像双胞胎”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2026-12-25 01:08
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxPejRGMFV6YUxRbmFUQkdpa1k2T1d4YWpNSE95NkxJNnFUQ0RYRWtHSWU5QllCSndSTzdCbzV6U3BDeUFhcm9KMVZCZW1ZSUR5bzk0V3kyb0k1ZHYtTXpZVGlwX3BBSm1NMDE4N1hLRWMtZlBUcjVGX2tBRUh2TkE5NjZyeTA5RUFjRFhTcQ?oc=5>
+
+### 中国证实中美贸易休战延至明年7月
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: RFI
-- 时间: 2026-12-24 21:20
-- 链接: <https://news.google.com/rss/articles/CBMioAJBVV95cUxQMmRkRzRPNTduSFMxYkJEYzhPUF9temhVU0JQbEZlUW51X2lRQVhQdFh2UW9vVDVsbTVqWHJoVEVidEdRaWRvbjhYX05MNHotanpQZzJCdk5FY19TRWRndDFyR1NfclVTRVg3ZjBkSWJsejlyME9YRTFPbWVEZC1zenlMZmJrUGJ5S3hoREJYUEFHM0pOQjI1dG84YU5lYk5ubTQtMk5Zd2RrQzdwY1lPaThXRjh6SXlNTER6Y3N3Q19aSm1HRm5mT0paNDQ1NkdXTUpzMU95Rml3elRING5iX0RFbGpXRExMY1dTVlZxZmRXaVFDNzFJQl91Nm9nZnFqUTVORW5Bb1ZNdkJYejRkZHV2aWRpN2FtNlNLVkhtU1A?oc=5>
+- 时间: 2026-12-24 21:09
+- 链接: <https://news.google.com/rss/articles/CBMilAJBVV95cUxPMzZ5ZmMteENyeXBYZFpDYXlOTjZGczdBbTE2XzZIbEZRTkNITlgzTXNiQVdlLXFhZkpOZGJkZVVXaGRIUTl4Um5nb0FZQlpVd2xsczh3WWN3ZWw2X2NYQXdFb0lZLUhHdUhROHU5STlfRERXRFoxOEx2QVpMV3U5MjcwU3BsQmU3cXpibWxSeGkya2s0Um5LTmFBQ1BMSF96UlJfenIwYnNWUTBDNmF4ZnVDU2lxTUhFN0RZeUZSeHJ4S3lMN0luY0FITnFoVnVKZTVYNTZZV0ExQnpXVDNMUXpxcnExQzk5cTZkbFRrc0I2ZFdmUzNERDNEcmR2eERMNGRfLUlvdXpKcFNHaTFrOVJ2M0w?oc=5>
 
-### 特朗普将签法案限制中国获取AI晶片 中方警告反制
+### 特朗普：未来数周将决定是否有必要对古巴动武
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: 8world
-- 时间: 2026-12-24 22:46
-- 链接: <https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0Q3RlN6ejJwb3NQRkhkWDcySTA4eXpqQkVpOEN5TzhUOUNFMGJmT043UVdrZzYySUFSQm90ek5rZDg4TWhuQXp5NlpPck52bFkwVDVabmlaVUxNVU80bEc4a0dSb2QyR2xteUhJQVRmWF9tVjFDc3o0S25Tal84STlvdmsxZWIxMWtrQk56anRYUk94T0lQXw?oc=5>
+- 时间: 2026-12-24 23:55
+- 链接: <https://news.google.com/rss/articles/CBMimwFBVV95cUxOc190d3luOEt4YzhsODg5ZXllZC00b3pvbGZRSllOV0swbjBKX2hyQTdjSllNc3NWZUNoZ0VaMzRVdHJ4bkdYT0l1MFR2ejdfRmROZGVZMGNhWk45MTcxOUtMSUQtVjlXREFhcUZNdkhlcTZXai1ybGI1MHptaG8ycFRYVmc2MzJ1VEN3TDBhb1RQb3BuaXB2Y1BRMA?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-25 04:11  (13 条)
+
+- **王一博** | 网传王一博3月16日出席武汉岚图汽车发布会 <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303bprm.html>
+- **周杰伦** | 天杀的假票贩子！我跟你拼了！周杰伦假粉卖演唱会假票赚百万周杰伦 <https://k.sina.com.cn/article_7879924060_m1d5ae195c03302jqtd.html>
+- **特朗普** | 特朗普：正在伊朗取得巨大胜利 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sNGZLTnlJY3JSRVVNX0d0eGRuaTc0RDZ6Y1ZnNGQ3S0xNU0RkQk9xMDNNQTRXSkVjMUxRZlp0YmM0R25OX2lYUzVwTWw?oc=5>
+- **特朗普** | 特朗普称将在几周内决定是否对古巴采取军事行动 <https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUndhNVpPeGY4eWtVZEllOUVZZjh4TmRWMXR6ZmVZVERJRHJZQjFSN0NQVlpZUkFvRVk3dkxqeXdMLXdZcHdxUHhlc3pQRnJxRU1wc0p1QjAtTkk3bmh4WkR0QWM0Tmg3dzNDUkM0VVVMa29lZ3RfUzRfRzJ3bXc?oc=5>
+- **特朗普** | 特朗普称将评估是否对古巴采取军事行动 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBib0VQc0lNWkE4RFExMHBFdThBZ1FJSWlJTlBqVmJDU2sxajZUaDFuRDRMMUtWWHJtbm02aXRKM2ZNaHFmVXAzUmlrem4?oc=5>
+- **特朗普** | 美国总统特朗普：如果伊朗不守规矩，它存在不了多久。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GUmQtWEhuNXVfLWdNMmh3SkFrVUxMUkVRdlN3cDAyV3VqVGk1YlJzVWxpVVBFdy04NHV5WkdKdndPWXFtbWs1RDZHVQ?oc=5>
+- **特朗普** | 马斯克捐赠SpaceX股票引爆“特朗普账户”注册热潮，单日新增账户100万 <https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzB3cHVQZ1lUUmtyS2pGQVNuREh4TnJrbGViQTFVLTZIRW5mVFprcVViZGdQTVo4YnNfeTZjVXczdnBuclc1bXJIcGVWRndGd2VNR2VMMU0zby1IVFJTYjdKZTRKY2FnWlVYVHlJZGU1V1JKbVVSS2tYUUhTNjJZRkhUUQ?oc=5>
+- **特朗普** | 特朗普称将通过北约向乌克兰提供“爱国者”拦截弹 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE9US2xpaFR5aFRkNmZKdmY4VVB3c2tIOVdlMnN6RG80QmVtYjJ3T1pBbUpJdHAxZVFPNmp2Tnhnc01YUWxLTWVLSnYzX2s?oc=5>
+- **特朗普** | 特朗普称乌克兰将通过北约获得部分“爱国者”导弹 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE43NUU0aTZFejRiSDJDLU42U3JfY1U5ZXRuTkJhbjB5V0w4R3lOZndLeGdoTGpQN2ZYNU9tNDloNHFndjN3YlAyc1I0OA?oc=5>
+- **特朗普** | 特朗普：乌克兰将很快获得美“爱国者”导弹 <https://news.google.com/rss/articles/CBMia0FVX3lxTE9uQ3YyVmJ4QS1xOHR0MEpmSEM1MGw0QU1xbk03NGw3RlFnZTBRMWJTcmFkS1hfblZzNS1jN1N3WEVnZjJ5Q180alFJcFZ0X2JlUl9sV1A0T3J3WDNRanQ4UEwwdWVhSENJbU5r?oc=5>
+- **特朗普** | 特朗普：埃森科特和内塔尼亚胡在伊朗问题上“像双胞胎” <https://news.google.com/rss/articles/CBMijAFBVV95cUxPejRGMFV6YUxRbmFUQkdpa1k2T1d4YWpNSE95NkxJNnFUQ0RYRWtHSWU5QllCSndSTzdCbzV6U3BDeUFhcm9KMVZCZW1ZSUR5bzk0V3kyb0k1ZHYtTXpZVGlwX3BBSm1NMDE4N1hLRWMtZlBUcjVGX2tBRUh2TkE5NjZyeTA5RUFjRFhTcQ?oc=5>
+- **Trump** | 中国证实中美贸易休战延至明年7月 <https://news.google.com/rss/articles/CBMilAJBVV95cUxPMzZ5ZmMteENyeXBYZFpDYXlOTjZGczdBbTE2XzZIbEZRTkNITlgzTXNiQVdlLXFhZkpOZGJkZVVXaGRIUTl4Um5nb0FZQlpVd2xsczh3WWN3ZWw2X2NYQXdFb0lZLUhHdUhROHU5STlfRERXRFoxOEx2QVpMV3U5MjcwU3BsQmU3cXpibWxSeGkya2s0Um5LTmFBQ1BMSF96UlJfenIwYnNWUTBDNmF4ZnVDU2lxTUhFN0RZeUZSeHJ4S3lMN0luY0FITnFoVnVKZTVYNTZZV0ExQnpXVDNMUXpxcnExQzk5cTZkbFRrc0I2ZFdmUzNERDNEcmR2eERMNGRfLUlvdXpKcFNHaTFrOVJ2M0w?oc=5>
+- **Trump** | 特朗普：未来数周将决定是否有必要对古巴动武 <https://news.google.com/rss/articles/CBMimwFBVV95cUxOc190d3luOEt4YzhsODg5ZXllZC00b3pvbGZRSllOV0swbjBKX2hyQTdjSllNc3NWZUNoZ0VaMzRVdHJ4bkdYT0l1MFR2ejdfRmROZGVZMGNhWk45MTcxOUtMSUQtVjlXREFhcUZNdkhlcTZXai1ybGI1MHptaG8ycFRYVmc2MzJ1VEN3TDBhb1RQb3BuaXB2Y1BRMA?oc=5>
 
 ### 2026-12-24 23:39  (10 条)
 
