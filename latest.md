@@ -1,43 +1,41 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-26 10:26**
-- 本轮扫到 18420 条, 新增 **7** 条
+- 最近更新: **2026-12-26 16:33**
+- 本轮扫到 18427 条, 新增 **7** 条
 
 ---
 
 ## 本轮新发现 (7 条)
 
-### 特朗普喊着要打古巴，为什么迟迟不动手
+### 王一博肖战雾凇BGM视频获人民网新华网发布
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa03302104s.html>
+
+### 特朗普将在未来两周评估是否有必要对古巴动武
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-25 21:20
-- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlpaVUE1UlZ4Yl9XX3FnZ1BHRHYyR2VqS0ZsWVptMEJ5UW1uZDFmbXFnOXFvWGxwcVlaazNTYkc5NDZ2blJsc1FfcnhoUVZucjJiVHo0U2VEOUFxZGppQV9vUEFXSS0yMEd2ZDY4UTlIWjY4cmhnNmlScmNMb0tUYV83aw?oc=5>
+- 场馆: 联合早报
+- 时间: 2026-12-25 09:09
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5tTTZDbUotZzNOazNiOXRBWGZiSmJqbjE3ZDRUMHpoQ1dJZVVUUEprbnlDNU5zZ0d3WEJkdmc0aFFwbFNYT0hQV2Q4c0hJNUsyeXAxd0RlM0JJeU81cFZrekhNbkFrb2UtM0dZ?oc=5>
 
-### 特朗普转发批评纽约地铁文章，提及梁杰财遇袭案
+### 艾森科特会见内塔尼亚胡，向其同步与特朗普会谈情况
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-26 09:10
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lMXhfVVpocmN0T0JpZTlfNXZ1OVBTb3NjTXhiMDZPQ3diMGdHeGNFd25Oa0xtaGRNV29Db3BTdXpWMGtRc05wN3JESFc?oc=5>
+- 时间: 2026-12-25 13:56
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xUmdjNmMtYWxnamRPdm9LRXRUR1c5cnUwWE5rcFFqcWR6ekJCZHdrOERvYWZ1TEF2UHNjanFlaWFDalNleWo1bFhMUjc?oc=5>
 
-### 中方回应特朗普将限制芯片出口
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-26 09:12
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE9SM2U2a3RJT19YMGl6ZHVKUWRSQUlNbVpvQ0ZTNmhkN283LUNOUXFnbGs3dHFtcF9JOXcwUTZiaEpfRDM3alZMMHZXTTE1YnZGUVNTMkJ4Z05IZlU2aE94NXRQd080MWFwNG9OZWtzbjQ3Zw?oc=5>
-
-### “纽约地铁脏乱差，看看梁杰财遇袭案”，特朗普转发
+### 特朗普被曝曾问以色列新总理：内塔尼亚胡还能回来吗？
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-26 09:29
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5UYWkxYVdPOE1KV2RBdXo1RFlUMzZmRG9kV2txanJpLUdKdmtuWGJzRlVKTU1pOGh3c2w2aFNHY0xZVkFRX21VajlMVGtrUGdFQjZMazZwb3JGblVPMmR4UXR3MUt6NzhaOXZuOTBwVm4tbDg?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-26 14:41
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtUUNaNlBibW5OeXlLMm5pTmtkLVVhMjJKdWZQRUN1ZXpwNEdUT0JXYkRJdUFUWTRsSTU1ZGJjWF8yQUdyNkZOU19ERHg?oc=5>
 
 ### 特朗普圣诞祝福：世界终于不再嘲笑我们了
 
@@ -45,28 +43,38 @@
 - 来源: `googlenews`
 - 场馆: 新浪新闻_手机新浪网
 - 时间: 2026-12-26 03:48
-- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWpwVDlXcXVsMHRIaFM3anFUbXlQTnBCcktNX0FKWEE4MEhoLTA2ckZ3aEFHVTFVTm8wY3NSUE9VbWFoWWhxOElMVDVSOWprYmFDaTlLMlJ6WllSMlcxMnAxLXczcldkY2JuZ1R6TlBHS0ZFRHhDdU80TlBqRG5tZ1FCRQ?oc=5>
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHlYZDBEMUpVRlVoQ0NBMWc4VHdvdko1c0N2bS12THBWaFJVNHZGTHVtR1Q3RUFIVFBDdzNpZ3Y1SWR0ZlFwVmgtbjJvTjlIOC1rNWYwcVpfUmxBc0docFRGQUdoMlNkaHJyQV9oeDlwYTNILVJORg?oc=5>
 
-### 特朗普称美国正在伊朗取得巨大胜利 完美打击引发热议
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中华网新闻
-- 时间: 2026-12-26 01:43
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE02RzhzU3M3aUNfYW9ocFZYNU5KWEVhRWVWUUxrTmVXekNLOVNodWltLVhoY2M4U3ZBYkZ3Q1o3NU16dzQwN3JOeS1zdGJtR1lOMExlcnJ1OGFpV1BMcDZnbUM5anNXQW5uaWV5a29qNGs?oc=5>
-
-### 特朗普拟签署晶片出口管制法案，中国警告将引发全球经济混乱
+### 小朋友对特朗普说闭上嘴你不是真总统
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: BBC
-- 时间: 2026-12-26 05:58
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PWjljSWNpSUd5ZGtGZE5GcnJiSDBTSDdZV19ia2RKN3A3YnItYVZfNVdXc1FJNURpVHRaZXhIcldrMGR4eWZqeDRfaVh3WGNjazNyaUpIMWt4ZlNXNGNrX0ozUi1VYkHSAWxBVV95cUxOWWYtUEVlUjl3bXJPajdhS0pKUXlEbnhCaWFLdWNhNHZhR3NibnZ2eEZqZExLSkRsT3luRHZublpFYzNxaGNfRGhqSmxRNmdVNC1QaW1pSEpyOXhsRXVmSTdsQmREQ3gzNU5TT2I?oc=5>
+- 场馆: 新浪网
+- 时间: 2026-12-26 13:57
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbksyeWlMWFFlNC0tS2ZJb0t3Z1hxYU9FWnZZc2hPaWVfdnRvTUd6TnRiX0xWR0YyZGVndzhQd3BzeGczVXFXdGNYNHc2dW1fYmNjbFNtY1A2SHE5RW9tR2JaeGlYQjljenVnMDRrdkdqQm8?oc=5>
+
+### 莫迪回忆向特朗普推销印度地毯，反击反对党嘲讽
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2026-12-26 01:30
+- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxQajVFTG5BN0tlLVJqcFRmWFcwc1FrX245OE1iU2hxTV9aSWl0SU9SbVVUR1ZoOElnamZXSXpuVFFGdVM5QkQyblFmejZJTlRBMURVaHZqUmZqOW94N2hxSHRCOGU4ZVdJdFZCb1FDRlVKaFNJOVBvYUxIVUV1RXJvbA?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-26 16:33  (7 条)
+
+- **王一博** | 王一博肖战雾凇BGM视频获人民网新华网发布 <https://k.sina.com.cn/article_7785470890_m1d00cdbaa03302104s.html>
+- **特朗普** | 特朗普将在未来两周评估是否有必要对古巴动武 <https://news.google.com/rss/articles/CBMia0FVX3lxTE5tTTZDbUotZzNOazNiOXRBWGZiSmJqbjE3ZDRUMHpoQ1dJZVVUUEprbnlDNU5zZ0d3WEJkdmc0aFFwbFNYT0hQV2Q4c0hJNUsyeXAxd0RlM0JJeU81cFZrekhNbkFrb2UtM0dZ?oc=5>
+- **特朗普** | 艾森科特会见内塔尼亚胡，向其同步与特朗普会谈情况 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xUmdjNmMtYWxnamRPdm9LRXRUR1c5cnUwWE5rcFFqcWR6ekJCZHdrOERvYWZ1TEF2UHNjanFlaWFDalNleWo1bFhMUjc?oc=5>
+- **特朗普** | 特朗普被曝曾问以色列新总理：内塔尼亚胡还能回来吗？ <https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtUUNaNlBibW5OeXlLMm5pTmtkLVVhMjJKdWZQRUN1ZXpwNEdUT0JXYkRJdUFUWTRsSTU1ZGJjWF8yQUdyNkZOU19ERHg?oc=5>
+- **特朗普** | 特朗普圣诞祝福：世界终于不再嘲笑我们了 <https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHlYZDBEMUpVRlVoQ0NBMWc4VHdvdko1c0N2bS12THBWaFJVNHZGTHVtR1Q3RUFIVFBDdzNpZ3Y1SWR0ZlFwVmgtbjJvTjlIOC1rNWYwcVpfUmxBc0docFRGQUdoMlNkaHJyQV9oeDlwYTNILVJORg?oc=5>
+- **特朗普** | 小朋友对特朗普说闭上嘴你不是真总统 <https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbksyeWlMWFFlNC0tS2ZJb0t3Z1hxYU9FWnZZc2hPaWVfdnRvTUd6TnRiX0xWR0YyZGVndzhQd3BzeGczVXFXdGNYNHc2dW1fYmNjbFNtY1A2SHE5RW9tR2JaeGlYQjljenVnMDRrdkdqQm8?oc=5>
+- **特朗普** | 莫迪回忆向特朗普推销印度地毯，反击反对党嘲讽 <https://news.google.com/rss/articles/CBMigAFBVV95cUxQajVFTG5BN0tlLVJqcFRmWFcwc1FrX245OE1iU2hxTV9aSWl0SU9SbVVUR1ZoOElnamZXSXpuVFFGdVM5QkQyblFmejZJTlRBMURVaHZqUmZqOW94N2hxSHRCOGU4ZVdJdFZCb1FDRlVKaFNJOVBvYUxIVUV1RXJvbA?oc=5>
 
 ### 2026-12-26 10:26  (7 条)
 
