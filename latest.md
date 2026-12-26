@@ -1,70 +1,64 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-26 16:33**
-- 本轮扫到 18427 条, 新增 **7** 条
+- 最近更新: **2026-12-26 20:36**
+- 本轮扫到 18432 条, 新增 **5** 条
 
 ---
 
-## 本轮新发现 (7 条)
+## 本轮新发现 (5 条)
 
-### 王一博肖战雾凇BGM视频获人民网新华网发布
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa03302104s.html>
-
-### 特朗普将在未来两周评估是否有必要对古巴动武
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-25 09:09
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5tTTZDbUotZzNOazNiOXRBWGZiSmJqbjE3ZDRUMHpoQ1dJZVVUUEprbnlDNU5zZ0d3WEJkdmc0aFFwbFNYT0hQV2Q4c0hJNUsyeXAxd0RlM0JJeU81cFZrekhNbkFrb2UtM0dZ?oc=5>
-
-### 艾森科特会见内塔尼亚胡，向其同步与特朗普会谈情况
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-25 13:56
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xUmdjNmMtYWxnamRPdm9LRXRUR1c5cnUwWE5rcFFqcWR6ekJCZHdrOERvYWZ1TEF2UHNjanFlaWFDalNleWo1bFhMUjc?oc=5>
-
-### 特朗普被曝曾问以色列新总理：内塔尼亚胡还能回来吗？
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-26 14:41
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtUUNaNlBibW5OeXlLMm5pTmtkLVVhMjJKdWZQRUN1ZXpwNEdUT0JXYkRJdUFUWTRsSTU1ZGJjWF8yQUdyNkZOU19ERHg?oc=5>
-
-### 特朗普圣诞祝福：世界终于不再嘲笑我们了
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-26 03:48
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHlYZDBEMUpVRlVoQ0NBMWc4VHdvdko1c0N2bS12THBWaFJVNHZGTHVtR1Q3RUFIVFBDdzNpZ3Y1SWR0ZlFwVmgtbjJvTjlIOC1rNWYwcVpfUmxBc0docFRGQUdoMlNkaHJyQV9oeDlwYTNILVJORg?oc=5>
-
-### 小朋友对特朗普说闭上嘴你不是真总统
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-26 13:57
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbksyeWlMWFFlNC0tS2ZJb0t3Z1hxYU9FWnZZc2hPaWVfdnRvTUd6TnRiX0xWR0YyZGVndzhQd3BzeGczVXFXdGNYNHc2dW1fYmNjbFNtY1A2SHE5RW9tR2JaeGlYQjljenVnMDRrdkdqQm8?oc=5>
-
-### 莫迪回忆向特朗普推销印度地毯，反击反对党嘲讽
+### 海湖庄园会谈曝光：特朗普与埃森科特商定多项可能对伊动手“红线”，包括伊朗研发化学武器、提高浓缩铀丰度至90%
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 搜狐网
+- 时间: 2026-12-26 04:52
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxNODBoaG9ZY2NwV0FqdkdVbUtqZTh0RHN6TDROdWJvVFI4ejBWeV8tZ1pxZWU1cUxaQnhqNDBONGpscWZSUWdsbmNFRVVzUnd3TFF5aEhLQkJzeDYxS0FUc0ppS3hLdXotck5zSDh3M0ROclc4UWRJU0hIV2RycEtRSUxpbG1pbUJiVDBuMA?oc=5>
+
+### 配合美国封锁措施 以色列据称正筹划对伊军事行动
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-24 20:35
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE5HU042MThtQWJ6WVRYaWUwYTR2UWtuY2F1clZ5Yml3SEN5aTNpLVVsc0ZjbGZYLVl4N0NIMHpnaXZmZUNDWEprVmxGSHRWaFNHT29VdmItdm1hMUdyQmhRUHZiZXd5MWRpVWxSRHhQbmE0ZE1CRFh3Zw?oc=5>
+
+### 莫迪激动回忆：特朗普当时一直盯着我看，我老自信了
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
 - 时间: 2026-12-26 01:30
-- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxQajVFTG5BN0tlLVJqcFRmWFcwc1FrX245OE1iU2hxTV9aSWl0SU9SbVVUR1ZoOElnamZXSXpuVFFGdVM5QkQyblFmejZJTlRBMURVaHZqUmZqOW94N2hxSHRCOGU4ZVdJdFZCb1FDRlVKaFNJOVBvYUxIVUV1RXJvbA?oc=5>
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBsWVlkZ3dDYVVHVGl4QjNSazQzSTU1Ym9tNldjdEhudDFHdThjcDhpTEhCbklXME5PMzFsT3gtNVJ3enRpcTBDUTBxRGJPRE9FMlJhWmdnZTFKVk41cGxVRUJVal9Bd0VhZXpnWHNGRGJVNkU?oc=5>
+
+### 普京向特朗普致以圣诞祝福
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2026-12-26 08:45
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2N3bmVCd3c5NzBVaDQ0WGp1bXo2WEtWcWM5MG15OXhBS0Y1aEJNVWdyZ000X3JVZmRnWHlLU3NqN1VVX1ppVHZ0bkZ2eHYwVUY5N0xkMVNkRVN0LUxtYUVRQ1lnQ3lNZE1XSEpRUi1OVkdqVnkzbkdBRlBGdjBick5uRFgzRktCRDV1bw?oc=5>
+
+### 特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: DW.com
+- 时间: 2026-12-26 05:39
+- 链接: <https://news.google.com/rss/articles/CBMi0gJBVV95cUxNYVhFbFZ0cmhwZnIyZlZ4ZzRSb2EzbWF6Q0pLaUxhQnNFYUt1Y2dPdHFweFZzMWN4MVRWaWFNTjRRODZCeHUxN01GMDV1eFI3N3BZbGdJUWlFRlFWMDQydFJiakVJNjkzaVZvQkRRZVZsczdwSVJKWVdYRmVkZTF3WUZZdjhWbkgwR3FaS2Vab3poMFBvVk1tbWVaMWxjZzQ1RHJIa2pXcnZvaHpXYU5OQVI4TllqQm1rOHBHbVhheklaNWI1d1hhQmlJTW5ndU1YbWtHZXE4MHlFMUJaZmdfMDZERlhJTnNGS3I5NU50VFNydi00RnNKUVduVzczaV95dE1YM0x6LWl2dENSX0pGVE93bWFGS3g5NldaRE82UmllLVR3MUZtTlpocUU0b0FyX3dEX2ZDdjY1UGhCOFdZVGxfMmUwRlBuUVBXTThXVXVvZ9IB0gJBVV95cUxNdF90ckFFOTg3VkpiaTZqYkRSS1E1Q2ZESkNzYzExQkQ0UEVNRXRySmNHN0VnOWp0eWVMQlh6el80WVl5Z0wzM1Z3WG5QMExYOXNuZ3lGZ0RVYXZVOXRhcTFtdHJkSWhUTWhPZkRyRkM1VXdMS2p3aTVpOEFJTUVqTDY2QVRpZ2JTREg5Nm5IOTJKSGhjTFVJM0k5UHlUZTdkaDR5c0xpT3h4dXZON3JsdDQ0bXNOQ1o3WTgzWG9kZlM2RkdmeGxGMDlOV0tXSjY1SjlxZ2Y0VkhWTGZPaWlrTHcwRmVXVXRtMFRENTFKVWE4azVoRDFYdkxta1FNWFlkSW9WN291c1VpM0JEenNKUU9tZU9aN3NnWjUySXFWNnZjQ1hBc0RFWjgtSXBhbmhTOUlMUmJESzZYQ0R4RGdMOTVta1hVcDhoY0VkTTBJVVFjQQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-26 20:36  (5 条)
+
+- **特朗普** | 海湖庄园会谈曝光：特朗普与埃森科特商定多项可能对伊动手“红线”，包括伊朗研发化学武器、提高浓缩铀丰度至90% <https://news.google.com/rss/articles/CBMijAFBVV95cUxNODBoaG9ZY2NwV0FqdkdVbUtqZTh0RHN6TDROdWJvVFI4ejBWeV8tZ1pxZWU1cUxaQnhqNDBONGpscWZSUWdsbmNFRVVzUnd3TFF5aEhLQkJzeDYxS0FUc0ppS3hLdXotck5zSDh3M0ROclc4UWRJU0hIV2RycEtRSUxpbG1pbUJiVDBuMA?oc=5>
+- **特朗普** | 配合美国封锁措施 以色列据称正筹划对伊军事行动 <https://news.google.com/rss/articles/CBMieEFVX3lxTE5HU042MThtQWJ6WVRYaWUwYTR2UWtuY2F1clZ5Yml3SEN5aTNpLVVsc0ZjbGZYLVl4N0NIMHpnaXZmZUNDWEprVmxGSHRWaFNHT29VdmItdm1hMUdyQmhRUHZiZXd5MWRpVWxSRHhQbmE0ZE1CRFh3Zw?oc=5>
+- **特朗普** | 莫迪激动回忆：特朗普当时一直盯着我看，我老自信了 <https://news.google.com/rss/articles/CBMic0FVX3lxTFBsWVlkZ3dDYVVHVGl4QjNSazQzSTU1Ym9tNldjdEhudDFHdThjcDhpTEhCbklXME5PMzFsT3gtNVJ3enRpcTBDUTBxRGJPRE9FMlJhWmdnZTFKVk41cGxVRUJVal9Bd0VhZXpnWHNGRGJVNkU?oc=5>
+- **特朗普** | 普京向特朗普致以圣诞祝福 <https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2N3bmVCd3c5NzBVaDQ0WGp1bXo2WEtWcWM5MG15OXhBS0Y1aEJNVWdyZ000X3JVZmRnWHlLU3NqN1VVX1ppVHZ0bkZ2eHYwVUY5N0xkMVNkRVN0LUxtYUVRQ1lnQ3lNZE1XSEpRUi1OVkdqVnkzbkdBRlBGdjBick5uRFgzRktCRDV1bw?oc=5>
+- **特朗普** | 特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？ <https://news.google.com/rss/articles/CBMi0gJBVV95cUxNYVhFbFZ0cmhwZnIyZlZ4ZzRSb2EzbWF6Q0pLaUxhQnNFYUt1Y2dPdHFweFZzMWN4MVRWaWFNTjRRODZCeHUxN01GMDV1eFI3N3BZbGdJUWlFRlFWMDQydFJiakVJNjkzaVZvQkRRZVZsczdwSVJKWVdYRmVkZTF3WUZZdjhWbkgwR3FaS2Vab3poMFBvVk1tbWVaMWxjZzQ1RHJIa2pXcnZvaHpXYU5OQVI4TllqQm1rOHBHbVhheklaNWI1d1hhQmlJTW5ndU1YbWtHZXE4MHlFMUJaZmdfMDZERlhJTnNGS3I5NU50VFNydi00RnNKUVduVzczaV95dE1YM0x6LWl2dENSX0pGVE93bWFGS3g5NldaRE82UmllLVR3MUZtTlpocUU0b0FyX3dEX2ZDdjY1UGhCOFdZVGxfMmUwRlBuUVBXTThXVXVvZ9IB0gJBVV95cUxNdF90ckFFOTg3VkpiaTZqYkRSS1E1Q2ZESkNzYzExQkQ0UEVNRXRySmNHN0VnOWp0eWVMQlh6el80WVl5Z0wzM1Z3WG5QMExYOXNuZ3lGZ0RVYXZVOXRhcTFtdHJkSWhUTWhPZkRyRkM1VXdMS2p3aTVpOEFJTUVqTDY2QVRpZ2JTREg5Nm5IOTJKSGhjTFVJM0k5UHlUZTdkaDR5c0xpT3h4dXZON3JsdDQ0bXNOQ1o3WTgzWG9kZlM2RkdmeGxGMDlOV0tXSjY1SjlxZ2Y0VkhWTGZPaWlrTHcwRmVXVXRtMFRENTFKVWE4azVoRDFYdkxta1FNWFlkSW9WN291c1VpM0JEenNKUU9tZU9aN3NnWjUySXFWNnZjQ1hBc0RFWjgtSXBhbmhTOUlMUmJESzZYQ0R4RGdMOTVta1hVcDhoY0VkTTBJVVFjQQ?oc=5>
 
 ### 2026-12-26 16:33  (7 条)
 
