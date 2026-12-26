@@ -1,40 +1,82 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-26 03:13**
-- 本轮扫到 18413 条, 新增 **3** 条
+- 最近更新: **2026-12-26 10:26**
+- 本轮扫到 18420 条, 新增 **7** 条
 
 ---
 
-## 本轮新发现 (3 条)
+## 本轮新发现 (7 条)
 
-### 特朗普称将评估对古巴军事行动，哈瓦那暂无军车调动和防空部署
+### 特朗普喊着要打古巴，为什么迟迟不动手
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-25 21:20
+- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlpaVUE1UlZ4Yl9XX3FnZ1BHRHYyR2VqS0ZsWVptMEJ5UW1uZDFmbXFnOXFvWGxwcVlaazNTYkc5NDZ2blJsc1FfcnhoUVZucjJiVHo0U2VEOUFxZGppQV9vUEFXSS0yMEd2ZDY4UTlIWjY4cmhnNmlScmNMb0tUYV83aw?oc=5>
+
+### 特朗普转发批评纽约地铁文章，提及梁杰财遇袭案
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-25 02:52
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Ml9WT0YwWHJYcTdFVmVRMUg3TkpNSzltOUxiRUZ2ZGxXaXJCWVdWU0hfaTVWWGJheEVKcThwUVVoOUo4MlFrMlJ5dTBqR1hzU3c?oc=5>
+- 时间: 2026-12-26 09:10
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lMXhfVVpocmN0T0JpZTlfNXZ1OVBTb3NjTXhiMDZPQ3diMGdHeGNFd25Oa0xtaGRNV29Db3BTdXpWMGtRc05wN3JESFc?oc=5>
+
+### 中方回应特朗普将限制芯片出口
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2026-12-26 09:12
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE9SM2U2a3RJT19YMGl6ZHVKUWRSQUlNbVpvQ0ZTNmhkN283LUNOUXFnbGs3dHFtcF9JOXcwUTZiaEpfRDM3alZMMHZXTTE1YnZGUVNTMkJ4Z05IZlU2aE94NXRQd080MWFwNG9OZWtzbjQ3Zw?oc=5>
+
+### “纽约地铁脏乱差，看看梁杰财遇袭案”，特朗普转发
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-26 09:29
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE5UYWkxYVdPOE1KV2RBdXo1RFlUMzZmRG9kV2txanJpLUdKdmtuWGJzRlVKTU1pOGh3c2w2aFNHY0xZVkFRX21VajlMVGtrUGdFQjZMazZwb3JGblVPMmR4UXR3MUt6NzhaOXZuOTBwVm4tbDg?oc=5>
 
 ### 特朗普圣诞祝福：世界终于不再嘲笑我们了
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-25 23:25
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySkk3bWJONkF6WmhrRFJiRlQ3dXhtaW1tVTZVSlJROWE2QVl6SVRnUG9GS3Zwb00zaFlUTnVvQTlpMjBrR2owOWNHZDI?oc=5>
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-26 03:48
+- 链接: <https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWpwVDlXcXVsMHRIaFM3anFUbXlQTnBCcktNX0FKWEE4MEhoLTA2ckZ3aEFHVTFVTm8wY3NSUE9VbWFoWWhxOElMVDVSOWprYmFDaTlLMlJ6WllSMlcxMnAxLXczcldkY2JuZ1R6TlBHS0ZFRHhDdU80TlBqRG5tZ1FCRQ?oc=5>
 
-### 特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制”
+### 特朗普称美国正在伊朗取得巨大胜利 完美打击引发热议
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-25 15:34
-- 链接: <https://news.google.com/rss/articles/CBMiwANBVV95cUxObDlVM2Y2UHgzTGNhb1NvZWJZTTZJSzdySHRCQzNHa0lQYzhROUdCaE9US01qYllCTkpVcWdjQ3g0ZHE2VGgzT0tvSHd1Rm81Rm9lMDk1TlQ2eWtYdWg0ZW51b3ZpSElPTHpLQ0xUQ0hhSnJVNEhfZF84dlgyRG5IYTVtQjdPZmJ4SV9EME9zMUFPeWRzY0NnMy0zenRRNXlFVzlxZ1Y3NWtmclUyVF80REk0UVE0NjJXTk9wZzFSYXpROWlVak5hdExyRUdqUVNHeTBOZTVuSUlMVGwtLTR5eEZtdXZmN0pKUjNYYWsyd1NyZnV0MU80NC03b2YzRVNKLUEyOVZrbTRwLUtSU0F4Ym02VnBmaVp3MmJZUlUtbjQtYUVXMjZXRzNxdmlRMzQzOVBEN09ad3RYM19LcHMxUFlOTXFUd2RzS2dpdFo4VWZTVHYyLVdjZXZiSE8xc3dkRE5IdmtQQmZnMkR1QWw1Njk2RVYwRV9UV0pEOXNMeUdkX3hDTTNEdklPR0Z5YjJLMUplaktQRFR4WFlSb3dKaDQzZFIxeWtOZ3JaU0FoUm9udlVPRW5BbHhNQm56SDRv?oc=5>
+- 场馆: 中华网新闻
+- 时间: 2026-12-26 01:43
+- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE02RzhzU3M3aUNfYW9ocFZYNU5KWEVhRWVWUUxrTmVXekNLOVNodWltLVhoY2M4U3ZBYkZ3Q1o3NU16dzQwN3JOeS1zdGJtR1lOMExlcnJ1OGFpV1BMcDZnbUM5anNXQW5uaWV5a29qNGs?oc=5>
+
+### 特朗普拟签署晶片出口管制法案，中国警告将引发全球经济混乱
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: BBC
+- 时间: 2026-12-26 05:58
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PWjljSWNpSUd5ZGtGZE5GcnJiSDBTSDdZV19ia2RKN3A3YnItYVZfNVdXc1FJNURpVHRaZXhIcldrMGR4eWZqeDRfaVh3WGNjazNyaUpIMWt4ZlNXNGNrX0ozUi1VYkHSAWxBVV95cUxOWWYtUEVlUjl3bXJPajdhS0pKUXlEbnhCaWFLdWNhNHZhR3NibnZ2eEZqZExLSkRsT3luRHZublpFYzNxaGNfRGhqSmxRNmdVNC1QaW1pSEpyOXhsRXVmSTdsQmREQ3gzNU5TT2I?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-26 10:26  (7 条)
+
+- **特朗普** | 特朗普喊着要打古巴，为什么迟迟不动手 <https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlpaVUE1UlZ4Yl9XX3FnZ1BHRHYyR2VqS0ZsWVptMEJ5UW1uZDFmbXFnOXFvWGxwcVlaazNTYkc5NDZ2blJsc1FfcnhoUVZucjJiVHo0U2VEOUFxZGppQV9vUEFXSS0yMEd2ZDY4UTlIWjY4cmhnNmlScmNMb0tUYV83aw?oc=5>
+- **特朗普** | 特朗普转发批评纽约地铁文章，提及梁杰财遇袭案 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lMXhfVVpocmN0T0JpZTlfNXZ1OVBTb3NjTXhiMDZPQ3diMGdHeGNFd25Oa0xtaGRNV29Db3BTdXpWMGtRc05wN3JESFc?oc=5>
+- **特朗普** | 中方回应特朗普将限制芯片出口 <https://news.google.com/rss/articles/CBMickFVX3lxTE9SM2U2a3RJT19YMGl6ZHVKUWRSQUlNbVpvQ0ZTNmhkN283LUNOUXFnbGs3dHFtcF9JOXcwUTZiaEpfRDM3alZMMHZXTTE1YnZGUVNTMkJ4Z05IZlU2aE94NXRQd080MWFwNG9OZWtzbjQ3Zw?oc=5>
+- **特朗普** | “纽约地铁脏乱差，看看梁杰财遇袭案”，特朗普转发 <https://news.google.com/rss/articles/CBMic0FVX3lxTE5UYWkxYVdPOE1KV2RBdXo1RFlUMzZmRG9kV2txanJpLUdKdmtuWGJzRlVKTU1pOGh3c2w2aFNHY0xZVkFRX21VajlMVGtrUGdFQjZMazZwb3JGblVPMmR4UXR3MUt6NzhaOXZuOTBwVm4tbDg?oc=5>
+- **特朗普** | 特朗普圣诞祝福：世界终于不再嘲笑我们了 <https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWpwVDlXcXVsMHRIaFM3anFUbXlQTnBCcktNX0FKWEE4MEhoLTA2ckZ3aEFHVTFVTm8wY3NSUE9VbWFoWWhxOElMVDVSOWprYmFDaTlLMlJ6WllSMlcxMnAxLXczcldkY2JuZ1R6TlBHS0ZFRHhDdU80TlBqRG5tZ1FCRQ?oc=5>
+- **特朗普** | 特朗普称美国正在伊朗取得巨大胜利 完美打击引发热议 <https://news.google.com/rss/articles/CBMicEFVX3lxTE02RzhzU3M3aUNfYW9ocFZYNU5KWEVhRWVWUUxrTmVXekNLOVNodWltLVhoY2M4U3ZBYkZ3Q1o3NU16dzQwN3JOeS1zdGJtR1lOMExlcnJ1OGFpV1BMcDZnbUM5anNXQW5uaWV5a29qNGs?oc=5>
+- **特朗普** | 特朗普拟签署晶片出口管制法案，中国警告将引发全球经济混乱 <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PWjljSWNpSUd5ZGtGZE5GcnJiSDBTSDdZV19ia2RKN3A3YnItYVZfNVdXc1FJNURpVHRaZXhIcldrMGR4eWZqeDRfaVh3WGNjazNyaUpIMWt4ZlNXNGNrX0ozUi1VYkHSAWxBVV95cUxOWWYtUEVlUjl3bXJPajdhS0pKUXlEbnhCaWFLdWNhNHZhR3NibnZ2eEZqZExLSkRsT3luRHZublpFYzNxaGNfRGhqSmxRNmdVNC1QaW1pSEpyOXhsRXVmSTdsQmREQ3gzNU5TT2I?oc=5>
 
 ### 2026-12-26 03:13  (3 条)
 
