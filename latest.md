@@ -1,70 +1,46 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-25 23:06**
-- 本轮扫到 18410 条, 新增 **7** 条
+- 最近更新: **2026-12-26 03:13**
+- 本轮扫到 18413 条, 新增 **3** 条
 
 ---
 
-## 本轮新发现 (7 条)
+## 本轮新发现 (3 条)
 
-### 蔡徐坤香港演唱会霸气互动点燃全场热情
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033020z22.html>
-
-### 特朗普称将在一两周内决定是否对古巴动武 中方坚决反对
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 财新
-- 时间: 2026-12-25 08:26
-- 链接: <https://news.google.com/rss/articles/CBMiakFVX3lxTFAwM2NHSVFIQkRmc2ZhZFFYOGFSQlB1YmZZNjZ1MzlBZ0JYcll1c01uMkJJTjgwNldYNEJhNGJROW4yaVg2NWZoNHcxQ3RxdEdoaGUxN0dRZndMTEs3dUpQX1h2akxtZDh3QWc?oc=5>
-
-### 梅拉尼娅说最爱和儿子看《小鬼当家》，特朗普立马抢戏：第二部更好，因为有我
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经_金融信息服务商
-- 时间: 2026-12-25 15:01
-- 链接: <https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZDB6UGNEV2o0OHVJMXFzaUFpcUNhS1o4aUhlc0RKZTBZRzcxT0I0RjhxVTlCZ1pyQ0JIQzRoYWlJNktSSHNJNFYwMTFtS2JPUVpNVmJSbWRHdWVraWNoZUxvSmZHOXphMXltRmlPRGZCZlZkOWxUQnVRMG9POUVrM2k3ZjJFNVVrRUVF?oc=5>
-
-### 特朗普拟低价出售红十字会总部给总统图书馆基金会，两党均表不满
+### 特朗普称将评估对古巴军事行动，哈瓦那暂无军车调动和防空部署
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-25 02:15
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzdGJINGFxOGtYdkZkcTNoSzQzTUZrU1VYazJ1dE44TkpuQU5TQkd3MlNjcGVfZjh6NTV6UEFRZ3NsTi1XMWJpLW1LWGRKU3BsV2c?oc=5>
+- 时间: 2026-12-25 02:52
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Ml9WT0YwWHJYcTdFVmVRMUg3TkpNSzltOUxiRUZ2ZGxXaXJCWVdWU0hfaTVWWGJheEVKcThwUVVoOUo4MlFrMlJ5dTBqR1hzU3c?oc=5>
 
-### 最新民调：2028年总统选举，哈里斯位列民主党第一！万斯力压鲁比奥暂居共和党首位，特朗普：他俩一起参选会很好
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 每日经济新闻
-- 时间: 2026-12-25 16:43
-- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YQnFuQktaNVByVWdPQ3h3ekNCRmt2SDBZY3JlOGpudXdNYVdZNkwwaGRWMS1pYWJSQnNkME4yM2w1REFGX2VGbWpUd0dZWGtSZFNYaFp5ZjZ6NzlITEZWYTFqamg2dw?oc=5>
-
-### 希拉里称：特朗普团队和马斯克厚颜无耻 #微博视频号续航计划# ​
+### 特朗普圣诞祝福：世界终于不再嘲笑我们了
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-25 13:34
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBqMmo4VGc1bllCN3lpbHJlUVJ0c3FOY1JYci1rUXJYcVBfcHpqd1FGR1BpdHJzX0psMWZuT1ktd1Ztc1FqazlvUjh0STM5YTA4MC1lTEJaTjdWb2o3ZzV6bWZKSHZIbmE4emw2NXZUNGpWZWc?oc=5>
+- 场馆: 凤凰网
+- 时间: 2026-12-25 23:25
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySkk3bWJONkF6WmhrRFJiRlQ3dXhtaW1tVTZVSlJROWE2QVl6SVRnUG9GS3Zwb00zaFlUTnVvQTlpMjBrR2owOWNHZDI?oc=5>
 
-### 特朗普表示将签署芯片出口管制法案，中国发出报复威胁
+### 特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制”
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-25 19:12
-- 链接: <https://news.google.com/rss/articles/CBMixAFBVV95cUxOeDNFeDN1OHpuZ2tKc3o2NjBBZEVyZ2tFdWlidW15c0pzb1NjWDlmNXkyRVFFeEp4cHJnUlgtWGs2OWpfSTRLdTZodWt3RmJVdEt0M2JJbGl4Nzg5U2hHOHRqRl9ZQUJYWWgxMlV5Zk9fczdEX091bUF2Zk1QMjNYT0htdWFQd3drTVAzWmZuRnlDcVZvcDZERWtEMGdhejBQX2JtNWVraTF4elVhUnJNVlhid0QyTkRPQ1B4SEpGUGc2X0hG0gHHAUFVX3lxTFBEVVdpYnZWZ1FVQk15Rm45aHloc0ZKSnllR3VfdmZ1MFFIWDJuMnlqdVQ5X0M1d3hjZVpRVzZVNW44U3otYW8tVmdxckJCamZRV2hETUVwaEFZZkN3LTNONXVqTFFhZTRCSW9RQWM0LWU5aXExTWZGZjBvaW5vX2xuOElEbjNDZU1EM3VwNWRUcEwycEQycHhHd1RWX25sWURXczMzZm5iSnQ3WTJfdkdraUJfMGJIZkQwSkE1ajBJSFZtaGIwTnM?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-25 15:34
+- 链接: <https://news.google.com/rss/articles/CBMiwANBVV95cUxObDlVM2Y2UHgzTGNhb1NvZWJZTTZJSzdySHRCQzNHa0lQYzhROUdCaE9US01qYllCTkpVcWdjQ3g0ZHE2VGgzT0tvSHd1Rm81Rm9lMDk1TlQ2eWtYdWg0ZW51b3ZpSElPTHpLQ0xUQ0hhSnJVNEhfZF84dlgyRG5IYTVtQjdPZmJ4SV9EME9zMUFPeWRzY0NnMy0zenRRNXlFVzlxZ1Y3NWtmclUyVF80REk0UVE0NjJXTk9wZzFSYXpROWlVak5hdExyRUdqUVNHeTBOZTVuSUlMVGwtLTR5eEZtdXZmN0pKUjNYYWsyd1NyZnV0MU80NC03b2YzRVNKLUEyOVZrbTRwLUtSU0F4Ym02VnBmaVp3MmJZUlUtbjQtYUVXMjZXRzNxdmlRMzQzOVBEN09ad3RYM19LcHMxUFlOTXFUd2RzS2dpdFo4VWZTVHYyLVdjZXZiSE8xc3dkRE5IdmtQQmZnMkR1QWw1Njk2RVYwRV9UV0pEOXNMeUdkX3hDTTNEdklPR0Z5YjJLMUplaktQRFR4WFlSb3dKaDQzZFIxeWtOZ3JaU0FoUm9udlVPRW5BbHhNQm56SDRv?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-26 03:13  (3 条)
+
+- **特朗普** | 特朗普称将评估对古巴军事行动，哈瓦那暂无军车调动和防空部署 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Ml9WT0YwWHJYcTdFVmVRMUg3TkpNSzltOUxiRUZ2ZGxXaXJCWVdWU0hfaTVWWGJheEVKcThwUVVoOUo4MlFrMlJ5dTBqR1hzU3c?oc=5>
+- **特朗普** | 特朗普圣诞祝福：世界终于不再嘲笑我们了 <https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySkk3bWJONkF6WmhrRFJiRlQ3dXhtaW1tVTZVSlJROWE2QVl6SVRnUG9GS3Zwb00zaFlUTnVvQTlpMjBrR2owOWNHZDI?oc=5>
+- **特朗普** | 特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制” <https://news.google.com/rss/articles/CBMiwANBVV95cUxObDlVM2Y2UHgzTGNhb1NvZWJZTTZJSzdySHRCQzNHa0lQYzhROUdCaE9US01qYllCTkpVcWdjQ3g0ZHE2VGgzT0tvSHd1Rm81Rm9lMDk1TlQ2eWtYdWg0ZW51b3ZpSElPTHpLQ0xUQ0hhSnJVNEhfZF84dlgyRG5IYTVtQjdPZmJ4SV9EME9zMUFPeWRzY0NnMy0zenRRNXlFVzlxZ1Y3NWtmclUyVF80REk0UVE0NjJXTk9wZzFSYXpROWlVak5hdExyRUdqUVNHeTBOZTVuSUlMVGwtLTR5eEZtdXZmN0pKUjNYYWsyd1NyZnV0MU80NC03b2YzRVNKLUEyOVZrbTRwLUtSU0F4Ym02VnBmaVp3MmJZUlUtbjQtYUVXMjZXRzNxdmlRMzQzOVBEN09ad3RYM19LcHMxUFlOTXFUd2RzS2dpdFo4VWZTVHYyLVdjZXZiSE8xc3dkRE5IdmtQQmZnMkR1QWw1Njk2RVYwRV9UV0pEOXNMeUdkX3hDTTNEdklPR0Z5YjJLMUplaktQRFR4WFlSb3dKaDQzZFIxeWtOZ3JaU0FoUm9udlVPRW5BbHhNQm56SDRv?oc=5>
 
 ### 2026-12-25 23:06  (7 条)
 
