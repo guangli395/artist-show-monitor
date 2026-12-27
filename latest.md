@@ -1,86 +1,62 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-27 13:47**
-- 本轮扫到 18449 条, 新增 **9** 条
+- 最近更新: **2026-12-27 18:40**
+- 本轮扫到 18454 条, 新增 **5** 条
 
 ---
 
-## 本轮新发现 (9 条)
+## 本轮新发现 (5 条)
 
-### 众星为梁杰财发声，王力宏捐演唱会收益
+### 滕光正恋综牵手佩佩后与孙怡看演唱会
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330211ti.html>
+- 链接: <https://k.sina.com.cn/article_5765298156_m157a377ec03301opb9.html>
 
-### 胡锡进：古巴危机无论怎么发展，都很可能成为特朗普个人的失败
+### 美媒：多名议员警告特朗普政府勿对古巴发动打击
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: China Daily
+- 时间: 2026-12-27 05:32
+- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjZUWFJjN3B5OHo5NDYxazNYTzh0V081ZjZYbXVaVlgxMm9seXhmcDlqNVlYLUpCUEhxNU43TG1hY2l6NmFBVTFfeXlUa2JXazFqRlFLaVlramQ5dmJFNDBPRTlhNDhURU9FQjBCMklrU2U3LUtrUWQzZ3U0OTN5Ug?oc=5>
+
+### 小特朗普谈“谁来接班特朗普”：没人能直接“加冕”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-27 09:24
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yWUdOUUFGNGEyZGFoLVlVVXZhZGU4c0N0TTZmUGxRVElBZkpNN2pRR2syY3FoZUxESE5JNzdDTm5QXzlQdVIwbUVuWUc?oc=5>
+- 时间: 2026-12-27 13:32
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pNzRhUW1wc2hqTFdYVEZFX3RuM2VDbXVQTmN5OFRWb3dSdU9mZTlPWkVvUHd1RHUzZ1B3cWFsRlBnNkdSdDF0VWlfZHo?oc=5>
 
-### 习近平争取2026年党代会后连任第四任期，特朗普对华态度转缓，2027年美中关系或生变数
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: DW.com
-- 时间: 2026-12-27 08:23
-- 链接: <https://news.google.com/rss/articles/CBMivgJBVV95cUxNcm9JbC01WkN2WmFfNTVwOUY3ZEFUMXFtYTRYZHEtRlZMcWltYmsxTEhqbHhVREVicnd6NnZ5ZXNsT3hyeENrVjNtSi1sNGNqakIxM2lQYnQ4d280cHp3VlZCQ3hxQUx0YjNUMjNEbmxrajRXeGM3Zk5PXzZ0Y1NQUjhmb2dyZlZjWWJrRm5vS094UVlsd3R0akdoZHpQVTY5bm1zVmVuRmdfUXI0OHI0ejZ6VlBUcms1TTFWSy1IMGF0NDRVY1RuR3BJRnBtSHhsd0VSeU1Mel9LZ0lCNXpacmd4bklyTlRYdkpXNjR6bmJzX0YteXlsXzA0UVlsalNrVG4ydE5jOHFuUmN4ejVnSkVBRnNQYmgzdi14SzVpRGpiTURxYzlSRDI5emJsU21DWUdicHRsWDMzeGdjWHfSAb4CQVVfeXFMUG5UcmwtZ1dISlctQ3ZISVBrRUpCWTBwVVpNN2hld3VmYTl6YWYyZUthV3ZVRkZkV2h3aVNnZDZtcGdfeElmUVhSRU9RdXR6Q2lpOU1MMXhUS3kzbUFSMTFVTnh6NTJxeTVjVzUwLXZzb2R5bVF3dU1IeGVXVEhGOElqLWpXNlRnRUVNblRFeHRVUkI5cVVWRTJnbWVDLW5OZHVfQVJoVzV5cUNUOGc4TlZwZDR3X3Bzb3dJa2tVZ25qVmppcEVuV3Q2b0FDSHRTQVgzUFkzMmw2aUptTGd2b3EyNVVmREpPWmZwTG1LN1Y4RDZOZkR5T09ScHlmQVVyanZpZ2pZb0FybzNCRGN5LXFkUnRxNWZ4WDNzOGJnODVmTEhMaWpIUHpDRDk5T19DV2FHelFzZ2NmbS1WbkR3?oc=5>
-
-### 押注特朗普变高昂冒险 美伊战火与国会调查夹击波斯湾
+### 特朗普赦免都没用，希拉里放狠话：马斯克不可能全身而退
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-27 07:07
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZNTk1ZWh3VHh2WmpyZ3h1UzEwMEgyVzFYSHNfZmRRQXk5NkEzVFpVeG1CYnRVQVAyNkZLb2tqSWFFb2RRYjZhRUpqU09LV2tnbHpMV2UtaDBOdEgtWm1XeTVDNHhUTHBtYmRV?oc=5>
+- 场馆: 新浪网
+- 时间: 2026-12-27 14:10
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1HbVdNNGtETU5DWFhjaTVlSy16SE9sV2J6OXhJTk92ZUxsWWNHMWNjcHRGX3M2VVIxYUZYUWxYa2JLNGJJakl5czZVUWprREdLTGR5dlJfYkxPc0trbUlmclprdW9PLTd1eXFDVkxLYmlMTzA?oc=5>
 
-### 阿根廷总统米莱：特朗普和我们关系好，英国走向衰落，我们有能力收回马岛
+### NASA向特朗普提交美国太空学院筹建报告，特朗普给了120天时间撰写
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 搜狐网
-- 时间: 2026-12-27 08:26
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxPei05RlJlQXgxN1ZrTVNXNGtVY09rLW5Rc21wWE9mQ3FyN2hlWGg5NHNnX24tZEc5REJoVjJtQllTSVZXYlJUUEhkM2EtcjdIUUFySW51eVFMd0NrYXlvQVpldzZNaFhyNGVTVm0wQTZyMVdhbjZxQzQ4YmVHNExXRWhMUmVSTFNhSlVkLQ?oc=5>
-
-### 报道：特朗普将签署芯片出口管制法案以使其生效
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 东方财富
-- 时间: 2026-12-24 17:49
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxbXdUM255YkZkaVYtWlZ5Vjh0enptNGF5QVMyTk1TejJINmVaWEU5aHdRVUNyeG90M0RjQjJsNGRhYTlzdm42TmtNY25WWkpkby1weDBTcm9GQjF6elIzSA?oc=5>
-
-### 特朗普想对古巴动武，班农与共和党议员齐声反对
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-27 07:50
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DMmdiWFYwQjVfVTVRNHFQdHJfYTAwM0VqTVBLbmJqdmtJNUNrbEpjLVQ4dC0zSEFSTVJiNEVQZ290VU9zZXdneVBuRjRPY0FSc1E?oc=5>
-
-### SpaceX股票进入920万个Trump账户，社安号类型决定资格- 移民分析
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: immigration-analytics.com
-- 时间: 2026-12-27 07:30
-- 链接: <https://news.google.com/rss/articles/CBMihAFBVV95cUxNYXBEcGp5YVB5TjMybVZvRG9ndUdCTDZhQUYyNy1tSnBJN0Q4UnhWUWdWOEE3UVFvckJpN19yNW1zUmwtMUtid0dVejRIbHdEWlVNQWpKTDdVbkxOVjhaU0l3OHlEVjdZdXZYN0JNYm1ud2JtTzRMY0hwVVFLbFl6b3VwWEE?oc=5>
-
-### 中英文对照全文- 2026年12月11日外交部发言人毛宁主持例行记者会
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 热词译
-- 时间: 2026-12-27 10:13
-- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wZmg1NUM0VlQxQWxBUEZaSDVyVmxCbEx5WnNYTVFMSWN3T3VWR3V0M05pRXZKODZkdmFUcV9KdlRVQkVNc0hMZ2ZzeURvX2xGQUlVNHpn?oc=5>
+- 时间: 2026-12-27 14:11
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxNYTAwOVA1YXVMdDZtSHQtU1BHRWY4NHRZemZxVXE4eXMxLVJfeEc0Sl9DelRkbC1rVlF6a196a2tiMkhLa1M1aHl0cDIzLW54a2xlT0xTX0tzYkZIeUU1OEdreDF4QXhCbDFaRUFBMkZJMmZyMFFKQ3VaeHVOaWlkWnpNNDVBZjZhUTlHaw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-27 18:40  (5 条)
+
+- **周杰伦** | 滕光正恋综牵手佩佩后与孙怡看演唱会 <https://k.sina.com.cn/article_5765298156_m157a377ec03301opb9.html>
+- **特朗普** | 美媒：多名议员警告特朗普政府勿对古巴发动打击 <https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjZUWFJjN3B5OHo5NDYxazNYTzh0V081ZjZYbXVaVlgxMm9seXhmcDlqNVlYLUpCUEhxNU43TG1hY2l6NmFBVTFfeXlUa2JXazFqRlFLaVlramQ5dmJFNDBPRTlhNDhURU9FQjBCMklrU2U3LUtrUWQzZ3U0OTN5Ug?oc=5>
+- **特朗普** | 小特朗普谈“谁来接班特朗普”：没人能直接“加冕” <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pNzRhUW1wc2hqTFdYVEZFX3RuM2VDbXVQTmN5OFRWb3dSdU9mZTlPWkVvUHd1RHUzZ1B3cWFsRlBnNkdSdDF0VWlfZHo?oc=5>
+- **特朗普** | 特朗普赦免都没用，希拉里放狠话：马斯克不可能全身而退 <https://news.google.com/rss/articles/CBMic0FVX3lxTE1HbVdNNGtETU5DWFhjaTVlSy16SE9sV2J6OXhJTk92ZUxsWWNHMWNjcHRGX3M2VVIxYUZYUWxYa2JLNGJJakl5czZVUWprREdLTGR5dlJfYkxPc0trbUlmclprdW9PLTd1eXFDVkxLYmlMTzA?oc=5>
+- **特朗普** | NASA向特朗普提交美国太空学院筹建报告，特朗普给了120天时间撰写 <https://news.google.com/rss/articles/CBMijAFBVV95cUxNYTAwOVA1YXVMdDZtSHQtU1BHRWY4NHRZemZxVXE4eXMxLVJfeEc0Sl9DelRkbC1rVlF6a196a2tiMkhLa1M1aHl0cDIzLW54a2xlT0xTX0tzYkZIeUU1OEdreDF4QXhCbDFaRUFBMkZJMmZyMFFKQ3VaeHVOaWlkWnpNNDVBZjZhUTlHaw?oc=5>
 
 ### 2026-12-27 13:47  (9 条)
 
