@@ -1,46 +1,55 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-27 00:17**
-- 本轮扫到 18436 条, 新增 **4** 条
+- 最近更新: **2026-12-27 06:14**
+- 本轮扫到 18440 条, 新增 **4** 条
 
 ---
 
 ## 本轮新发现 (4 条)
 
-### 看完视频 我想 现在 立刻 马上 去阿妹演唱会
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301wofh.html>
-
-### 特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-26 21:17
-- 链接: <https://news.google.com/rss/articles/CBMipwNBVV95cUxNdDdGMEZjTjlHS1dmWHFsTGtLb0lDMW5tYjQxNzR5UTJpbm1xYmxCWk9KSWE0NkRvRWV5RlUxWUM3azc5N1dxVWxUU2NNMVdGZ1B1eE1vQm0xUkhVZEI4NGtydC1oYktFUDhvbEJsSkJlajIwa25mMkx4VW5nRjZQZ1BuU2tqNVZJazNrcDY1T0dyem1Pdm1sMUk4cnp0SnZmRTcxRHQxaVJxbkVsdU9wLUJxdmdMSVN5Ti1xblEycHBpSXdxWTZPVHBEMzVwbV96bnpneXVkM1dSNnJBZ3NtSFA4ZEpTcU9MNVAwTnZ6TWpGTk1qQ0Mzb184SEs2cUdRWHNiaEhkNktMYkMxQUxuOXYtYkxWcFRGZFFBSjdWam8za3RqMTlraFFwZjVjakFXLThyY0JpZ3NDTHJPSHBPWnJOMVFhOW5HZ3NIbklOOWNSYUVZaHZUZk0xaG9VdTJRN3VqX3l3UFR0LVVubXdWa0JhTjM3d19jZnBPRFcweWx1YzV1ZkZfTVAyR3JRbVY1ajcxM2pZcTRweEdweEQ0d0NMM190cmc?oc=5>
-
-### 特朗普喊着要打古巴，为什么迟迟不动手
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-25 13:05
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE1rT252VEFQMTRkYmtrSmFPb3p5UHdsNmJyOVA5TGh0Yk9ScWJyUHpBd3RJYldUWG53WGdZRFlqZ3V1d0thWEdvekk5a2pjbkdyQlZBQzZyYVJfNE1HdnVhbVpCa25mb09DTWFCMGl2ZVJHVnJjLW1iUg?oc=5>
-
-### 72年来首次，美国出现移民净流出， 特朗普强硬移民埋下隐患
+### 4376种性别学太多，特朗普长子：孩子不会阅读数学照样高中毕业
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 腾讯新闻
-- 时间: 2026-12-26 00:47
-- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTE44U05UVTBRSDBPZjRvVEZDWE1yUGpidHo3WEMwelF0cDRKZWlFVWI5SkhNT1o5NGNTbUZRWF9qSXA5eXl1N2c1MnpjQ2pPWW9TT200cHJR?oc=5>
+- 时间: 2026-12-26 19:51
+- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Dd0xuR1ZlTm1Nc0pjTnBMRVQ4NXBGMks1U2g1bkJOSzlxSWhzQ01sZEdEQnQ2dHV0c3Z3ZVJMQXdhT0Nkdm9hQVVUZ1JVX1ZSZ3JNUDJ3?oc=5>
+
+### 特朗普语出惊人：英伟达Blackwell芯片15分钟就会过时！要让世界依赖美国芯片
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 驱动之家
+- 时间: 2026-12-25 04:18
+- 链接: <https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RV00wUTNneE9lSlJ4amZJQzJVd1ltZDU3aUJBOHc2azNGVFN5Vm1Xd1pmVFZGQTA5cUtIaTF0cVZsRm5xVzJKZkdFTjJ4WWVVb2phbW9rOEs?oc=5>
+
+### 患癌政敌回应特朗普：抱歉让你失望 我还没死
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 文学城
+- 时间: 2026-12-26 14:59
+- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyZzZFOElHeGFmUmF2NUY4NEg1aGR5cWZrd3ZhZWlWbjE4UGhWRzVFVlBlZ3pveHgtVV9faTdoeUQ3SUVhUzVMMDJra3lQWFZQdk83amVqOUdYWTlUTmE2Si1Xd0ZHeUVR?oc=5>
+
+### Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: Moomoo
+- 时间: 2026-12-24 13:10
+- 链接: <https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1lRTmljdnJhQktWaGNVSlJoYmNxdVVCVjRHUTRoX1A1Smo0ZXFaSHlCVENkQUxCeG1GSHV1ZzhRd3ZPQ3hwYnhTV3k2dUd4c1Mzd2dVSmVCaVAyVzVGYWxFY1g5TzUySExmblNoNkV5S1ZYRFJxTXJJTk5mRkt6Z2NSMjZWWTVuVmNCNnFJUTdMSWU5bkJDbkdpOHk4UlpVbktSdEdyQnJxQzA?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-27 06:14  (4 条)
+
+- **特朗普** | 4376种性别学太多，特朗普长子：孩子不会阅读数学照样高中毕业 <https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Dd0xuR1ZlTm1Nc0pjTnBMRVQ4NXBGMks1U2g1bkJOSzlxSWhzQ01sZEdEQnQ2dHV0c3Z3ZVJMQXdhT0Nkdm9hQVVUZ1JVX1ZSZ3JNUDJ3?oc=5>
+- **特朗普** | 特朗普语出惊人：英伟达Blackwell芯片15分钟就会过时！要让世界依赖美国芯片 <https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RV00wUTNneE9lSlJ4amZJQzJVd1ltZDU3aUJBOHc2azNGVFN5Vm1Xd1pmVFZGQTA5cUtIaTF0cVZsRm5xVzJKZkdFTjJ4WWVVb2phbW9rOEs?oc=5>
+- **特朗普** | 患癌政敌回应特朗普：抱歉让你失望 我还没死 <https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyZzZFOElHeGFmUmF2NUY4NEg1aGR5cWZrd3ZhZWlWbjE4UGhWRzVFVlBlZ3pveHgtVV9faTdoeUQ3SUVhUzVMMDJra3lQWFZQdk83amVqOUdYWTlUTmE2Si1Xd0ZHeUVR?oc=5>
+- **Trump** | Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution <https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1lRTmljdnJhQktWaGNVSlJoYmNxdVVCVjRHUTRoX1A1Smo0ZXFaSHlCVENkQUxCeG1GSHV1ZzhRd3ZPQ3hwYnhTV3k2dUd4c1Mzd2dVSmVCaVAyVzVGYWxFY1g5TzUySExmblNoNkV5S1ZYRFJxTXJJTk5mRkt6Z2NSMjZWWTVuVmNCNnFJUTdMSWU5bkJDbkdpOHk4UlpVbktSdEdyQnJxQzA?oc=5>
 
 ### 2026-12-27 00:17  (4 条)
 
