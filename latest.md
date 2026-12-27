@@ -1,56 +1,53 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-26 20:36**
-- 本轮扫到 18432 条, 新增 **5** 条
+- 最近更新: **2026-12-27 00:17**
+- 本轮扫到 18436 条, 新增 **4** 条
 
 ---
 
-## 本轮新发现 (5 条)
+## 本轮新发现 (4 条)
 
-### 海湖庄园会谈曝光：特朗普与埃森科特商定多项可能对伊动手“红线”，包括伊朗研发化学武器、提高浓缩铀丰度至90%
+### 看完视频 我想 现在 立刻 马上 去阿妹演唱会
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301wofh.html>
+
+### 特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-26 04:52
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxNODBoaG9ZY2NwV0FqdkdVbUtqZTh0RHN6TDROdWJvVFI4ejBWeV8tZ1pxZWU1cUxaQnhqNDBONGpscWZSUWdsbmNFRVVzUnd3TFF5aEhLQkJzeDYxS0FUc0ppS3hLdXotck5zSDh3M0ROclc4UWRJU0hIV2RycEtRSUxpbG1pbUJiVDBuMA?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-26 21:17
+- 链接: <https://news.google.com/rss/articles/CBMipwNBVV95cUxNdDdGMEZjTjlHS1dmWHFsTGtLb0lDMW5tYjQxNzR5UTJpbm1xYmxCWk9KSWE0NkRvRWV5RlUxWUM3azc5N1dxVWxUU2NNMVdGZ1B1eE1vQm0xUkhVZEI4NGtydC1oYktFUDhvbEJsSkJlajIwa25mMkx4VW5nRjZQZ1BuU2tqNVZJazNrcDY1T0dyem1Pdm1sMUk4cnp0SnZmRTcxRHQxaVJxbkVsdU9wLUJxdmdMSVN5Ti1xblEycHBpSXdxWTZPVHBEMzVwbV96bnpneXVkM1dSNnJBZ3NtSFA4ZEpTcU9MNVAwTnZ6TWpGTk1qQ0Mzb184SEs2cUdRWHNiaEhkNktMYkMxQUxuOXYtYkxWcFRGZFFBSjdWam8za3RqMTlraFFwZjVjakFXLThyY0JpZ3NDTHJPSHBPWnJOMVFhOW5HZ3NIbklOOWNSYUVZaHZUZk0xaG9VdTJRN3VqX3l3UFR0LVVubXdWa0JhTjM3d19jZnBPRFcweWx1YzV1ZkZfTVAyR3JRbVY1ajcxM2pZcTRweEdweEQ0d0NMM190cmc?oc=5>
 
-### 配合美国封锁措施 以色列据称正筹划对伊军事行动
+### 特朗普喊着要打古巴，为什么迟迟不动手
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-24 20:35
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE5HU042MThtQWJ6WVRYaWUwYTR2UWtuY2F1clZ5Yml3SEN5aTNpLVVsc0ZjbGZYLVl4N0NIMHpnaXZmZUNDWEprVmxGSHRWaFNHT29VdmItdm1hMUdyQmhRUHZiZXd5MWRpVWxSRHhQbmE0ZE1CRFh3Zw?oc=5>
+- 时间: 2026-12-25 13:05
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE1rT252VEFQMTRkYmtrSmFPb3p5UHdsNmJyOVA5TGh0Yk9ScWJyUHpBd3RJYldUWG53WGdZRFlqZ3V1d0thWEdvekk5a2pjbkdyQlZBQzZyYVJfNE1HdnVhbVpCa25mb09DTWFCMGl2ZVJHVnJjLW1iUg?oc=5>
 
-### 莫迪激动回忆：特朗普当时一直盯着我看，我老自信了
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-26 01:30
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBsWVlkZ3dDYVVHVGl4QjNSazQzSTU1Ym9tNldjdEhudDFHdThjcDhpTEhCbklXME5PMzFsT3gtNVJ3enRpcTBDUTBxRGJPRE9FMlJhWmdnZTFKVk41cGxVRUJVal9Bd0VhZXpnWHNGRGJVNkU?oc=5>
-
-### 普京向特朗普致以圣诞祝福
+### 72年来首次，美国出现移民净流出， 特朗普强硬移民埋下隐患
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-26 08:45
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2N3bmVCd3c5NzBVaDQ0WGp1bXo2WEtWcWM5MG15OXhBS0Y1aEJNVWdyZ000X3JVZmRnWHlLU3NqN1VVX1ppVHZ0bkZ2eHYwVUY5N0xkMVNkRVN0LUxtYUVRQ1lnQ3lNZE1XSEpRUi1OVkdqVnkzbkdBRlBGdjBick5uRFgzRktCRDV1bw?oc=5>
-
-### 特朗普称将签署芯片出口管制法案，中方警告反制，贸易休战稳得住吗？
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: DW.com
-- 时间: 2026-12-26 05:39
-- 链接: <https://news.google.com/rss/articles/CBMi0gJBVV95cUxNYVhFbFZ0cmhwZnIyZlZ4ZzRSb2EzbWF6Q0pLaUxhQnNFYUt1Y2dPdHFweFZzMWN4MVRWaWFNTjRRODZCeHUxN01GMDV1eFI3N3BZbGdJUWlFRlFWMDQydFJiakVJNjkzaVZvQkRRZVZsczdwSVJKWVdYRmVkZTF3WUZZdjhWbkgwR3FaS2Vab3poMFBvVk1tbWVaMWxjZzQ1RHJIa2pXcnZvaHpXYU5OQVI4TllqQm1rOHBHbVhheklaNWI1d1hhQmlJTW5ndU1YbWtHZXE4MHlFMUJaZmdfMDZERlhJTnNGS3I5NU50VFNydi00RnNKUVduVzczaV95dE1YM0x6LWl2dENSX0pGVE93bWFGS3g5NldaRE82UmllLVR3MUZtTlpocUU0b0FyX3dEX2ZDdjY1UGhCOFdZVGxfMmUwRlBuUVBXTThXVXVvZ9IB0gJBVV95cUxNdF90ckFFOTg3VkpiaTZqYkRSS1E1Q2ZESkNzYzExQkQ0UEVNRXRySmNHN0VnOWp0eWVMQlh6el80WVl5Z0wzM1Z3WG5QMExYOXNuZ3lGZ0RVYXZVOXRhcTFtdHJkSWhUTWhPZkRyRkM1VXdMS2p3aTVpOEFJTUVqTDY2QVRpZ2JTREg5Nm5IOTJKSGhjTFVJM0k5UHlUZTdkaDR5c0xpT3h4dXZON3JsdDQ0bXNOQ1o3WTgzWG9kZlM2RkdmeGxGMDlOV0tXSjY1SjlxZ2Y0VkhWTGZPaWlrTHcwRmVXVXRtMFRENTFKVWE4azVoRDFYdkxta1FNWFlkSW9WN291c1VpM0JEenNKUU9tZU9aN3NnWjUySXFWNnZjQ1hBc0RFWjgtSXBhbmhTOUlMUmJESzZYQ0R4RGdMOTVta1hVcDhoY0VkTTBJVVFjQQ?oc=5>
+- 场馆: 腾讯新闻
+- 时间: 2026-12-26 00:47
+- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTE44U05UVTBRSDBPZjRvVEZDWE1yUGpidHo3WEMwelF0cDRKZWlFVWI5SkhNT1o5NGNTbUZRWF9qSXA5eXl1N2c1MnpjQ2pPWW9TT200cHJR?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-27 00:17  (4 条)
+
+- **周杰伦** | 看完视频 我想 现在 立刻 马上 去阿妹演唱会 <https://k.sina.com.cn/article_7879923551_m1d5ae175f03301wofh.html>
+- **特朗普** | 特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结 <https://news.google.com/rss/articles/CBMipwNBVV95cUxNdDdGMEZjTjlHS1dmWHFsTGtLb0lDMW5tYjQxNzR5UTJpbm1xYmxCWk9KSWE0NkRvRWV5RlUxWUM3azc5N1dxVWxUU2NNMVdGZ1B1eE1vQm0xUkhVZEI4NGtydC1oYktFUDhvbEJsSkJlajIwa25mMkx4VW5nRjZQZ1BuU2tqNVZJazNrcDY1T0dyem1Pdm1sMUk4cnp0SnZmRTcxRHQxaVJxbkVsdU9wLUJxdmdMSVN5Ti1xblEycHBpSXdxWTZPVHBEMzVwbV96bnpneXVkM1dSNnJBZ3NtSFA4ZEpTcU9MNVAwTnZ6TWpGTk1qQ0Mzb184SEs2cUdRWHNiaEhkNktMYkMxQUxuOXYtYkxWcFRGZFFBSjdWam8za3RqMTlraFFwZjVjakFXLThyY0JpZ3NDTHJPSHBPWnJOMVFhOW5HZ3NIbklOOWNSYUVZaHZUZk0xaG9VdTJRN3VqX3l3UFR0LVVubXdWa0JhTjM3d19jZnBPRFcweWx1YzV1ZkZfTVAyR3JRbVY1ajcxM2pZcTRweEdweEQ0d0NMM190cmc?oc=5>
+- **特朗普** | 特朗普喊着要打古巴，为什么迟迟不动手 <https://news.google.com/rss/articles/CBMieEFVX3lxTE1rT252VEFQMTRkYmtrSmFPb3p5UHdsNmJyOVA5TGh0Yk9ScWJyUHpBd3RJYldUWG53WGdZRFlqZ3V1d0thWEdvekk5a2pjbkdyQlZBQzZyYVJfNE1HdnVhbVpCa25mb09DTWFCMGl2ZVJHVnJjLW1iUg?oc=5>
+- **特朗普** | 72年来首次，美国出现移民净流出， 特朗普强硬移民埋下隐患 <https://news.google.com/rss/articles/CBMiVkFVX3lxTE44U05UVTBRSDBPZjRvVEZDWE1yUGpidHo3WEMwelF0cDRKZWlFVWI5SkhNT1o5NGNTbUZRWF9qSXA5eXl1N2c1MnpjQ2pPWW9TT200cHJR?oc=5>
 
 ### 2026-12-26 20:36  (5 条)
 
