@@ -1,54 +1,71 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-27 18:40**
-- 本轮扫到 18454 条, 新增 **5** 条
+- 最近更新: **2026-12-27 22:44**
+- 本轮扫到 18460 条, 新增 **6** 条
 
 ---
 
-## 本轮新发现 (5 条)
+## 本轮新发现 (6 条)
 
-### 滕光正恋综牵手佩佩后与孙怡看演唱会
+### 滕光正刚与佩佩定情就陪孙怡看演唱会次日提分手
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5765298156_m157a377ec03301opb9.html>
+- 链接: <https://k.sina.com.cn/article_5765298156_m157a377ec03301opcq.html>
 
-### 美媒：多名议员警告特朗普政府勿对古巴发动打击
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: China Daily
-- 时间: 2026-12-27 05:32
-- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjZUWFJjN3B5OHo5NDYxazNYTzh0V081ZjZYbXVaVlgxMm9seXhmcDlqNVlYLUpCUEhxNU43TG1hY2l6NmFBVTFfeXlUa2JXazFqRlFLaVlramQ5dmJFNDBPRTlhNDhURU9FQjBCMklrU2U3LUtrUWQzZ3U0OTN5Ug?oc=5>
-
-### 小特朗普谈“谁来接班特朗普”：没人能直接“加冕”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-27 13:32
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pNzRhUW1wc2hqTFdYVEZFX3RuM2VDbXVQTmN5OFRWb3dSdU9mZTlPWkVvUHd1RHUzZ1B3cWFsRlBnNkdSdDF0VWlfZHo?oc=5>
-
-### 特朗普赦免都没用，希拉里放狠话：马斯克不可能全身而退
+### 美国总统特朗普：已要求以色列总理艾森科特推动与叙利亚实现关系正常化。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-27 14:10
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1HbVdNNGtETU5DWFhjaTVlSy16SE9sV2J6OXhJTk92ZUxsWWNHMWNjcHRGX3M2VVIxYUZYUWxYa2JLNGJJakl5czZVUWprREdLTGR5dlJfYkxPc0trbUlmclprdW9PLTd1eXFDVkxLYmlMTzA?oc=5>
+- 时间: 2026-12-27 20:32
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tZ01DS2lzVWFnUmpiZ2VPNlFxSjVlWmp1cWpDRnlpZDFEeE5wTWhXTElHcGpCRVZDZ3hQQjItSFJQUEFabWM5NmxrTQ?oc=5>
 
-### NASA向特朗普提交美国太空学院筹建报告，特朗普给了120天时间撰写
+### 特朗普宣布拟全面禁止从美国向索马里汇款
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-27 14:11
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxNYTAwOVA1YXVMdDZtSHQtU1BHRWY4NHRZemZxVXE4eXMxLVJfeEc0Sl9DelRkbC1rVlF6a196a2tiMkhLa1M1aHl0cDIzLW54a2xlT0xTX0tzYkZIeUU1OEdreDF4QXhCbDFaRUFBMkZJMmZyMFFKQ3VaeHVOaWlkWnpNNDVBZjZhUTlHaw?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-27 21:20
+- 链接: <https://news.google.com/rss/articles/CBMiwwJBVV95cUxQYlpkb3ZvMzgwc1BJREJ1MXlqUHZfczRLMnFVRE5TbTBfZEVuSE1od09oQUdkNmpyMHYyYklxVElYWDBRQzNaNkNKRUJBSXVfTWp2dVNrd244aWh3TXgydUsyQldYRkExaGRmdnJxMGNfWC04UWlJRXJiaFJLYlBJY1RnWTNTRlF6XzRWdzRpaEJFUzZaSEdMRDRjTXMwM2RWRzlfSWRKcEJyMlFxLVR1cXBEclBPZ0tTWUxhMFVwZ0c3Q09jY1NDU3lXd2J3V2NSNllXM2ZCbmhBbVp3OEFkWVM0aXdjWWlVYl82YllXQVhfazIzZFBwaDRUNmFVeENoUGlocExuSUlZXzk1bUMyUGtIR3FDZHRVNXJYRTQ0dks2X0hSMGs4YUxBNndMNjcwTEFpR0JZWFU3OGJYd0JJWWtEbw?oc=5>
+
+### 国际｜美国多名议员警告特朗普政府不要对古巴发动军事打击
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新京报
+- 时间: 2026-12-27 06:00
+- 链接: <https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaUUUzVjZERXJtZHRDMTNnclRsUzJkNVlyRnFGYkRzTG80U204TDJxNWhiQ296VmJWc2dsZlp2anhWcm9ERVVYdG9seHFJLVJQdlZDWks2TWZVY1UtcDVaX3pzYno?oc=5>
+
+### 美国兵临城下，古巴会是下一个伊朗或委内瑞拉吗？
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 北京日报
+- 时间: 2026-12-27 13:44
+- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxNeS1wWGt1cnlFZFAxQjFvYUdRUDdfVHNsMDRBeHUyZ1VVTU8teHJnM0RTVW9TNV9ZdWoxbFcwREIxQmNsQmcweGRNQ3RaRXo1SEJzaTNScVpfc1pnQ3c3WmtaTzVUNkJhR1hrRm5LX0hCdXBkbTROd1RpdUg0THRmZg?oc=5>
+
+### 美国跨党派议员反对特朗普对古巴动武
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-27 19:32
+- 链接: <https://news.google.com/rss/articles/CBMiqwJBVV95cUxPNC1YSDVXSHF1d1NjN090N0hSRXJSVHRjZ1ZRRFpZY1pwWU82RlNxMm5qbUVuVUt5NHdxYVFLZmdpMTlvNEFud3JsUjNBZ3IwN1A3VmRoZmhpOFJ1amNZMmVOMEwtVi1IVEpNS2t2NG9oWjBDbnNfUE41QXBMZUk0YzVPS1Q1WmlOUGdLd29sMU9iN0FiYjdSSFUtQm5jc2hyOUdFUHAxWUsxVnhKbDlielJlUG5mOElUUkRtMy1hWW55TmtEUDJJOTFQMVc5MVFiT19PUnRNQkRDSk5jTGVGUGZTYUphX2txYjA1NEdRakVYRUozbVR3VmVIbkdKR1Q1Y3JRWDUyWE03OURWOFJxdXVhREtWbWtsS0tFMVRHenUxRHlwbFBFU3BhUQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-27 22:44  (6 条)
+
+- **周杰伦** | 滕光正刚与佩佩定情就陪孙怡看演唱会次日提分手 <https://k.sina.com.cn/article_5765298156_m157a377ec03301opcq.html>
+- **特朗普** | 美国总统特朗普：已要求以色列总理艾森科特推动与叙利亚实现关系正常化。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tZ01DS2lzVWFnUmpiZ2VPNlFxSjVlWmp1cWpDRnlpZDFEeE5wTWhXTElHcGpCRVZDZ3hQQjItSFJQUEFabWM5NmxrTQ?oc=5>
+- **特朗普** | 特朗普宣布拟全面禁止从美国向索马里汇款 <https://news.google.com/rss/articles/CBMiwwJBVV95cUxQYlpkb3ZvMzgwc1BJREJ1MXlqUHZfczRLMnFVRE5TbTBfZEVuSE1od09oQUdkNmpyMHYyYklxVElYWDBRQzNaNkNKRUJBSXVfTWp2dVNrd244aWh3TXgydUsyQldYRkExaGRmdnJxMGNfWC04UWlJRXJiaFJLYlBJY1RnWTNTRlF6XzRWdzRpaEJFUzZaSEdMRDRjTXMwM2RWRzlfSWRKcEJyMlFxLVR1cXBEclBPZ0tTWUxhMFVwZ0c3Q09jY1NDU3lXd2J3V2NSNllXM2ZCbmhBbVp3OEFkWVM0aXdjWWlVYl82YllXQVhfazIzZFBwaDRUNmFVeENoUGlocExuSUlZXzk1bUMyUGtIR3FDZHRVNXJYRTQ0dks2X0hSMGs4YUxBNndMNjcwTEFpR0JZWFU3OGJYd0JJWWtEbw?oc=5>
+- **特朗普** | 国际｜美国多名议员警告特朗普政府不要对古巴发动军事打击 <https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaUUUzVjZERXJtZHRDMTNnclRsUzJkNVlyRnFGYkRzTG80U204TDJxNWhiQ296VmJWc2dsZlp2anhWcm9ERVVYdG9seHFJLVJQdlZDWks2TWZVY1UtcDVaX3pzYno?oc=5>
+- **特朗普** | 美国兵临城下，古巴会是下一个伊朗或委内瑞拉吗？ <https://news.google.com/rss/articles/CBMigAFBVV95cUxNeS1wWGt1cnlFZFAxQjFvYUdRUDdfVHNsMDRBeHUyZ1VVTU8teHJnM0RTVW9TNV9ZdWoxbFcwREIxQmNsQmcweGRNQ3RaRXo1SEJzaTNScVpfc1pnQ3c3WmtaTzVUNkJhR1hrRm5LX0hCdXBkbTROd1RpdUg0THRmZg?oc=5>
+- **Trump** | 美国跨党派议员反对特朗普对古巴动武 <https://news.google.com/rss/articles/CBMiqwJBVV95cUxPNC1YSDVXSHF1d1NjN090N0hSRXJSVHRjZ1ZRRFpZY1pwWU82RlNxMm5qbUVuVUt5NHdxYVFLZmdpMTlvNEFud3JsUjNBZ3IwN1A3VmRoZmhpOFJ1amNZMmVOMEwtVi1IVEpNS2t2NG9oWjBDbnNfUE41QXBMZUk0YzVPS1Q1WmlOUGdLd29sMU9iN0FiYjdSSFUtQm5jc2hyOUdFUHAxWUsxVnhKbDlielJlUG5mOElUUkRtMy1hWW55TmtEUDJJOTFQMVc5MVFiT19PUnRNQkRDSk5jTGVGUGZTYUphX2txYjA1NEdRakVYRUozbVR3VmVIbkdKR1Q1Y3JRWDUyWE03OURWOFJxdXVhREtWbWtsS0tFMVRHenUxRHlwbFBFU3BhUQ?oc=5>
 
 ### 2026-12-27 18:40  (5 条)
 
