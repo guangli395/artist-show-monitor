@@ -1,62 +1,107 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-27 22:44**
-- 本轮扫到 18460 条, 新增 **6** 条
+- 最近更新: **2026-12-28 02:35**
+- 本轮扫到 18470 条, 新增 **10** 条
 
 ---
 
-## 本轮新发现 (6 条)
+## 本轮新发现 (10 条)
 
-### 滕光正刚与佩佩定情就陪孙怡看演唱会次日提分手
+### 偶像练习生出道八年蔡徐坤欧美巡演范丞丞票房破50亿
 
-- 艺人/关键词: **周杰伦**
+- 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5765298156_m157a377ec03301opcq.html>
+- 链接: <https://k.sina.com.cn/article_7811210592_m1d1959d6003302mkyz.html>
 
-### 美国总统特朗普：已要求以色列总理艾森科特推动与叙利亚实现关系正常化。
+### 特朗普警告芯片管控法案可能导致第三次世界大战- 中国评论新闻
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 中國評論新聞
+- 时间: 2026-12-28 02:28
+- 链接: <https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KR3owY1RXNHFHUnlrVnI2UEZ6MTQ1eDdQVnJUcXBRRHR5bXhnY2k2eE45d2NFX01YTHZNdWR0LWxmczg2Q2VwbTF0WE9Tc2FvVWNuWXZlWWtZOENMTGhMLWVB?oc=5>
+
+### 小特朗普：中国在考虑100年以后，美国政客却往往为了赢得选举，采取一些极其愚蠢的政策
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-27 23:42
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOa0FUNW9ZRjFhQUVZcjE0RUtiOXoyV1N6b3V3NnlXdVlfNlhlUjJpXzNJZUE4ZTlwRUlyTXkxNUVQNklOeV9TQ09RcXk?oc=5>
+
+### 特朗普：美联储是美国“最大敌人” 比中俄更危险
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-28 00:35
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWjBubUxQM0R6eDlYSV9ZNXA3YjItcno1anVUYTdmcXRFTTZXMzFwb0czV1pINENUWmxlRkNPNjBKMU9PTko5UTN0bWxWTDZuSHFzd2dzX0Rsdk1sRTVuM0pQM2l5dkdiR1JZ?oc=5>
+
+### 美国众议院通过芯片出口管制法案，阿斯麦在华设备售后服务面临限制风险
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 虎嗅网
+- 时间: 2026-12-24 08:09
+- 链接: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JbzVRMjFBU3hXMFdrN183TURMS3lmN1pWQUoyWGNsYnNLN05mVmYtMG5LSFRjbVNXUUxvQTdNZXJBcXBxVU4wZGY0dUd6YTFSeVluTA?oc=5>
+
+### 美国总统特朗普：伊朗人“不可靠”。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-27 20:32
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tZ01DS2lzVWFnUmpiZ2VPNlFxSjVlWmp1cWpDRnlpZDFEeE5wTWhXTElHcGpCRVZDZ3hQQjItSFJQUEFabWM5NmxrTQ?oc=5>
+- 时间: 2026-12-27 20:30
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CendabVlEX0VVMlkzeFJCVGpoOFBhWVUybTZfbHIzNmRYS2Vrb1M5OG45cjhTV2NCcXJHWUM3dG1KTFpEclNxX3o0cw?oc=5>
 
-### 特朗普宣布拟全面禁止从美国向索马里汇款
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-27 21:20
-- 链接: <https://news.google.com/rss/articles/CBMiwwJBVV95cUxQYlpkb3ZvMzgwc1BJREJ1MXlqUHZfczRLMnFVRE5TbTBfZEVuSE1od09oQUdkNmpyMHYyYklxVElYWDBRQzNaNkNKRUJBSXVfTWp2dVNrd244aWh3TXgydUsyQldYRkExaGRmdnJxMGNfWC04UWlJRXJiaFJLYlBJY1RnWTNTRlF6XzRWdzRpaEJFUzZaSEdMRDRjTXMwM2RWRzlfSWRKcEJyMlFxLVR1cXBEclBPZ0tTWUxhMFVwZ0c3Q09jY1NDU3lXd2J3V2NSNllXM2ZCbmhBbVp3OEFkWVM0aXdjWWlVYl82YllXQVhfazIzZFBwaDRUNmFVeENoUGlocExuSUlZXzk1bUMyUGtIR3FDZHRVNXJYRTQ0dks2X0hSMGs4YUxBNndMNjcwTEFpR0JZWFU3OGJYd0JJWWtEbw?oc=5>
-
-### 国际｜美国多名议员警告特朗普政府不要对古巴发动军事打击
+### 特朗普：古巴拥有并正在生产导弹和无人机
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新京报
-- 时间: 2026-12-27 06:00
-- 链接: <https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaUUUzVjZERXJtZHRDMTNnclRsUzJkNVlyRnFGYkRzTG80U204TDJxNWhiQ296VmJWc2dsZlp2anhWcm9ERVVYdG9seHFJLVJQdlZDWks2TWZVY1UtcDVaX3pzYno?oc=5>
+- 场馆: 中国新闻网
+- 时间: 2026-12-27 23:45
+- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GdjlVN2ZOZklFZVk2SkVKR3NZWUwxdjRTaV80OVljSmxjV0tYQmtRaVprc2pfNzd6a29kSXNNOFh5NWpHNVM2QUtzNFdFZlBjLThQdHFzMHByLVRzTXEzdGJJVDRHRFJF?oc=5>
 
-### 美国兵临城下，古巴会是下一个伊朗或委内瑞拉吗？
+### 特朗普改口：不会签署芯片出口管制法案；台湾“无论你喜不喜欢，都被所有人视为中国的一部分”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 北京日报
-- 时间: 2026-12-27 13:44
-- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxNeS1wWGt1cnlFZFAxQjFvYUdRUDdfVHNsMDRBeHUyZ1VVTU8teHJnM0RTVW9TNV9ZdWoxbFcwREIxQmNsQmcweGRNQ3RaRXo1SEJzaTNScVpfc1pnQ3c3WmtaTzVUNkJhR1hrRm5LX0hCdXBkbTROd1RpdUg0THRmZg?oc=5>
+- 时间: 2026-12-28 00:25
+- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk9Oa3dtZHZoNjliWlFVelVWeVN4c0JmX2p0d3c5aFRpakhKQUdtNlFqTzZuTHFwanpEWG1LeXZ1MTZfYjVVdXc1VXNaSVpIOTU0SDhKUGRZTVNydUpKempsamN2Mi0tdkQ2bENlZjVoY1piZWpIT0czNy1FeU05Tw?oc=5>
 
-### 美国跨党派议员反对特朗普对古巴动武
+### Dolphin Daily | Trump lets chips bill pass without signing
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-27 19:32
-- 链接: <https://news.google.com/rss/articles/CBMiqwJBVV95cUxPNC1YSDVXSHF1d1NjN090N0hSRXJSVHRjZ1ZRRFpZY1pwWU82RlNxMm5qbUVuVUt5NHdxYVFLZmdpMTlvNEFud3JsUjNBZ3IwN1A3VmRoZmhpOFJ1amNZMmVOMEwtVi1IVEpNS2t2NG9oWjBDbnNfUE41QXBMZUk0YzVPS1Q1WmlOUGdLd29sMU9iN0FiYjdSSFUtQm5jc2hyOUdFUHAxWUsxVnhKbDlielJlUG5mOElUUkRtMy1hWW55TmtEUDJJOTFQMVc5MVFiT19PUnRNQkRDSk5jTGVGUGZTYUphX2txYjA1NEdRakVYRUozbVR3VmVIbkdKR1Q1Y3JRWDUyWE03OURWOFJxdXVhREtWbWtsS0tFMVRHenUxRHlwbFBFU3BhUQ?oc=5>
+- 场馆: Longbridge
+- 时间: 2026-12-28 01:07
+- 链接: <https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ocWVhSEhCRjdYc1V2ODByTkg1dTBXTnNxVk96cC1iSWlRRlRVblpWVktnTk1CLVZLNHVXbVZTemlxVG1ra1ExNGdKQWpCRHBERmxjd1R3aHhKa1U?oc=5>
+
+### 特朗普警告称，芯片法案将使中国进攻台湾“不可避免”
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 华尔街日报中文网
+- 时间: 2026-12-28 01:21
+- 链接: <https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGxRUHhocEJ4X2Z1eGdEYmN6Qjl3UnBMeXU4ZlR6Uk1HTFM4N09RTUtDa1hJcU4zUHk4dVgwZUhoZkZZdWVURURoZTYtYzMzNEhvNnVWZzc3UE1kR3A3aTkwV1hSZ01IZ3ZPb2pKZ1E2ajk4MUVTY3FYX2t6RDBWUUZac0t1Qi1BcXZGT2M0c1JVNFo5VENkY1NtSnRjanIxb0F3ZmUtdEVnbjZpc3VabGxhRVBHTVJZMVE?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-28 02:35  (10 条)
+
+- **蔡徐坤** | 偶像练习生出道八年蔡徐坤欧美巡演范丞丞票房破50亿 <https://k.sina.com.cn/article_7811210592_m1d1959d6003302mkyz.html>
+- **特朗普** | 特朗普警告芯片管控法案可能导致第三次世界大战- 中国评论新闻 <https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KR3owY1RXNHFHUnlrVnI2UEZ6MTQ1eDdQVnJUcXBRRHR5bXhnY2k2eE45d2NFX01YTHZNdWR0LWxmczg2Q2VwbTF0WE9Tc2FvVWNuWXZlWWtZOENMTGhMLWVB?oc=5>
+- **特朗普** | 小特朗普：中国在考虑100年以后，美国政客却往往为了赢得选举，采取一些极其愚蠢的政策 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOa0FUNW9ZRjFhQUVZcjE0RUtiOXoyV1N6b3V3NnlXdVlfNlhlUjJpXzNJZUE4ZTlwRUlyTXkxNUVQNklOeV9TQ09RcXk?oc=5>
+- **特朗普** | 特朗普：美联储是美国“最大敌人” 比中俄更危险 <https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWjBubUxQM0R6eDlYSV9ZNXA3YjItcno1anVUYTdmcXRFTTZXMzFwb0czV1pINENUWmxlRkNPNjBKMU9PTko5UTN0bWxWTDZuSHFzd2dzX0Rsdk1sRTVuM0pQM2l5dkdiR1JZ?oc=5>
+- **特朗普** | 美国众议院通过芯片出口管制法案，阿斯麦在华设备售后服务面临限制风险 <https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JbzVRMjFBU3hXMFdrN183TURMS3lmN1pWQUoyWGNsYnNLN05mVmYtMG5LSFRjbVNXUUxvQTdNZXJBcXBxVU4wZGY0dUd6YTFSeVluTA?oc=5>
+- **特朗普** | 美国总统特朗普：伊朗人“不可靠”。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CendabVlEX0VVMlkzeFJCVGpoOFBhWVUybTZfbHIzNmRYS2Vrb1M5OG45cjhTV2NCcXJHWUM3dG1KTFpEclNxX3o0cw?oc=5>
+- **特朗普** | 特朗普：古巴拥有并正在生产导弹和无人机 <https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GdjlVN2ZOZklFZVk2SkVKR3NZWUwxdjRTaV80OVljSmxjV0tYQmtRaVprc2pfNzd6a29kSXNNOFh5NWpHNVM2QUtzNFdFZlBjLThQdHFzMHByLVRzTXEzdGJJVDRHRFJF?oc=5>
+- **特朗普** | 特朗普改口：不会签署芯片出口管制法案；台湾“无论你喜不喜欢，都被所有人视为中国的一部分” <https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk9Oa3dtZHZoNjliWlFVelVWeVN4c0JmX2p0d3c5aFRpakhKQUdtNlFqTzZuTHFwanpEWG1LeXZ1MTZfYjVVdXc1VXNaSVpIOTU0SDhKUGRZTVNydUpKempsamN2Mi0tdkQ2bENlZjVoY1piZWpIT0czNy1FeU05Tw?oc=5>
+- **Trump** | Dolphin Daily | Trump lets chips bill pass without signing <https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ocWVhSEhCRjdYc1V2ODByTkg1dTBXTnNxVk96cC1iSWlRRlRVblpWVktnTk1CLVZLNHVXbVZTemlxVG1ra1ExNGdKQWpCRHBERmxjd1R3aHhKa1U?oc=5>
+- **Trump** | 特朗普警告称，芯片法案将使中国进攻台湾“不可避免” <https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGxRUHhocEJ4X2Z1eGdEYmN6Qjl3UnBMeXU4ZlR6Uk1HTFM4N09RTUtDa1hJcU4zUHk4dVgwZUhoZkZZdWVURURoZTYtYzMzNEhvNnVWZzc3UE1kR3A3aTkwV1hSZ01IZ3ZPb2pKZ1E2ajk4MUVTY3FYX2t6RDBWUUZac0t1Qi1BcXZGT2M0c1JVNFo5VENkY1NtSnRjanIxb0F3ZmUtdEVnbjZpc3VabGxhRVBHTVJZMVE?oc=5>
 
 ### 2026-12-27 22:44  (6 条)
 
