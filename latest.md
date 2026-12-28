@@ -1,94 +1,205 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-28 02:35**
-- 本轮扫到 18470 条, 新增 **10** 条
+- 最近更新: **2026-12-28 10:43**
+- 本轮扫到 18492 条, 新增 **22** 条
 
 ---
 
-## 本轮新发现 (10 条)
+## 本轮新发现 (22 条)
 
-### 偶像练习生出道八年蔡徐坤欧美巡演范丞丞票房破50亿
+### LACOSTE 2027新春系列发布 王一博出镜演绎春节公开赛
 
-- 艺人/关键词: **蔡徐坤**
+- 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811210592_m1d1959d6003302mkyz.html>
+- 链接: <https://k.sina.com.cn/article_1708254022_65d1e346040020uii.html>
 
-### 特朗普警告芯片管控法案可能导致第三次世界大战- 中国评论新闻
+### 王一博红色针织帽造型的具体发布时间和话题标签是什么？
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中國評論新聞
-- 时间: 2026-12-28 02:28
-- 链接: <https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KR3owY1RXNHFHUnlrVnI2UEZ6MTQ1eDdQVnJUcXBRRHR5bXhnY2k2eE45d2NFX01YTHZNdWR0LWxmczg2Q2VwbTF0WE9Tc2FvVWNuWXZlWWtZOENMTGhMLWVB?oc=5>
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7880068200_1d5b04c6806801tn7w.html>
 
-### 小特朗普：中国在考虑100年以后，美国政客却往往为了赢得选举，采取一些极其愚蠢的政策
+### 随时开演唱会！一首《青花瓷》，掀起全场合唱
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-27 23:42
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOa0FUNW9ZRjFhQUVZcjE0RUtiOXoyV1N6b3V3NnlXdVlfNlhlUjJpXzNJZUE4ZTlwRUlyTXkxNUVQNklOeV9TQ09RcXk?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_6579479496_m1882ae3c803301fly5.html>
 
-### 特朗普：美联储是美国“最大敌人” 比中俄更危险
+### 张学友演唱会172亿居首，10位歌手票房揭晓
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-28 00:35
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWjBubUxQM0R6eDlYSV9ZNXA3YjItcno1anVUYTdmcXRFTTZXMzFwb0czV1pINENUWmxlRkNPNjBKMU9PTko5UTN0bWxWTDZuSHFzd2dzX0Rsdk1sRTVuM0pQM2l5dkdiR1JZ?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033021314.html>
 
-### 美国众议院通过芯片出口管制法案，阿斯麦在华设备售后服务面临限制风险
+### 周杰伦三亚演唱会《爱琴海》现场全景，海风配上大合唱，画面氛围很足
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 虎嗅网
-- 时间: 2026-12-24 08:09
-- 链接: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JbzVRMjFBU3hXMFdrN183TURMS3lmN1pWQUoyWGNsYnNLN05mVmYtMG5LSFRjbVNXUUxvQTdNZXJBcXBxVU4wZGY0dUd6YTFSeVluTA?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301gol1.html>
 
-### 美国总统特朗普：伊朗人“不可靠”。
+### 金俊秀中文演绎《落笔成书》，MV取景江南水乡周庄
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://news.sina.com.cn/sx/2026-12-28/detail-inkfrzym5228758.shtml>
+
+### 特朗普称对古巴军事设施发动精确打击
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-27 20:30
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CendabVlEX0VVMlkzeFJCVGpoOFBhWVUybTZfbHIzNmRYS2Vrb1M5OG45cjhTV2NCcXJHWUM3dG1KTFpEclNxX3o0cw?oc=5>
+- 场馆: 新华网
+- 时间: 2026-12-28 07:27
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTzZKSjFpVDkyNHBmMHZyeXBWT0hlcGRVME9SNG9wbEFmdExhV0pUWUl5YTREWmxDeTFVS29idEVERkw4aTEzM0kxYnE3ZWxBeHVIZDluZVpqOHA1R1ROTHhCUlQ5dzlCNWZITl9GZ00wbGtvc2t0YVA1RG5CdE0?oc=5>
 
-### 特朗普：古巴拥有并正在生产导弹和无人机
+### 特朗普称不会签署晶片出口管制法案“免损中美关系”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 中国新闻网
-- 时间: 2026-12-27 23:45
-- 链接: <https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GdjlVN2ZOZklFZVk2SkVKR3NZWUwxdjRTaV80OVljSmxjV0tYQmtRaVprc2pfNzd6a29kSXNNOFh5NWpHNVM2QUtzNFdFZlBjLThQdHFzMHByLVRzTXEzdGJJVDRHRFJF?oc=5>
+- 场馆: BBC
+- 时间: 2026-12-28 03:06
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SNHoxbHlwRzdRbzNrVk9oV1F1SWk3S2IzNVNxYXdEeWlCNTdpNGV6aHg5NlVaTWg1RXUwLW11VS0wbGJFUlItQWdicmJROUVoQmhWMjVmMEs1N1JHVW1JSHF5b1hpTVHSAWxBVV95cUxQSEJKSTd3bUk4bGxXVzlrdWFLcW5ESGhhaFpXazRKOEpJOVBJRjZRUkdjREx2dUlEVnZwbEtRYUhvU2gxSGR0c2NFY3pKT2FEWDZxOTdvTmlqTkZnTFhfMDNJeGJGQUVCM3ExRzc?oc=5>
 
-### 特朗普改口：不会签署芯片出口管制法案；台湾“无论你喜不喜欢，都被所有人视为中国的一部分”
+### 特朗普涉台发言「台湾就是中国」 外交部重申：台美合作为和平基石但台湾就是台湾
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-28 08:12
+- 链接: <https://news.google.com/rss/articles/CBMi-wNBVV95cUxQZ1JQMDc5MnFVWUItWGw0RjJxM1kwbHVEX2w1M1pITnhQODZoanFRbThnRmRpdEZPUWtJQUNvUHBqVldET3lnekFwR01ISzNCc3k4c3ZCcEMwSUNVVTBYZlpmb0ZfM2taVDlyOFNNX0hybUtOVUU2UzcxSmExV1hOUTVuaE9jXy1tbFl3alNkY0ppeDlMQ0pxaUVrM2VNNzFiQkx0TGZUT3R3VTEtc0NsdXU3anBibFU0cnFnWUNQcjU0ekg5VGszdlB4OUVxOTdKSEtreTl0TlNKUzRJY0ZNME85Z0dCQjJ5OHhaMVdBaVNqNDlscVY0M0djVnoySDFlTlh0YkZldEQ5a09MbkdnbkQzSjgzZVRoZERONjltWU9BZk1udkdxc3BmNVNnTWVUanFRMWNKVzlYc3B5VjdKRWZEU0YyRzVmSUFOc3h2VFpIU2FWaWlfcy1GaUcxNTE0U012WGtzNUpWdW82QnZSVkEwWl9DZ2tfMVMzYzBpUy1uVGp6eGVJblVPUkZMUFdyV2xDRFMtNkIyamtFVnYtbkdVdjZBSUpyazlvX3hlYTBrMDN2b2xzWGZsUW1sQm0tdkZrdVBuMEFsNW5haGNKR2xmSkNGbmJIdUMzeExZN0NCNGtzS1daY0ZLN293dFkteS1ycDFOLWVub3M?oc=5>
+
+### 特朗普发布多张疑似哈瓦那港的照片
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 央视网
+- 时间: 2026-12-28 07:44
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTFA3UlN4ZXFjVENJN1JIb3lwZFgwSVR5Y2FWSFVxalAwSGRwQVVwZlE2cjFud015RHNlSlNzQzdxS2NYeGRseEdjZ2RVTVFuUU1sakdaR3hCRTNsbzlLQkkyMmRFbEdWdnVmTXAwYkhua3RreEF0a1VkWg?oc=5>
+
+### “炮轰”力度升级！特朗普：美联储是美国“最大且最危险的敌人”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 财联社
+- 时间: 2026-12-25 05:20
+- 链接: <https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFbnkyNUIwNmFKSXBLZXRBclQwMWJaX1hTaXFSdURLQVh6NTgxbjRrZXBSUXl1dGVxT2dvaTE4azVwUDhUTHM1NQ?oc=5>
+
+### 特朗普：美国对古巴发动攻击
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: BBC
+- 时间: 2026-12-28 07:38
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByd05pME92N0xZYTg0QkFNNTg2ME9sTS1xSTNPRW0zaWZ2N0tIeU96NGNidnZManZIeFdrNXZSMzRSTkNScThPLVdGQTVldEVjbEp1Z01nYUhWajRpZ2pLZlR2bTdOdm_SAWxBVV95cUxOWXZXLVBxUWFUamxZbVZoVU1kSURMUjl0RmdiMTZIeUs1WnJLM1pWYURSRHVYUnhiYXppQXlpX2dQWFdkZ2xYLVp3ZFVfSm1vN3NMWXd4STZmVkVHZDduR2FBd0lLcExKX1VmQWU?oc=5>
+
+### 不签署、不否决出口管制新法 特朗普：芯片来自中国（台湾！）
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: DW.com
+- 时间: 2026-12-28 05:00
+- 链接: <https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRWlSY0JleGx6M0RlZzY4Z1VYR01qN01wRXZWbWpPYVZvR2NDYlhXYkpNTWxLZ2dBbHRSV3FCWGphOGMyc1dzZXVYZ0tSZkZWN2M2M093Wk9zUWFmRVJ1YlNCN2wtOEwxem1iRXZNVDd1RmxxTWxTOF9IWEowNXNaa1NBSEF5UmdMQnM0c1BVeWVSQkd4cHYzNG9OaHZMU001a2ltcVh2T0s4OXdzQm1OeVZqYnFvby1tYmQ2Nm9WbG1Ca2J0cjFvTjA1UGlXazREeFVqTUpIc18za0FsVVZ6cUY1YVpFQXlfWEZjV0lmeVJzRVNiOWlvNTExRHN6YW9HZTB3X2sxaDJPSVNLeERqN09FUzByYXh6b1dQRjlYVnhpMFlGT2VvTFlzLXFqci1GaGRiX0lWOFo5TEM3SlBvOGpCWTU3ZXBXXzBvZzB3TmRBRDg3c0NkSlhPdW95ZGNKMkZjMXZNM0ZzbUNCcFQxWFZtTDNRUdIB9gJBVV95cUxPNVAxUDlCN0ZVeVZzeVI4dlVKbDhIUk9TZFdRSTkxMUxVaWF3WDc4NW1nQ3NJcUFIb182MEd3dy1iS21ENjREQ2h6M3dyU0t3Nm5nN3hqSUt4aVFqY1l4ZmpWZFgyc0ZyUER5WUxYR2M1SWI2ci1RV1VVVlBlVkJaenpjRnl4dWJ3anFmdDdfX2J5Skk3UkJVeThtbjEtQ0pyU1hwM04ySmZha2VZWExhMG13aGk0OXdmR0IyeWxOODVhZkdNcEo4c24wR1ZvbWdTdXNlZTdYelhlV0hkdUFMYWtURlRjUm1KQmFLaEdqbUNoSWR5eXJtSFdYMVNrMWZSdWstaUtsMmNoMTdqQW5UX19lTFgwSk1nVzVBTGxBeUxwS3pHZ3JOTVh5dTlSOHZzUU9mbzE3d09NMmphV2I5bHFqMHJJY1JwUzl5b1d4MDFxc2JOdjFXYWttS0lLbG0taDZPbUt0WnZSWE94US1DUGp3a2Fhdw?oc=5>
+
+### 特朗普总统说：美国对古巴发动了“精准打击”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-28 07:58
+- 链接: <https://news.google.com/rss/articles/CBMikgFBVV95cUxQbldrcm9vcVZQa3ViZWEyUjRaWnlIdnNZTDBMbFpZYTRNMGt3MFFXb3FqVjlUYS1SZHh1bjYxLURKdlk2UHRXM2RXNkt6VllPX3JWREdyZktERDdQZ1lRaC1ic2gydmlaRVBJVEV3QWlabW1UOXhQdlZHOHpld3dCeGJjak1JUFMxbU9wQVE3a05yUdIBlAFBVV95cUxQWEdTUmp5VXB0ZnpENzB4dWFXaTQtWWQ5SlFSQ0tGZ041VjRGeEhrWmVybXRKQkQzbjJfbF9IZWcxTW11dEZhNUFQR0lralg4M25uRUFuYVBxdjFPQXR2SmNOV082dzdIcGNRb3M5V3BtMU9BSkZqekdNZksxenpFWHlnelR2QnQ1bXZZQVgxckFMaWdH?oc=5>
+
+### 快讯：特朗普宣布美军对古巴实施了精准打击
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: RFI
+- 时间: 2026-12-28 07:35
+- 链接: <https://news.google.com/rss/articles/CBMixAJBVV95cUxOMEhnTlRDMHZ3X25xQWE4QXhPRXNDR0FsSHRXNmJtRjVWWmxxRmhfVTlSb0U0d2Q1b09wOUJXSGtXMTIzTVpkLTBCQl9tcVVuS2lmbzd1T0FIQ3VqUWNSUTVvMWNJME9uN0dRbUtLZk5yX0dCQVVhUFByZHpVQWdRV1gzVnVmNE02T1gtMHh2MFZuLWVXN2tTZkJVY1ZlS3BPQjlzX0o1T2pFR0tjYzJ1b0ZqWjFTNjhHc1pEalJBOGxMWHBEZE9Ca0hwR2JRdl93WWswX0c3RXBFUlZqTV9NSElnRlFMellxQS1BQW5paWhFQTBvdmpXUXZET2FZWFQtNHhickl1NlItWHFkTzlyRG5EcTU2WXd0cTFYUXp0Uk1ZeVpPdXlhbnpDZDFmQktfS21lLXhtSU5VaDRERUtqaHgyeE8?oc=5>
+
+### 特朗普称古巴领导人早知将遭袭
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 北京日报
-- 时间: 2026-12-28 00:25
-- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk9Oa3dtZHZoNjliWlFVelVWeVN4c0JmX2p0d3c5aFRpakhKQUdtNlFqTzZuTHFwanpEWG1LeXZ1MTZfYjVVdXc1VXNaSVpIOTU0SDhKUGRZTVNydUpKempsamN2Mi0tdkQ2bENlZjVoY1piZWpIT0czNy1FeU05Tw?oc=5>
+- 时间: 2026-12-28 09:14
+- 链接: <https://news.google.com/rss/articles/CBMigAFBVV95cUxPQTVMNElxN2RYMTFJSVN4U004SDRlaGR4OHRta29qMldNY3g5VEtNNlRTSzhZaklFRTVLOGZHQW5NNTNuc3A1cGpQRW4wQjY4OEx4OF9BSnFFYXhxZU82aTB6MHI3X0FlVFJLWVFFeVFrdG1Sdmh5dktkOWZlRnlmOQ?oc=5>
 
-### Dolphin Daily | Trump lets chips bill pass without signing
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Longbridge
-- 时间: 2026-12-28 01:07
-- 链接: <https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ocWVhSEhCRjdYc1V2ODByTkg1dTBXTnNxVk96cC1iSWlRRlRVblpWVktnTk1CLVZLNHVXbVZTemlxVG1ra1ExNGdKQWpCRHBERmxjd1R3aHhKa1U?oc=5>
-
-### 特朗普警告称，芯片法案将使中国进攻台湾“不可避免”
+### 特朗普称不会签署人工智能芯片管制法案
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 华尔街日报中文网
-- 时间: 2026-12-28 01:21
-- 链接: <https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGxRUHhocEJ4X2Z1eGdEYmN6Qjl3UnBMeXU4ZlR6Uk1HTFM4N09RTUtDa1hJcU4zUHk4dVgwZUhoZkZZdWVURURoZTYtYzMzNEhvNnVWZzc3UE1kR3A3aTkwV1hSZ01IZ3ZPb2pKZ1E2ajk4MUVTY3FYX2t6RDBWUUZac0t1Qi1BcXZGT2M0c1JVNFo5VENkY1NtSnRjanIxb0F3ZmUtdEVnbjZpc3VabGxhRVBHTVJZMVE?oc=5>
+- 场馆: 纽约时报中文网
+- 时间: 2026-12-28 02:10
+- 链接: <https://news.google.com/rss/articles/CBMihAFBVV95cUxNOUxrdVgyRndXel96YW1CWk1IYkpYX0F5X2ZZSzdKUjlDaTRzQV90bmsyNEI4TndxOWdxQnFnRm5EdGlPLTdQSXJ1WjgwbWRGMmxBTUo5cTl0T3psY1V2LXJfckQ1SHBTenQtd3g5dGg0bnhHeEl2aHF0Nm1sWXdmZlNDRV8?oc=5>
+
+### 特朗普宣布已对古巴发动精准攻击
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 8world
+- 时间: 2026-12-28 07:17
+- 链接: <https://news.google.com/rss/articles/CBMikAFBVV95cUxOdlU2UW5iYjljY204b1VSeG9LT3l1YjRfak5ZWG1GcFpDVFpDWnJHSURDMUlXVUwwS295R2ZiazkxcVlkQlkzbXpDT2ZHTUtaREFjSmNzRVZtODNUSVBpbU95eFUzRFpWWkxVal9majFRMF9FbFpELVJaTE8zbUF2eG1Kamd1bVJmTGFmckJyYzE?oc=5>
+
+### Trump Signals He'll Allow China Chip Curbs to Become Law
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: Moomoo
+- 时间: 2026-12-28 03:36
+- 链接: <https://news.google.com/rss/articles/CBMingFBVV95cUxPWXQ5dEFEWVNlSFA2NjV4SHY4SHhrZGxobVRYUWNUN0h4MzhzY29rMkc5VkJJRG9lcUZLYkd4Ml90Y0trYVZCc2VSeUEyamcxeFJDMng5SWxEZ0ZWdjdqOXgzWTA0V01kVnpWeEx5a3dQbnhFa2RNd2V3YmRjZ25HYXhSWWNqdUR0NUxhd0NwTVdLUnItN3I5d3lnYWtlZw?oc=5>
+
+### Trump to let chip export bill pass without signing
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: TVB
+- 时间: 2026-12-28 04:17
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE9Hdk96VGl5Vm13SURfNUpmTVk4em1vOHN6ZWZyS1A0d3FmeGZkcC13ZDRmY09fdkpaYy1qYUZUNTFuMlJKcFVrMUR5UWlXaTg0dWt3WENxbUdkMEtfazdkU1NDREFMYU1ZaDFudXI5RDNFRUhteU1WVmJOM2JNME0?oc=5>
+
+### 特朗普为对华芯片限制措施铺路，比特币跌破4.85万美元
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: CoinDesk
+- 时间: 2026-12-28 05:53
+- 链接: <https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1luNDd2azlFOXJuTTQ1Z1FkMUtsS1FXT2ktSC1QdXBuRjRHWmxEaWtUdVlNeW8yZlpXUGNOTXAxbW5OR2VEdE5jdVZqMG1TUVcweHcxN1p2Vm5uVmFTbmFSXzdzd1JPWmRLeE9oREhzSG1kQWN4TWdtODE1NXNWbkdEd1l3cEdGWUxrR2xzRlhvTU4wV1ozd1o2T05XZ25LUS1kQzdaeVZHSzJBOVJfSVFDazVjOGNF?oc=5>
+
+### Trump Declines to Say How Cuba Got Drones
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: Moomoo
+- 时间: 2026-12-28 10:02
+- 链接: <https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFZrQ3hSTlFHRXVheElaTDZzZENnczU4cENxek56RlhvaE5kc3V4TlF1RUMtYnBTYjZ1YzFJdzg5aHZzTHBZUm1ackpUNG9MNGszblNVRmZ4Q1lWQUVBU19FbFVuT3QxMDAzajU2b3pMaW9ONnBYXzRVYThla1J0QmxZeWtzalRKaDUtTzA3am5wV3dP?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-28 10:43  (22 条)
+
+- **王一博** | LACOSTE 2027新春系列发布 王一博出镜演绎春节公开赛 <https://k.sina.com.cn/article_1708254022_65d1e346040020uii.html>
+- **王一博** | 王一博红色针织帽造型的具体发布时间和话题标签是什么？ <https://k.sina.com.cn/article_7880068200_1d5b04c6806801tn7w.html>
+- **周杰伦** | 随时开演唱会！一首《青花瓷》，掀起全场合唱 <https://k.sina.com.cn/article_6579479496_m1882ae3c803301fly5.html>
+- **周杰伦** | 张学友演唱会172亿居首，10位歌手票房揭晓 <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033021314.html>
+- **周杰伦** | 周杰伦三亚演唱会《爱琴海》现场全景，海风配上大合唱，画面氛围很足 <https://k.sina.com.cn/article_7811142420_m1d194931403301gol1.html>
+- **周杰伦** | 金俊秀中文演绎《落笔成书》，MV取景江南水乡周庄 <https://news.sina.com.cn/sx/2026-12-28/detail-inkfrzym5228758.shtml>
+- **特朗普** | 特朗普称对古巴军事设施发动精确打击 <https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTzZKSjFpVDkyNHBmMHZyeXBWT0hlcGRVME9SNG9wbEFmdExhV0pUWUl5YTREWmxDeTFVS29idEVERkw4aTEzM0kxYnE3ZWxBeHVIZDluZVpqOHA1R1ROTHhCUlQ5dzlCNWZITl9GZ00wbGtvc2t0YVA1RG5CdE0?oc=5>
+- **特朗普** | 特朗普称不会签署晶片出口管制法案“免损中美关系” <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SNHoxbHlwRzdRbzNrVk9oV1F1SWk3S2IzNVNxYXdEeWlCNTdpNGV6aHg5NlVaTWg1RXUwLW11VS0wbGJFUlItQWdicmJROUVoQmhWMjVmMEs1N1JHVW1JSHF5b1hpTVHSAWxBVV95cUxQSEJKSTd3bUk4bGxXVzlrdWFLcW5ESGhhaFpXazRKOEpJOVBJRjZRUkdjREx2dUlEVnZwbEtRYUhvU2gxSGR0c2NFY3pKT2FEWDZxOTdvTmlqTkZnTFhfMDNJeGJGQUVCM3ExRzc?oc=5>
+- **特朗普** | 特朗普涉台发言「台湾就是中国」 外交部重申：台美合作为和平基石但台湾就是台湾 <https://news.google.com/rss/articles/CBMi-wNBVV95cUxQZ1JQMDc5MnFVWUItWGw0RjJxM1kwbHVEX2w1M1pITnhQODZoanFRbThnRmRpdEZPUWtJQUNvUHBqVldET3lnekFwR01ISzNCc3k4c3ZCcEMwSUNVVTBYZlpmb0ZfM2taVDlyOFNNX0hybUtOVUU2UzcxSmExV1hOUTVuaE9jXy1tbFl3alNkY0ppeDlMQ0pxaUVrM2VNNzFiQkx0TGZUT3R3VTEtc0NsdXU3anBibFU0cnFnWUNQcjU0ekg5VGszdlB4OUVxOTdKSEtreTl0TlNKUzRJY0ZNME85Z0dCQjJ5OHhaMVdBaVNqNDlscVY0M0djVnoySDFlTlh0YkZldEQ5a09MbkdnbkQzSjgzZVRoZERONjltWU9BZk1udkdxc3BmNVNnTWVUanFRMWNKVzlYc3B5VjdKRWZEU0YyRzVmSUFOc3h2VFpIU2FWaWlfcy1GaUcxNTE0U012WGtzNUpWdW82QnZSVkEwWl9DZ2tfMVMzYzBpUy1uVGp6eGVJblVPUkZMUFdyV2xDRFMtNkIyamtFVnYtbkdVdjZBSUpyazlvX3hlYTBrMDN2b2xzWGZsUW1sQm0tdkZrdVBuMEFsNW5haGNKR2xmSkNGbmJIdUMzeExZN0NCNGtzS1daY0ZLN293dFkteS1ycDFOLWVub3M?oc=5>
+- **特朗普** | 特朗普发布多张疑似哈瓦那港的照片 <https://news.google.com/rss/articles/CBMieEFVX3lxTFA3UlN4ZXFjVENJN1JIb3lwZFgwSVR5Y2FWSFVxalAwSGRwQVVwZlE2cjFud015RHNlSlNzQzdxS2NYeGRseEdjZ2RVTVFuUU1sakdaR3hCRTNsbzlLQkkyMmRFbEdWdnVmTXAwYkhua3RreEF0a1VkWg?oc=5>
+- **特朗普** | “炮轰”力度升级！特朗普：美联储是美国“最大且最危险的敌人” <https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFbnkyNUIwNmFKSXBLZXRBclQwMWJaX1hTaXFSdURLQVh6NTgxbjRrZXBSUXl1dGVxT2dvaTE4azVwUDhUTHM1NQ?oc=5>
+- **特朗普** | 特朗普：美国对古巴发动攻击 <https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByd05pME92N0xZYTg0QkFNNTg2ME9sTS1xSTNPRW0zaWZ2N0tIeU96NGNidnZManZIeFdrNXZSMzRSTkNScThPLVdGQTVldEVjbEp1Z01nYUhWajRpZ2pLZlR2bTdOdm_SAWxBVV95cUxOWXZXLVBxUWFUamxZbVZoVU1kSURMUjl0RmdiMTZIeUs1WnJLM1pWYURSRHVYUnhiYXppQXlpX2dQWFdkZ2xYLVp3ZFVfSm1vN3NMWXd4STZmVkVHZDduR2FBd0lLcExKX1VmQWU?oc=5>
+- **特朗普** | 不签署、不否决出口管制新法 特朗普：芯片来自中国（台湾！） <https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRWlSY0JleGx6M0RlZzY4Z1VYR01qN01wRXZWbWpPYVZvR2NDYlhXYkpNTWxLZ2dBbHRSV3FCWGphOGMyc1dzZXVYZ0tSZkZWN2M2M093Wk9zUWFmRVJ1YlNCN2wtOEwxem1iRXZNVDd1RmxxTWxTOF9IWEowNXNaa1NBSEF5UmdMQnM0c1BVeWVSQkd4cHYzNG9OaHZMU001a2ltcVh2T0s4OXdzQm1OeVZqYnFvby1tYmQ2Nm9WbG1Ca2J0cjFvTjA1UGlXazREeFVqTUpIc18za0FsVVZ6cUY1YVpFQXlfWEZjV0lmeVJzRVNiOWlvNTExRHN6YW9HZTB3X2sxaDJPSVNLeERqN09FUzByYXh6b1dQRjlYVnhpMFlGT2VvTFlzLXFqci1GaGRiX0lWOFo5TEM3SlBvOGpCWTU3ZXBXXzBvZzB3TmRBRDg3c0NkSlhPdW95ZGNKMkZjMXZNM0ZzbUNCcFQxWFZtTDNRUdIB9gJBVV95cUxPNVAxUDlCN0ZVeVZzeVI4dlVKbDhIUk9TZFdRSTkxMUxVaWF3WDc4NW1nQ3NJcUFIb182MEd3dy1iS21ENjREQ2h6M3dyU0t3Nm5nN3hqSUt4aVFqY1l4ZmpWZFgyc0ZyUER5WUxYR2M1SWI2ci1RV1VVVlBlVkJaenpjRnl4dWJ3anFmdDdfX2J5Skk3UkJVeThtbjEtQ0pyU1hwM04ySmZha2VZWExhMG13aGk0OXdmR0IyeWxOODVhZkdNcEo4c24wR1ZvbWdTdXNlZTdYelhlV0hkdUFMYWtURlRjUm1KQmFLaEdqbUNoSWR5eXJtSFdYMVNrMWZSdWstaUtsMmNoMTdqQW5UX19lTFgwSk1nVzVBTGxBeUxwS3pHZ3JOTVh5dTlSOHZzUU9mbzE3d09NMmphV2I5bHFqMHJJY1JwUzl5b1d4MDFxc2JOdjFXYWttS0lLbG0taDZPbUt0WnZSWE94US1DUGp3a2Fhdw?oc=5>
+- **特朗普** | 特朗普总统说：美国对古巴发动了“精准打击” <https://news.google.com/rss/articles/CBMikgFBVV95cUxQbldrcm9vcVZQa3ViZWEyUjRaWnlIdnNZTDBMbFpZYTRNMGt3MFFXb3FqVjlUYS1SZHh1bjYxLURKdlk2UHRXM2RXNkt6VllPX3JWREdyZktERDdQZ1lRaC1ic2gydmlaRVBJVEV3QWlabW1UOXhQdlZHOHpld3dCeGJjak1JUFMxbU9wQVE3a05yUdIBlAFBVV95cUxQWEdTUmp5VXB0ZnpENzB4dWFXaTQtWWQ5SlFSQ0tGZ041VjRGeEhrWmVybXRKQkQzbjJfbF9IZWcxTW11dEZhNUFQR0lralg4M25uRUFuYVBxdjFPQXR2SmNOV082dzdIcGNRb3M5V3BtMU9BSkZqekdNZksxenpFWHlnelR2QnQ1bXZZQVgxckFMaWdH?oc=5>
+- **特朗普** | 快讯：特朗普宣布美军对古巴实施了精准打击 <https://news.google.com/rss/articles/CBMixAJBVV95cUxOMEhnTlRDMHZ3X25xQWE4QXhPRXNDR0FsSHRXNmJtRjVWWmxxRmhfVTlSb0U0d2Q1b09wOUJXSGtXMTIzTVpkLTBCQl9tcVVuS2lmbzd1T0FIQ3VqUWNSUTVvMWNJME9uN0dRbUtLZk5yX0dCQVVhUFByZHpVQWdRV1gzVnVmNE02T1gtMHh2MFZuLWVXN2tTZkJVY1ZlS3BPQjlzX0o1T2pFR0tjYzJ1b0ZqWjFTNjhHc1pEalJBOGxMWHBEZE9Ca0hwR2JRdl93WWswX0c3RXBFUlZqTV9NSElnRlFMellxQS1BQW5paWhFQTBvdmpXUXZET2FZWFQtNHhickl1NlItWHFkTzlyRG5EcTU2WXd0cTFYUXp0Uk1ZeVpPdXlhbnpDZDFmQktfS21lLXhtSU5VaDRERUtqaHgyeE8?oc=5>
+- **特朗普** | 特朗普称古巴领导人早知将遭袭 <https://news.google.com/rss/articles/CBMigAFBVV95cUxPQTVMNElxN2RYMTFJSVN4U004SDRlaGR4OHRta29qMldNY3g5VEtNNlRTSzhZaklFRTVLOGZHQW5NNTNuc3A1cGpQRW4wQjY4OEx4OF9BSnFFYXhxZU82aTB6MHI3X0FlVFJLWVFFeVFrdG1Sdmh5dktkOWZlRnlmOQ?oc=5>
+- **Trump** | 特朗普称不会签署人工智能芯片管制法案 <https://news.google.com/rss/articles/CBMihAFBVV95cUxNOUxrdVgyRndXel96YW1CWk1IYkpYX0F5X2ZZSzdKUjlDaTRzQV90bmsyNEI4TndxOWdxQnFnRm5EdGlPLTdQSXJ1WjgwbWRGMmxBTUo5cTl0T3psY1V2LXJfckQ1SHBTenQtd3g5dGg0bnhHeEl2aHF0Nm1sWXdmZlNDRV8?oc=5>
+- **Trump** | 特朗普宣布已对古巴发动精准攻击 <https://news.google.com/rss/articles/CBMikAFBVV95cUxOdlU2UW5iYjljY204b1VSeG9LT3l1YjRfak5ZWG1GcFpDVFpDWnJHSURDMUlXVUwwS295R2ZiazkxcVlkQlkzbXpDT2ZHTUtaREFjSmNzRVZtODNUSVBpbU95eFUzRFpWWkxVal9majFRMF9FbFpELVJaTE8zbUF2eG1Kamd1bVJmTGFmckJyYzE?oc=5>
+- **Trump** | Trump Signals He'll Allow China Chip Curbs to Become Law <https://news.google.com/rss/articles/CBMingFBVV95cUxPWXQ5dEFEWVNlSFA2NjV4SHY4SHhrZGxobVRYUWNUN0h4MzhzY29rMkc5VkJJRG9lcUZLYkd4Ml90Y0trYVZCc2VSeUEyamcxeFJDMng5SWxEZ0ZWdjdqOXgzWTA0V01kVnpWeEx5a3dQbnhFa2RNd2V3YmRjZ25HYXhSWWNqdUR0NUxhd0NwTVdLUnItN3I5d3lnYWtlZw?oc=5>
+- **Trump** | Trump to let chip export bill pass without signing <https://news.google.com/rss/articles/CBMif0FVX3lxTE9Hdk96VGl5Vm13SURfNUpmTVk4em1vOHN6ZWZyS1A0d3FmeGZkcC13ZDRmY09fdkpaYy1qYUZUNTFuMlJKcFVrMUR5UWlXaTg0dWt3WENxbUdkMEtfazdkU1NDREFMYU1ZaDFudXI5RDNFRUhteU1WVmJOM2JNME0?oc=5>
+- **Trump** | 特朗普为对华芯片限制措施铺路，比特币跌破4.85万美元 <https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1luNDd2azlFOXJuTTQ1Z1FkMUtsS1FXT2ktSC1QdXBuRjRHWmxEaWtUdVlNeW8yZlpXUGNOTXAxbW5OR2VEdE5jdVZqMG1TUVcweHcxN1p2Vm5uVmFTbmFSXzdzd1JPWmRLeE9oREhzSG1kQWN4TWdtODE1NXNWbkdEd1l3cEdGWUxrR2xzRlhvTU4wV1ozd1o2T05XZ25LUS1kQzdaeVZHSzJBOVJfSVFDazVjOGNF?oc=5>
+- **Trump** | Trump Declines to Say How Cuba Got Drones <https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFZrQ3hSTlFHRXVheElaTDZzZENnczU4cENxek56RlhvaE5kc3V4TlF1RUMtYnBTYjZ1YzFJdzg5aHZzTHBZUm1ackpUNG9MNGszblNVRmZ4Q1lWQUVBU19FbFVuT3QxMDAzajU2b3pMaW9ONnBYXzRVYThla1J0QmxZeWtzalRKaDUtTzA3am5wV3dP?oc=5>
 
 ### 2026-12-28 02:35  (10 条)
 
