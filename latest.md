@@ -1,97 +1,59 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-29 03:50**
-- 本轮扫到 18525 条, 新增 **16** 条
+- 最近更新: **2026-12-29 11:55**
+- 本轮扫到 18545 条, 新增 **20** 条
 
 ---
 
-## 本轮新发现 (16 条)
+## 本轮新发现 (20 条)
 
-### 张韶涵演唱会带保温杯，王一博走红毯绕道，肖战
+### 2027春晚分会场发布敦煌入选，敦煌博物馆曾邀王一博
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7002256903_m1a15df60703301obyb.html>
+- 链接: <https://k.sina.com.cn/article_7857020684_1d4509f0c040021u48.html>
 
-### 特朗普称美军已对古巴发动“精确打击”，古巴首都响起爆炸声
+### 王一博粉丝发布2026爱博年终总结，相约2027继续相爱
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-28 07:12
-- 链接: <https://news.google.com/rss/articles/CBMidEFVX3lxTE1weVRCQ0NTVUt3RVRrTzI1MW9BZmRLMGhqVzlwYWg4Tm1ia19rN1RtbHh2Ty1kQWVMaklzMW42TlNoWmluQjAxOGdtQzBNamowd1hhZFA0SktOb2QxZXFqSkZVcDdVRHpTQXJsX3FwaEhIV3JT?oc=5>
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785364975_m1d00b3def03301t7sk.html>
 
-### 缪宗翰：当特朗普说出“台湾是中国的一部分”
+### 张韶涵演唱会自带保温杯，王一博走红毯绕道避坑
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-28 21:00
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE5sSkxnQUF4TV8tNUZqdGNtMTNvLWludWZqbmFGcnpEdlNsLW1hRml4bjRZdzJ3RTZIZWdYcGR6cjhJMU1UZ282N2NkNHpCQk1XLVRIQW4ycU5Ud2drN0ZQeDFWa0JnZ0N4TGdR?oc=5>
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301yh4j.html>
 
-### 特朗普批评美国芯片法案，触动中国和台湾敏感神经
+### 周杰伦 盘点江苏卫视跨年演唱会曾经无法复制的十大神级舞台，还有印象吗？
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 华尔街日报中文网
-- 时间: 2026-12-29 02:58
-- 链接: <https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTnplVkw1M202MkQ4Y3duZTMwZkRFTEhacEFtdWw2ZzNkNzZwU0ZPR2lnY1duOFIyR0cxQ1BmcjA3aGRRRmtDNXNjd0J4T0VJY1lSNDlLblhFbER2U1V2bmZ1c3BuckphVHMwdW9ONUctOVcwWGFIS3pfaWZJV1hwVHljbzN1Y2RvcnZJSWlkQWZIanFIWlZCTHJ2dTlkWXBkaHEwTFRhZkR5QQ?oc=5>
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5890198504_m15f154be803301j0vx.html>
 
-### 美以伊局势：特朗普称伊朗已进入“最后阶段”；美致信希望直接谈判，伊未理会；以军宣布设立“机器人”军种
+### 蔡徐坤2027羊年新春广告大片发布
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2026-12-28 22:41
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UTlR2dkh4LWd1SjVoZ0d2WjFtMV9CdVRZUEFVbEp0MmNkd1JyUXJnOWlubGEzYTJyU0dXQjAwTDdiVXg2RTZSSXVfT21QOGJXcGZuT0E1Y01xakFqTXB4Zg?oc=5>
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1922407515_72959c5b04001r01z.html>
 
-### 特朗普：美联储是美国最大的敌人
+### 甄子丹现身影之刃零颁奖礼 妹妹曾演周杰伦双刀MV
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-29 00:40
-- 链接: <https://news.google.com/rss/articles/CBMidkFVX3lxTE1sbUFjZy1aWnRBU3ZYRHRuQlRoODFGaXN6WlJSejJ0Q05OZ1ItVTBsVlVfVjlMQk5oUWFMWnFDcFJCS3NnOFNBS2pQX2N5TEowQ2V0eThJUnNKVzRXbXlIZTg3V2JmU1k2cm1HbHJZcjVzUHVURFE?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301uh6q.html>
 
-### 特朗普称美联储是美国头号敌人 要求把利率降至全球最低
+### 周杰伦三亚站应援落幕，下一站贵阳跨年歌友会
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-27 23:56
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HNHpyTGI1V2V6dGQtUEktR285MHNTcHg1b2Rfcjh1cUtBUTVYMGJIOWRxaHBPS2hBbjJrVmwyaWozNW1wWTZQM1QyYnU0blVNWWc?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330215oe.html>
 
-### 特朗普不到两年下令打击至少八国，新国会拦不住“唐罗主义”？-市场参考
+### 烧饼&amp;杨九郎《武坠子》➕大返场 周一宜补番 @杨九郎L 20261225 三庆
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 金十数据
-- 时间: 2026-12-28 15:02
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RcnN6akJ2cjlkdGZlTmVFQU5nOW5kOFFkSjBkTDVrVTNSMEE4Mkp5M3o5ZzJXY050S190bWdRUmxjdkg2TWJhWXBKV0prd28?oc=5>
-
-### 多名美国国会议员表达不满，要求特朗普政府解释为何未经授权便军事打击古巴；民主党参议员：将传唤鲁比奥就行动作证
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-29 01:56
-- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxOeE1pRy1oRTFxZTk0bHk0WFNJYW9ianhHakZlNEFZU0ZYWEliaGdBYXkzeE9iTnlZSG5rYTd1bWlTRTZqeHFuYVpfSlBfWkJ2bDZpWkJVNUxoN2RjbGk0aHh4YWVlNGpVTTNuSjl1UUtBOGYzbWNOVzhjRkFjX19HTVFqUjFVSlRLTzJoNA?oc=5>
-
-### 美国民主党：掌控国会后将限制特朗普动武权力
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2026-12-29 00:14
-- 链接: <https://news.google.com/rss/articles/CBMilgFBVV95cUxQNl9LMUcxRmtCT1d0N2tIMExUU3ZxeXZnb3Z2MGFKVlhLa2RGM2Y5MWlENDhmdEF1ajdGalhLeVpTejlET2FYRDJnanBCbllkYU5qWE9DUElJTHBYNE1RZFZHbXQwcVdpWi1UcVhkR1FJSkgxNTRnZ191bm5icERDWVVNME42cDdOemxrNEJtNWtrUjdoUVE?oc=5>
-
-### 视频丨特朗普发布多张疑似哈瓦那港的照片
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: QQ News
-- 时间: 2026-12-28 07:25
-- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UTzB4d09USXl0WDVqZlBaRTBqM3V1LXZyX01OWTVUOGVVQ1R0TC1BZEduS05nVmRVbi1LMmtYTGxEd3R1bGJvT3lzVHhxdEhVSVhibnV3?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811160869_m1d194db2503301mag9.html>
 
 ### 特朗普称芯片“产自中国(台湾)”，台北反驳并强调台湾不属于中华人民共和国
 
@@ -99,44 +61,123 @@
 - 来源: `googlenews`
 - 场馆: 美国之音
 - 时间: 2026-12-28 23:43
-- 链接: <https://news.google.com/rss/articles/CBMioAFBVV95cUxOWW9kRW9MQVJUSE9ndTRwUjAxdlZNNzFVWjRfNGhLLWJZUlZScVVMdjdxdDRpRDFMZUt2MHJjUGo3U2FPMVJ1NGpoV1l6c1lzUk9WUE5CUWZzc1lBWW1fM1R1NVUteFA0RkRxdXVSX0s0R2Z1ZGFweWg3TW1IcVNoR1VXZFhpNkV2WUFYMUoxV3ZwVVNRVVpMdkk2SDZKa2JJ?oc=5>
+- 链接: <https://news.google.com/rss/articles/CBMioAFBVV95cUxOWW9kRW9MQVJUSE9ndTRwUjAxdlZNNzFVWjRfNGhLLWJZUlZScVVMdjdxdDRpRDFMZUt2MHJjUGo3U2FPMVJ1NGpoV1l6c1lzUk9WUE5CUWZzc1lBWW1fM1R1NVUteFA0RkRxdXVSX0s0R2Z1ZGFweWg3TW1IcVNoR1VXZFhpNkV2WUFYMUoxV3ZwVVNRVVpMdkk2SDZKa2JJ0gGjAUFVX3lxTE42ZUpkTC1pU2l1Yjg4c0JLOWJZVF9qa2JKNGo1QmM3dHZtajM5Rmk3SU41MnI2eEMyT2lvaFZiOHRfQnRwelV3UWRrcHYyak5OdDc5d1lrRG8ydTFqekxTQjRCZld3TWt6UUFHZk9Md2JsNmdZb25aVVozRGl0VHBXV1p5S2E3dnltMmZmMDNfVVlGUF9MTldlV2pmcFMyTkVyVWc?oc=5>
 
-### 【一文看懂】特朗普为何对古巴动武？美古恩怨从何而来？
+### 特朗普涉台言论暗示重大政策转变？
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2026-12-28 10:52
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE9kZi1WdldadFhfem5iODd1WHRzWElxWFRGZFpZelNvU1BOeWo0R0xrYnh6QVE4UTJHVFpRUUg0emRtS3BDU25fTHlnQzNTRUM1ODZoTHYyajlET19yUkNqQ1gta2JiWWJwLTI4UTdZcmI?oc=5>
+- 场馆: 纽约时报中文网
+- 时间: 2026-12-29 04:41
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE85Q0NRdmZSQnNrUTlBS0M3RUVGU050R1dUUWlzelBmR3Y2a1NCYkZIdVpMekltZUhLR1lOd2lEUnlEQlhEY09QMGw0dm8tQnBIX1AzM0tOb1kzY2dMeWFrLVpkRXA4QQ?oc=5>
 
-### 记者：为什么没有推翻政权、只是定点轰炸军事设施 Trump：因为战略上没必要，以后还是有可能
+### 特朗普首问遭女记者质问 林肯以来对黑人最好总统
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-28 17:07
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ub0NNYm40b2FwSkpBM2NNcjVSWmNEXzZxNUcyQU05UXRkYlNQaXVsNHFDUGFxdjVuQ2JMUmRXMDk2YWV0VmpTekRWTzZXNmdEb054Mm10ZjRteElGcEYtcGQxSQ?oc=5>
+- 时间: 2026-12-29 09:27
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE5uUXBKNTlXdlBTdGEzRV9WazRiX0dJTkFRbk9CcFhRRzI0aUkweUpNSjh0Rm9zUTFYc3NWZGFrdzNVYks2YUY2M2VoNXlKazRoTkVDOGFMUkRBUEQ4Q2xORG1uUTJSWTlQYUt5dzZaSkFCZw?oc=5>
 
-### 特朗普空袭古巴后威胁采取进一步军事行动 哈瓦那宣布与美国断交
+### 特朗普威胁“并未结束”，古巴大规模示威：不惧胁迫、恫吓！
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新华网
+- 时间: 2026-12-28 23:40
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE1ib09qcTQ3Y0RTUU9FZ0hwX1E4WGM4TVBvSFR5NUdyVUlrTDdUdWlob1hFQ2dJeVNRdnZRSmFUOC0zMHBjMWlTcWROZlRhUnZwbF9Tdk4zdmdkVFhmVUVRWHZaZ2FZYk8zZjg2WXpzZWdGc3RFR1Y1TzBRYzd6Q3M?oc=5>
+
+### 白宫称特朗普将会见多个拉美国家领导人
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 央视网
+- 时间: 2026-12-29 05:57
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTFBNUzlfNXlaOE1jVjJINE9oWVdpQnRrTE9YZFFINXdxdjdsSmV0OW4tOWpyZEowb2JiOXl2clc1ZW04bTJxdWxEcmFuYWdsWERPelJKSU5nNWRhRFJXXzVVcFZuTFBmU1RjTXVHXzdGMjlNYTl6enduXw?oc=5>
+
+### 特朗普：美联储是美国“最大最危险的敌人”，正摧毁财富
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-29 00:50
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE9fcWZGNk1LU2tCUEt4VUlza3dhaF9sb21sOHNVN0h1dm9XRU45dHlJSE1aSG12S2hzdjFMQlI1RVFCY1ZQYzZJX2FBeEFYekhQTkwzaS1uRzhBUDYxN2pDeHA2cDF3SUFUOGtmbHljUTZBbE0?oc=5>
+
+### “炮轰”力度升级！特朗普：美联储是美国“最大且最危险的敌人”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 东方财富
+- 时间: 2026-12-28 05:05
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rVVB5SURmSE9hR210enNLTEdvTW5URzJjaU5ENVh1MjdTdXFjTllRaVR2WnpCZE4xYmhGQ2YxX1BUNjhwb3BHZWpTcWFMZWdjWGY4dDB1RURTcVFKdEtBdlUtUnp1Zw?oc=5>
+
+### 特朗普拒签晶片管制法案：经济优先、向北京示好，还是把台湾当筹码？
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: BBC
+- 时间: 2026-12-29 05:51
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYndIaU90cXI0N0NXa2NRTEJzYkxYTUg4VUdFTkZkc05Pc1JRVVFqaUlRNUlDaW1qV3Z5TXJFdHRpdkxSdEZBTjRWV1BGNFRUT2FrRWtNdXdXZmhwazZQaDNYemw0Z03SAWxBVV95cUxOR0RwSUVKS25RclZpdmZDWlNOdlZlZjU5Tk9JOThMWkhteVd1d192WHJtLTJSV0hZcjdfQ082STFlTmZDT0E4TXhwUkV1THVIRWR4Q2VScmdQaTFYMXNxa1lzaE1MWFpkWFZZNHI?oc=5>
+
+### 法国报纸摘要 - 美国打击古巴 特朗普期望的胜利
+
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: RFI
-- 时间: 2026-12-28 21:23
-- 链接: <https://news.google.com/rss/articles/CBMivANBVV95cUxQTjl1eGVuTHVPMHg5cWlfTDFOV2NmOXVnR0t6QWZic1hhNjUwbXh0TEdNc1ZiZS1nYVNDQkQ3czkzUDc3dUZLZlZWWVMtN3JQLWJUSkRxR1E2aC1TNEhZMFRNUU5OTEZHcUVyNDBCLTk2V09oOUFiR01TVnp2Z0ppUXIxR3BLdWRGeUV0cGZQREhDRkowRDBNOVc2bVBLYmlWbU5OUlhjNTdEdlJUdHRKQ3NNWVhKLTFXazNBOW1jNkxmR3p1MEhTT2drZTR4b1FRUGJ2WUh5dWVqTlAwUWZ3Q3Fkd0VhdlBoWGVMazg1anc1d2Z5RloxR3VYdWN0dVVCcm04ZVc0aTQxbnlUM0ttWUhSa3dQNFNVRzlyN2FWbG1pSmM0UXo0d3psNHo2c09Eb2ZIREpyUzUxS0hQdHN2TlE4c21kVDkzN0hVNEduTFN6Zkd6TFZEZFJkUGFzMGJpOVh6MW1JZXJQM3ZOb3lTYjJzQkdmYUExNzVuVzdYTU9jME9TMlJFTl9rRXlQaXN1LW1QQXozZWd3M3hzTjN0OGFjTWFZNVNLY3EyTnRrZEdKcjZtS216ZVR0OUc?oc=5>
+- 时间: 2026-12-29 11:43
+- 链接: <https://news.google.com/rss/articles/CBMi6gJBVV95cUxNY2dVdDMyWnRrTzhYOWhMZjg2OHIyM3daT0JaWWVEb2dLSkR1emRCOF9keFZnS2V6N283UUlORnhBYW5nMUUyUnd1c2E1TXVHd1hUWXNDSldveFV1U3Zodkpya1NieGlCOEt6bXBkanhTT0VhNGtFc3BwRlpFSW5RUGswM2dCQ3N4MTluQVhjQzJ4VnBNTV84cXdNVTM0a2VVMkl3R19lYTJjM2VPUGNoenVUV1A3eFFCLVNWcW12a1lFWnpZQlUxOXZSbWwyMTJqdExFWF9LWnlfSVY3RTcxbl9xVnhSdHdkcUJ2REg0QUhBdm5hQjVNSXJjei0wTWRjcEJrRG5OY0czUUdOV2c4ZEdoaUV3bkhpUmtsQ285WGpRZ3ZHLTRWU1E3SG52eWRabTBYMzE5Q19kM3doaGh5Zm5oRm40bE11UGpoVHpUcnotUTNBSlU4d25HVU4wM2ZUUHpLaWtJa0dSdw?oc=5>
 
-### 【华尔街日报】特朗普警告称，芯片法案将使中国进攻台湾“不可避免”
+### Trump: Cuban regime change “interesting"
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 端傳媒Initium Media
-- 时间: 2026-12-28 23:01
-- 链接: <https://news.google.com/rss/articles/CBMirgFBVV95cUxPMF9jWVFObmlWMU5VUUdHdUFsOVROTzU0Y05jWUJFbWdwRm1XQlVvUU90YmVSUVJ5S2xzWU92Yy1nMTd4WXhzZjVpY180VVppcG9URjJrUV9xV185akpocmoxZUI0bHFGcGEzdGtKRUxoM1d0TWp2VEZoNi1ya3hHaGk1OHlBaWhPQ0h1anpQRHVDdVlvUUNxYW5GbWlNSDdkbE9JQUpUVHNtUUlkX0E?oc=5>
+- 场馆: TVB
+- 时间: 2026-12-29 04:25
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1CMU5yU2xOa1hCX2VQYXZfSE5Dd09WLW43OTRJZ0IxWVV5cFhuR1lubGRabUVaMW82cHFKbnBaMmpRcER6dldTdWZYRVJ4Ym1vbXJRR2dyVGxfUUMtakdpbHpCVlU5UTBkREVZbzBlVW9sVGc?oc=5>
+
+### 特朗普选择有限度空袭古巴，但下一步行动仍不明朗
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: BBC
+- 时间: 2026-12-29 08:19
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IbDlsUDlJMTR2THd3NUtrNndVNDM4VHU3bVJGYWRucUpBcTU3NGdKTzVaZEtreVZwR2FQU25vaGg1ajAtbTZ0Q3ZCZVhabzZORDgwSzJ6MUZuYUt3R2U1bjJLdlJGSWfSAWxBVV95cUxPWXZWOGdMOVJzd1lQSk1pR2gzQnpkZGp6OENQWGxoSU5Rb1NncXRiUkxEeVVRVFEwUkp1dk9pU2lGd1gyV0t5VEd6cU1ocXNidzh4R3VUQXJNaHg0c3NoMlVnald0MXJGbVRyTFg?oc=5>
+
+### Trump Calls the Fed America's Biggest Enemy. Here's Why - and Why He Can't Stop Rate Hikes
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: Moomoo
+- 时间: 2026-12-29 09:55
+- 链接: <https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVJiRlhVVVcwVFJQc1RwZnYyWjdPVUJmMTQ0SXF1QV9xSHV1Rm5QSmFEM1BCdks5bGFqcnNyVmpTSHcxcExiVmc2UmYxa0J2Z0haV19uS1lFcjZhM0IxRHZRenlEaTN3Z1BkY3gwZ3FmR1hVVEpuUk4tUV9tTl9jNl9GTTBBYVN1QXBaWEt6d1FXaC1HdUNRcldLUmVEUTNY?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-29 11:55  (20 条)
+
+- **王一博** | 2027春晚分会场发布敦煌入选，敦煌博物馆曾邀王一博 <https://k.sina.com.cn/article_7857020684_1d4509f0c040021u48.html>
+- **王一博** | 王一博粉丝发布2026爱博年终总结，相约2027继续相爱 <https://k.sina.com.cn/article_7785364975_m1d00b3def03301t7sk.html>
+- **王一博** | 张韶涵演唱会自带保温杯，王一博走红毯绕道避坑 <https://k.sina.com.cn/article_7811057114_m1d19345da03301yh4j.html>
+- **蔡徐坤** | 周杰伦 盘点江苏卫视跨年演唱会曾经无法复制的十大神级舞台，还有印象吗？ <https://k.sina.com.cn/article_5890198504_m15f154be803301j0vx.html>
+- **蔡徐坤** | 蔡徐坤2027羊年新春广告大片发布 <https://k.sina.com.cn/article_1922407515_72959c5b04001r01z.html>
+- **周杰伦** | 甄子丹现身影之刃零颁奖礼 妹妹曾演周杰伦双刀MV <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301uh6q.html>
+- **周杰伦** | 周杰伦三亚站应援落幕，下一站贵阳跨年歌友会 <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330215oe.html>
+- **周杰伦** | 烧饼&amp;杨九郎《武坠子》➕大返场 周一宜补番 @杨九郎L 20261225 三庆 <https://k.sina.com.cn/article_7811160869_m1d194db2503301mag9.html>
+- **特朗普** | 特朗普称芯片“产自中国(台湾)”，台北反驳并强调台湾不属于中华人民共和国 <https://news.google.com/rss/articles/CBMioAFBVV95cUxOWW9kRW9MQVJUSE9ndTRwUjAxdlZNNzFVWjRfNGhLLWJZUlZScVVMdjdxdDRpRDFMZUt2MHJjUGo3U2FPMVJ1NGpoV1l6c1lzUk9WUE5CUWZzc1lBWW1fM1R1NVUteFA0RkRxdXVSX0s0R2Z1ZGFweWg3TW1IcVNoR1VXZFhpNkV2WUFYMUoxV3ZwVVNRVVpMdkk2SDZKa2JJ0gGjAUFVX3lxTE42ZUpkTC1pU2l1Yjg4c0JLOWJZVF9qa2JKNGo1QmM3dHZtajM5Rmk3SU41MnI2eEMyT2lvaFZiOHRfQnRwelV3UWRrcHYyak5OdDc5d1lrRG8ydTFqekxTQjRCZld3TWt6UUFHZk9Md2JsNmdZb25aVVozRGl0VHBXV1p5S2E3dnltMmZmMDNfVVlGUF9MTldlV2pmcFMyTkVyVWc?oc=5>
+- **特朗普** | 特朗普涉台言论暗示重大政策转变？ <https://news.google.com/rss/articles/CBMiZkFVX3lxTE85Q0NRdmZSQnNrUTlBS0M3RUVGU050R1dUUWlzelBmR3Y2a1NCYkZIdVpMekltZUhLR1lOd2lEUnlEQlhEY09QMGw0dm8tQnBIX1AzM0tOb1kzY2dMeWFrLVpkRXA4QQ?oc=5>
+- **特朗普** | 特朗普首问遭女记者质问 林肯以来对黑人最好总统 <https://news.google.com/rss/articles/CBMickFVX3lxTE5uUXBKNTlXdlBTdGEzRV9WazRiX0dJTkFRbk9CcFhRRzI0aUkweUpNSjh0Rm9zUTFYc3NWZGFrdzNVYks2YUY2M2VoNXlKazRoTkVDOGFMUkRBUEQ4Q2xORG1uUTJSWTlQYUt5dzZaSkFCZw?oc=5>
+- **特朗普** | 特朗普威胁“并未结束”，古巴大规模示威：不惧胁迫、恫吓！ <https://news.google.com/rss/articles/CBMif0FVX3lxTE1ib09qcTQ3Y0RTUU9FZ0hwX1E4WGM4TVBvSFR5NUdyVUlrTDdUdWlob1hFQ2dJeVNRdnZRSmFUOC0zMHBjMWlTcWROZlRhUnZwbF9Tdk4zdmdkVFhmVUVRWHZaZ2FZYk8zZjg2WXpzZWdGc3RFR1Y1TzBRYzd6Q3M?oc=5>
+- **特朗普** | 白宫称特朗普将会见多个拉美国家领导人 <https://news.google.com/rss/articles/CBMieEFVX3lxTFBNUzlfNXlaOE1jVjJINE9oWVdpQnRrTE9YZFFINXdxdjdsSmV0OW4tOWpyZEowb2JiOXl2clc1ZW04bTJxdWxEcmFuYWdsWERPelJKSU5nNWRhRFJXXzVVcFZuTFBmU1RjTXVHXzdGMjlNYTl6enduXw?oc=5>
+- **特朗普** | 特朗普：美联储是美国“最大最危险的敌人”，正摧毁财富 <https://news.google.com/rss/articles/CBMic0FVX3lxTE9fcWZGNk1LU2tCUEt4VUlza3dhaF9sb21sOHNVN0h1dm9XRU45dHlJSE1aSG12S2hzdjFMQlI1RVFCY1ZQYzZJX2FBeEFYekhQTkwzaS1uRzhBUDYxN2pDeHA2cDF3SUFUOGtmbHljUTZBbE0?oc=5>
+- **特朗普** | “炮轰”力度升级！特朗普：美联储是美国“最大且最危险的敌人” <https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rVVB5SURmSE9hR210enNLTEdvTW5URzJjaU5ENVh1MjdTdXFjTllRaVR2WnpCZE4xYmhGQ2YxX1BUNjhwb3BHZWpTcWFMZWdjWGY4dDB1RURTcVFKdEtBdlUtUnp1Zw?oc=5>
+- **特朗普** | 特朗普拒签晶片管制法案：经济优先、向北京示好，还是把台湾当筹码？ <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kYndIaU90cXI0N0NXa2NRTEJzYkxYTUg4VUdFTkZkc05Pc1JRVVFqaUlRNUlDaW1qV3Z5TXJFdHRpdkxSdEZBTjRWV1BGNFRUT2FrRWtNdXdXZmhwazZQaDNYemw0Z03SAWxBVV95cUxOR0RwSUVKS25RclZpdmZDWlNOdlZlZjU5Tk9JOThMWkhteVd1d192WHJtLTJSV0hZcjdfQ082STFlTmZDT0E4TXhwUkV1THVIRWR4Q2VScmdQaTFYMXNxa1lzaE1MWFpkWFZZNHI?oc=5>
+- **特朗普** | 法国报纸摘要 - 美国打击古巴 特朗普期望的胜利 <https://news.google.com/rss/articles/CBMi6gJBVV95cUxNY2dVdDMyWnRrTzhYOWhMZjg2OHIyM3daT0JaWWVEb2dLSkR1emRCOF9keFZnS2V6N283UUlORnhBYW5nMUUyUnd1c2E1TXVHd1hUWXNDSldveFV1U3Zodkpya1NieGlCOEt6bXBkanhTT0VhNGtFc3BwRlpFSW5RUGswM2dCQ3N4MTluQVhjQzJ4VnBNTV84cXdNVTM0a2VVMkl3R19lYTJjM2VPUGNoenVUV1A3eFFCLVNWcW12a1lFWnpZQlUxOXZSbWwyMTJqdExFWF9LWnlfSVY3RTcxbl9xVnhSdHdkcUJ2REg0QUhBdm5hQjVNSXJjei0wTWRjcEJrRG5OY0czUUdOV2c4ZEdoaUV3bkhpUmtsQ285WGpRZ3ZHLTRWU1E3SG52eWRabTBYMzE5Q19kM3doaGh5Zm5oRm40bE11UGpoVHpUcnotUTNBSlU4d25HVU4wM2ZUUHpLaWtJa0dSdw?oc=5>
+- **Trump** | Trump: Cuban regime change “interesting" <https://news.google.com/rss/articles/CBMic0FVX3lxTE1CMU5yU2xOa1hCX2VQYXZfSE5Dd09WLW43OTRJZ0IxWVV5cFhuR1lubGRabUVaMW82cHFKbnBaMmpRcER6dldTdWZYRVJ4Ym1vbXJRR2dyVGxfUUMtakdpbHpCVlU5UTBkREVZbzBlVW9sVGc?oc=5>
+- **Trump** | 特朗普选择有限度空袭古巴，但下一步行动仍不明朗 <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IbDlsUDlJMTR2THd3NUtrNndVNDM4VHU3bVJGYWRucUpBcTU3NGdKTzVaZEtreVZwR2FQU25vaGg1ajAtbTZ0Q3ZCZVhabzZORDgwSzJ6MUZuYUt3R2U1bjJLdlJGSWfSAWxBVV95cUxPWXZWOGdMOVJzd1lQSk1pR2gzQnpkZGp6OENQWGxoSU5Rb1NncXRiUkxEeVVRVFEwUkp1dk9pU2lGd1gyV0t5VEd6cU1ocXNidzh4R3VUQXJNaHg0c3NoMlVnald0MXJGbVRyTFg?oc=5>
+- **Trump** | Trump Calls the Fed America's Biggest Enemy. Here's Why - and Why He Can't Stop Rate Hikes <https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVJiRlhVVVcwVFJQc1RwZnYyWjdPVUJmMTQ0SXF1QV9xSHV1Rm5QSmFEM1BCdks5bGFqcnNyVmpTSHcxcExiVmc2UmYxa0J2Z0haV19uS1lFcjZhM0IxRHZRenlEaTN3Z1BkY3gwZ3FmR1hVVEpuUk4tUV9tTl9jNl9GTTBBYVN1QXBaWEt6d1FXaC1HdUNRcldLUmVEUTNY?oc=5>
 
 ### 2026-12-29 03:50  (16 条)
 
