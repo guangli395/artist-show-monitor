@@ -1,128 +1,399 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-30 01:05**
-- 本轮扫到 18597 条, 新增 **17** 条
+- 最近更新: **2026-12-30 08:12**
+- 本轮扫到 18647 条, 新增 **50** 条
 
 ---
 
-## 本轮新发现 (17 条)
+## 本轮新发现 (50 条)
 
-### 「摇滚圣徒」MV
+### 王一博愿爱再登综艺，学习强国发布曾压轴网络视听盛典
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033021771.html>
+
+### 王一博三登央视春晚，新歌我可以为勇敢自己加油
+
+- 艺人/关键词: **王一博**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301gr9a.html>
+
+### 歌迷如何评价周杰伦新歌《摇滚圣徒》？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5288053096_m13b31496803301auet.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sasf.html>
 
-### 周杰伦送粉丝新年礼物，摇滚圣徒上线，MV同日首播
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7096020433_1a6f4add106801tzms.html>
-
-### 周杰伦摇滚圣徒零点上线，巡演即兴改编录成单曲
+### 周杰伦把巡演现场即兴版《圣徒》录成新歌，摇滚改编引爆歌迷循环
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_3991565650_medea755203301w8o7.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sas8.html>
 
-### 周杰伦摇滚圣徒上线 改编自巡演现场即兴版
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5719836546_m154edc78203301kcd4.html>
-
-### 周杰伦新单曲摇滚圣徒上线，改编自巡演现场
+### 周杰伦巡演即兴改编曲《摇滚圣徒》上线，歌迷卡点循环狂挖细节
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5719836546_m154edc78203301kcd3.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sasa.html>
 
-### 周杰伦新单曲摇滚圣徒上线 演唱会舞台版本率先演绎
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5719836546_m154edc78203301kccj.html>
-
-### 《摇滚圣徒》MV的首播时间和观看渠道是什么？
+### 周杰伦把巡演现场即兴改编录成新歌《摇滚圣徒》
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c11x.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sas9.html>
 
-### 周杰伦单曲摇滚圣徒上线，MV当日首播
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_5719836546_m154edc78203301kcca.html>
-
-### 周杰伦全新单曲摇滚圣徒上线，原汁原味还原演唱会现场震撼改编
+### 周杰伦把巡演即兴改编录成新歌《摇滚圣徒》
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7096020433_1a6f4add106801tzi8.html>
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c1tf.html>
 
-### 周杰伦《摇滚圣徒》的MV中字舞蹈有哪些亮点和幕后故事？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c101.html>
-
-### 周杰伦《摇滚圣徒》定档！零点发歌午间MV
+### QQ音乐5万人零点蹲守周杰伦新歌
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801s9uo.html>
+- 链接: <https://k.sina.com.cn/article_7811205057_m1d19587c103301l2hg.html>
 
-### 周杰伦演唱会即兴改编圣徒，摇滚圣徒音源上线MV首播
+### 周杰伦新歌摇滚圣徒上线 QQ音乐5万人零点蹲守
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7096020433_1a6f4add106801tzdm.html>
+- 链接: <https://k.sina.com.cn/article_1625232640_60df150004001fbtm.html>
 
-### 特朗普：正在调查新技术的来源，也许是伊朗。
+### 周杰伦新歌QQ音乐5万人零点蹲守
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1249819153_4a7eba11040022mzx.html>
+
+### QQ音乐5万人零点蹲周杰伦新歌
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1931238691_m731c5d2303302oqh6.html>
+
+### 周杰伦单曲摇滚圣徒MV上线，巡回演唱会摇滚改编录制成歌
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1910355794_m71ddb75203302aawj.html>
+
+### 周杰伦《摇滚圣徒》MV在哪里可以观看？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sah4.html>
+
+### 柯有伦和杨瑞代在《摇滚圣徒》MV中合作了什么？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sah3.html>
+
+### 周杰伦《摇滚圣徒》MV首发！双吉他对飙燃炸跨年
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sah2.html>
+
+### 网传刘德华演唱会嘉宾周杰伦 两代歌单同台引期待
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5951219126_162b865b604002mfeg.html>
+
+### 网传刘德华演唱会嘉宾周杰伦 坐等正式消息
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5767104671_157bf089f04003orne.html>
+
+### 《摇滚圣徒》的MV中周杰伦有哪些舞蹈看点？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c1ka.html>
+
+### 周杰伦新歌《摇滚圣徒》上线！歌词暗藏多首经典歌名彩蛋
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801safk.html>
+
+### 周杰伦新歌摇滚圣徒彩蛋引杰迷听力测试
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5794125187_m1595b558303301quyo.html>
+
+### 周杰伦新歌杰迷专属听力测试 彩蛋可单独开经典歌单
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2063775764_m7b02b81403301qea4.html>
+
+### 周杰伦发新歌杰迷开启听力测试
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2638553994_m9d45238a05301gn3a.html>
+
+### 周杰伦新歌摇滚圣徒MV上线，编曲改动新加说唱
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5886158017_m15ed7a4c103301t91v.html>
+
+### 2026年华语乐坛拿到大结果！周杰伦新专辑卖1.3亿，薛之谦巡演超百场
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1737018574_m6788ccce02001axih.html>
+
+### 周杰伦发布新单曲摇滚圣徒 ，此前在演唱会上唱过摇滚版
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1744332207_m67f865af03301lp0s.html>
+
+### 周杰伦新歌摇滚圣徒MV上线
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1308889783_m4e0412b703301lgt7.html>
+
+### 周杰伦摇滚圣徒MV上线，新歌单曲发布
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1850268574_m6e48db9e03302fy2p.html>
+
+### 周杰伦新歌摇滚圣徒上线 送给粉丝的新年惊喜单曲
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2319434684_m8a3fc3bc03301gz0c.html>
+
+### 周杰伦《摇滚圣徒》炸裂上线！演唱会即兴改编成真
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c1f3.html>
+
+### 刚刚，周杰伦亲自发布《摇滚圣徒》官方MV，一起来看！
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_2640993657_m9d6a5d7903301f9ad.html>
+
+### 周杰伦摇滚圣徒上线各大音乐平台，MV同日首播，源自演唱会即兴摇滚改编
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7096020433_1a6f4add106801tzjv.html>
+
+### 周杰伦单曲摇滚圣徒零点上线，演唱会即兴改编版同步首播
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5719836546_m154edc78203301kcbh.html>
+
+### 周杰伦官宣新歌！摇滚圣徒今晚零点首播！
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002x5tz.html>
+
+### 周杰伦新年单曲《摇滚圣徒》12月30日凌晨0点正式上线，MV于30日中午12点正式首播
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwqeq0838725.shtml>
+
+### 周杰伦方宣布：新年惊喜单曲《摇滚圣徒》将于12月30日凌晨0点上线，MV于30日中午12点正式首播
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwiwn9446618.shtml>
+
+### 特朗普称古巴的无人机与武器构成威胁，分析人士怎说？
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: BBC
+- 时间: 2026-12-29 04:50
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMHZ6aDVXNnZrWUFvbkRyTXFkd0gybThzY1RZdjlIeFNPRHNZQi1QRUxlY3hFVHRWSVNjX0xkZEpBbjJjY3ZMRjVBS2tON1RaWXR2dkdzeDQtZlVPNl9GTV9YYU41LUXSAWxBVV95cUxPNlEwb0hDVUhFMmRCRE5zajRyU0sySXNxeWlWVS1ELXlMSEtfbjktbk1iR0lhNFByT2VKZ0R5dVJ6WnpQR1lwNjBTMlA2VUkwUWJQZlFiLUs2Qjg2MEExcHl4VkJfMENTV2drTGg?oc=5>
+
+### 特朗普称永远不会为打击古巴道歉
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-30 01:38
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCeWJvWEFvU2NBR2Q1ckl1WnBzX1RQcVhnR3pnSmtnU2FTaHd5Z2VHemtfN0FORWN1YXV1RDQzYkw0cjRLZU01cFR3aVc?oc=5>
+
+### 马克龙谴责美国袭击古巴 特朗普回怼称其将成前总统
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-30 00:19
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DSmtBRDF1N19CRUhLZG5EOEVsUkVoSWpfSGJQYlJ2VTRpeUJyWXhUSmdTNnVBaHZHLUxfQ3BuOGd5SkZzVjJPa0pXQQ?oc=5>
+- 时间: 2026-12-30 05:22
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE1kY3REaUNGMVpiU0hmOWp5MXRJX3RyYnBSVkRjMGRuTHo3ZmZEYTRINTVUVmtVZXREZUZ0R1E2STJRemV4SFFITXNuUFpLSzBuTFUwb2Fnclc4bTl0SWhRdUxRclVyczFSTUxPYUNsem04QQ?oc=5>
 
-### 特朗普称俄乌将交换1400名战俘，于31日开始新年停火
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经
-- 时间: 2026-12-29 23:21
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE5mN3hfNS1KQk9MNHVlRFpaRGNFUk5BTS1EM2NYODA1TVI5dms0U0UtWVJQWGJlVml4YmQwOVVHNWo1VzdLRmtJLVB2RWIxaFZwTE13bXZQWEswV3ZhN1ZOcnMwcnB3cDUtSE9rOHJFTkNqek9McTdDUQ?oc=5>
-
-### 中国一夜买入逾70万吨美国大豆 距2500万吨采购承诺目标更进一步
+### 特朗普称美古正在谈判 进展“非常顺利”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-29 21:34
-- 链接: <https://news.google.com/rss/articles/CBMioANBVV95cUxPUUhMVk1hYlh6SkgtSHNQeXN6VnZvUnpsNHBjOVJtN2NSVHhUU1B5ZldWeHprcXNZX1k0VWo2VktjaDJKOGRSb29RMmNOaHVpY0wtYmdUTXJ6N2ZKb1psMzIzVjh6SmI2ODF5ZGNGQWZ0cFI3eTdLTnRhZ2E2MXd6NHY3TVVUTDlMUFdMOExOWnpKbDNXbU01MGJMaHhvNlE1aktwdi1WTHlNd0hFX0VObUlGZDFVQnAyaTdFZjJJLWR2TlQxc3lNWWVMSkFkNllFWmpTQ0hXX3pZLWlDcEsxOWZocWpic2ctMHN3a1FaalBsd0VqM3o1MFdvd1Z4VjRGVHBpNEl0WDhmNkpBS2VSWGRRMkRUcDBIQzBjbTcxOTBYTVItTTg1bzB6dl9hZHJncnk4eDJrR1NTaXNFQWZKWk9fYUFIejJVWTBlR0E1NUIxNHRPOVd5bk5la3ZBOGdrSmtDMEZvc1VqUUkwV09pRncwT3Fzbi1YMERLc2VGX3M3MzMwZ1pHYVR5UUZxcmk1a21uOXJxeTUyVFgwa3ZtaA?oc=5>
+- 场馆: 东方财富
+- 时间: 2026-12-30 03:14
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vTmJqM0FKMlR1X2t6blNwT2ZWTnFHajNRVVptNjVXblFDd2RlRTJXbDZySk5wRnE0T1lhMkJaTjhSM0lSaVpqNzM4bjZacDFhSzQ0MkVNNUlnMjBFVDdLQg?oc=5>
 
-### 特朗普拒签芯片出口管制法案 称芯片产自中国台湾
+### 特朗普称美古正在谈判 进展“非常顺利”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 央视网
+- 时间: 2026-12-30 02:04
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE1GaEhNTHg1TEo0a1lJcFFCQ3BGTjh4M3BaWjhfWmlfbjRMWUtqNE41Um55Mmx1TFpuNENjSnFiYUVfRkpPTXRVdHdBLUlvMGJsRGpfOW52cko1dE11cmxwLTFMZUY5QXBUY0Q0cEpFU1ZQSVJhVEFLMg?oc=5>
+
+### 特朗普称鲁比奥正与古巴代表谈判
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-29 23:27
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE9iVDl6bnVoSG9VNmx0VzdZV08xUjJkR3hiT1BXWjVIUExxYjBKQ0RhMk4yY0tkRWhONWtRNlc4bnNYTTN0MWFlQktKUHBoNm4wd0JhQUZvODlMekpqMjRTb2pyZ05SOTVTdzh6VldZTGFldw?oc=5>
+- 时间: 2026-12-30 01:20
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YZjBsR2RtVERxV2NNS3FTeXZlR21lSGNNa2JGODg3T2c3bXppOW9iRkFDbmxtdVFGTUNxOU5uZmVrUnotejhxRHFTUQ?oc=5>
 
-### 神特么天子守国门——美成祖Trump Judy[doge]#热点观点##鲁比奥因古巴军事行动被传唤# ​
+### 特朗普这条短信，令美国反华分子集体破防！
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2026-12-28 13:42
+- 链接: <https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeGR5ZjRhZ3RGN29tdFhsaWIzSUc5OFJSdFFxVENRUWc2QkpkVUtwRzNqenNtZ1BuWmVfdUtfMENma2ZTeGg1R0haS1ZIaVlVZWUwcmxtaDF0RmF3a1NSbnVmN0J1Z2I0cko2ZlhTNW52MlRrX1hhYXctUGczckk4NWtQcjJyczg4bmVjWl9MQTlTMTh2WEg3eDFtbzk0d2VHTGVybWxLRmVWMXN2YXlua0RzS0tIQnpLOXk0a1dlU0xzajBqUGxyQ09IbW5PelNpdnB6enZEdklWN01xd2RuaHVMOVA2ZzZKVWxEX0c1TXpoUXF4UW5pZzln?oc=5>
+
+### 10万美元买特朗普帖子抢先看 法官称恐违宪
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 中华网
+- 时间: 2026-12-30 05:13
+- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE16UlpqSFQ5dEt4dG5GVnVpUm5RNEpuSG9saEFVRl9oUllCWXhSYmtEbUNUSi1Ta1Z1Wkt3cjBXYzJYQi1JNzFUazRYSV84d3Q0N3g1OVVBXzY1b05LbThaeTA5NmRjMFhHQ1lCNGt5RmE?oc=5>
+
+### 特朗普重返白宫后，美国两年打八国
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2026-12-30 07:45
+- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmViT3M5RUkwVW52eXlGeHRPWHN2LVBjRGU0N2dGR1h4TEVjX1NhYjlhZ0lSVUpqdTRqTU9xeUFuNjhUNGJ2VW4wWTV6alR2elpUUnpNNXpyZDdiZVB5ZXJhaWtQSFVZSndfd001TnB5WTJDU3NEYjhXNkNjcUtzWFJOR3podFRW?oc=5>
+
+### 美国以无人机和潜航器威胁为由打击哈瓦那目标，引发古巴政权更替与MAGA内斗争议
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 虎嗅网
+- 时间: 2026-12-30 03:03
+- 链接: <https://news.google.com/rss/articles/CBMiVEFVX3lxTE92SVJVSUYzY0lnYllRdkVHMjF3RWdYYUlpMTdvZXJodUQ3WEl3blk3a3ZvTEtQaldLdWE0U29DWkk1MV9veDFVbm1xSjVVNmVEN0U4Nw?oc=5>
+
+### 巴拿马总统当场反驳特朗普，场面一度尴尬
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 腾讯新闻
+- 时间: 2026-12-30 04:03
+- 链接: <https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1VXdPSWxTa0pnQlpqZkdkOHJ6N1pqR2s4VVhxRjFOaGFSR2FhNmMxNWtNUHpoaWRMOTJsdmE3QTJPU3hrdHVUQWZmUTk2dmFJUjMwM2hn?oc=5>
+
+### 特朗普打击古巴或助推北京对台湾武力威慑
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-29 23:55
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqSWd0UGdXSFp0bW9McGtwTDM0eHk0WVZ5RjFVeGxMdGIzeXJTMVh1MEs0NWJlQzFyYll4Rm9kYTJPdWJtRjNLRi1tTG5BeDN3TlZ2OVdfZ1VEVHZKa3pzV0JDSQ?oc=5>
+- 场馆: 纽约时报中文网
+- 时间: 2026-12-30 00:40
+- 链接: <https://news.google.com/rss/articles/CBMib0FVX3lxTE5fWUd5bkNxUE1xaEdqYm9HNTRnVVkteF9MWlp5XzR0ZkpWLTFoQld6aXVlb3lUSTRkOFU3SkFHUjRsWUVuV0Z0NHJKXzlnMlk3UVVfMTlyeXpmRG93cWtRLThuYVBWWktoY0lvR2pLSQ?oc=5>
+
+### 特朗普：卢比奥正同古巴代表谈判 进展非常顺利
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 8world
+- 时间: 2026-12-30 01:06
+- 链接: <https://news.google.com/rss/articles/CBMijAFBVV95cUxQR090akdyX2dEWExYOEd4cXhMckFjVF9BZVhRTmxtZXctNE95OV9LRVhzcDVlUTM5UXRITnd5c3JsbjRCNEpnbGhIN2gtMGRtZUplNFl1ekZTQmp0RFpfcWVpQmREb2ctNUZLdW9acWIzbjZXaTg1bkxGdGJfWXFaNXRTV2IyRW0tTmVtMg?oc=5>
+
+### 打击古巴为抗衡俄中影响力？特朗普外交政策混乱矛盾
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 纽约时报中文网
+- 时间: 2026-12-29 17:24
+- 链接: <https://news.google.com/rss/articles/CBMibEFVX3lxTE5NUGxEM1RiWWU2N2ZyX1R6LXhoblZjbzRLZm9jYW4zT0g2VnNRdXZPTVpLc1EzdXZTcGdmY3RncDRFWXBfTnpFQ3ZOU19UUmE2WUFfWG9oanp3WDFPZmRYWEplYmlTLVNLWGU3Tw?oc=5>
+
+### 特朗普总统：卢比奥正与古巴政权保持“每小时一次”的沟通，传达美方条件
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-30 03:27
+- 链接: <https://news.google.com/rss/articles/CBMivgFBVV95cUxPYTk1VHdsT0JQWEZ0VjEzeC1nLXRIcmNmUVdNY09LTlhFMVhWaGw2N3lZbGNOc211S0JPVFBya1lIZ3NWWEtEcktyR044eUdrY1lENXNaclE1Qk03VkVLUFNQeDFoU2RyMzlNOUxSSFpZS09XLXVaa0NjZ1ZSUlY4dVNHdXNoSld2dy12WkNQYjZUUTlibmJqUFFWQ0JYcHBaWUZJaEtZeHcwY25ubS1RSXRKMWZncFdfSHZKMFNn0gHAAUFVX3lxTE5hMF9QVzB1RUppSHBnak5MZ3VGRHpiOWJtZGxyejUwb1Q1WURRUzZYWmVqUVhOUXJ2dm5ReU1rYjBET1drcDBnMDlhbHlnZy04OTQzYy1hQmNlMGV4YVNrcGpYYzkybVZTSHJUSHJRM3NkRjlyd0IxRW5aZ3o5RTFaUlpCVUdJSkFZVlE4YUdVX3NvS24xTmpULVl2dGhHN2NMUnBLRjVHNkR5V0hBVzR3SmZRVjB1MzVXcC1WWnN4RQ?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-30 08:12  (50 条)
+
+- **王一博** | 王一博愿爱再登综艺，学习强国发布曾压轴网络视听盛典 <https://k.sina.com.cn/article_7785470890_m1d00cdbaa033021771.html>
+- **王一博** | 王一博三登央视春晚，新歌我可以为勇敢自己加油 <https://k.sina.com.cn/article_7811142420_m1d194931403301gr9a.html>
+- **周杰伦** | 歌迷如何评价周杰伦新歌《摇滚圣徒》？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sasf.html>
+- **周杰伦** | 周杰伦把巡演现场即兴版《圣徒》录成新歌，摇滚改编引爆歌迷循环 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sas8.html>
+- **周杰伦** | 周杰伦巡演即兴改编曲《摇滚圣徒》上线，歌迷卡点循环狂挖细节 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sasa.html>
+- **周杰伦** | 周杰伦把巡演现场即兴改编录成新歌《摇滚圣徒》 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sas9.html>
+- **周杰伦** | 周杰伦把巡演即兴改编录成新歌《摇滚圣徒》 <https://k.sina.com.cn/article_7879776356_1d5abd86406801c1tf.html>
+- **周杰伦** | QQ音乐5万人零点蹲守周杰伦新歌 <https://k.sina.com.cn/article_7811205057_m1d19587c103301l2hg.html>
+- **周杰伦** | 周杰伦新歌摇滚圣徒上线 QQ音乐5万人零点蹲守 <https://k.sina.com.cn/article_1625232640_60df150004001fbtm.html>
+- **周杰伦** | 周杰伦新歌QQ音乐5万人零点蹲守 <https://k.sina.com.cn/article_1249819153_4a7eba11040022mzx.html>
+- **周杰伦** | QQ音乐5万人零点蹲周杰伦新歌 <https://k.sina.com.cn/article_1931238691_m731c5d2303302oqh6.html>
+- **周杰伦** | 周杰伦单曲摇滚圣徒MV上线，巡回演唱会摇滚改编录制成歌 <https://k.sina.com.cn/article_1910355794_m71ddb75203302aawj.html>
+- **周杰伦** | 周杰伦《摇滚圣徒》MV在哪里可以观看？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sah4.html>
+- **周杰伦** | 柯有伦和杨瑞代在《摇滚圣徒》MV中合作了什么？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sah3.html>
+- **周杰伦** | 周杰伦《摇滚圣徒》MV首发！双吉他对飙燃炸跨年 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sah2.html>
+- **周杰伦** | 网传刘德华演唱会嘉宾周杰伦 两代歌单同台引期待 <https://k.sina.com.cn/article_5951219126_162b865b604002mfeg.html>
+- **周杰伦** | 网传刘德华演唱会嘉宾周杰伦 坐等正式消息 <https://k.sina.com.cn/article_5767104671_157bf089f04003orne.html>
+- **周杰伦** | 《摇滚圣徒》的MV中周杰伦有哪些舞蹈看点？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801c1ka.html>
+- **周杰伦** | 周杰伦新歌《摇滚圣徒》上线！歌词暗藏多首经典歌名彩蛋 <https://k.sina.com.cn/article_7879923021_1d5ae154d06801safk.html>
+- **周杰伦** | 周杰伦新歌摇滚圣徒彩蛋引杰迷听力测试 <https://k.sina.com.cn/article_5794125187_m1595b558303301quyo.html>
+- **周杰伦** | 周杰伦新歌杰迷专属听力测试 彩蛋可单独开经典歌单 <https://k.sina.com.cn/article_2063775764_m7b02b81403301qea4.html>
+- **周杰伦** | 周杰伦发新歌杰迷开启听力测试 <https://k.sina.com.cn/article_2638553994_m9d45238a05301gn3a.html>
+- **周杰伦** | 周杰伦新歌摇滚圣徒MV上线，编曲改动新加说唱 <https://k.sina.com.cn/article_5886158017_m15ed7a4c103301t91v.html>
+- **周杰伦** | 2026年华语乐坛拿到大结果！周杰伦新专辑卖1.3亿，薛之谦巡演超百场 <https://k.sina.com.cn/article_1737018574_m6788ccce02001axih.html>
+- **周杰伦** | 周杰伦发布新单曲摇滚圣徒 ，此前在演唱会上唱过摇滚版 <https://k.sina.com.cn/article_1744332207_m67f865af03301lp0s.html>
+- **周杰伦** | 周杰伦新歌摇滚圣徒MV上线 <https://k.sina.com.cn/article_1308889783_m4e0412b703301lgt7.html>
+- **周杰伦** | 周杰伦摇滚圣徒MV上线，新歌单曲发布 <https://k.sina.com.cn/article_1850268574_m6e48db9e03302fy2p.html>
+- **周杰伦** | 周杰伦新歌摇滚圣徒上线 送给粉丝的新年惊喜单曲 <https://k.sina.com.cn/article_2319434684_m8a3fc3bc03301gz0c.html>
+- **周杰伦** | 周杰伦《摇滚圣徒》炸裂上线！演唱会即兴改编成真 <https://k.sina.com.cn/article_7879776356_1d5abd86406801c1f3.html>
+- **周杰伦** | 刚刚，周杰伦亲自发布《摇滚圣徒》官方MV，一起来看！ <https://k.sina.com.cn/article_2640993657_m9d6a5d7903301f9ad.html>
+- **周杰伦** | 周杰伦摇滚圣徒上线各大音乐平台，MV同日首播，源自演唱会即兴摇滚改编 <https://k.sina.com.cn/article_7096020433_1a6f4add106801tzjv.html>
+- **周杰伦** | 周杰伦单曲摇滚圣徒零点上线，演唱会即兴改编版同步首播 <https://k.sina.com.cn/article_5719836546_m154edc78203301kcbh.html>
+- **周杰伦** | 周杰伦官宣新歌！摇滚圣徒今晚零点首播！ <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002x5tz.html>
+- **周杰伦** | 周杰伦新年单曲《摇滚圣徒》12月30日凌晨0点正式上线，MV于30日中午12点正式首播 <https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwqeq0838725.shtml>
+- **周杰伦** | 周杰伦方宣布：新年惊喜单曲《摇滚圣徒》将于12月30日凌晨0点上线，MV于30日中午12点正式首播 <https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwiwn9446618.shtml>
+- **特朗普** | 特朗普称古巴的无人机与武器构成威胁，分析人士怎说？ <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMHZ6aDVXNnZrWUFvbkRyTXFkd0gybThzY1RZdjlIeFNPRHNZQi1QRUxlY3hFVHRWSVNjX0xkZEpBbjJjY3ZMRjVBS2tON1RaWXR2dkdzeDQtZlVPNl9GTV9YYU41LUXSAWxBVV95cUxPNlEwb0hDVUhFMmRCRE5zajRyU0sySXNxeWlWVS1ELXlMSEtfbjktbk1iR0lhNFByT2VKZ0R5dVJ6WnpQR1lwNjBTMlA2VUkwUWJQZlFiLUs2Qjg2MEExcHl4VkJfMENTV2drTGg?oc=5>
+- **特朗普** | 特朗普称永远不会为打击古巴道歉 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCeWJvWEFvU2NBR2Q1ckl1WnBzX1RQcVhnR3pnSmtnU2FTaHd5Z2VHemtfN0FORWN1YXV1RDQzYkw0cjRLZU01cFR3aVc?oc=5>
+- **特朗普** | 马克龙谴责美国袭击古巴 特朗普回怼称其将成前总统 <https://news.google.com/rss/articles/CBMickFVX3lxTE1kY3REaUNGMVpiU0hmOWp5MXRJX3RyYnBSVkRjMGRuTHo3ZmZEYTRINTVUVmtVZXREZUZ0R1E2STJRemV4SFFITXNuUFpLSzBuTFUwb2Fnclc4bTl0SWhRdUxRclVyczFSTUxPYUNsem04QQ?oc=5>
+- **特朗普** | 特朗普称美古正在谈判 进展“非常顺利” <https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vTmJqM0FKMlR1X2t6blNwT2ZWTnFHajNRVVptNjVXblFDd2RlRTJXbDZySk5wRnE0T1lhMkJaTjhSM0lSaVpqNzM4bjZacDFhSzQ0MkVNNUlnMjBFVDdLQg?oc=5>
+- **特朗普** | 特朗普称美古正在谈判 进展“非常顺利” <https://news.google.com/rss/articles/CBMieEFVX3lxTE1GaEhNTHg1TEo0a1lJcFFCQ3BGTjh4M3BaWjhfWmlfbjRMWUtqNE41Um55Mmx1TFpuNENjSnFiYUVfRkpPTXRVdHdBLUlvMGJsRGpfOW52cko1dE11cmxwLTFMZUY5QXBUY0Q0cEpFU1ZQSVJhVEFLMg?oc=5>
+- **特朗普** | 特朗普称鲁比奥正与古巴代表谈判 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YZjBsR2RtVERxV2NNS3FTeXZlR21lSGNNa2JGODg3T2c3bXppOW9iRkFDbmxtdVFGTUNxOU5uZmVrUnotejhxRHFTUQ?oc=5>
+- **特朗普** | 特朗普这条短信，令美国反华分子集体破防！ <https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeGR5ZjRhZ3RGN29tdFhsaWIzSUc5OFJSdFFxVENRUWc2QkpkVUtwRzNqenNtZ1BuWmVfdUtfMENma2ZTeGg1R0haS1ZIaVlVZWUwcmxtaDF0RmF3a1NSbnVmN0J1Z2I0cko2ZlhTNW52MlRrX1hhYXctUGczckk4NWtQcjJyczg4bmVjWl9MQTlTMTh2WEg3eDFtbzk0d2VHTGVybWxLRmVWMXN2YXlua0RzS0tIQnpLOXk0a1dlU0xzajBqUGxyQ09IbW5PelNpdnB6enZEdklWN01xd2RuaHVMOVA2ZzZKVWxEX0c1TXpoUXF4UW5pZzln?oc=5>
+- **特朗普** | 10万美元买特朗普帖子抢先看 法官称恐违宪 <https://news.google.com/rss/articles/CBMicEFVX3lxTE16UlpqSFQ5dEt4dG5GVnVpUm5RNEpuSG9saEFVRl9oUllCWXhSYmtEbUNUSi1Ta1Z1Wkt3cjBXYzJYQi1JNzFUazRYSV84d3Q0N3g1OVVBXzY1b05LbThaeTA5NmRjMFhHQ1lCNGt5RmE?oc=5>
+- **特朗普** | 特朗普重返白宫后，美国两年打八国 <https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmViT3M5RUkwVW52eXlGeHRPWHN2LVBjRGU0N2dGR1h4TEVjX1NhYjlhZ0lSVUpqdTRqTU9xeUFuNjhUNGJ2VW4wWTV6alR2elpUUnpNNXpyZDdiZVB5ZXJhaWtQSFVZSndfd001TnB5WTJDU3NEYjhXNkNjcUtzWFJOR3podFRW?oc=5>
+- **特朗普** | 美国以无人机和潜航器威胁为由打击哈瓦那目标，引发古巴政权更替与MAGA内斗争议 <https://news.google.com/rss/articles/CBMiVEFVX3lxTE92SVJVSUYzY0lnYllRdkVHMjF3RWdYYUlpMTdvZXJodUQ3WEl3blk3a3ZvTEtQaldLdWE0U29DWkk1MV9veDFVbm1xSjVVNmVEN0U4Nw?oc=5>
+- **特朗普** | 巴拿马总统当场反驳特朗普，场面一度尴尬 <https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1VXdPSWxTa0pnQlpqZkdkOHJ6N1pqR2s4VVhxRjFOaGFSR2FhNmMxNWtNUHpoaWRMOTJsdmE3QTJPU3hrdHVUQWZmUTk2dmFJUjMwM2hn?oc=5>
+- **Trump** | 特朗普打击古巴或助推北京对台湾武力威慑 <https://news.google.com/rss/articles/CBMib0FVX3lxTE5fWUd5bkNxUE1xaEdqYm9HNTRnVVkteF9MWlp5XzR0ZkpWLTFoQld6aXVlb3lUSTRkOFU3SkFHUjRsWUVuV0Z0NHJKXzlnMlk3UVVfMTlyeXpmRG93cWtRLThuYVBWWktoY0lvR2pLSQ?oc=5>
+- **Trump** | 特朗普：卢比奥正同古巴代表谈判 进展非常顺利 <https://news.google.com/rss/articles/CBMijAFBVV95cUxQR090akdyX2dEWExYOEd4cXhMckFjVF9BZVhRTmxtZXctNE95OV9LRVhzcDVlUTM5UXRITnd5c3JsbjRCNEpnbGhIN2gtMGRtZUplNFl1ekZTQmp0RFpfcWVpQmREb2ctNUZLdW9acWIzbjZXaTg1bkxGdGJfWXFaNXRTV2IyRW0tTmVtMg?oc=5>
+- **Trump** | 打击古巴为抗衡俄中影响力？特朗普外交政策混乱矛盾 <https://news.google.com/rss/articles/CBMibEFVX3lxTE5NUGxEM1RiWWU2N2ZyX1R6LXhoblZjbzRLZm9jYW4zT0g2VnNRdXZPTVpLc1EzdXZTcGdmY3RncDRFWXBfTnpFQ3ZOU19UUmE2WUFfWG9oanp3WDFPZmRYWEplYmlTLVNLWGU3Tw?oc=5>
+- **Trump** | 特朗普总统：卢比奥正与古巴政权保持“每小时一次”的沟通，传达美方条件 <https://news.google.com/rss/articles/CBMivgFBVV95cUxPYTk1VHdsT0JQWEZ0VjEzeC1nLXRIcmNmUVdNY09LTlhFMVhWaGw2N3lZbGNOc211S0JPVFBya1lIZ3NWWEtEcktyR044eUdrY1lENXNaclE1Qk03VkVLUFNQeDFoU2RyMzlNOUxSSFpZS09XLXVaa0NjZ1ZSUlY4dVNHdXNoSld2dy12WkNQYjZUUTlibmJqUFFWQ0JYcHBaWUZJaEtZeHcwY25ubS1RSXRKMWZncFdfSHZKMFNn0gHAAUFVX3lxTE5hMF9QVzB1RUppSHBnak5MZ3VGRHpiOWJtZGxyejUwb1Q1WURRUzZYWmVqUVhOUXJ2dm5ReU1rYjBET1drcDBnMDlhbHlnZy04OTQzYy1hQmNlMGV4YVNrcGpYYzkybVZTSHJUSHJRM3NkRjlyd0IxRW5aZ3o5RTFaUlpCVUdJSkFZVlE4YUdVX3NvS24xTmpULVl2dGhHN2NMUnBLRjVHNkR5V0hBVzR3SmZRVjB1MzVXcC1WWnN4RQ?oc=5>
 
 ### 2026-12-30 01:05  (17 条)
 
