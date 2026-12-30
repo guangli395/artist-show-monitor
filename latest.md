@@ -1,190 +1,61 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-30 16:21**
-- 本轮扫到 18673 条, 新增 **26** 条
+- 最近更新: **2026-12-30 22:16**
+- 本轮扫到 18679 条, 新增 **6** 条
 
 ---
 
-## 本轮新发现 (26 条)
+## 本轮新发现 (6 条)
 
-### 王一博红色针织帽造型是什么时候发布的？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7880068200_1d5b04c6806801tqj2.html>
-
-### 王一博愿爱入围亚洲流行音乐大奖，边境看中国主题曲
+### 王一博红色针织帽造型是在什么场合发布的？
 
 - 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301yjap.html>
+- 链接: <https://k.sina.com.cn/article_7879849970_1d5acf7f206801g5j2.html>
 
-### 《摇滚圣徒》的MV有哪些亮点？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c2af.html>
-
-### 周杰伦《摇滚圣徒》的完整版MV在哪里可以看？
+### 周杰伦《摇滚圣徒》MV里的舞蹈是谁编的？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c29j.html>
+- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801iaka.html>
 
-### 周杰伦巡演神级改编落地！《摇滚圣徒》上线炸场
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c24z.html>
-
-### 周杰伦《摇滚圣徒》燃炸上线，巡演即兴改编成就新年惊喜
+### 周杰伦《摇滚圣徒》在哪些平台可以听和看MV？
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sb55.html>
+- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801iak9.html>
 
-### 周杰伦巡演即兴改编《摇滚圣徒》上线，双吉他互飙燃炸全场
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c24y.html>
-
-### 刘德华这次红馆演唱会每场的嘉宾是怎么安排的？
+### 周杰伦《摇滚圣徒》MV首发！双吉他对飙燃炸跨年
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sawy.html>
+- 链接: <https://k.sina.com.cn/article_7879776722_1d5abd9d206801iak6.html>
 
-### 如果周杰伦真的当嘉宾，演唱会门票会涨价吗？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sawx.html>
-
-### 周杰伦真的会出现在刘德华跨年夜演唱会上吗？
+### 周杰伦《摇滚圣徒》MV首播！双吉他对飙藏彩蛋
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801saww.html>
+- 链接: <https://k.sina.com.cn/article_7879849298_1d5acf55206801b47l.html>
 
-### 跨年巅峰联动？网传刘德华演唱会嘉宾周杰伦
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sawu.html>
-
-### 周杰伦新歌摇滚圣徒12月30日上线
+### “新歌来咯 夯爆了！越听越上头”
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_2106115754_m7d88c6aa03301fgkc.html>
-
-### 周杰伦新歌上线 QQ音乐5万人零点蹲守
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301yjg7.html>
-
-### 周杰伦新歌蔡依林巡演王菲李宇春新专辑 二十年华语乐坛再聚首
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_1852855013_m6e7052e505302zo0p.html>
-
-### 昆凌与女儿玩脆皮捏捏，周杰伦演唱会结束加入互动
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7785470890_m1d00cdbaa0330217u0.html>
-
-### 周杰伦喊你来莘庄组“跨年友局”啦～甜品会歌友会音乐派对福利多多嗨翻天！
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxrry5138583.shtml>
-
-### 周杰伦新年单曲《摇滚圣徒》12月30日凌晨0点正式上线，MV于30日中午12点正式首播
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwqeq0838352.shtml>
-
-### 特朗普重返白宫后对8国动火
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-29 14:06
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJWlcxRDBqZmljZ3RmOVpCRndjM3g4Njd3VC1lZ29nRUhsV296T1ppREFpVzhHc2dhX1QxNHVjeEpEdTdhaEgyTlJBaDE?oc=5>
-
-### 要闻解说 - 从门罗到唐罗主义：特朗普如何复兴美国的古老教条
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: RFI
-- 时间: 2026-12-30 16:14
-- 链接: <https://news.google.com/rss/articles/CBMisgNBVV95cUxQM01RT1Z0YjltSEhpZVNfV3NZcExSaEd5YVN4d1EyaXBoemJsVDRTdEJEMjdoa0ZYV1NNRjlIMWxmSHNPUFVyc0hNbTFJQ0dQd3J6WDJ0RXdfNGFaTFhaQUVmd3ZIT3pTb3ozbmlmUGZhSmdqVHdUVkJtSFdEZmZVclp1QjlSZEFuV1VqWjJpcVlramZDelFna29lUmN5aEFvX24xLVkxXzVqc1JDTi1UM1FvZUJLQ3l1MHdwa2MxNkxpT2Nkam1WUHJTdWJnNW42dVlnWTRpcXFPX2tzZ1M2RUFHQ0lUU2xpTmlqSDlVVXZJZTlnUnF3THFfMnFQVk1tUGdGRmtjY3NUc2UyOVFlWTM1am03UVdXMEw1aXVwQTFCZmNMRHc1Y2M1bGNzQ2d0cTF6bnFnanNHR2NGb0tTOWNPakp0OWFLU0JEOUgwd28wTzROMVZHZGJDRUhrSUNzdGJHUTRibWZYRlRReXJTVHlMNTJEY0JlRFZEZllENXdweXhHOFBNaE9hQjRzNWhNZjdOVjd2WHE3R2lPMVZJVjM4a0RrdXUzaG1FbkFQLVFjZw?oc=5>
-
-### 白宫称特朗普将会见多个拉美国家领导人
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻_手机新浪网
-- 时间: 2026-12-29 06:05
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE9LeF9MZTVUUmQxSFdwRFlXYnhnNDE4d0JqTGlBWUJ5LXptajFRdm5ucUpIb1JlNHhoVVpzTDVuYzZLMHpvSGxXNTBjRjlPNGhNVktyRjR0THJzZk94UjdGQ2FzbHNmOUFSRVVVREUyQzA?oc=5>
-
-### 特朗普称美国不会道歉 为军事行动辩护
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 中华网
-- 时间: 2026-12-30 11:52
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTFBhUVRSM2R5QXFSX1hMTWtuRC1NeWlOWk5GX3pRTEVZUnp1R1J5QTZHYXFaVU1Remk5RkhCNE1wZWZJZnNIWC1wdFhQZHMtQTNVeE1QZVJqLVg0RGNIUkRjd2ZteWJoc3FQbkJhS1VLaGc?oc=5>
-
-### 万斯与以色列国安顾问密谈3小时，特朗普仍权衡是否恢复对伊大规模行动-市场参考
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 金十数据
-- 时间: 2026-12-30 06:28
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE10VzcwbEFQZmR1QzlucnJncTZvWHZfZkZObzNLTUt3ZGhzNzV1ZFlZalZKd3RPM0F3TEdMZE1MZFRJa2JHU3RMWjBUOHU2OVk?oc=5>
-
-### 金正恩：我跟特朗普个人关系很好，但朝鲜对美最强硬基调没有改变。此前特朗普称预计2027年会见金正恩
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪财经_金融信息服务商
-- 时间: 2026-12-30 13:33
-- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE9qQ3JPbkJxRGlEYUVhc1h2THBndFFsc1JYVjJPTktnQUdEMGVOTVotNzd3NnhPdW5zZE9DWEl2bWt2RlVDNXBDVGh5bEotaTZqd1ppemtidWtqUHowbThsVkZoTWppY3lMMmVydC1McFdVZw?oc=5>
-
-### 金正恩：对特朗普仍抱有“好感”，但若美对朝敌对政策不变，朝对美立场也不会变
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-30 00:41
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNQ1BpUlRGZFdFVFNxbjAteDV0akl2VmdnUVZJSklrNldESW5YcDQ4YzF5cWJ5d1N3TTc0V1RpS3ZCbFNEUjN0ZDdSRXk?oc=5>
-
-### 土耳其在致赫格塞斯的信中确认处置俄罗斯S-400导弹系统。
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Al-Monitor
-- 时间: 2026-12-30 13:34
-- 链接: <https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV200QzFtdUM2d3ZidHVmdzE4TTZPeWZreVZaa2lzS2oyRkJveWF6WWl3VWpZakpfd01GX20yYzVQc1hGX3lVM3hkQ1YxejZQNF83MUx0aGhyNlNJNEZJWURMUEU1QThqNGl2ZUFRam9TOVJyYWpiUHZqUmFYaENSdGJLZEpnSDZjV1RNbTk1ZERUbHY3S3ljSHdRQVJ4UkNvdnhLVXMtRHB6THI1WHg3cnBaRXJuV2xDNFFB?oc=5>
-
-### “极度失望”还是“充满期待”：美国民众如何看待特朗普轰炸古巴？
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: BBC
-- 时间: 2026-12-30 12:34
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DZ3Y0ZjNhUDJGVGRYajNScE5hNmlJTk5YbU83ajRtVmllai1jMTZFWEZ3ckdVaUFudTJlVUdWQktBd1ByUGp4Z3NPLTNVUTduX2ptSUdwUFNRSTlTdTZPUFA4VVg3ak3SAWxBVV95cUxPaGNhbk5qOXlIMDVSM2FSall4Mk5ZanlqQTdGUENmbEVfOC1iQVJsS2NNS1prMFpqQzMtYXFIeXAyT1cya2h4YUw5UnVHTVpHeEI4Ml9COVlxQVlhdXA3aFh5WmFLWnFxdlkycDc?oc=5>
+- 链接: <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002x6we.html>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-30 22:16  (6 条)
+
+- **王一博** | 王一博红色针织帽造型是在什么场合发布的？ <https://k.sina.com.cn/article_7879849970_1d5acf7f206801g5j2.html>
+- **周杰伦** | 周杰伦《摇滚圣徒》MV里的舞蹈是谁编的？ <https://k.sina.com.cn/article_7879776722_1d5abd9d206801iaka.html>
+- **周杰伦** | 周杰伦《摇滚圣徒》在哪些平台可以听和看MV？ <https://k.sina.com.cn/article_7879776722_1d5abd9d206801iak9.html>
+- **周杰伦** | 周杰伦《摇滚圣徒》MV首发！双吉他对飙燃炸跨年 <https://k.sina.com.cn/article_7879776722_1d5abd9d206801iak6.html>
+- **周杰伦** | 周杰伦《摇滚圣徒》MV首播！双吉他对飙藏彩蛋 <https://k.sina.com.cn/article_7879849298_1d5acf55206801b47l.html>
+- **周杰伦** | “新歌来咯 夯爆了！越听越上头” <https://k.sina.com.cn/article_7879923935_m1d5ae18df02002x6we.html>
 
 ### 2026-12-30 16:21  (26 条)
 
