@@ -1,172 +1,80 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-31 17:59**
-- 本轮扫到 18740 条, 新增 **22** 条
+- 最近更新: **2026-12-31 23:19**
+- 本轮扫到 18747 条, 新增 **7** 条
 
 ---
 
-## 本轮新发现 (22 条)
+## 本轮新发现 (7 条)
 
-### 岚图汽车发布王一博棋逢新年祝福视频
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924060_m1d5ae195c03302kbvd.html>
-
-### 王一博工作室这波年度抓拍是什么时候发布的？
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801scqo.html>
-
-### 博君一肖2026年终总结发布9首纪念曲
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301gsru.html>
-
-### 王一博年度幕后抓拍报告发布，帧帧出片
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301gswr.html>
-
-### 春晚发布2027倒计时 王一博压轴祝福视频置顶
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811054566_m1d1933be603301c9k8.html>
-
-### 倒计时最后一天！央视，春晚双双发布
-
-- 艺人/关键词: **王一博**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301gsmy.html>
-
-### 蔡徐坤TheDeadman演唱会新年发文，KUN与IKUN相约多多见面
-
-- 艺人/关键词: **蔡徐坤**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_6363486338_m17b4b188205302069p.html>
-
-### 王俊凯在江苏卫视跨年演唱会上唱了什么歌？
+### 周杰伦送给粉丝的新年惊喜摇滚圣徒MV
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c40n.html>
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303ctq0.html>
 
-### 王俊凯在跨年演唱会上演唱的《那页夏天》是什么风格的歌曲？
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c40m.html>
-
-### 湖南卫视跨年演唱会厉娜翻唱周杰伦最长的电影
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_3986147355_med97c81b03301h385.html>
-
-### 特朗普就古巴打击行动通知国会
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-31 17:34
-- 链接: <https://news.google.com/rss/articles/CBMimAFBVV95cUxNVGxDR1c5STBhOXZJMFNsQThQa2VhMXl2cHpoV203bWJMQzRGYkh1OE5ocWk3U1dHaEFDWFlaQUJ5LVpKQklzdUN5VnE1ZWZ1Y0ZoUHdkUE9OQUdKanB3TUU2QlpURWZFNlJtby1FUmdndkZPdnNyRTNnS2t0V25ZWUF5bUxtd2h6Skx3M00ycWVndEhheVpyY9IBmwFBVV95cUxPV2VqOGVfdjRPTTREa19aT05EV0dvLXVXeUFPTy1GTGJxRGc1b2JoXy1pSmU0TFUtbEZaaTFEbWY4WDBhSXg0YThZeVRZX3ZzR3ZWRW15Q0xfcFV4b0JEMDNlY0N4OU0yYkd0V3g1N1NFdU8zTk0zaFNDaEx1NXFwRVRYbTIzSFJ4bS1ZTFZCMzNtSS0wajZTV3hYdw?oc=5>
-
-### 特朗普就对古巴军事行动向国会提交通知，称行动符合宪法赋予的总统职权
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2026-12-31 16:44
-- 链接: <https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaDNpaDBzNHRGbDhjVHFrQTNpeWFnSm8zVzRYRzgzb29YNE1UbTZxekJ2M0NidzJ1VDRjcXNyd3RHRTB2Yzh0RkhoT0FLT3p5ZHZwVWw1ZVZpUHg5U0V4Qk1oRHBaODFLdU13cnQ1LTJCRTBGMDJpM2JWY0NxSFRCMXRoMnpiRmhVTEFtMDM3UzRnaEZKN2RmQjY4RnZVSkxpbzBQbWk2MWl6Z2lpSTl0ajRjTGdDVlZuN2hMczdJSE9XbmdYSVRxSUc0T0xGZUVwNXNlN3NiWkphMjNJaEQ5MDlKTWFYeFdDNlRSedIB7wFBVV95cUxNZ2xqUHFqQlQ0VXdvbEhnd0VFNU1OQzR6SndtbmEwbklGWFFtUF8xRUg0Sy0wX3F1VG9YRGlWSTZqanQ4elJMU2doanh4NjBUa21BdHR2c0lSYWtDYkxkZkZseEtNT2dyd1RpWHFPT1VsLTEwby1iRGNkVHl5c1VhZFF6Uzd1cWZPZFI1M3dOa082NkFSY1JMb1BtTFoyamx4ZXNVV3pYNnljQ3l1WThaYW5HMXlld2NuRnhxcWlzendkbWJwTnptZEJOSDAzMEdKTXcxQkluT2tDY2VwZFB0eGllckY2QTBfWDdWc0RsZw?oc=5>
-
-### 美国总统特朗普签署航空安全法案
+### 美国总统特朗普将设立汽车投资激励计划。
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2026-12-31 16:50
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uWnl0bWVYZHByVEp4Q0tmdlpOSnJUV3J1NGFMb1FQX1pyWlpPUVFoVmRNcThPZ3QzZ0gzb1pOMEREZVhObTY2bTliMA?oc=5>
+- 时间: 2026-12-31 21:24
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIVWFjb3RlZjdva0pNVVNUdDRmSmdTMk9zaEVZNTVDVGJBc0N3NUhDUjRXQ3NuZWNaMnI1TjBTSnZrbVpxVWprTk4zWQ?oc=5>
+
+### 再袭伊朗？特朗普：尚未决定
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2026-12-31 22:49
+- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVpFem0xRDltQWswakZkdGlwR0xHRWgyTXVLaVh6a0VmcHpERURsX1cyTEFNeUV6dnNJX2djUjZJcHRCOEYyZkl4YmwtWWNfdmNhOE5ZV2J1QXZRVGlUZkl3UDRpaHpVZUNvNl84MWJBWWE3Z1dTeEhaaVpLLTZXeUczbi03b3la?oc=5>
 
 ### 特朗普签署法案禁止中国汽车进入美国市场 中方：强烈不满 坚决反对
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 东方财富
-- 时间: 2026-12-31 11:56
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FUk9PanZaMXNPUjBNQVFfaVJmVG5zVWpFdDlsVkt6WVh0NWFKWTdhekI0bzlBQTlNeXZTTzFncmxPRGFIeThjRTdIWWR3QnNBUmVqUzNCR3ZLOWxOZWs3NA?oc=5>
+- 时间: 2026-12-31 21:21
+- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFRHZqSHN5eXZObjhUNDlsT0ZrM1Jod3FRTTN1bFczTXFXaHhmLWFKblVqbHplODFwLTVVZkRMdWFmN1hsaUdfUFZJSHBuRU9fSHBfakpNR1FXcXdGaE05X1FUTXdIdw?oc=5>
 
-### 特朗普签署法案禁止中国汽车进入美国市场，外交部回应
+### 特朗普言论引发疑虑后 赖清德指“台湾就是台湾”
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: BBC
+- 时间: 2026-12-31 03:20
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMkxIeG45aXFpdG5RVWxiNXdBNl9WUTJOZFBjVWJ0OE1XQk9SamVUeklZX0xrMWhRaGRoQWNBRTNnNkVZbzdFR2kzV2hJN3hUMFZ3SkdVWGs1Mm9RRzQ0MEZvdEpXeXfSAWxBVV95cUxPNGRnLWJCa3NMZ1NDNnVJTlp6cnVFRXJiRFV0UXB2YkV3MHcxeS14UWs2VGsyQTZyd21jYWNFZlBWdUdiS0dNaU9uNHNWTWVaakpvOE9ZWG9hZ2Y5eDJUb0JRTjhJMnZyOVRwc2k?oc=5>
+
+### CIA评估古巴无人机无法抵达美国本土，特朗普仍打击古巴军事设施
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-31 10:26
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE43TnVPb2hsclF6dnJEbS1aWlk1R3d2WjVHZHVDQmV0ZUVLNW9ONXdWd3hlWkNXbm1rZ2JIUHZtSFZtd2V0R2d1SWphbEc?oc=5>
+- 时间: 2026-12-30 23:18
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE15QmlNOFBzaHNoTGNqN0JMNEJXOWVZZVJOVjdBdlk1MG9Zb09oTTNwa3VfZG9BWGc0QkVIUFRaLXdldWdYaURndjdjemxuQ3RQakE?oc=5>
 
-### 特朗普突然改口，称伊朗欺骗美国51年，英媒追问：多出来的4年从何而来
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-31 09:52
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE43OEZHTWdfNnBseThRM0VGSkxZUlpBMHJ2LUpUaGR2d240alJ3aGtET3c1T0NwNW81Zl9NVmdVSTIxdGVwV3IwQ2xFRzM?oc=5>
-
-### 德语媒体：特朗普“牺牲”台湾，德国只能旁观？
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: DW.com
-- 时间: 2026-12-31 13:19
-- 链接: <https://news.google.com/rss/articles/CBMilgJBVV95cUxQdHZYSmYwc2loMG1BQmQ4TEhtTS1ISFJVdU5iRVh0MWlHcFlvem52STBBVGtlN0dzQnp4QlZMekRsVVdiZnUxX2NfclZfaE9UY1BmRkM1MDRyN0xpbFNkcTEzaXdvVV9wd3lOVDZ5RlZjc0pmaDNsQVo5dkt2bHVQT3FIa0E1ajJCdlNra3lOV05iQUd2SU9OZkxXbkhOVDNnajVKLUlHZFIwMVF6YV9DVGZYMzRMaXdhbmwwbFZjYkRZcUo0WkdiR2YyM2FqaFRicnBVWDlTd2l2UTE5QkVFXzJENjBKemY4TWhzNWs0VWI3eDNfTmFocF9fZEpIOVdtTFlzSkRjM2sySDFzRG5nWEJmZVpid9IBlgJBVV95cUxPOG1UUkx3dHpaUUpCeS1sTGJRZHFTTUtvV192enk4U0xJNE1YMDRVdkZDcHFkUXFTVnRwUGdpbFlnRTVrRnhEa2gxU3FmeTd2Y3BieDdtTm5JUEhxOVRzVHVXTlYzRzNqQlFZbEZEQXoycjF5bm5BVkpmbmYtSEZiR19HcXBCbWJKOGNpZUpTR243VW1QQmRDTzZBMGpRR3RLUm92RlpENVlVWWw3M09EeGc0cjgwVVdoSXY2eXV3SWJDamo5c19oSk1SX2E4OXdJT0VUVl82UzNEOFFCVDY4bk5jSGEzRk9BdVJtaks3U3NEanh2Z2EzT1FiQU9iTXA2ZW1NUG5uUHhYRnVxZ2xuTjRWdDRzZw?oc=5>
-
-### 岛内学者：特朗普强调“中国台湾”有三层目的
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-30 10:13
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YQ2hmYkhOV3M2NTIzRjgycjF1cmpHSmwxT0VDN0NPTFNWVFA3bHF6NGV4d1FsMEJhd1ZhVExfX2l3bmxhSFVIejFzbFo?oc=5>
-
-### 特朗普签署《豪猪法案》 简化对台军售程序
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 联合早报
-- 时间: 2026-12-31 10:35
-- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE8wY2xScjBtcnlhV203bThDdnVFTnk4U25KcTFkampuT2ljY2lzT1V2MGNERmd1MmI2MDhiaUFJYnkwZVQ0b2RvVzFQZlBGZloteldvN2JJa0lkcnBkNlZ1NklydldiQnkzNlJ3?oc=5>
-
-### “这掌握在特朗普手中”：以色列保持警惕，准备加入美国对伊朗的打击行动
+### 2027年会是Kim Jong Un与Trump会面的最佳窗口期吗？
 
 - 艺人/关键词: **Trump**
 - 来源: `googlenews`
-- 场馆: Al-Monitor
-- 时间: 2026-12-31 15:00
-- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tX1pyU2J2cTJkd1JIME5vczNKendXcVpRS3Fla1FEM1lrRVphdEltckNKYWNyUWNLTE5lTEN4ZmphbDJ0OXFSQzFDX0llYmg5cHBsWUJhQlpJd3plUVdLTjRNYXBmdw?oc=5>
-
-### “跨年日大屠杀”：债市暴跌拖累比特币，特朗普批准对铜征收关税，并考虑对伊朗发动军事打击
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: CoinDesk
-- 时间: 2026-12-31 16:02
-- 链接: <https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWV8td09wTUlESDNvOUxxRnNWbnV6dHdJa1dDV0YxejRMTlluTnVzMDN0OVBfZ2RKWXhYcnlIUHllQWFiczBKamVKMVBGbGNlQmNveUVWX21pWmtlcmY1Q0lRdkhMdi04eDdCU0ZhZngtaldzX3pMQVRoQlp0UnBIODhvVndIb0Vqa25jS3FsbThZeVplY3ZPZWFxM1RkVi1iYXg4Vi1QaHhua3RtTDAwVHJNekZSWjUtSVhtVEVSX3lOYVE4R0pFTV9zRWh0UVk3dkZvU2RjcTh6VjhrNi1rRWxUR0ozbVF0NUE?oc=5>
-
-### 特朗普表示将考虑对伊朗发动新一轮大规模打击
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: Moomoo
-- 时间: 2026-12-31 14:21
-- 链接: <https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2otaG8wZklHejZoWlpibWIwZDdUUWl3Z1RKRHZWMHpPU1BDUVpqenE2eC1CMEZ5c1l1UHhicWtvOTFqZmVFY0FDd0hBZmtCWTBJd1k5RlY5WmNxOGhOZDFTYjFueHRPRkExQWc4d3lMc2hycmtKRk9HLVF5VDYwRzJzZ1Awd3VyWE9FYkZLNDBuaWJUSUdwTUpvcE5pX1E3blBLMWJR?oc=5>
+- 场馆: The Straits Times
+- 时间: 2026-12-31 21:05
+- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjJvVGM3M19JNUhNdmtFQUhvdlJyeWo2RGtaQVluWmJacVhzRTFYemE2aUZrdXh0cXNNRk56TlJLOGxlSkZEakEyUE5GYXp0dUdIY3pyaXZsNm1wX3JKQ1hZZjFqT0xhMEFvb05SS3pfcUh6SHJ3T2pndXZPTy0yRTRyMDU4cEs5cVBNbUpuNHB3d1hJMmFqdkhqdDFpQm5fUnhzbGxMZw?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2026-12-31 23:19  (7 条)
+
+- **周杰伦** | 周杰伦送给粉丝的新年惊喜摇滚圣徒MV <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303ctq0.html>
+- **特朗普** | 美国总统特朗普将设立汽车投资激励计划。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIVWFjb3RlZjdva0pNVVNUdDRmSmdTMk9zaEVZNTVDVGJBc0N3NUhDUjRXQ3NuZWNaMnI1TjBTSnZrbVpxVWprTk4zWQ?oc=5>
+- **特朗普** | 再袭伊朗？特朗普：尚未决定 <https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVpFem0xRDltQWswakZkdGlwR0xHRWgyTXVLaVh6a0VmcHpERURsX1cyTEFNeUV6dnNJX2djUjZJcHRCOEYyZkl4YmwtWWNfdmNhOE5ZV2J1QXZRVGlUZkl3UDRpaHpVZUNvNl84MWJBWWE3Z1dTeEhaaVpLLTZXeUczbi03b3la?oc=5>
+- **特朗普** | 特朗普签署法案禁止中国汽车进入美国市场 中方：强烈不满 坚决反对 <https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFRHZqSHN5eXZObjhUNDlsT0ZrM1Jod3FRTTN1bFczTXFXaHhmLWFKblVqbHplODFwLTVVZkRMdWFmN1hsaUdfUFZJSHBuRU9fSHBfakpNR1FXcXdGaE05X1FUTXdIdw?oc=5>
+- **特朗普** | 特朗普言论引发疑虑后 赖清德指“台湾就是台湾” <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMkxIeG45aXFpdG5RVWxiNXdBNl9WUTJOZFBjVWJ0OE1XQk9SamVUeklZX0xrMWhRaGRoQWNBRTNnNkVZbzdFR2kzV2hJN3hUMFZ3SkdVWGs1Mm9RRzQ0MEZvdEpXeXfSAWxBVV95cUxPNGRnLWJCa3NMZ1NDNnVJTlp6cnVFRXJiRFV0UXB2YkV3MHcxeS14UWs2VGsyQTZyd21jYWNFZlBWdUdiS0dNaU9uNHNWTWVaakpvOE9ZWG9hZ2Y5eDJUb0JRTjhJMnZyOVRwc2k?oc=5>
+- **特朗普** | CIA评估古巴无人机无法抵达美国本土，特朗普仍打击古巴军事设施 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE15QmlNOFBzaHNoTGNqN0JMNEJXOWVZZVJOVjdBdlk1MG9Zb09oTTNwa3VfZG9BWGc0QkVIUFRaLXdldWdYaURndjdjemxuQ3RQakE?oc=5>
+- **Trump** | 2027年会是Kim Jong Un与Trump会面的最佳窗口期吗？ <https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjJvVGM3M19JNUhNdmtFQUhvdlJyeWo2RGtaQVluWmJacVhzRTFYemE2aUZrdXh0cXNNRk56TlJLOGxlSkZEakEyUE5GYXp0dUdIY3pyaXZsNm1wX3JKQ1hZZjFqT0xhMEFvb05SS3pfcUh6SHJ3T2pndXZPTy0yRTRyMDU4cEs5cVBNbUpuNHB3d1hJMmFqdkhqdDFpQm5fUnhzbGxMZw?oc=5>
 
 ### 2026-12-31 17:59  (22 条)
 
