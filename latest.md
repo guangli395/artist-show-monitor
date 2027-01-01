@@ -1,70 +1,116 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2026-12-31 23:19**
-- 本轮扫到 18747 条, 新增 **7** 条
+- 最近更新: **2027-01-01 03:53**
+- 本轮扫到 18758 条, 新增 **11** 条
 
 ---
 
-## 本轮新发现 (7 条)
+## 本轮新发现 (11 条)
 
-### 周杰伦送给粉丝的新年惊喜摇滚圣徒MV
+### 央视2027跨年晚会拟邀王一博 或首唱新歌let go
 
-- 艺人/关键词: **周杰伦**
+- 艺人/关键词: **王一博**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303ctq0.html>
+- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301ykr6.html>
 
-### 美国总统特朗普将设立汽车投资激励计划。
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪网
-- 时间: 2026-12-31 21:24
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIVWFjb3RlZjdva0pNVVNUdDRmSmdTMk9zaEVZNTVDVGJBc0N3NUhDUjRXQ3NuZWNaMnI1TjBTSnZrbVpxVWprTk4zWQ?oc=5>
-
-### 再袭伊朗？特朗普：尚未决定
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2026-12-31 22:49
-- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVpFem0xRDltQWswakZkdGlwR0xHRWgyTXVLaVh6a0VmcHpERURsX1cyTEFNeUV6dnNJX2djUjZJcHRCOEYyZkl4YmwtWWNfdmNhOE5ZV2J1QXZRVGlUZkl3UDRpaHpVZUNvNl84MWJBWWE3Z1dTeEhaaVpLLTZXeUczbi03b3la?oc=5>
-
-### 特朗普签署法案禁止中国汽车进入美国市场 中方：强烈不满 坚决反对
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 东方财富
-- 时间: 2026-12-31 21:21
-- 链接: <https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFRHZqSHN5eXZObjhUNDlsT0ZrM1Jod3FRTTN1bFczTXFXaHhmLWFKblVqbHplODFwLTVVZkRMdWFmN1hsaUdfUFZJSHBuRU9fSHBfakpNR1FXcXdGaE05X1FUTXdIdw?oc=5>
-
-### 特朗普言论引发疑虑后 赖清德指“台湾就是台湾”
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: BBC
-- 时间: 2026-12-31 03:20
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMkxIeG45aXFpdG5RVWxiNXdBNl9WUTJOZFBjVWJ0OE1XQk9SamVUeklZX0xrMWhRaGRoQWNBRTNnNkVZbzdFR2kzV2hJN3hUMFZ3SkdVWGs1Mm9RRzQ0MEZvdEpXeXfSAWxBVV95cUxPNGRnLWJCa3NMZ1NDNnVJTlp6cnVFRXJiRFV0UXB2YkV3MHcxeS14UWs2VGsyQTZyd21jYWNFZlBWdUdiS0dNaU9uNHNWTWVaakpvOE9ZWG9hZ2Y5eDJUb0JRTjhJMnZyOVRwc2k?oc=5>
-
-### CIA评估古巴无人机无法抵达美国本土，特朗普仍打击古巴军事设施
+### 重启对伊朗大规模军事打击？特朗普最新回应
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-30 23:18
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE15QmlNOFBzaHNoTGNqN0JMNEJXOWVZZVJOVjdBdlk1MG9Zb09oTTNwa3VfZG9BWGc0QkVIUFRaLXdldWdYaURndjdjemxuQ3RQakE?oc=5>
+- 时间: 2026-12-31 19:11
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZVJjbjZwN1RuRDZGc1ZnNmFiYkZuZXpiWklKbmg3a3V3T013U2hIbzFxYU9ES245azEyaFZmaTZ1UzVva1Y4ckl5dVhxUEFMaEE?oc=5>
 
-### 2027年会是Kim Jong Un与Trump会面的最佳窗口期吗？
+### 特朗普称对伊朗没有“迫在眉睫”的行动
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: The Straits Times
-- 时间: 2026-12-31 21:05
-- 链接: <https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjJvVGM3M19JNUhNdmtFQUhvdlJyeWo2RGtaQVluWmJacVhzRTFYemE2aUZrdXh0cXNNRk56TlJLOGxlSkZEakEyUE5GYXp0dUdIY3pyaXZsNm1wX3JKQ1hZZjFqT0xhMEFvb05SS3pfcUh6SHJ3T2pndXZPTy0yRTRyMDU4cEs5cVBNbUpuNHB3d1hJMmFqdkhqdDFpQm5fUnhzbGxMZw?oc=5>
+- 场馆: 央视网
+- 时间: 2027-01-01 03:06
+- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE42eURRMFJjdlJBRnoycXhOMW5ZVHYzTzFPdUd3S1dYTkx2WWF1N0NtbTlsbWRUUDBLUTRMbDZqcHMwZUhGQnpMMEd4YW1TdHRpc3pXYUhGQ05Ic3B2MGVjQ1B3YXBmbnZ3NFJndE1iZlZOQVh2bmhNTQ?oc=5>
+
+### 美国总统特朗普：我认为我们确实有可能与民主党合作，在移民、医疗等诸多问题上取得进展，否则我们也可以争斗两年。
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2027-01-01 02:15
+- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xdURzWUNFWUdXS1RCNmxWazdiOGpZNEFGYW1wekJPM2hBaFNaZkNWbDVoX2VSUTlsLTlfeFdoeFRPUk5LNHY3VTRRNA?oc=5>
+
+### 特朗普宣布重要任命
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: ThePaper.cn
+- 时间: 2027-01-01 00:12
+- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tZFJ6NVpTZDRRQ3gwSTNfZ3IxRzkxdW5iSHMyakZONzBSdXBkMXllcUptalROUTBKV0R4S2J5Q05pR3NvQXJ4aU1XWklaa0lMaW4yVTZ4VnZEeGlqUmdacA?oc=5>
+
+### 特朗普宣布重要人事变动
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2027-01-01 01:51
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1fLXpKYkRRMXEzc1BPamJuU1Z0dzVpTEgtX2hDX215aW1EM2NxM3Fjc0lPV2tmN2lrX1hHcWowd1RkZTBFN0h2TFZIQ0QxRmc1QkRXYTJWcTdZV1g3MTRTQk84NG5rN0E1anhpcFZ1ZnFRZzQ?oc=5>
+
+### 特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 搜狐网
+- 时间: 2027-01-01 01:35
+- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnpGQjBGOUtjTV9pLWJZZEx2XzRCTUFLMnF5RUtCMXhhdVU3bjhyVFFOY3hyRy1fcGhFV1ZyeGo0RkFDMEZpa01vYkRfUU5RX3NEbXFUZVhHYUR4TWxyTkZFLWwtR3RaYndxeFBZNjg1UlRBbHk5ZVItUFV3S0ZuNC1iVWh3RF82?oc=5>
+
+### 特朗普签署法案，将中国汽车挡在美国市场之外至少15年
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 美国之音
+- 时间: 2026-12-31 23:39
+- 链接: <https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5>
+
+### 特朗普新年致辞大晒成绩单
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-31 23:27
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBidXY2UXJXcmVCdElkSUhiT2NoQlNCdlhFRTZ3TDgtWFZkbHdGOXIwb2hwR3NRRHgxRE1Hb2JMQ3dlRTZLTjh0VHV3anM?oc=5>
+
+### 古巴版“洗衣粉”：特朗普被自己人拆台
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 观察者网
+- 时间: 2026-12-31 23:34
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBzZUNCbjJENElTZHk0cnNUUlZ4Q1lmZFJjWGZBeDFDUldYWDhTSkVVTHpqd2dyY0NqaWNUTDl3d0pRS2hQWk9Wb3ZVRWxSd0V4bUxDdU1pV0dzdmZYUlVhRk0tOEpHTWJXbi1fbVdqeHZVM00?oc=5>
+
+### 库什纳否认计划在古巴建酒店：报道完全不实
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 凤凰网
+- 时间: 2026-12-31 13:11
+- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6bFhIYTc4RkZWbW1uWmx1MXB6R2RmSVl3RjBjNVVRMmZTcmRFVF9scGF0cG9hVENuZ3QyWTdfTWRydnhVZmZldmRiVEhGZ1lDTkE?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2027-01-01 03:53  (11 条)
+
+- **王一博** | 央视2027跨年晚会拟邀王一博 或首唱新歌let go <https://k.sina.com.cn/article_7811057114_m1d19345da03301ykr6.html>
+- **特朗普** | 重启对伊朗大规模军事打击？特朗普最新回应 <https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZVJjbjZwN1RuRDZGc1ZnNmFiYkZuZXpiWklKbmg3a3V3T013U2hIbzFxYU9ES245azEyaFZmaTZ1UzVva1Y4ckl5dVhxUEFMaEE?oc=5>
+- **特朗普** | 特朗普称对伊朗没有“迫在眉睫”的行动 <https://news.google.com/rss/articles/CBMieEFVX3lxTE42eURRMFJjdlJBRnoycXhOMW5ZVHYzTzFPdUd3S1dYTkx2WWF1N0NtbTlsbWRUUDBLUTRMbDZqcHMwZUhGQnpMMEd4YW1TdHRpc3pXYUhGQ05Ic3B2MGVjQ1B3YXBmbnZ3NFJndE1iZlZOQVh2bmhNTQ?oc=5>
+- **特朗普** | 美国总统特朗普：我认为我们确实有可能与民主党合作，在移民、医疗等诸多问题上取得进展，否则我们也可以争斗两年。 <https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xdURzWUNFWUdXS1RCNmxWazdiOGpZNEFGYW1wekJPM2hBaFNaZkNWbDVoX2VSUTlsLTlfeFdoeFRPUk5LNHY3VTRRNA?oc=5>
+- **特朗普** | 特朗普宣布重要任命 <https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tZFJ6NVpTZDRRQ3gwSTNfZ3IxRzkxdW5iSHMyakZONzBSdXBkMXllcUptalROUTBKV0R4S2J5Q05pR3NvQXJ4aU1XWklaa0lMaW4yVTZ4VnZEeGlqUmdacA?oc=5>
+- **特朗普** | 特朗普宣布重要人事变动 <https://news.google.com/rss/articles/CBMic0FVX3lxTE1fLXpKYkRRMXEzc1BPamJuU1Z0dzVpTEgtX2hDX215aW1EM2NxM3Fjc0lPV2tmN2lrX1hHcWowd1RkZTBFN0h2TFZIQ0QxRmc1QkRXYTJWcTdZV1g3MTRTQk84NG5rN0E1anhpcFZ1ZnFRZzQ?oc=5>
+- **特朗普** | 特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表 <https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnpGQjBGOUtjTV9pLWJZZEx2XzRCTUFLMnF5RUtCMXhhdVU3bjhyVFFOY3hyRy1fcGhFV1ZyeGo0RkFDMEZpa01vYkRfUU5RX3NEbXFUZVhHYUR4TWxyTkZFLWwtR3RaYndxeFBZNjg1UlRBbHk5ZVItUFV3S0ZuNC1iVWh3RF82?oc=5>
+- **特朗普** | 特朗普签署法案，将中国汽车挡在美国市场之外至少15年 <https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5>
+- **特朗普** | 特朗普新年致辞大晒成绩单 <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBidXY2UXJXcmVCdElkSUhiT2NoQlNCdlhFRTZ3TDgtWFZkbHdGOXIwb2hwR3NRRHgxRE1Hb2JMQ3dlRTZLTjh0VHV3anM?oc=5>
+- **特朗普** | 古巴版“洗衣粉”：特朗普被自己人拆台 <https://news.google.com/rss/articles/CBMic0FVX3lxTFBzZUNCbjJENElTZHk0cnNUUlZ4Q1lmZFJjWGZBeDFDUldYWDhTSkVVTHpqd2dyY0NqaWNUTDl3d0pRS2hQWk9Wb3ZVRWxSd0V4bUxDdU1pV0dzdmZYUlVhRk0tOEpHTWJXbi1fbVdqeHZVM00?oc=5>
+- **特朗普** | 库什纳否认计划在古巴建酒店：报道完全不实 <https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6bFhIYTc4RkZWbW1uWmx1MXB6R2RmSVl3RjBjNVVRMmZTcmRFVF9scGF0cG9hVENuZ3QyWTdfTWRydnhVZmZldmRiVEhGZ1lDTkE?oc=5>
 
 ### 2026-12-31 23:19  (7 条)
 
