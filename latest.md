@@ -1,102 +1,197 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2027-01-01 03:53**
-- 本轮扫到 18758 条, 新增 **11** 条
+- 最近更新: **2027-01-01 12:02**
+- 本轮扫到 18780 条, 新增 **22** 条
 
 ---
 
-## 本轮新发现 (11 条)
+## 本轮新发现 (22 条)
 
-### 央视2027跨年晚会拟邀王一博 或首唱新歌let go
+### 蔡徐坤2027神图首发具体发布了哪些新照片？
 
-- 艺人/关键词: **王一博**
+- 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301ykr6.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sez2.html>
 
-### 重启对伊朗大规模军事打击？特朗普最新回应
+### 和同担在成都BUV痛楼跨年，共赴香港演唱会
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302mn67.html>
+
+### 蔡徐坤演唱会连唱带跳三个半小时的现场状态怎么样？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c4xg.html>
+
+### 蔡徐坤新加坡演唱会鞠躬十秒，八年老粉灯牌让他红了眼？
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c4xf.html>
+
+### 蔡徐坤在Instagram更新动态，发布2027年相关内容
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811154182_m1d194c106033023x9f.html>
+
+### 蔡徐坤2026年二登metgala并开启亚洲巡演
+
+- 艺人/关键词: **蔡徐坤**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811057114_m1d19345da03301ykns.html>
+
+### 光栅信号逆流咬字节奏钱子文Eric新歌被指像周杰伦
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1996766367_m77043c9f03301ddpz.html>
+
+### 钱子文Eric新歌光栅信号逆流咬字节奏被比周杰伦
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_1996766367_m77043c9f03301ddpy.html>
+
+### 许飞2027郑州演唱会审批真的通过了吗？
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7879776356_1d5abd86406801c4yc.html>
+
+### 周杰伦喊你来莘庄组“跨年友局”啦～甜品会歌友会音乐派对福利多多嗨翻天！
+
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_5953466437_162dab0450670bko6m.html>
+
+### 回应特朗普涉台言论 赖清德强调台美关系持续强韧
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2027-01-01 11:45
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE1seDBUY0VRWm5ubEhMOUhrQ1cyNV9raURPYWYybUo4SFA0MlA5c0g4eEFuYWFxRzFoajVEMzRfS3hReDM5UFlSOHhZUnlXbkJHa1pLX3ZyV2dFUDRZNUppejBwYVVhemRMc1Nv?oc=5>
+
+### 国会换届在即 美首都规划委员会赶批特朗普改建项目
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新华网
+- 时间: 2027-01-01 10:39
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE1VbUxhRVhQZkNhRy1FUXp3OXRDc0tGN29KTEkxRHRvejJSSGFPeUFkcExHNWwyVVZPdDdyS3VaRG1SM0tjSkgtaUhqZTlzVUhrV0hpekpwLWxGSU94eWp2TUhMMFZkRnc0RmxGQXpDeFhjbU1EZy1FYVltWWVNRzA?oc=5>
+
+### 赫格塞思带7娃赴特朗普跨年宴，网友：美版“葫芦娃他爹”
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 凤凰网
-- 时间: 2026-12-31 19:11
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZVJjbjZwN1RuRDZGc1ZnNmFiYkZuZXpiWklKbmg3a3V3T013U2hIbzFxYU9ES245azEyaFZmaTZ1UzVva1Y4ckl5dVhxUEFMaEE?oc=5>
+- 时间: 2027-01-01 11:03
+- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zdGZ1dWw2TkFTVDl3by11a2FaVV9DcV9FZnMzUjV4bjJWcldrUFVXRzdXSWpQOFBkYzQ4WGhBMHNWdEY4YXNCUUgyY24?oc=5>
 
-### 特朗普称对伊朗没有“迫在眉睫”的行动
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 央视网
-- 时间: 2027-01-01 03:06
-- 链接: <https://news.google.com/rss/articles/CBMieEFVX3lxTE42eURRMFJjdlJBRnoycXhOMW5ZVHYzTzFPdUd3S1dYTkx2WWF1N0NtbTlsbWRUUDBLUTRMbDZqcHMwZUhGQnpMMEd4YW1TdHRpc3pXYUhGQ05Ic3B2MGVjQ1B3YXBmbnZ3NFJndE1iZlZOQVh2bmhNTQ?oc=5>
-
-### 美国总统特朗普：我认为我们确实有可能与民主党合作，在移民、医疗等诸多问题上取得进展，否则我们也可以争斗两年。
+### 特朗普携梅拉尼娅亮相海湖庄园跨年派对
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2027-01-01 02:15
-- 链接: <https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xdURzWUNFWUdXS1RCNmxWazdiOGpZNEFGYW1wekJPM2hBaFNaZkNWbDVoX2VSUTlsLTlfeFdoeFRPUk5LNHY3VTRRNA?oc=5>
+- 时间: 2027-01-01 09:54
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE80ZFlRZ2dZMEdRUTFGaEEzczZtQ2p3bEVGQkQ5SUZGQkk5Y0ZmVHpHTlVjQkRYTWI4RVVSSzYyM0l0ZmJpNFNQWl9mQmhvWmQtSzlpckpxcTFVTWU4MmtmcHl1RjdDN2otM2lTeVVjYkVvLVU?oc=5>
 
 ### 特朗普宣布重要任命
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: ThePaper.cn
-- 时间: 2027-01-01 00:12
-- 链接: <https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tZFJ6NVpTZDRRQ3gwSTNfZ3IxRzkxdW5iSHMyakZONzBSdXBkMXllcUptalROUTBKV0R4S2J5Q05pR3NvQXJ4aU1XWklaa0lMaW4yVTZ4VnZEeGlqUmdacA?oc=5>
+- 场馆: 新浪新闻_手机新浪网
+- 时间: 2027-01-01 04:17
+- 链接: <https://news.google.com/rss/articles/CBMi0gJBVV95cUxQeEZ3aVkzbVhHRzRucVAxT0RjdFpCVHJZT0hESDhVMGVXeTJ4a3JnNVNzUDVDYWRCajBzU1dhRWJCSE5lTDFDWXhoWEdMSlhCdmFTS2xmRDRXSUJBc2h6MTdSUEp1dEQ1UUxLX0tTY2xPcnItWnlsQjRwTjVUTUN5R1ZKWHpFb3pSeTkzaWlLcW9ZbHVpRFhUNzQyT2ZCeUl4WHdSc2I3bjBIbTREYUtEaFYybHU4bTgtd1lFcFBzTTJ0R3ZZN0pINFJuM1pWRXZacVhHaWNJMEVhcHdwSmVIX2pvRXRYVnZONDVFcWwwWUZ4d0J4aURWeFg3Zkc0R3hERW9ieXU3RFQzeW85Zmd3aG82aUpveUhxdThZZUttTFJwenk4V0dqT040NVowSE5LTUNNWXNES1lJOENZU2RCZW1CSEs5NFFuakNQamVkdEx5Zw?oc=5>
 
-### 特朗普宣布重要人事变动
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2027-01-01 01:51
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1fLXpKYkRRMXEzc1BPamJuU1Z0dzVpTEgtX2hDX215aW1EM2NxM3Fjc0lPV2tmN2lrX1hHcWowd1RkZTBFN0h2TFZIQ0QxRmc1QkRXYTJWcTdZV1g3MTRTQk84NG5rN0E1anhpcFZ1ZnFRZzQ?oc=5>
-
-### 特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表
+### 特朗普签署《2026年网联汽车安全法案》，中方：坚决反对，将反制！
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 搜狐网
-- 时间: 2027-01-01 01:35
-- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnpGQjBGOUtjTV9pLWJZZEx2XzRCTUFLMnF5RUtCMXhhdVU3bjhyVFFOY3hyRy1fcGhFV1ZyeGo0RkFDMEZpa01vYkRfUU5RX3NEbXFUZVhHYUR4TWxyTkZFLWwtR3RaYndxeFBZNjg1UlRBbHk5ZVItUFV3S0ZuNC1iVWh3RF82?oc=5>
+- 场馆: 新浪财经
+- 时间: 2027-01-01 06:22
+- 链接: <https://news.google.com/rss/articles/CBMickFVX3lxTE1jYjJ3QTR6UkxkY04yRV9BeUNlWENyWXUxRUdvWVdHd2F0RjMwUk5idHFKRV9UbHdJRUJXcDdQbUlEVldiZElWUXdDMU9TUDZNWHBVSXNRcTdGTHpSeFVjclhPLTkzUkxOLUgxSGhGV0RIZw?oc=5>
 
-### 特朗普签署法案，将中国汽车挡在美国市场之外至少15年
+### 特朗普签署2026年网联汽车安全法案 禁止中国汽车进入美国市场
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 新浪网
+- 时间: 2027-01-01 11:17
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1IMUE5bE1FbWVrRjBtaW03Y05CQnhLV0lnMThWNXU5MzRhdF9MVUlVYXJFdWlvc3p5TmlWaDk2aDRUUFN6U3ByQ0xIMVFSU3VMMlotLTJjUUFCZ1k1bUpGOHJmUzdrZ01WX3JkM3lGUEZyYzA?oc=5>
+
+### 特朗普总统就对古巴军事行动向国会提交通知
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
 - 场馆: 美国之音
-- 时间: 2026-12-31 23:39
-- 链接: <https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3hSYnBXOW9oSkJrRVl6UFdEcFFUMlVFb3RIaENOeWxIUkw0VlNHODM1S3lhVlRtSTcyY0tPVXBQdzlrdEV3eTZhakJLaHNjMVk4UENSRldnSXVRcm1PSzVxUUU4cDlWd3NCMVN3RzN5a1hCZGtNaU9FRnEwWVZXUlp0V0lEdW13Wm9rZ2syVHRabXQzM0VZTVVn0gGcAUFVX3lxTFBhV0E4aXFGbTZlejhFcWJJWG9NcXU0c3BtZWItSEVtWlpYakRUMFJpd0V6MzlyOFVheEJrb05BUGlhZjNRQ2ZzZnZkSDJnbUU0aUxXUjdMZU5CQm4zcWh5VUptcVh2ME1DTlFIeHJ2YndsWm1ROFAyUDJlZFBOb0ItYzQ4cEh1T1lKMThXWVRoYmpNeXRUSE12WkRINA?oc=5>
+- 时间: 2027-01-01 03:49
+- 链接: <https://news.google.com/rss/articles/CBMiakFVX3lxTFBnWXEyTFdESHptT0pzcnFWWTR5NlBBYnJkZnhHd19sRmFsSVRCOWh0eXZLWGZmbjdrQVQ3U1JOSTE1U0FVa29VcHlsTXNWNG05NUpPSE9rVnFQZ2dTSkJ0VElzc290cnFqdHfSAWxBVV95cUxNMmw1Y0xJT1htcGVRak5DOUl5Q3dMa3B1aGJKaTFNWi1CM255S1ZQaFJGek1oNmRiWXhrVDdpNEtMWV9YTFVXUkQ5SUFVNkNXcEZnbG9HQ0RVNFRlMmY2ZGZEQ0JNWEFDcGFoTDA?oc=5>
 
-### 特朗普新年致辞大晒成绩单
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-31 23:27
-- 链接: <https://news.google.com/rss/articles/CBMiTEFVX3lxTFBidXY2UXJXcmVCdElkSUhiT2NoQlNCdlhFRTZ3TDgtWFZkbHdGOXIwb2hwR3NRRHgxRE1Hb2JMQ3dlRTZLTjh0VHV3anM?oc=5>
-
-### 古巴版“洗衣粉”：特朗普被自己人拆台
+### 法国报纸摘要 - 就在空袭古巴前几个小时，特朗普“涉台”帖文为习近平送上新年大礼
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2026-12-31 23:34
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBzZUNCbjJENElTZHk0cnNUUlZ4Q1lmZFJjWGZBeDFDUldYWDhTSkVVTHpqd2dyY0NqaWNUTDl3d0pRS2hQWk9Wb3ZVRWxSd0V4bUxDdU1pV0dzdmZYUlVhRk0tOEpHTWJXbi1fbVdqeHZVM00?oc=5>
+- 场馆: RFI
+- 时间: 2026-12-30 10:56
+- 链接: <https://news.google.com/rss/articles/CBMinwRBVV95cUxORUN0a19fMlYtTllfNFNqc05IdnV1VjF1amJwMVR0MWpXZ0ZmRERwY3l6d0w0RjZOS205ZDhsQnE1ZzBUZnMxSzF1MGVOM3lFZkNZUWJKbC1scFdpZ3lBZ09uek5fYk1FOXYxdXdBX1FpNHBRMFpWUFRSUG9xN3c0SXBaZTVjdTI4SVdTS3o5SzlmTlVqMXZXcmcxMGdLWHhfaG10MWtJcUZqQlBFWDVpMi1KYzFUbUhJUjdsZTJlSnFCWk1pdmVNekhJODJ0LVF6cEpYRmdSZUpIeDk3ZFVNZGRhMEVPbG9RWDlXMVVwNWYwMzh4VjRheVNyN2dOOWZnVTRqdzc1bml6YnowMEhDZTEyZE5KZzBEZ3JJNkJmMzAwcjlPUHVvUEc0aFEyTm1nQ29WODlXcS1wLXNsWTlJR01BUlltdElIdVJjS1VKczlhdmVEbVI0dHlqdDVpdHZFMGItSTN0eUEwU1lNZER0dHVzc3Q2X2VkSjhZb09Bd1lfV1RqT1ROcFViTWdVTHdSVW10Ty1TZWNTYjFMM21yZWt6c2FLOVd5eW4yT2g1OTdRSjdsRXcxZWVQWG9hODhzdllIRXFiUkQzN1k0TUk0QWg1c0JkNFlwT3BVYVpmX1RuQ1V4Znc3djlReUp5a2ktNnRGeHlJdjlEZFdOQTE5TzlxeVl1VnJVM1FoTlRldlhETDFMNXNBTmJSRS00eW8?oc=5>
 
-### 库什纳否认计划在古巴建酒店：报道完全不实
+### 特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 凤凰网
-- 时间: 2026-12-31 13:11
-- 链接: <https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6bFhIYTc4RkZWbW1uWmx1MXB6R2RmSVl3RjBjNVVRMmZTcmRFVF9scGF0cG9hVENuZ3QyWTdfTWRydnhVZmZldmRiVEhGZ1lDTkE?oc=5>
+- 场馆: 联合早报
+- 时间: 2027-01-01 10:02
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTFBhWEJMNW5WYjdSYWt5LVBfYTZWZFdScWprbmU0WUppM0wzbEROdjNGaWVxQVNOVEpRZVlyT2tsVW5falZTUW1JaG5mNXl3cnRxZFVFekppd1loZmc2T0llTXlWVVlpSzJEY2Nz?oc=5>
+
+### 美国为何禁止销售中国汽车？
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: BBC
+- 时间: 2027-01-01 06:13
+- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6a3p1dnIzZUE2S2d4dHlwZy1uYU9nVzFCWFJmMWlFN3JWYkJLWC1WSXNpUFNXQnFsRnFvcU9MbFlQVW85UVFDaGliOWU0Ymxqc3RZTUlHaEpTNGFqdEZKLUs1bUdIRVHSAWxBVV95cUxQMEQxbG4xM2xkTXZSZUIzRFhXRXM5N1pDRWdjUTMteDl0TW5Idk5BRWdIdnlDUWJxTGMtQnNKUWkxWWxrd044TDJ2VTdnc1prNGdUMnhaWFhGRVJyTGVWTmU2VXVRSjBEX1EzM2w?oc=5>
+
+### Trump defends Cuba attack in meeting with Latin American leaders
+
+- 艺人/关键词: **Trump**
+- 来源: `googlenews`
+- 场馆: TVB
+- 时间: 2026-12-30 04:29
+- 链接: <https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmRkVkFGaE5wVkZoa2h0U0ZNcUNkcWl1akV5R01zUmJaYUZ6aEJSZzNZNWlzakJuTEdrMW5fcHNNSnZrOXM4OU5uVTZPb1RXT2hSdi1DS3pXNUZBTHZMbmRycV9ucFRJcTl4bGljaXhVTE5BMkd5TmVvZGt5Z1VIeEVMeXRSelc1a1NDbWlJbWc?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2027-01-01 12:02  (22 条)
+
+- **蔡徐坤** | 蔡徐坤2027神图首发具体发布了哪些新照片？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sez2.html>
+- **蔡徐坤** | 和同担在成都BUV痛楼跨年，共赴香港演唱会 <https://k.sina.com.cn/article_7811249616_m1d19635d003302mn67.html>
+- **蔡徐坤** | 蔡徐坤演唱会连唱带跳三个半小时的现场状态怎么样？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801c4xg.html>
+- **蔡徐坤** | 蔡徐坤新加坡演唱会鞠躬十秒，八年老粉灯牌让他红了眼？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801c4xf.html>
+- **蔡徐坤** | 蔡徐坤在Instagram更新动态，发布2027年相关内容 <https://k.sina.com.cn/article_7811154182_m1d194c106033023x9f.html>
+- **蔡徐坤** | 蔡徐坤2026年二登metgala并开启亚洲巡演 <https://k.sina.com.cn/article_7811057114_m1d19345da03301ykns.html>
+- **周杰伦** | 光栅信号逆流咬字节奏钱子文Eric新歌被指像周杰伦 <https://k.sina.com.cn/article_1996766367_m77043c9f03301ddpz.html>
+- **周杰伦** | 钱子文Eric新歌光栅信号逆流咬字节奏被比周杰伦 <https://k.sina.com.cn/article_1996766367_m77043c9f03301ddpy.html>
+- **周杰伦** | 许飞2027郑州演唱会审批真的通过了吗？ <https://k.sina.com.cn/article_7879776356_1d5abd86406801c4yc.html>
+- **周杰伦** | 周杰伦喊你来莘庄组“跨年友局”啦～甜品会歌友会音乐派对福利多多嗨翻天！ <https://k.sina.com.cn/article_5953466437_162dab0450670bko6m.html>
+- **特朗普** | 回应特朗普涉台言论 赖清德强调台美关系持续强韧 <https://news.google.com/rss/articles/CBMia0FVX3lxTE1seDBUY0VRWm5ubEhMOUhrQ1cyNV9raURPYWYybUo4SFA0MlA5c0g4eEFuYWFxRzFoajVEMzRfS3hReDM5UFlSOHhZUnlXbkJHa1pLX3ZyV2dFUDRZNUppejBwYVVhemRMc1Nv?oc=5>
+- **特朗普** | 国会换届在即 美首都规划委员会赶批特朗普改建项目 <https://news.google.com/rss/articles/CBMif0FVX3lxTE1VbUxhRVhQZkNhRy1FUXp3OXRDc0tGN29KTEkxRHRvejJSSGFPeUFkcExHNWwyVVZPdDdyS3VaRG1SM0tjSkgtaUhqZTlzVUhrV0hpekpwLWxGSU94eWp2TUhMMFZkRnc0RmxGQXpDeFhjbU1EZy1FYVltWWVNRzA?oc=5>
+- **特朗普** | 赫格塞思带7娃赴特朗普跨年宴，网友：美版“葫芦娃他爹” <https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zdGZ1dWw2TkFTVDl3by11a2FaVV9DcV9FZnMzUjV4bjJWcldrUFVXRzdXSWpQOFBkYzQ4WGhBMHNWdEY4YXNCUUgyY24?oc=5>
+- **特朗普** | 特朗普携梅拉尼娅亮相海湖庄园跨年派对 <https://news.google.com/rss/articles/CBMic0FVX3lxTE80ZFlRZ2dZMEdRUTFGaEEzczZtQ2p3bEVGQkQ5SUZGQkk5Y0ZmVHpHTlVjQkRYTWI4RVVSSzYyM0l0ZmJpNFNQWl9mQmhvWmQtSzlpckpxcTFVTWU4MmtmcHl1RjdDN2otM2lTeVVjYkVvLVU?oc=5>
+- **特朗普** | 特朗普宣布重要任命 <https://news.google.com/rss/articles/CBMi0gJBVV95cUxQeEZ3aVkzbVhHRzRucVAxT0RjdFpCVHJZT0hESDhVMGVXeTJ4a3JnNVNzUDVDYWRCajBzU1dhRWJCSE5lTDFDWXhoWEdMSlhCdmFTS2xmRDRXSUJBc2h6MTdSUEp1dEQ1UUxLX0tTY2xPcnItWnlsQjRwTjVUTUN5R1ZKWHpFb3pSeTkzaWlLcW9ZbHVpRFhUNzQyT2ZCeUl4WHdSc2I3bjBIbTREYUtEaFYybHU4bTgtd1lFcFBzTTJ0R3ZZN0pINFJuM1pWRXZacVhHaWNJMEVhcHdwSmVIX2pvRXRYVnZONDVFcWwwWUZ4d0J4aURWeFg3Zkc0R3hERW9ieXU3RFQzeW85Zmd3aG82aUpveUhxdThZZUttTFJwenk4V0dqT040NVowSE5LTUNNWXNES1lJOENZU2RCZW1CSEs5NFFuakNQamVkdEx5Zw?oc=5>
+- **特朗普** | 特朗普签署《2026年网联汽车安全法案》，中方：坚决反对，将反制！ <https://news.google.com/rss/articles/CBMickFVX3lxTE1jYjJ3QTR6UkxkY04yRV9BeUNlWENyWXUxRUdvWVdHd2F0RjMwUk5idHFKRV9UbHdJRUJXcDdQbUlEVldiZElWUXdDMU9TUDZNWHBVSXNRcTdGTHpSeFVjclhPLTkzUkxOLUgxSGhGV0RIZw?oc=5>
+- **特朗普** | 特朗普签署2026年网联汽车安全法案 禁止中国汽车进入美国市场 <https://news.google.com/rss/articles/CBMic0FVX3lxTE1IMUE5bE1FbWVrRjBtaW03Y05CQnhLV0lnMThWNXU5MzRhdF9MVUlVYXJFdWlvc3p5TmlWaDk2aDRUUFN6U3ByQ0xIMVFSU3VMMlotLTJjUUFCZ1k1bUpGOHJmUzdrZ01WX3JkM3lGUEZyYzA?oc=5>
+- **特朗普** | 特朗普总统就对古巴军事行动向国会提交通知 <https://news.google.com/rss/articles/CBMiakFVX3lxTFBnWXEyTFdESHptT0pzcnFWWTR5NlBBYnJkZnhHd19sRmFsSVRCOWh0eXZLWGZmbjdrQVQ3U1JOSTE1U0FVa29VcHlsTXNWNG05NUpPSE9rVnFQZ2dTSkJ0VElzc290cnFqdHfSAWxBVV95cUxNMmw1Y0xJT1htcGVRak5DOUl5Q3dMa3B1aGJKaTFNWi1CM255S1ZQaFJGek1oNmRiWXhrVDdpNEtMWV9YTFVXUkQ5SUFVNkNXcEZnbG9HQ0RVNFRlMmY2ZGZEQ0JNWEFDcGFoTDA?oc=5>
+- **特朗普** | 法国报纸摘要 - 就在空袭古巴前几个小时，特朗普“涉台”帖文为习近平送上新年大礼 <https://news.google.com/rss/articles/CBMinwRBVV95cUxORUN0a19fMlYtTllfNFNqc05IdnV1VjF1amJwMVR0MWpXZ0ZmRERwY3l6d0w0RjZOS205ZDhsQnE1ZzBUZnMxSzF1MGVOM3lFZkNZUWJKbC1scFdpZ3lBZ09uek5fYk1FOXYxdXdBX1FpNHBRMFpWUFRSUG9xN3c0SXBaZTVjdTI4SVdTS3o5SzlmTlVqMXZXcmcxMGdLWHhfaG10MWtJcUZqQlBFWDVpMi1KYzFUbUhJUjdsZTJlSnFCWk1pdmVNekhJODJ0LVF6cEpYRmdSZUpIeDk3ZFVNZGRhMEVPbG9RWDlXMVVwNWYwMzh4VjRheVNyN2dOOWZnVTRqdzc1bml6YnowMEhDZTEyZE5KZzBEZ3JJNkJmMzAwcjlPUHVvUEc0aFEyTm1nQ29WODlXcS1wLXNsWTlJR01BUlltdElIdVJjS1VKczlhdmVEbVI0dHlqdDVpdHZFMGItSTN0eUEwU1lNZER0dHVzc3Q2X2VkSjhZb09Bd1lfV1RqT1ROcFViTWdVTHdSVW10Ty1TZWNTYjFMM21yZWt6c2FLOVd5eW4yT2g1OTdRSjdsRXcxZWVQWG9hODhzdllIRXFiUkQzN1k0TUk0QWg1c0JkNFlwT3BVYVpmX1RuQ1V4Znc3djlReUp5a2ktNnRGeHlJdjlEZFdOQTE5TzlxeVl1VnJVM1FoTlRldlhETDFMNXNBTmJSRS00eW8?oc=5>
+- **特朗普** | 特朗普重启冷战反共法 查亲古巴势力掀言论自由担忧 <https://news.google.com/rss/articles/CBMia0FVX3lxTFBhWEJMNW5WYjdSYWt5LVBfYTZWZFdScWprbmU0WUppM0wzbEROdjNGaWVxQVNOVEpRZVlyT2tsVW5falZTUW1JaG5mNXl3cnRxZFVFekppd1loZmc2T0llTXlWVVlpSzJEY2Nz?oc=5>
+- **Trump** | 美国为何禁止销售中国汽车？ <https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6a3p1dnIzZUE2S2d4dHlwZy1uYU9nVzFCWFJmMWlFN3JWYkJLWC1WSXNpUFNXQnFsRnFvcU9MbFlQVW85UVFDaGliOWU0Ymxqc3RZTUlHaEpTNGFqdEZKLUs1bUdIRVHSAWxBVV95cUxQMEQxbG4xM2xkTXZSZUIzRFhXRXM5N1pDRWdjUTMteDl0TW5Idk5BRWdIdnlDUWJxTGMtQnNKUWkxWWxrd044TDJ2VTdnc1prNGdUMnhaWFhGRVJyTGVWTmU2VXVRSjBEX1EzM2w?oc=5>
+- **Trump** | Trump defends Cuba attack in meeting with Latin American leaders <https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmRkVkFGaE5wVkZoa2h0U0ZNcUNkcWl1akV5R01zUmJaYUZ6aEJSZzNZNWlzakJuTEdrMW5fcHNNSnZrOXM4OU5uVTZPb1RXT2hSdi1DS3pXNUZBTHZMbmRycV9ucFRJcTl4bGljaXhVTE5BMkd5TmVvZGt5Z1VIeEVMeXRSelc1a1NDbWlJbWc?oc=5>
 
 ### 2027-01-01 03:53  (11 条)
 
