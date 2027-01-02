@@ -1,146 +1,129 @@
 # 艺人演出上新监控 — 最新报告
 
-- 最近更新: **2027-01-02 08:00**
-- 本轮扫到 18826 条, 新增 **18** 条
+- 最近更新: **2027-01-02 15:37**
+- 本轮扫到 18840 条, 新增 **14** 条
 
 ---
 
-## 本轮新发现 (18 条)
+## 本轮新发现 (14 条)
 
-### 王一博雪邦12小时耐力赛回顾发布
+### 蔡徐坤工作室对2027神图发布有回应吗？
 
-- 艺人/关键词: **王一博**
+- 艺人/关键词: **蔡徐坤**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302mq06.html>
+- 链接: <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sguv.html>
 
-### 王俊凯2027江苏卫视跨年演唱会飞碟登场连唱三曲
+### 辛芷蕾戴假发看周杰伦演唱会伪装女团风
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879924004_m1d5ae192403302fmoh.html>
+- 链接: <https://k.sina.com.cn/article_3118861807_mb9e60def03302a3tl.html>
 
-### 23岁周杰伦The One演唱会彩排经典曲目
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7656432946_m1c85be532033020yrg.html>
-
-### 王俊凯2027江苏跨年演唱会蓝色西装飞碟开场
+### 辛芷蕾戴假发看周杰伦演唱会
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_3733850024_mde8e07a803301c0lg.html>
+- 链接: <https://k.sina.com.cn/article_5218850241_m1371155c103301jro0.html>
 
-### 槟城周杰伦发布无人知晓的我
-
-- 艺人/关键词: **周杰伦**
-- 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7879923674_m1d5ae17da03301uksu.html>
-
-### 周杰伦《圣徒》摇滚版新歌上线，来自嘉年华世界巡回演唱会现场
+### 辛芷蕾戴假发女团妆现身周杰伦演唱会
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811192899_m1d195584303301ip9a.html>
+- 链接: <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303d599.html>
 
-### 周杰伦《摇滚圣徒》合拍视频发布
+### 周杰伦新歌摇滚圣徒歌词将音符纹满整个世界
 
 - 艺人/关键词: **周杰伦**
 - 来源: `sina`
-- 链接: <https://k.sina.com.cn/article_7811247772_m1d1962e9c0330208xw.html>
+- 链接: <https://k.sina.com.cn/article_7811192899_m1d195584303301ippr.html>
 
-### 特朗普总统签署《豪猪法案》加快对台军售审批程序
+### 周杰伦新歌《摇滚圣徒》上线，这版摇滚曲风能打多少分？
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2027-01-01 08:00
-- 链接: <https://news.google.com/rss/articles/CBMifkFVX3lxTE9mNGNVdFpUTkpWaUV6cDVtdlZXQ2pzNHVyVkhfOXJPNmtFVkxIZHJHRkJSWVdLYkNxZGxKVU9JZGlfQU9tTmVHUEs0SndKSHlWNEVZeUF1X01DaV9LVnhnSUJQRWxFd2wxTldBMFlROHhtb1hkRGlKY3hIT0UwZ9IBgAFBVV95cUxPVENmRXE2WS1pUm1yMEg1NEgzMXZlTVBoZklxemV2YmZURVIzTWcyZi1tUTF1NjN3V3F6U2Y2MnlOX3BWX3BPOFFnanFwZ2xjQm9RUjF1NU1BRDhfb1NFU0N6S2hnalo3b2dSbWZxaEtkUDdhRkFSN2xXdEJqYlVBTA?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811142420_m1d194931403301gunz.html>
 
-### 明日，美国变天！
+### 周杰伦《摇滚圣徒》零点上线，MV中午首播，由演唱会即兴改编而来
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 新浪新闻
-- 时间: 2027-01-02 04:29
-- 链接: <https://news.google.com/rss/articles/CBMicEFVX3lxTE1fcDhPdjhDRDI4UWxMemVqSEdJeEpuQWlXS3NTd1BTQTdTcWRWU05oUUU0UmR6UzRnSnh0M0NqaGxMa2NFRGZSVWszSkRoUGhhLV9Ka3lxOFkwZzc2Nnl5NFBBVXRVX2p5Nlh1azJnQmY?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811249616_m1d19635d003302mqge.html>
 
-### 特朗普新年发文吹嘘：美国将大展宏图！
+### QQ音乐5万人零点蹲守周杰伦新歌
 
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 观察者网
-- 时间: 2027-01-01 22:51
-- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTFBPS1VnVVU2VkZNTFhLTHRUcW52MjR2UXllel9ZcFNYb3NjUld4RDhTSnV2NFZaN3hibWV6clNJc2FObEdiTEVmUXpXU0xhcEZPb2ZsbWl4S1M0dWJYYUdxQ0l3UURvTUtmckdxS0cwX2ZybjQ?oc=5>
+- 艺人/关键词: **周杰伦**
+- 来源: `sina`
+- 链接: <https://k.sina.com.cn/article_7811192899_m1d195584303301ipvo.html>
 
-### 美众议员说将提交针对特朗普的弹劾条款
+### 特朗普意外否决多项议案，再度挑战国会
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 新京报
-- 时间: 2027-01-02 00:29
-- 链接: <https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWldfNDQxT29oTllEM2dmMURvMjRkTjgxb0hHLVMzMjNhQWJPbzlLNXgyWE1oWW52WmRtcVYyQkZBVEhHdkdDSkwyUVBxTGE1WENPY1JtajVvMUlOZDRfajNuWlQ?oc=5>
+- 场馆: 华尔街日报中文网
+- 时间: 2026-12-31 00:25
+- 链接: <https://news.google.com/rss/articles/CBMimwJBVV95cUxNNEZHZGdQU2xxMFRWMEJneW44aXRFZEpFYjBZRlpPUm5ISUFfVzFZZ0FvWVdzY3Z6bVI0V1NDcFVnODRZd2Y0WFZFMUNsVWlQZE52TGtlemdJaVpBSllLdzl1eTlIVWx6NnBLbXo4TnFoQmprdkQ2bkRnMFZTTTVsSDAwWDBGOVpaT3RRNEtiUXRRdjU3UUdoVzU1VmJTSkF4QkpCWHVrTWFsR3BBeERuS1RmaFd2N0hwRENVbWQ0OFlwYU9pdkRuVWJIbjJFMGthR0EzSWk1Z2dpc0R5MXdkVWl2SmxQd3Zadnp3bDJUSFQ0VkdkU3VZV2gwZUt2b3VkenM4MVVnZ0J1TTNvZ1VZekFsb2JYNE5VSHow?oc=5>
 
-### 一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟
-
-- 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: 纽约时报中文网
-- 时间: 2026-12-30 17:50
-- 链接: <https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlJCUTVzdGFkRWRhZmtPN1VVSElERGhMTjdaVEdEWnhyVFp1amJDMXJxbWc3NzBuclNsVzItZUhGblR1UmluU2ZPT0JQV1liNFF4U0pEckgzaFBYUlNxWmtqb19WVlRNbTNYVm0wTi0xTHJnamZ2THNsYWU5Z2Q1OUJfUnRRdVY2?oc=5>
-
-### 加税至35%！特朗普关税大棒砸向加拿大，安大略省省长呼吁对等反制-市场参考
+### 特朗普称此次对伊打击规模远超“史诗怒火”行动初期
 
 - 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 金十数据
-- 时间: 2027-01-01 09:00
-- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xS0FlQWVxYldwbkJGaHEzMWk2Vl84U0ROeWFYUkVGRmoyTnNGTDhrM1FyN1VHRXppdWNNVEFUVkp5czhEM3FBRGl3UnQ3S2M?oc=5>
+- 场馆: 新华网
+- 时间: 2027-01-02 15:14
+- 链接: <https://news.google.com/rss/articles/CBMif0FVX3lxTE1vUXFRS3pjXzhGdDVicEZHWGUyejBxVlVJNG94OHpMWTdiWGtodnBmNDE2VGFjQjRTaFhDOWdCSlRiMy1wNzQ2WFdkRkROdC1Da3hKSlp6WmFseTM3MGpKSVhCOFktX1JtOVpIT082TTFZczZkbXNWMzJFM2JQajA?oc=5>
 
-### 特朗普重燃伊朗战火，与国会的政治较量一触即发
+### 美国总统特朗普在离开前将新任新闻秘书沃尔茨叫上讲台，自己未回答任何提问。
 
 - 艺人/关键词: **特朗普**
-- 来源: `googlenews`
-- 场馆: BBC
-- 时间: 2027-01-02 04:18
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xaDdyYk1sMWhrczYwU21HSzQ4Ymw0SUZGMWpDLVhRbzdUcExjMXd3ZS02UnNlSkFhZVNHakwxeEw5YWt1WEsyR2M0MTRWbTV0akNkaVJyb3hCYkZRT3FFZGNyaWZSV0HSAWxBVV95cUxPM2czQTVoV01UQmZETVFMeHVDbFVSUG5PUEtaMF9HNFJuWVY4dFRUcTBQWkc3Zld5WGxNTk1JWlp4S0tuZnNjNXlHVDVWUF9KZjZZRl9aSDhlMkFFQWhfZmd3TFh6elQteFIzcTA?oc=5>
-
-### 美国和以色列对伊朗发动大规模袭击；消息人士称，此次行动标志着战争的重启
-
-- 艺人/关键词: **Trump**
-- 来源: `googlenews`
-- 场馆: 美国之音
-- 时间: 2027-01-02 00:48
-- 链接: <https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaGdzVDU0WEFWRXVqYzlpTFRNbE1qaHhDRThfTlRxdFNLcXZ3c0xtaGJWQ1lCMVlpZTl1aDBrMGQyUTZ2VzdyQi1CNGhzLVBFaU1IdDNfVHZzYzNLdVplMVpUbUw4WWdNeEY0RjdtM0UtZ0d5d0ttWHVBZU96dm5mMUxUQU1rbTRMR1UtNHlUOTRfOGhxZHBmXzRTZjhHVV95TUdqTlBzYlp4cDVBX3VDaTZMck1tSlJ3Z1lnb2QyUE40czYwRXZlWTV6MGN3YjNaajNkSHFWZHNWQ05jU29xY3g3OC1DSHlW0gHrAUFVX3lxTE9odjJSLTlXSHhuTEJ3SWV4WnduekswOEtfcnRzM3FUbHU0OV9IOTRSekhVS1hYdS01NTdWVklmbUg2V1Q3ZklxZW0yZ1JBQVJIOWN3aTItZU9lM25QeWhTbER2MHJZSXJOOWh0UnZzWFFvWHB4c3NVc1ZIQnEzWnlaQWgxVUVNSkZVZGpiRDhoRF81dW9ZbXNzeURTdnZ4T1dNMHAzM2U0eGp3cGstYVdZSTE2ekdiSDItdHhVRFZ4T3RrLUtwS3lQRnUycnp4S09VY1pkQUljLVBGZ1FScWxfLWY4SUdGRW9ldmM?oc=5>
-
-### 深夜突发：美以联军重启对伊行动，B1 轰炸机从本土起飞|Trump|以色列|伊朗|美军_新浪新闻
-
-- 艺人/关键词: **Trump**
 - 来源: `googlenews`
 - 场馆: 新浪网
-- 时间: 2027-01-02 00:40
-- 链接: <https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwZC00dVdiZUdZM0kxcnJLN2lsQjFUZGN3OVNfMlJhRUJlUm96b2JjY2xSeExEWkEwb3Ixd1l5eEpqeWtCVE14WHZ0VGZiS0gxekZmTjJKSWFsYmhTUUJMVVdRZw?oc=5>
+- 时间: 2027-01-02 15:32
+- 链接: <https://news.google.com/rss/articles/CBMiT0FVX3lxTE53N1hmZXRBTEtpLUJwSTNCalE3SnFpZG1iNE05REtDOW1DM1p0bEJhcHhzY0JvYVBSRFQ2V0ZqdG9pYVg1MWJrdFp2Nk9Bdmc?oc=5>
 
-### 特朗普证实美军空袭伊朗 警告伊朗勿袭击区域能源设施
+### 特朗普海湖庄园晚宴拥抱马斯克儿子小X
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: 8world
-- 时间: 2027-01-01 23:34
-- 链接: <https://news.google.com/rss/articles/CBMie0FVX3lxTE5Pd1VHblFad2VuSVJoQTBWZG1HWldfTHIxbUM1UnN5ajFvb0pqZU9PVVZTN21MUGhGcnNMeGtGbzZXU0o3YVBuTDE5MWJMZWlhWE91UWJJdHZwQmZJa09XNm1PakoweTV1Yk9XYlFZc2NwS1hpUE9wUlNjVQ?oc=5>
+- 场馆: 新浪网
+- 时间: 2027-01-02 14:03
+- 链接: <https://news.google.com/rss/articles/CBMic0FVX3lxTE1scWRCamQtUGEwcFVmamdKQlV1TGdzOTZLWDBvVjBQektTZ2RORVlpMWlZblJXVmNmSTFaR05TV1Y2WWZaM1dES0lEeFQxTjcxSFppTFRYZ3Nla3g2RjR1UjBYd2NRU0ZGYk1vWExfQ21tLWM?oc=5>
 
-### 美国和以色列再度攻击伊朗：中东战火重燃，目前已知什么？
+### 特朗普未签署或否决 涉华晶片出口法案生效
 
-- 艺人/关键词: **Trump**
+- 艺人/关键词: **特朗普**
 - 来源: `googlenews`
-- 场馆: BBC
-- 时间: 2027-01-02 04:31
-- 链接: <https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aYUNqbk1scHU3cTh1V2R2c1l1Y0dMbDVGQmdKeVJITGIxSkNQRnFaTWF4QWpFWldGa2huRG5HbUNQc2dySDZEbnJwVElnVHk5SG5wTG55SzBiTWx5YVVPTDNQMXlSc1HSAWxBVV95cUxPTzVqa2JnNXA4OWs3RDJFeWJQLUlrOVlUUGVtejQ4ZWtoUDFwN3FDd1pEUHlrTFVDRWI4UVVoc04tcWNfSU01dVZEZmRVQWlfN0VLLU13aWpYLUliRF96anU0RDRDSktaYkhUU3I?oc=5>
+- 场馆: 联合早报
+- 时间: 2027-01-02 07:29
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTFBjS08yWHg2ZTgta1hQQWZxN3lQcU1YQi1mZEVLXzk0SWpkb2VpLWwxOWVIeFZaVW1BMHBIeDhkWnNYNy1feHJfdHhycnBTLXZPemtWNnN1Um5sNEh6TG11OHZ3RFpVQk1WWUpr?oc=5>
+
+### 特朗普宣布对精炼铜征关税 禁中国车至2042年
+
+- 艺人/关键词: **特朗普**
+- 来源: `googlenews`
+- 场馆: 联合早报
+- 时间: 2026-12-31 03:38
+- 链接: <https://news.google.com/rss/articles/CBMia0FVX3lxTE9RdTgxRmEyS3p6UjBSNy1KQ3cxdXd5ZEwzclV1OHcwbm81MDNpVGd6LVlVSVRJZGhEcFpTVWlXOExjUXh6cV9lOXlTeWVwMTZaSm8xaVF5SzJZOG9Vck5MX2dLc0w0QXBZQXBF?oc=5>
 
 
 ---
 
 ## 历史发现
+
+### 2027-01-02 15:37  (14 条)
+
+- **蔡徐坤** | 蔡徐坤工作室对2027神图发布有回应吗？ <https://k.sina.com.cn/article_7879923021_1d5ae154d06801sguv.html>
+- **周杰伦** | 辛芷蕾戴假发看周杰伦演唱会伪装女团风 <https://k.sina.com.cn/article_3118861807_mb9e60def03302a3tl.html>
+- **周杰伦** | 辛芷蕾戴假发看周杰伦演唱会 <https://k.sina.com.cn/article_5218850241_m1371155c103301jro0.html>
+- **周杰伦** | 辛芷蕾戴假发女团妆现身周杰伦演唱会 <https://k.sina.com.cn/article_7810739724_m1d18e6e0c03303d599.html>
+- **周杰伦** | 周杰伦新歌摇滚圣徒歌词将音符纹满整个世界 <https://k.sina.com.cn/article_7811192899_m1d195584303301ippr.html>
+- **周杰伦** | 周杰伦新歌《摇滚圣徒》上线，这版摇滚曲风能打多少分？ <https://k.sina.com.cn/article_7811142420_m1d194931403301gunz.html>
+- **周杰伦** | 周杰伦《摇滚圣徒》零点上线，MV中午首播，由演唱会即兴改编而来 <https://k.sina.com.cn/article_7811249616_m1d19635d003302mqge.html>
+- **周杰伦** | QQ音乐5万人零点蹲守周杰伦新歌 <https://k.sina.com.cn/article_7811192899_m1d195584303301ipvo.html>
+- **特朗普** | 特朗普意外否决多项议案，再度挑战国会 <https://news.google.com/rss/articles/CBMimwJBVV95cUxNNEZHZGdQU2xxMFRWMEJneW44aXRFZEpFYjBZRlpPUm5ISUFfVzFZZ0FvWVdzY3Z6bVI0V1NDcFVnODRZd2Y0WFZFMUNsVWlQZE52TGtlemdJaVpBSllLdzl1eTlIVWx6NnBLbXo4TnFoQmprdkQ2bkRnMFZTTTVsSDAwWDBGOVpaT3RRNEtiUXRRdjU3UUdoVzU1VmJTSkF4QkpCWHVrTWFsR3BBeERuS1RmaFd2N0hwRENVbWQ0OFlwYU9pdkRuVWJIbjJFMGthR0EzSWk1Z2dpc0R5MXdkVWl2SmxQd3Zadnp3bDJUSFQ0VkdkU3VZV2gwZUt2b3VkenM4MVVnZ0J1TTNvZ1VZekFsb2JYNE5VSHow?oc=5>
+- **特朗普** | 特朗普称此次对伊打击规模远超“史诗怒火”行动初期 <https://news.google.com/rss/articles/CBMif0FVX3lxTE1vUXFRS3pjXzhGdDVicEZHWGUyejBxVlVJNG94OHpMWTdiWGtodnBmNDE2VGFjQjRTaFhDOWdCSlRiMy1wNzQ2WFdkRkROdC1Da3hKSlp6WmFseTM3MGpKSVhCOFktX1JtOVpIT082TTFZczZkbXNWMzJFM2JQajA?oc=5>
+- **特朗普** | 美国总统特朗普在离开前将新任新闻秘书沃尔茨叫上讲台，自己未回答任何提问。 <https://news.google.com/rss/articles/CBMiT0FVX3lxTE53N1hmZXRBTEtpLUJwSTNCalE3SnFpZG1iNE05REtDOW1DM1p0bEJhcHhzY0JvYVBSRFQ2V0ZqdG9pYVg1MWJrdFp2Nk9Bdmc?oc=5>
+- **特朗普** | 特朗普海湖庄园晚宴拥抱马斯克儿子小X <https://news.google.com/rss/articles/CBMic0FVX3lxTE1scWRCamQtUGEwcFVmamdKQlV1TGdzOTZLWDBvVjBQektTZ2RORVlpMWlZblJXVmNmSTFaR05TV1Y2WWZaM1dES0lEeFQxTjcxSFppTFRYZ3Nla3g2RjR1UjBYd2NRU0ZGYk1vWExfQ21tLWM?oc=5>
+- **特朗普** | 特朗普未签署或否决 涉华晶片出口法案生效 <https://news.google.com/rss/articles/CBMia0FVX3lxTFBjS08yWHg2ZTgta1hQQWZxN3lQcU1YQi1mZEVLXzk0SWpkb2VpLWwxOWVIeFZaVW1BMHBIeDhkWnNYNy1feHJfdHhycnBTLXZPemtWNnN1Um5sNEh6TG11OHZ3RFpVQk1WWUpr?oc=5>
+- **特朗普** | 特朗普宣布对精炼铜征关税 禁中国车至2042年 <https://news.google.com/rss/articles/CBMia0FVX3lxTE9RdTgxRmEyS3p6UjBSNy1KQ3cxdXd5ZEwzclV1OHcwbm81MDNpVGd6LVlVSVRJZGhEcFpTVWlXOExjUXh6cV9lOXlTeWVwMTZaSm8xaVF5SzJZOG9Vck5MX2dLc0w0QXBZQXBF?oc=5>
 
 ### 2027-01-02 08:00  (18 条)
 
